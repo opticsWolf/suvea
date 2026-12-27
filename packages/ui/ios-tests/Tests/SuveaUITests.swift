@@ -8,7 +8,6 @@ final class SuveaUITests: XCTestCase {
 
     override func setUp() {
         continueAfterFailure = false
-        XCUIDevice.shared.orientation = .portrait
         app.launchArguments = ["-AppleLanguages", "(en)", "-AppleLocale", "en_US"]
         app.launch()
     }
@@ -28,12 +27,14 @@ final class SuveaUITests: XCTestCase {
         for _ in 1...3 {
             press(button("Continue"))
         }
-        press(button("Choose a date"))
+        // iOS does not count buttons that open a window, or that stay pressed,
+        // as plain buttons.
+        press(any("Choose a date"))
         picture("date")
         let today = DateFormatter()
         today.locale = Locale(identifier: "en_US_POSIX")
         today.dateFormat = "EEE d MMM"
-        press(button(today.string(from: Date())))
+        press(any(today.string(from: Date())))
         press(button("Show my cycle"))
 
         openData()
@@ -60,9 +61,9 @@ final class SuveaUITests: XCTestCase {
 
         press(button("Import"))
         press(button("Choose file"))
-        let menu = any("Choose File")
+        let menu = app.buttons["Choose File"].firstMatch
         let file = any("vea_export", "vea export", "vea-export")
-        if !file.waitForExistence(timeout: 10), app.buttons["Choose File"].exists {
+        if !file.waitForExistence(timeout: 10), menu.exists {
             press(menu)
         }
         picture("choose file")
@@ -90,6 +91,7 @@ final class SuveaUITests: XCTestCase {
     /// Phones stay upright, tablets turn.
     func test3Turning() {
         XCTAssertTrue(app.webViews.firstMatch.waitForExistence(timeout: 60))
+        addTeardownBlock { XCUIDevice.shared.orientation = .portrait }
         XCUIDevice.shared.orientation = .landscapeLeft
         sleep(2)
         picture("turned")
@@ -99,7 +101,6 @@ final class SuveaUITests: XCTestCase {
         } else {
             XCTAssertGreaterThan(size.width, size.height)
         }
-        XCUIDevice.shared.orientation = .portrait
     }
 
     /// Run by itself on a phone set to German.
