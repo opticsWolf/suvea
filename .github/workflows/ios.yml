@@ -137,6 +137,30 @@ jobs:
             CODE_SIGN_IDENTITY=- > "$RUNNER_TEMP/out/build.log" 2>&1 \
             || { tail -100 "$RUNNER_TEMP/out/build.log"; exit 1; }
 
+      # A simulator that was just started is busy for minutes. Taps get lost then
+      # and pictures time out, so wait until it is calm.
+      - name: Let the simulator settle
+        timeout-minutes: 12
+        run: |
+          set -uo pipefail
+          xcrun simctl launch "$DEVICE_ID" dev.suvea.app
+          CALM=0
+          for TURN in $(seq 1 30); do
+            sleep 15
+            BEGIN=$SECONDS
+            xcrun simctl io "$DEVICE_ID" screenshot "$RUNNER_TEMP/settle.png" > /dev/null 2>&1 && SHOT=yes || SHOT=no
+            TOOK=$((SECONDS - BEGIN))
+            LOAD="$(sysctl -n vm.loadavg | awk '{print $2}')"
+            echo "turn $TURN: load $LOAD, picture $SHOT after $TOOK s"
+            if [ "$SHOT" = yes ] && [ "$TOOK" -le 3 ] && awk "BEGIN{exit !($LOAD < 5)}"; then
+              CALM=$((CALM + 1))
+            else
+              CALM=0
+            fi
+            [ "$CALM" -ge 3 ] && break
+          done
+          xcrun simctl terminate "$DEVICE_ID" dev.suvea.app || true
+
       # Every test has its own limit, and the messages are written at once, so
       # that a test that hangs can be found.
       - name: Use the app
