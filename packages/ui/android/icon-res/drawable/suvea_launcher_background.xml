@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Background layer. Made by export.mjs, do not edit by hand. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="1024"
+    android:viewportHeight="1024">
+    <path android:pathData="M0 0L1024 0L1024 1024L0 1024Z"><aapt:attr name="android:fillColor"><gradient android:type="linear" android:startX="60" android:startY="0" android:endX="964" android:endY="1024" android:startColor="#FF6F2BDA" android:endColor="#FFC43C80" /></aapt:attr></path>
+</vector>

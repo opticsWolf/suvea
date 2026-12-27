@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- dx's own AppTheme is always light. The WebView then tells the page that
+         the phone is light too, and the dark theme never comes on by itself. -->
+    <style name="SuveaTheme" parent="@style/Theme.AppCompat.DayNight.NoActionBar" />
+</resources>

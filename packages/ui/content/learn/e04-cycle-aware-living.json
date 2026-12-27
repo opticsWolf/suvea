@@ -1,0 +1,434 @@
+{
+  "id": "e04-cycle-aware-living",
+  "section": "wellbeing",
+  "icon": "cycle",
+  "triggers": [
+    "insights"
+  ],
+  "disclaimer": "general_info",
+  "sources": [
+    "nhs",
+    "acog",
+    "who"
+  ],
+  "art": "scene-cycle-aware-living",
+  "section_art": [
+    "spot-compass",
+    "spot-chart",
+    "spot-movement",
+    "spot-tea",
+    "spot-moon"
+  ],
+  "color": "l",
+  "locales": {
+    "en": {
+      "title": "Cycle-aware living",
+      "summary": "Cycle-aware living means noticing your personal energy, mood, and recovery patterns across the month and using them as a flexible guide. Treat it as a curious experiment, not a rigid set of rules.",
+      "sections": [
+        {
+          "heading": "What cycle-aware living is and what it is not",
+          "paragraphs": [
+            "You may have seen social media posts promising that eating specific seeds, switching workouts every week, or scheduling every meeting by cycle phase will transform your hormones. That trend is often called cycle syncing, and it helps to separate the genuinely useful core from the hype.",
+            "Right now, scientific research does not prove that strict phase-based diets or rigid workout calendars fix hormone conditions or dramatically boost athletic performance for everyone. What actually holds up is much simpler and more empowering: paying attention to your own recurring patterns so you can work with your real energy instead of fighting it."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Why personal patterns beat internet templates",
+          "paragraphs": [
+            "Online charts often claim everyone feels creative in the follicular phase, outgoing at ovulation, tired in the luteal phase, and withdrawn during menstruation. While some people recognize parts of that arc, plenty of others feel completely different: some hit personal workout bests on Day 2 of their period, while others feel sleepy around ovulation.",
+            "In addition, if you use hormonal contraception, have irregular cycles, are postpartum, or are in perimenopause, your hormones do not follow a textbook 28-day wave anyway. The only pattern that actually matters is yours."
+          ],
+          "bullets": [
+            "Observe for 2 to 3 cycles before changing anything: notice energy, focus, sleep, cravings, and recovery.",
+            "Look for gentle trends, such as needing an extra rest day before Day 1 or feeling sharper in week two.",
+            "Keep nutrition simple: steady meals, enough calories, hydration, and iron-rich foods around heavier bleeds.",
+            "Adjust workouts by how your body feels today rather than banning cardio or strength training in certain weeks."
+          ]
+        },
+        {
+          "heading": "Simple, practical ways to experiment",
+          "paragraphs": [
+            "Cycle-aware living works best when it reduces friction in real life. If you notice you regularly feel tender and tired on the two days before your period, you might avoid scheduling optional late-night dinners then, keep easy groceries on hand, or tackle routine admin work instead of big brainstorming sessions when you have flexibility.",
+            "In fitness, many people enjoy auto-regulation: keeping their favorite activities all month, pushing a bit harder on days when strength and stamina feel great, and dialing back intensity or adding extra warm-up and sleep on heavy cramp or low-energy days."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Avoiding wellness perfectionism and guilt",
+          "paragraphs": [
+            "Real life rarely lets you reorganize exams, work deadlines, parenting, or travel around your luteal phase, and you do not have to. You are fully capable of performing well, exercising, making smart decisions, and showing up during any phase of your cycle.",
+            "If tracking phases ever starts to feel restrictive, stressful, or like another set of rules you are failing at, step back immediately. Be cautious of expensive supplements or rigid coaching plans claiming to balance your hormones through cycle rules."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Your cycle is information, not a cage",
+          "paragraphs": [
+            "At its best, cycle awareness gives you self-compassion and practical foresight. Knowing why a run felt heavier on Tuesday or why you wanted a quiet weekend replaces self-blame with calm understanding.",
+            "Use what helps, ignore what feels dogmatic, and remember that your cycle is simply helpful data you get to use on your own terms."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Cycle-aware living is a flexible personal tool for noticing your own energy and recovery patterns, not a strict rulebook.",
+        "There is no strong evidence that rigid phase-based diets or banned workouts fix hormones for everyone.",
+        "Track your own real patterns for a few cycles rather than forcing yourself into a generic template.",
+        "Keep it light and evidence-informed: your cycle is useful information, never a limit on what you can do."
+      ],
+      "daily": [
+        { "section": 0, "text": "Science does not prove strict phase-based diets or rigid workout rules fix hormones. Noticing your own energy patterns is the part that actually helps." },
+        { "section": 1, "text": "Not everyone matches online cycle charts: some people set workout bests on Day 2 of their period, while others feel sleepy around ovulation." },
+        { "section": 3, "text": "You do not have to rearrange exams, deadlines, or travel around your luteal phase. You can perform well and show up in any phase of your cycle." }
+      ]
+    },
+    "de": {
+      "title": "Zyklusbewusst leben",
+      "summary": "Zyklusbewusst leben bedeutet, deine persönlichen Muster bei Energie, Stimmung und Erholung über den Monat hinweg wahrzunehmen und locker zu nutzen. Sieh es als neugieriges Experiment, nicht als strenges Regelwerk.",
+      "sections": [
+        {
+          "heading": "Was zyklusbewusstes Leben ist und was nicht",
+          "paragraphs": [
+            "Vielleicht hast du in sozialen Medien schon Beiträge gesehen, die versprechen, mit bestimmten Lebensmitteln, streng nach Phasen getaktetem Sport oder einem komplett umgebauten Kalender ließen sich deine Hormone optimieren. Dieser Trend heißt oft Cycle Syncing, und es lohnt sich, den sinnvollen Kern vom Hype zu trennen.",
+            "Aktuell gibt es keinen wissenschaftlichen Beleg dafür, dass starre Phasen-Diäten oder strenge Trainingsverbote Hormonstörungen heilen oder bei allen die Leistung steigern. Was wirklich trägt, ist viel einfacher und hilfreicher: deine eigenen wiederkehrenden Muster aufmerksam wahrzunehmen, um mit deiner Energie zu arbeiten statt gegen sie."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Warum deine eigenen Muster mehr zählen als Vorlagen",
+          "paragraphs": [
+            "Online-Grafiken behaupten oft, alle seien in der Follikelphase kreativ, beim Eisprung gesellig, in der Lutealphase müde und während der Periode zurückgezogen. Manche erkennen Teile davon wieder, aber viele erleben es ganz anders: Einige laufen an Periodentag zwei Bestzeiten, während andere rund um den Eisprung eher schläfrig sind.",
+            "Hinzu kommt, dass dein Körper bei hormoneller Verhütung, unregelmäßigen Zyklen, nach einer Geburt oder in der Perimenopause ohnehin keiner Lehrbuchkurve folgt. Das einzige Muster, das wirklich zählt, ist dein eigenes."
+          ],
+          "bullets": [
+            "Beobachte zuerst zwei bis drei Zyklen ganz entspannt: Energie, Fokus, Schlaf, Appetit und Erholung.",
+            "Achte auf sanfte Tendenzen, etwa ob du vor Tag 1 öfter einen Ruhetag brauchst oder in Woche zwei wacher bist.",
+            "Halte Ernährung unkompliziert: regelmäßige Mahlzeiten, genug Energie, Flüssigkeit und Eisen rund um stärkere Blutungen.",
+            "Passe Sport an dein echtes Tagesgefühl an, statt ganze Sportarten in bestimmten Wochen zu verbieten."
+          ]
+        },
+        {
+          "heading": "Einfache, alltagstaugliche Experimente",
+          "paragraphs": [
+            "Zyklusbewusstsein wirkt am besten dort, wo es dir den Alltag erleichtert. Wenn du merkst, dass du an den zwei Tagen vor der Periode regelmäßig müder bist, kannst du optionale späte Verabredungen vielleicht anders legen, einfache Lebensmittel bereithalten oder an Tagen mit Spielraum eher ruhige Routineaufgaben erledigen.",
+            "Beim Sport bewährt sich eine lockere Steuerung nach Körpergefühl: Deine Lieblingssportarten bleiben den ganzen Monat über erlaubt, an kräftigen Tagen darfst du dich auspowern, und an Tagen mit Krämpfen oder wenig Schlaf schraubst du Tempo oder Gewicht einfach entspannt herunter."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Wellness-Perfektionismus und Druck vermeiden",
+          "paragraphs": [
+            "Der echte Alltag lässt sich selten komplett nach deiner Lutealphase umplanen, denn Prüfungen, Fristen, Familie oder Reisen richten sich nicht nach dem Zyklus. Das müssen sie auch nicht: Du bist in jeder Zyklusphase fähig, kluge Entscheidungen zu treffen, Sport zu machen und deine Aufgaben zu meistern.",
+            "Sobald Phasenregeln dich stressen, einengen oder Schuldgefühle auslösen, lass sie sofort wieder los. Bleib außerdem skeptisch bei teuren Nahrungsergänzungsmitteln oder strengen Plänen, die versprechen, deinen Zyklus zu optimieren."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Dein Zyklus ist Information, kein Käfig",
+          "paragraphs": [
+            "Im besten Fall schenkt dir Zyklusbewusstsein Selbstmitgefühl und entspannte Voraussicht. Zu verstehen, warum ein Lauf am Dienstag schwerer fiel oder warum du ein ruhiges Wochenende gebraucht hast, ersetzt Selbstkritik durch Gelassenheit.",
+            "Nutze das, was dir wirklich hilft, ignoriere starre Regeln und betrachte deinen Zyklus einfach als hilfreiche Information zu deinen eigenen Bedingungen."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Zyklusbewusstes Leben ist ein flexibles Werkzeug für deine eigenen Energie- und Erholungsmuster, kein strenges Regelwerk.",
+        "Es gibt keine starken Belege dafür, dass starre Phasen-Diäten oder Trainingsverbote Hormone für alle verbessern.",
+        "Beobachte über einige Zyklen deine persönlichen Muster statt dich in fremde Vorlagen zu pressen.",
+        "Bleib locker und evidenzorientiert: Dein Zyklus liefert nützliche Informationen und setzt dir keine starren Grenzen."
+      ],
+      "daily": [
+        { "section": 0, "text": "Für starre Phasen-Diäten oder Trainingsverbote gibt es keine starken Belege. Hilfreich ist schlicht, deine eigenen Energiemuster locker zu nutzen." },
+        { "section": 1, "text": "Nicht alle passen in Online-Zyklusgrafiken: Manche laufen an Periodentag zwei Bestzeiten, andere fühlen sich rund um den Eisprung eher schläfrig." },
+        { "section": 3, "text": "Du musst weder Prüfungen noch Fristen nach deiner Lutealphase umplanen. Du bist in jeder Zyklusphase fähig, deine Aufgaben zu meistern." }
+      ]
+    },
+    "it": {
+      "title": "Vivere in sintonia con il ciclo",
+      "summary": "Vivere in sintonia con il ciclo significa osservare i tuoi schemi personali di energia, umore e recupero lungo il mese e usarli come bussola flessibile. Consideralo un esperimento curioso, non un manuale rigido di regole.",
+      "sections": [
+        {
+          "heading": "Cos'è vivere in sintonia con il ciclo e cosa non è",
+          "paragraphs": [
+            "Potresti aver visto sui social contenuti che promettono di trasformare gli ormoni mangiando semi specifici, cambiando allenamento ogni settimana o programmando ogni riunione in base alla fase del ciclo. Questa tendenza è spesso chiamata cycle syncing, e vale la pena separare il nucleo davvero utile dal clamore.",
+            "Al momento la ricerca scientifica non dimostra che diete rigide divise per fase o calendari di allenamento ferrei curino squilibri ormonali o migliorino nettamente le prestazioni atletiche per chiunque. Ciò che regge davvero è molto più semplice e liberatorio: prestare attenzione ai tuoi schemi ricorrenti per collaborare con la tua energia reale invece di combatterla."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Perché i tuoi schemi battono i modelli trovati online",
+          "paragraphs": [
+            "Gli schemi online sostengono spesso che tutte le persone siano creative in fase follicolare, socievoli all'ovulazione, stanche in fase luteale e ritirate durante le mestruazioni. Sebbene qualcuno riconosca parte di quest'arco, moltissime persone provano tutt'altro: c'è chi ottiene i propri record sportivi al Giorno 2 del flusso e chi sente sonnolenza attorno all'ovulazione.",
+            "Inoltre, se usi contraccezione ormonale, hai cicli irregolari, sei nel post-parto o in perimenopausa, i tuoi ormoni non seguono comunque una curva da manuale di 28 giorni. L'unico schema che conta davvero è il tuo."
+          ],
+          "bullets": [
+            "Osserva per 2 o 3 cicli prima di cambiare qualcosa: nota energia, concentrazione, sonno, voglie e recupero.",
+            "Cerca tendenze gentili, come aver bisogno di un giorno di riposo extra prima del Giorno 1 o avere la mente più lucida nella seconda settimana.",
+            "Mantieni l'alimentazione semplice: pasti regolari, abbastanza energia, idratazione e cibi ricchi di ferro nei giorni di flusso più abbondante.",
+            "Adatta gli allenamenti a come si sente il tuo corpo oggi, invece di vietare cardio o pesi in determinate settimane."
+          ]
+        },
+        {
+          "heading": "Modi semplici e pratici per sperimentare",
+          "paragraphs": [
+            "Vivere con consapevolezza del ciclo funziona al meglio quando riduce l'attrito nella vita reale. Se noti che nei due giorni prima delle mestruazioni senti regolarmente più sensibilità e stanchezza, quando hai margine puoi evitare cene tardive facoltative, tenere scorte facili in frigo o dedicarti ad attività di routine invece di grandi sessioni creative.",
+            "Nel movimento molte persone si trovano bene con l'autoregolazione: mantenere le proprie attività preferite tutto il mese, spingere un po' di più nei giorni in cui forza e fiato rispondono alla grande, e ridurre l'intensità o aggiungere più riscaldamento e sonno nei giorni di crampi forti o bassa energia."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Evitare il perfezionismo del benessere e i sensi di colpa",
+          "paragraphs": [
+            "La vita reale lascia raramente riorganizzare esami, scadenze di lavoro, famiglia o viaggi attorno alla fase luteale, e non devi farlo. Hai tutte le capacità per dare il meglio, allenarti, prendere buone decisioni ed esserci in qualsiasi fase del ciclo.",
+            "Se seguire le fasi inizia a sembrare restrittivo, stressante o come un'altra lista di regole in cui rischi di sbagliare, fai subito un passo indietro. Diffida di integratori costosi o programmi rigidi che promettono di riequilibrare gli ormoni attraverso regole sul ciclo."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Il tuo ciclo è un'informazione, non una gabbia",
+          "paragraphs": [
+            "Nel suo senso migliore, la consapevolezza del ciclo ti regala autocompassione e una previsione pratica. Capire perché una corsa è sembrata più pesante martedì o perché avevi voglia di un weekend calmo sostituisce l'autocritica con una comprensione serena.",
+            "Prendi ciò che ti aiuta, lascia perdere ciò che sa di dogma e ricorda che il tuo ciclo è semplicemente un'informazione utile da usare alle tue condizioni."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Vivere in sintonia con il ciclo è uno strumento personale flessibile per notare energia e recupero, non un codice di regole rigide.",
+        "Non esistono prove solide che diete ferree per fase o allenamenti vietati migliorino gli ormoni per chiunque.",
+        "Osserva i tuoi schemi reali per alcuni cicli anziché forzarti dentro un modello generico.",
+        "Mantieni un approccio leggero e basato sulle evidenze: il ciclo è un'informazione utile, mai un limite a ciò che puoi fare."
+      ]
+    },
+    "es": {
+      "title": "Vivir con conciencia del ciclo",
+      "summary": "Vivir con conciencia del ciclo significa observar tus patrones personales de energía, estado de ánimo y recuperación durante el mes y usarlos como una guía flexible. Tómalo como un experimento curioso, no como un conjunto rígido de reglas.",
+      "sections": [
+        {
+          "heading": "Qué es y qué no es vivir con conciencia del ciclo",
+          "paragraphs": [
+            "Quizá hayas visto publicaciones en redes sociales que prometen que comer ciertas semillas, cambiar de entrenamiento cada semana o programar todas tus reuniones según la fase del ciclo transformará tus hormonas. Esa tendencia suele llamarse sincronización del ciclo, y conviene separar su núcleo realmente útil del ruido.",
+            "Por ahora, la investigación científica no demuestra que las dietas estrictas por fases ni los calendarios rígidos de ejercicio curen trastornos hormonales ni mejoren drásticamente el rendimiento deportivo de todo el mundo. Lo que sí se sostiene es mucho más sencillo y empoderador: prestar atención a tus propios patrones recurrentes para trabajar a favor de tu energía real en lugar de luchar contra ella."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Por qué tus patrones personales superan a las plantillas de internet",
+          "paragraphs": [
+            "Los gráficos en línea suelen afirmar que todo el mundo siente creatividad en la fase folicular, extroversión en la ovulación, cansancio en la fase lútea y ganas de aislarse durante la menstruación. Aunque algunas personas reconocen partes de ese recorrido, muchas otras se sienten completamente distinto: hay quienes logran sus mejores marcas entrenando en el Día 2 de su periodo, mientras otras sienten sueño alrededor de la ovulación.",
+            "Además, si usas anticoncepción hormonal, tienes ciclos irregulares, estás en el posparto o atraviesas la perimenopausia, tus hormonas de todas formas no siguen una curva teórica de 28 días. El único patrón que realmente importa es el tuyo."
+          ],
+          "bullets": [
+            "Observa durante 2 o 3 ciclos antes de cambiar nada: fíjate en la energía, la concentración, el sueño, los antojos y la recuperación.",
+            "Busca tendencias suaves, como necesitar un día extra de descanso antes del Día 1 o sentir más lucidez en la segunda semana.",
+            "Mantén la alimentación sencilla: comidas regulares, calorías suficientes, hidratación y alimentos ricos en hierro alrededor de sangrados más abundantes.",
+            "Adapta el ejercicio según cómo se siente tu cuerpo hoy en lugar de prohibir el cardio o la fuerza en determinadas semanas."
+          ]
+        },
+        {
+          "heading": "Formas sencillas y prácticas de experimentar",
+          "paragraphs": [
+            "Vivir con conciencia del ciclo funciona mejor cuando reduce roces en tu vida real. Si notas que regularmente sientes sensibilidad y cansancio los dos días anteriores al periodo, puedes evitar programar cenas tardías opcionales entonces, tener compras fáciles a mano o dedicarte a tareas rutinarias en lugar de grandes sesiones creativas cuando tengas flexibilidad.",
+            "En el ejercicio, muchas personas disfrutan de la autorregulación: mantener sus actividades favoritas todo el mes, esforzarse un poco más en los días en que la fuerza y la resistencia acompañan, y bajar la intensidad o sumar calentamiento y sueño extra en los días de cólicos intensos o poca energía."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Evitar el perfeccionismo del bienestar y la culpa",
+          "paragraphs": [
+            "La vida real rara vez permite reorganizar exámenes, fechas laborales, crianza o viajes alrededor de tu fase lútea, y tampoco hace falta. Tienes plena capacidad para rendir bien, entrenar, tomar decisiones acertadas y cumplir tus objetivos en cualquier fase de tu ciclo.",
+            "Si seguir las fases empieza alguna vez a sentirse restrictivo, estresante o como otro conjunto de normas en el que sientes que fallas, da un paso atrás de inmediato. Desconfía de suplementos costosos o planes rígidos que prometen equilibrar tus hormonas siguiendo reglas de fases."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Tu ciclo es información, no una jaula",
+          "paragraphs": [
+            "En su mejor versión, la conciencia del ciclo te da autocompasión y previsión práctica. Entender por qué una carrera se sintió más pesada el martes o por qué necesitabas un fin de semana tranquilo reemplaza la culpa por comprensión serena.",
+            "Quédate con lo que te ayude, ignora lo que suene dogmático y recuerda que tu ciclo es simplemente información útil que puedes usar según tus propias reglas."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Vivir con conciencia del ciclo es una herramienta personal y flexible para observar tus patrones de energía y recuperación, no un reglamento estricto.",
+        "No hay pruebas sólidas de que las dietas rígidas por fases o las prohibiciones de ciertos ejercicios regulen las hormonas de todo el mundo.",
+        "Registra tus propios patrones reales durante algunos ciclos en lugar de encajar a la fuerza en una plantilla genérica.",
+        "Mantenlo ligero y basado en evidencia: tu ciclo es información útil, nunca un límite a lo que puedes hacer."
+      ]
+    },
+    "fr": {
+      "title": "Vivre à l’écoute de son cycle",
+      "summary": "Vivre à l’écoute de son cycle consiste à repérer tes propres rythmes d’énergie, d’humeur et de récupération au fil du mois pour t’en servir comme guide souple. Vois-le comme une expérience curieuse, jamais comme un règlement strict.",
+      "sections": [
+        {
+          "heading": "Ce que signifie vivre à l’écoute de son cycle, et ce que ce n’est pas",
+          "paragraphs": [
+            "Tu as peut-être déjà vu sur les réseaux sociaux des publications promettant que manger certaines graines, changer d’entraînement chaque semaine ou caler chaque réunion sur sa phase du cycle transformerait tes hormones. Cette tendance, souvent appelée cycle syncing, mérite de séparer ce qui est vraiment utile de l’effet de mode.",
+            "Aujourd’hui, la recherche scientifique ne prouve pas que des régimes stricts par phase ou des plannings sportifs rigides soignent les troubles hormonaux ni améliorent fortement les performances de tout le monde. Ce qui tient vraiment la route est beaucoup plus simple et libérateur : observer tes propres tendances récurrentes pour composer avec ton énergie réelle au lieu de lutter contre elle."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Pourquoi tes propres tendances valent mieux que les modèles tout faits",
+          "paragraphs": [
+            "Les tableaux en ligne affirment souvent que tout le monde se sent créatif en phase folliculaire, extraverti à l’ovulation, fatigué en phase lutéale et en retrait pendant les règles. Si certaines personnes s’y retrouvent en partie, beaucoup ressentent tout autre chose : certains battent leurs records sportifs au jour 2 des règles, tandis que d’autres ont sommeil autour de l’ovulation.",
+            "De plus, si tu utilises une contraception hormonale, si tes cycles sont irréguliers, en post-partum ou en périménopause, tes hormones ne suivent de toute façon pas une courbe scolaire de 28 jours. Le seul rythme qui compte vraiment, c’est le tien."
+          ],
+          "bullets": [
+            "Observe pendant 2 à 3 cycles avant de changer quoi que ce soit : note ton énergie, ta concentration, ton sommeil, tes envies alimentaires et ta récupération.",
+            "Repère de douces tendances, comme le besoin d’un jour de repos en plus avant le jour 1 ou un esprit plus vif la deuxième semaine.",
+            "Garde l’alimentation simple : des repas réguliers, assez d’énergie, une bonne hydratation et des aliments riches en fer autour des saignements plus abondants.",
+            "Adapte le sport à ton ressenti du jour plutôt que d’interdire le cardio ou la musculation certaines semaines."
+          ]
+        },
+        {
+          "heading": "Des façons simples et concrètes d’expérimenter",
+          "paragraphs": [
+            "Vivre à l’écoute de son cycle fonctionne le mieux lorsque cela allège le quotidien. Si tu remarques que tu te sens régulièrement plus sensible et fatigué les deux jours avant tes règles, tu peux éviter d’y caler des dîners tardifs facultatifs, garder des courses faciles sous la main ou privilégier des tâches administratives calmes plutôt qu’un gros brainstorming quand tu as de la marge.",
+            "Côté sport, beaucoup apprécient l’autorégulation : garder leurs activités préférées tout le mois, pousser un peu plus les jours où force et souffle sont au rendez-vous, et baisser l’intensité ou ajouter échauffement et sommeil les jours de fortes crampes ou de petite forme."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Éviter le perfectionnisme du bien-être et la culpabilité",
+          "paragraphs": [
+            "La vraie vie permet rarement de réorganiser examens, échéances au travail, vie de famille ou voyages autour de ta phase lutéale, et tu n’as pas besoin de le faire. Tu es parfaitement capable de réussir, de faire du sport, de prendre de bonnes décisions et de répondre présent à n’importe quelle phase de ton cycle.",
+            "Si suivre tes phases commence à te paraître contraignant, stressant ou comme une liste de règles de plus que tu n’arrives pas à tenir, prends tout de suite du recul. Méfie-toi aussi des compléments coûteux ou des programmes rigides qui promettent de rééquilibrer tes hormones grâce à des règles strictes."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Ton cycle est une information, pas une cage",
+          "paragraphs": [
+            "À son meilleur, la connaissance de ton cycle apporte de la bienveillance envers toi-même et un peu d’anticipation pratique. Comprendre pourquoi une course semblait plus lourde mardi ou pourquoi tu avais envie d’un week-end calme remplace l’autocritique par une compréhension apaisée.",
+            "Garde ce qui t’aide, laisse de côté ce qui semble dogmatique, et rappelle-toi que ton cycle est simplement une donnée utile que tu utilises selon tes propres règles."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Vivre à l’écoute de son cycle est un outil personnel et souple pour observer tes rythmes d’énergie et de récupération, pas un règlement strict.",
+        "Aucune preuve solide ne montre que des régimes rigides par phase ou des sports interdits rééquilibrent les hormones pour tout le monde.",
+        "Observe tes propres schémas réels sur quelques cycles plutôt que de te forcer à entrer dans un modèle générique.",
+        "Garde une approche légère et fondée sur les faits : ton cycle est une information utile, jamais une limite à ce que tu peux accomplir."
+      ]
+    },
+    "tr": {
+      "title": "Döngü farkındalığıyla yaşamak",
+      "summary": "Döngü farkındalığıyla yaşamak, ay boyunca kendi kişisel enerji, ruh hâli ve toparlanma örüntülerini fark edip bunları esnek bir rehber olarak kullanmak demektir. Bunu katı kurallar bütünü değil, meraklı bir deney gibi gör.",
+      "sections": [
+        {
+          "heading": "Döngü farkındalığıyla yaşamak nedir ve ne değildir",
+          "paragraphs": [
+            "Sosyal medyada belirli tohumlar yemenin, her hafta antrenman değiştirmenin veya her toplantıyı döngü fazına göre planlamanın hormonlarını dönüştüreceğini vadeden paylaşımlar görmüş olabilirsin. Çoğu zaman döngü senkronizasyonu (cycle syncing) olarak adlandırılan bu akımda, gerçekten işe yarayan özü abartıdan ayırmak faydalıdır.",
+            "Şu an bilimsel araştırmalar katı faza dayalı diyetlerin veya sert egzersiz takvimlerinin hormon rahatsızlıklarını düzelttiğini ya da herkes için sportif performansı çarpıcı biçimde artırdığını kanıtlamıyor. Gerçekte geçerli olan şey çok daha sade ve güçlendiricidir: kendi tekrar eden örüntülerine dikkat etmek ve gerçek enerjinle savaşmak yerine onunla birlikte hareket etmek."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Kişisel örüntüler neden internet şablonlarından üstündür",
+          "paragraphs": [
+            "İnternetteki grafikler çoğu zaman herkesin foliküler fazda yaratıcı, yumurtlamada dışa dönük, luteal fazda yorgun ve regl sırasında içine kapanık hissettiğini iddia eder. Bazı kişiler bu yayın belirli kısımlarında kendini bulsa da pek çok kişi bambaşka hisseder; kimi reglinin 2. gününde kişisel spor rekorunu kırarken kimi yumurtlama civarında uykulu hisseder.",
+            "Üstelik hormonal korunma kullanıyorsan, düzensiz döngülerin varsa, doğum sonrası dönemdeysen veya perimenopozdaysan hormonların zaten ders kitabı niteliğinde 28 günlük bir dalga izlemez. Gerçekten önemli olan tek örüntü seninkidir."
+          ],
+          "bullets": [
+            "Herhangi bir şeyi değiştirmeden önce 2 ila 3 döngü boyunca gözlem yap; enerji, odaklanma, uyku, aşerme ve toparlanmanı fark et.",
+            "1. günden önce fazladan bir dinlenme gününe ihtiyaç duymak veya ikinci haftada daha zinde hissetmek gibi yumuşak eğilimleri ara.",
+            "Beslenmeyi sade tut: düzenli öğünler, yeterli kalori, su tüketimi ve yoğun kanama dönemlerinde demirden zengin yiyecekler.",
+            "Belirli haftalarda kardiyo veya güç antrenmanını yasaklamak yerine egzersizini bugün bedeninin nasıl hissettiğine göre ayarla."
+          ]
+        },
+        {
+          "heading": "Denemek için basit ve pratik yollar",
+          "paragraphs": [
+            "Döngü farkındalığıyla yaşamak gerçek hayattaki sürtünmeyi azalttığında en iyi sonucu verir. Reglinden önceki iki günde düzenli olarak hassas ve yorgun hissettiğini fark ediyorsan o günlere isteğe bağlı geç akşam yemekleri koymamayı, el altında kolay malzemeler bulundurmayı veya esnekliğin olduğunda büyük beyin fırtınaları yerine rutin işlerle ilgilenmeyi seçebilirsin.",
+            "Sporda birçok kişi kendi hızını ayarlamayı sever: ay boyunca sevdiği etkinlikleri sürdürür, güç ve dayanıklılığın harika hissettirdiği günlerde biraz daha zorlar, yoğun kramp veya düşük enerji günlerinde ise tempoyu düşürür ya da ekstra ısınma ve uyku ekler."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "İyi yaşam mükemmeliyetçiliğinden ve suçluluktan kaçınmak",
+          "paragraphs": [
+            "Gerçek hayat sınavları, iş teslim tarihlerini, ebeveynliği veya seyahatleri luteal fazına göre yeniden düzenlemene nadiren izin verir ve buna mecbur da değilsin. Döngünün her fazında iyi performans gösterebilir, spor yapabilir, akıllıca kararlar verebilir ve hayatın içinde yer alabilirsin.",
+            "Fazları takip etmek kısıtlayıcı, stresli veya uymayı başaramadığın yeni bir kurallar dizisi gibi hissettirmeye başlarsa hemen bir adım geri çekil. Döngü kurallarıyla hormonlarını dengeleyeceğini iddia eden pahalı takviyelere veya katı koçluk planlarına karşı temkinli ol."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Döngün bir kafes değil, bilgidir",
+          "paragraphs": [
+            "En iyi hâliyle döngü farkındalığı sana öz şefkat ve pratik bir öngörü kazandırır. Salı günkü koşunun neden daha ağır geldiğini ya da neden sakin bir hafta sonu istediğini bilmek, kendini suçlamanın yerini sakin bir anlayışla doldurur.",
+            "İşine yarayanı kullan, dogmatik geleni bırak ve döngünün yalnızca kendi koşullarında kullanabileceğin faydalı bir veri olduğunu unutma."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Döngü farkındalığıyla yaşamak katı bir kural kitabı değil, kendi enerji ve toparlanma örüntülerini fark etmek için esnek bir kişisel araçtır.",
+        "Katı faza dayalı diyetlerin veya yasaklı antrenmanların herkes için hormonları düzelttiğine dair güçlü bir kanıt yoktur.",
+        "Kendini genel bir şablona uydurmaya çalışmak yerine birkaç döngü boyunca kendi gerçek örüntülerini izle.",
+        "Hafif ve kanıta dayalı kal: döngün yapabileceklerinin bir sınırı değil, faydalı bir bilgidir."
+      ]
+    },
+    "ru": {
+      "title": "Жизнь с учётом своего цикла",
+      "summary": "Жизнь с учётом цикла означает замечать свои личные ритмы энергии, настроения и восстановления в течение месяца и использовать их как гибкий ориентир. Относись к этому как к любопытному эксперименту, а не к строгому своду правил.",
+      "sections": [
+        {
+          "heading": "Чем на самом деле является жизнь с учётом цикла, а чем нет",
+          "paragraphs": [
+            "Возможно, тебе попадались посты в соцсетях, обещающие, что особые семена по фазам, еженедельная смена вида тренировок или планирование каждой встречи по дню цикла преобразят твои гормоны. Этот тренд часто называют синхронизацией с циклом, и полезно отделять его действительно ценную суть от лишней шумихи.",
+            "На сегодня научные исследования не доказывают, что строгие диеты по фазам или жёсткие графики тренировок лечат гормональные нарушения или резко повышают спортивные результаты для всех. Зато гораздо более простая и рабочая идея действительно помогает: внимательно замечать собственные повторяющиеся закономерности, чтобы действовать в ладу со своей реальной энергией, а не вопреки ей."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Почему личные закономерности важнее шаблонов из интернета",
+          "paragraphs": [
+            "Таблицы в сети часто уверяют, что все чувствуют прилив креативности в фолликулярную фазу, общительность в овуляцию, усталость в лютеиновую и желание уединиться во время месячных. Кто-то действительно узнаёт часть этой картины, но многие чувствуют себя совсем иначе: кто-то ставит личные рекорды в зале на 2-й день менструации, а кто-то ощущает сонливость именно в овуляцию.",
+            "Кроме того, если ты используешь гормональную контрацепцию, имеешь нерегулярные циклы, восстанавливаешься после родов или находишься в перименопаузе, твои гормоны всё равно не следуют шаблонной 28-дневной кривой. Действительно важна только твоя собственная закономерность."
+          ],
+          "bullets": [
+            "Понаблюдай за 2 или 3 циклами, прежде чем что-то менять: отмечай энергию, концентрацию, сон, тягу к еде и восстановление.",
+            "Ищи мягкие тенденции: например, нужен ли тебе дополнительный день отдыха перед 1-м днём или лучше думается на второй неделе.",
+            "Не усложняй питание: регулярные приёмы пищи, достаточно калорий, вода и богатые железом продукты в дни более обильных выделений.",
+            "Корректируй тренировки по сегодняшнему самочувствию, а не запрещай себе кардио или силовые в определённые недели."
+          ]
+        },
+        {
+          "heading": "Простые и практичные способы поэкспериментировать",
+          "paragraphs": [
+            "Жизнь с учётом цикла лучше всего работает там, где снимает лишнее трение в повседневности. Если ты замечаешь, что за два дня до менструации стабильно чувствуешь усталость и повышенную чувствительность, можно не планировать на эти вечера необязательные поздние ужины, держать дома простые продукты или при наличии выбора заняться спокойной рутиной вместо напряжённых мозговых штурмов.",
+            "В спорте многим подходит саморегуляция: сохранять любимые занятия весь месяц, выкладываться чуть активнее в дни, когда сила и выносливость на высоте, и снижать интенсивность или добавлять разминку и сон в дни сильных спазмов или упадка сил."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Как избежать велнес-перфекционизма и чувства вины",
+          "paragraphs": [
+            "Реальная жизнь редко позволяет перекроить экзамены, рабочие дедлайны, заботу о детях или поездки под лютеиновую фазу, и тебе вовсе не нужно это делать. Ты полностью способна или способен отлично справляться с делами, тренироваться, принимать умные решения и проявлять себя в любую фазу цикла.",
+            "Если отслеживание фаз когда-либо начинает давить, ограничивать или ощущаться как ещё один список правил, которым ты не соответствуешь, сразу сделай шаг назад. Также относись настороженно к дорогим добавкам или жёстким программам, обещающим «сбалансировать гормоны» с помощью строгих правил цикла."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Твой цикл даёт информацию, а не запирает тебя в клетку",
+          "paragraphs": [
+            "В лучшем своём проявлении внимательность к циклу дарит бережность к себе и спокойную предусмотрительность. Понимание, почему пробежка во вторник далась тяжелее или почему захотелось тихих выходных, заменяет самокритику ясным принятием.",
+            "Бери то, что действительно помогает, отбрасывай догмы и помни: твой цикл даёт лишь полезную информацию, которой ты распоряжаешься на своих условиях."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Жизнь с учётом цикла даёт гибкий личный инструмент для наблюдения за энергией и восстановлением, а не жёсткий свод правил.",
+        "Нет убедительных научных данных о том, что строгие диеты по фазам или запреты на виды тренировок подходят всем и лечат гормональные нарушения.",
+        "Отслеживай свои реальные закономерности в течение нескольких циклов вместо того, чтобы подгонять себя под общий шаблон.",
+        "Сохраняй лёгкость и опору на факты: твой цикл даёт полезный ориентир, но никогда не ограничивает твои возможности."
+      ]
+    }
+  }
+}

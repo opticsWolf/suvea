@@ -1,0 +1,434 @@
+{
+  "id": "a06-period-symptoms",
+  "section": "menstruation",
+  "icon": "coffee",
+  "triggers": [
+    "period_detail"
+  ],
+  "disclaimer": "health_facts",
+  "sources": [
+    "acog",
+    "nhs",
+    "who"
+  ],
+  "art": "scene-self-care",
+  "section_art": [
+    "spot-hormones",
+    "spot-heat",
+    "spot-pills",
+    "spot-journal",
+    "spot-stethoscope"
+  ],
+  "color": "p",
+  "locales": {
+    "en": {
+      "title": "Period symptoms and self-care",
+      "summary": "Cramps, backache, bloating, headaches, and digestive shifts are common around your period. Understanding why they happen helps you find practical relief and spot when pain needs medical care.",
+      "sections": [
+        {
+          "heading": "Why period symptoms happen",
+          "paragraphs": [
+            "Period cramps, medically known as dysmenorrhea, come from natural hormone-like chemicals called prostaglandins. As your uterine lining prepares to shed, your body produces prostaglandins that make the muscles of the uterus tighten and relax to push the lining out. Higher levels of prostaglandins cause stronger contractions and briefly reduce blood flow to the muscle, creating that familiar aching or cramping feeling.",
+            "Prostaglandins do not stay strictly in the uterus. They can also affect nearby bowel muscles, which is why many people notice looser stools, gas, or stomach cramps right as bleeding starts. Meanwhile, drops in estrogen and progesterone can trigger headaches, tender breasts, fluid retention, and fatigue."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Everyday relief that actually helps",
+          "paragraphs": [
+            "You do not need an elaborate routine to soothe common period symptoms. Warmth is one of the simplest, best-supported tools available: placing a heating pad, hot water bottle, or warm patch on your lower belly or lower back relaxes uterine muscles and improves local blood flow. A warm shower or bath can bring similar comfort.",
+            "Gentle movement also helps many people. Even a short walk, light stretching, or restorative yoga releases endorphins, your body's own pain-relieving messengers, and eases stiffness in the hips and lower back. Staying hydrated and eating steady, balanced meals can soften bloating and energy crashes."
+          ],
+          "bullets": [
+            "Apply steady heat to your lower belly or lower back for 15 to 20 minutes at a time.",
+            "Try light movement such as walking, hip stretches, or gentle breathing exercises.",
+            "Sip water or warm herbal tea like ginger, peppermint, or chamomile for nausea and bloating.",
+            "Give yourself permission to sleep a little longer and cut back on nonessential tasks."
+          ]
+        },
+        {
+          "heading": "Over-the-counter options and timing",
+          "paragraphs": [
+            "For moderate cramps, over-the-counter pain relievers can make a huge difference. Anti-inflammatory medicines such as ibuprofen or naproxen directly reduce prostaglandin production, which is why they often work better for cramps when taken as soon as bleeding or mild pain starts, rather than waiting until pain peaks.",
+            "Acetaminophen, also called paracetamol, can also ease pain if anti-inflammatories upset your stomach or are not safe for you. Always follow package directions and check with a pharmacist or clinician if you have stomach issues, kidney conditions, asthma, or take other regular medicines."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Tracking what works for your body",
+          "paragraphs": [
+            "Symptoms vary widely from person to person and even from cycle to cycle. One month you might deal mainly with headaches and sore breasts; another month might bring lower back ache and digestive changes. Logging which symptoms show up, how intense they feel, and what helped lets you prepare calmly for the next cycle.",
+            "Over time, you can build your own practical toolkit: keeping pain relief on hand before Day 1, planning lighter meals if bloating hits, or wearing looser waistbands when your belly feels tender."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "When pain is more than ordinary cramps",
+          "paragraphs": [
+            "A common myth tells people who menstruate that severe pain is just part of life. It is not. Mild to moderate cramps that respond to heat, rest, or standard over-the-counter medicine are common, but pain that regularly wrecks your day deserves real medical attention.",
+            "Book an appointment with a doctor or midwife if cramps stop you from working, studying, or sleeping, if over-the-counter options barely help, if pain gets steadily worse over time, or if you have pelvic pain outside your period. Conditions like endometriosis, adenomyosis, or fibroids are treatable once recognized. This is general information, not a personal diagnosis."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Cramps, backache, bloating, and bowel changes are driven by prostaglandins and normal hormone shifts.",
+        "Heat, gentle movement, hydration, and rest often ease symptoms noticeably.",
+        "Over-the-counter anti-inflammatory medicines work best when taken early; ask a pharmacist what is safe for you.",
+        "Pain that disrupts your daily life every cycle is not something you just have to endure and is worth discussing with a clinician."
+      ],
+      "daily": [
+        { "section": 0, "text": "The same natural messengers (prostaglandins) that make your uterus cramp can also nudge nearby bowel muscles, explaining looser stools as flow starts." },
+        { "section": 1, "text": "Simple warmth on your lower belly or back relaxes uterine muscles and boosts blood flow; even a short walk or light stretch releases natural pain relievers." },
+        { "section": 2, "text": "Anti-inflammatory pain relievers like ibuprofen reduce prostaglandins, so they often help cramps more when taken early rather than once pain peaks." }
+      ]
+    },
+    "de": {
+      "title": "Periodenbeschwerden und Selbstfürsorge",
+      "summary": "Krämpfe, Rückenschmerzen, Blähungen, Kopfweh und eine veränderte Verdauung sind rund um die Periode weit verbreitet. Wer versteht, woher sie kommen, findet leichter Hilfe und erkennt, wann ärztlicher Rat wichtig ist.",
+      "sections": [
+        {
+          "heading": "Woher Periodenbeschwerden kommen",
+          "paragraphs": [
+            "Periodenkrämpfe, medizinisch Dysmenorrhö genannt, entstehen vor allem durch hormonähnliche Botenstoffe namens Prostaglandine. Wenn sich die Gebärmutterschleimhaut löst, schüttet der Körper Prostaglandine aus, die die Gebärmuttermuskulatur zusammenziehen lassen, damit die Schleimhaut abfließen kann. Viele Prostaglandine sorgen für stärkere Kontraktionen und drosseln kurzzeitig die Durchblutung im Muskel, was das typische Ziehen oder Krampfen auslöst.",
+            "Prostaglandine wirken nicht nur in der Gebärmutter, sondern erreichen auch die benachbarte Darmmuskulatur. Deshalb bemerken viele Menschen zu Beginn der Blutung weicheren Stuhlgang, Blähungen oder Magengrummeln. Gleichzeitig können abfallendes Östrogen und Progesteron Kopfschmerzen, spannende Brüste, Wassereinlagerungen und Müdigkeit auslösen."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Alltagshilfen, die wirklich gut tun",
+          "paragraphs": [
+            "Gegen typische Periodenbeschwerden brauchst du kein kompliziertes Programm. Wärme gehört zu den einfachsten und am besten belegten Mitteln: Eine Wärmflasche, ein Heizkissen oder ein Wärmepflaster auf Unterbauch oder unterem Rücken entspannt die Muskulatur und fördert die Durchblutung. Auch eine warme Dusche oder ein Bad kann spürbar entlasten.",
+            "Sanfte Bewegung hilft vielen ebenfalls. Schon ein ruhiger Spaziergang, leichtes Dehnen oder entspanntes Yoga setzt Endorphine frei, die körpereigenen Schmerzhemmer, und löst Verspannungen in Hüfte und Rücken. Ausreichend trinken und regelmäßige, gut verträgliche Mahlzeiten mildern Blähungen und Energietiefs."
+          ],
+          "bullets": [
+            "Lege für 15 bis 20 Minuten angenehme Wärme auf Unterbauch oder unteren Rücken.",
+            "Probiere sanfte Bewegung wie Spazierengehen, Hüftdehnungen oder ruhige Atemübungen.",
+            "Trinke Wasser oder warmen Kräutertee wie Ingwer, Pfefferminze oder Kamille bei Übelkeit und Völlegefühl.",
+            "Erlaube dir etwas mehr Schlaf und streiche Unwichtiges von deiner To-do-Liste."
+          ]
+        },
+        {
+          "heading": "Rezeptfreie Mittel und das richtige Timing",
+          "paragraphs": [
+            "Bei mittleren Krämpfen können rezeptfreie Schmerzmittel deutlich entlasten. Entzündungshemmende Wirkstoffe wie Ibuprofen oder Naproxen bremsen direkt die Bildung von Prostaglandinen. Deshalb wirken sie gegen Krämpfe oft am besten, wenn du sie früh einnimmst, sobald Blutung oder erstes Ziehen beginnen, statt zu warten, bis der Schmerz stark ist.",
+            "Paracetamol kann eine Alternative sein, wenn entzündungshemmende Mittel dir auf den Magen schlagen oder für dich nicht geeignet sind. Halte dich immer an die Dosierung in der Packungsbeilage und frag in der Apotheke oder Praxis nach, wenn du Magenprobleme, Nierenerkrankungen, Asthma hast oder andere Medikamente nimmst."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Herausfinden, was deinem Körper hilft",
+          "paragraphs": [
+            "Beschwerden unterscheiden sich von Mensch zu Mensch und sogar von Zyklus zu Zyklus. In einem Monat stehen vielleicht Kopfschmerzen und Brustspannen im Vordergrund, im nächsten eher Rückenschmerzen und Darmbeschwerden. Wenn du notierst, welche Symptome auftreten, wie stark sie sind und was geholfen hat, kannst du dich im nächsten Zyklus entspannter vorbereiten.",
+            "Mit der Zeit entsteht dein ganz persönlicher Werkzeugkasten: Schmerzmittel rechtzeitig griffbereit haben, bei Blähungen leichtere Mahlzeiten wählen oder weiche, weite Hosen anziehen, wenn der Bauch empfindlich ist."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Wann Schmerzen mehr als normale Krämpfe sind",
+          "paragraphs": [
+            "Ein hartnäckiger Mythos behauptet, starke Schmerzen gehörten bei der Periode einfach dazu. Das stimmt nicht. Leichte bis mittlere Krämpfe, die auf Wärme, Ruhe oder gängige Mittel ansprechen, sind häufig, aber Schmerzen, die regelmäßig deinen Alltag lahmlegen, verdienen ernsthafte medizinische Hilfe.",
+            "Vereinbare einen Termin bei einer Ärztin, einem Arzt oder einer Hebamme, wenn Schmerzen dich von Arbeit, Schule oder Schlaf abhalten, rezeptfreie Mittel kaum wirken, die Beschwerden über die Monate stärker werden oder du auch außerhalb der Periode Unterbauchschmerzen hast. Ursachen wie Endometriose, Adenomyose oder Myome lassen sich behandeln, sobald sie erkannt sind. Diese Informationen ersetzen keine Diagnose."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Krämpfe, Rückenschmerzen, Blähungen und Verdauungsveränderungen entstehen durch Prostaglandine und Hormonschwankungen.",
+        "Wärme, sanfte Bewegung, ausreichend Flüssigkeit und Ruhe lindern Beschwerden oft spürbar.",
+        "Rezeptfreie entzündungshemmende Mittel helfen meist am besten bei früher Einnahme; lass dich in der Apotheke beraten.",
+        "Schmerzen, die jeden Zyklus deinen Alltag beeinträchtigen, musst du nicht hinnehmen und solltest sie ärztlich abklären lassen."
+      ],
+      "daily": [
+        { "section": 0, "text": "Die Botenstoffe (Prostaglandine), die Periodenkrämpfe auslösen, erreichen auch den Darm. Deshalb ist weicherer Stuhlgang zu Blutungsbeginn so häufig." },
+        { "section": 1, "text": "Wärme auf Unterbauch oder Rücken entspannt die Muskulatur, und schon ein kurzer Spaziergang oder leichtes Dehnen setzt körpereigene Schmerzhemmer frei." },
+        { "section": 2, "text": "Entzündungshemmende Schmerzmittel wie Ibuprofen bremsen Prostaglandine und wirken gegen Krämpfe oft besser, wenn du sie früh einnimmst." }
+      ]
+    },
+    "it": {
+      "title": "Sintomi mestruali e cura di sé",
+      "summary": "Crampi, mal di schiena, gonfiore, mal di testa e cambiamenti digestivi sono comuni intorno alle mestruazioni. Capire perché accadono ti aiuta a trovare sollievo concreto e a riconoscere quando il dolore richiede un controllo medico.",
+      "sections": [
+        {
+          "heading": "Perché compaiono i sintomi mestruali",
+          "paragraphs": [
+            "I crampi mestruali, chiamati in medicina dismenorrea, derivano da sostanze naturali simili agli ormoni dette prostaglandine. Mentre il rivestimento uterino si prepara a sfaldarsi, il corpo produce prostaglandine che fanno contrarre e rilassare i muscoli dell'utero per espellerlo. Livelli più alti di prostaglandine generano contrazioni più intense e riducono brevemente il flusso sanguigno al muscolo, creando quel familiare dolore o senso di crampo.",
+            "Le prostaglandine non agiscono solo nell'utero. Possono influenzare anche i muscoli intestinali vicini, motivo per cui molte persone notano feci più morbide, aria nella pancia o crampi addominali proprio quando inizia il flusso. Allo stesso tempo, il calo di estrogeni e progesterone può favorire mal di testa, tensione al seno, ritenzione idrica e stanchezza."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Rimedi quotidiani che danno davvero sollievo",
+          "paragraphs": [
+            "Non serve una routine complicata per alleviare i disturbi mestruali più comuni. Il calore è uno degli strumenti più semplici ed efficaci: appoggiare uno scaldino, una borsa dell'acqua calda o un cerotto autoriscaldante sul basso ventre o sulla zona lombare rilassa i muscoli uterini e migliora la circolazione locale. Anche una doccia o un bagno caldo possono offrire un sollievo simile.",
+            "Anche il movimento dolce aiuta molte persone. Bastano una breve passeggiata, un po' di stretching leggero o yoga rigenerante per liberare endorfine, i naturali messaggeri antidolorifici del corpo, e sciogliere la rigidità di fianchi e schiena. Bere a sufficienza e fare pasti regolari ed equilibrati aiuta a ridurre gonfiore e cali di energia."
+          ],
+          "bullets": [
+            "Applica calore costante sul basso ventre o sulla parte bassa della schiena da 15 a 20 minuti alla volta.",
+            "Prova un movimento leggero come camminare, allungare i fianchi o fare semplici esercizi di respirazione.",
+            "Sorseggia acqua o tisane calde come zenzero, menta piperita o camomilla in caso di nausea e gonfiore.",
+            "Concediti di dormire un po' di più e alleggerisci gli impegni non indispensabili."
+          ]
+        },
+        {
+          "heading": "Farmaci da banco e tempismo giusto",
+          "paragraphs": [
+            "In caso di crampi moderati, i farmaci antidolorifici da banco possono fare una grande differenza. Gli antinfiammatori come ibuprofene o naprossene riducono direttamente la produzione di prostaglandine: proprio per questo funzionano spesso meglio se assunti appena inizia il sanguinamento o il primo fastidio, invece di aspettare che il dolore raggiunga il picco.",
+            "Anche il paracetamolo può alleviare il dolore se gli antinfiammatori danno fastidio allo stomaco o non sono adatti a te. Segui sempre le indicazioni sul foglietto illustrativo e chiedi consiglio in farmacia o al medico se hai disturbi gastrici, problemi renali, asma o assumi altri farmaci regolarmente."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Tenere traccia di ciò che funziona per il tuo corpo",
+          "paragraphs": [
+            "I sintomi cambiano molto da persona a persona e perfino da un ciclo all'altro. Un mese potresti avere soprattutto mal di testa e seno indolenzito, quello dopo mal di schiena e cambiamenti intestinali. Annotare quali sintomi compaiono, quanto sono intensi e cosa ti ha aiutato ti permette di prepararti con calma al ciclo successivo.",
+            "Con il tempo puoi costruire il tuo kit pratico personale: tenere a portata di mano gli antidolorifici prima del Giorno 1, scegliere pasti più leggeri se compare il gonfiore o indossare pantaloni comodi in vita quando la pancia è sensibile."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Quando il dolore va oltre i normali crampi",
+          "paragraphs": [
+            "Un mito molto diffuso sostiene che il dolore intenso faccia semplicemente parte della vita di chi ha le mestruazioni. Non è così. Crampi lievi o moderati che rispondono a calore, riposo o farmaci da banco sono frequenti, ma un dolore che rovina regolarmente le tue giornate merita vera attenzione medica.",
+            "Prenota una visita con un medico o un'ostetrica se i crampi ti impediscono di lavorare, studiare o dormire, se i farmaci da banco danno pochissimo sollievo, se il dolore peggiora progressivamente nel tempo o se provi dolore pelvico anche fuori dalle mestruazioni. Condizioni come endometriosi, adenomiosi o fibromi possono essere trattate una volta riconosciute. Queste sono informazioni generali, non una diagnosi personale."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Crampi, mal di schiena, gonfiore e cambiamenti intestinali sono causati dalle prostaglandine e dalle normali variazioni ormonali.",
+        "Calore, movimento dolce, idratazione e riposo alleviano spesso i sintomi in modo evidente.",
+        "Gli antinfiammatori da banco funzionano meglio se assunti presto; chiedi in farmacia quale opzione è sicura per te.",
+        "Un dolore che compromette la tua vita quotidiana a ogni ciclo non va sopportato in silenzio e merita una valutazione medica."
+      ]
+    },
+    "es": {
+      "title": "Síntomas del periodo y autocuidado",
+      "summary": "Los cólicos, el dolor de espalda, la hinchazón, los dolores de cabeza y los cambios digestivos son comunes alrededor del periodo. Entender por qué ocurren te ayuda a encontrar alivio práctico y a detectar cuándo el dolor necesita atención médica.",
+      "sections": [
+        {
+          "heading": "Por qué aparecen los síntomas del periodo",
+          "paragraphs": [
+            "Los cólicos menstruales, conocidos médicamente como dismenorrea, se deben a sustancias naturales parecidas a hormonas llamadas prostaglandinas. Cuando el revestimiento del útero se prepara para desprenderse, el cuerpo produce prostaglandinas que hacen que los músculos uterinos se contraigan y relajen para expulsarlo. Niveles más altos provocan contracciones más fuertes y reducen brevemente el flujo sanguíneo al músculo, generando esa conocida sensación de dolor o calambre.",
+            "Las prostaglandinas no se quedan solo en el útero. También pueden afectar a los músculos intestinales cercanos, motivo por el cual muchas personas notan heces más blandas, gases o retortijones justo cuando empieza el sangrado. Al mismo tiempo, las bajadas de estrógeno y progesterona pueden desencadenar dolores de cabeza, pechos sensibles, retención de líquidos y cansancio."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Alivio cotidiano que realmente funciona",
+          "paragraphs": [
+            "No necesitas una rutina complicada para calmar los síntomas habituales del periodo. El calor es una de las herramientas más sencillas y mejor respaldadas: colocar una almohadilla térmica, una bolsa de agua caliente o un parche de calor en el bajo vientre o la zona lumbar relaja los músculos uterinos y mejora el flujo sanguíneo local. Una ducha o un baño tibio puede brindar un alivio parecido.",
+            "El movimiento suave también ayuda a muchas personas. Incluso un paseo corto, estiramientos ligeros o yoga restaurativo liberan endorfinas, los mensajeros analgésicos naturales del cuerpo, y alivian la rigidez en caderas y espalda baja. Mantener una buena hidratación y hacer comidas regulares y equilibradas puede suavizar la hinchazón y los bajones de energía."
+          ],
+          "bullets": [
+            "Aplica calor constante en el bajo vientre o la zona lumbar durante 15 a 20 minutos seguidos.",
+            "Prueba movimiento suave como caminar, estiramientos de cadera o ejercicios de respiración tranquila.",
+            "Bebe agua o infusiones tibias como jengibre, menta o manzanilla para las náuseas y la hinchazón.",
+            "Date permiso para dormir un poco más y reducir tareas que no sean esenciales."
+          ]
+        },
+        {
+          "heading": "Opciones sin receta y cuándo tomarlas",
+          "paragraphs": [
+            "Para cólicos moderados, los analgésicos de venta libre pueden marcar una gran diferencia. Los medicamentos antiinflamatorios como el ibuprofeno o el naproxeno reducen directamente la producción de prostaglandinas, por lo que suelen funcionar mejor para los cólicos cuando se toman en cuanto empieza el sangrado o el dolor leve, en lugar de esperar a que el dolor llegue a su punto máximo.",
+            "El paracetamol (también llamado acetaminofén) también puede aliviar el dolor si los antiinflamatorios te caen mal al estómago o no son seguros para ti. Sigue siempre las indicaciones del envase y consulta en la farmacia o con tu médico si tienes problemas estomacales, renales, asma o tomas otros medicamentos habituales."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Registrar qué le funciona a tu cuerpo",
+          "paragraphs": [
+            "Los síntomas varían mucho de una persona a otra e incluso de un ciclo a otro. Un mes puedes lidiar sobre todo con dolores de cabeza y pechos sensibles; otro mes puede traer dolor lumbar y cambios digestivos. Registrar qué síntomas aparecen, qué intensidad tienen y qué te ayudó te permite prepararte con calma para el próximo ciclo.",
+            "Con el tiempo, puedes armar tu propio kit práctico: tener analgésicos a mano antes del Día 1, planear comidas más ligeras si aparece la hinchazón o usar cinturas más holgadas cuando el vientre esté sensible."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Cuándo el dolor es algo más que cólicos comunes",
+          "paragraphs": [
+            "Un mito muy extendido les dice a las personas que menstrúan que el dolor intenso es simplemente parte de la vida. No lo es. Los cólicos leves a moderados que responden al calor, al descanso o a medicamentos habituales sin receta son frecuentes, pero el dolor que arruina tu día de forma regular merece atención médica real.",
+            "Pide cita con un profesional médico o una matrona si los cólicos te impiden trabajar, estudiar o dormir, si las opciones sin receta apenas ayudan, si el dolor empeora de forma progresiva con el tiempo o si tienes dolor pélvico fuera del periodo. Afecciones como la endometriosis, la adenomiosis o los miomas tienen tratamiento una vez que se identifican. Esta es información general, no un diagnóstico personal."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Los cólicos, el dolor de espalda, la hinchazón y los cambios intestinales se deben a las prostaglandinas y a las variaciones hormonales normales.",
+        "El calor, el movimiento suave, la hidratación y el descanso suelen aliviar los síntomas de forma notable.",
+        "Los antiinflamatorios sin receta funcionan mejor si se toman pronto; pregunta en la farmacia qué opción es segura para ti.",
+        "El dolor que interrumpe tu vida diaria en cada ciclo no es algo que debas aguantar y merece consultarse con un profesional de la salud."
+      ]
+    },
+    "fr": {
+      "title": "Symptômes des règles et prendre soin de soi",
+      "summary": "Crampes, mal de dos, ballonnements, maux de tête et changements digestifs sont courants autour des règles. Comprendre pourquoi ils surviennent aide à trouver un vrai soulagement et à repérer quand la douleur mérite un avis médical.",
+      "sections": [
+        {
+          "heading": "Pourquoi les symptômes des règles apparaissent",
+          "paragraphs": [
+            "Les crampes menstruelles, appelées dysménorrhée en médecine, proviennent de substances naturelles proches des hormones nommées prostaglandines. Quand la muqueuse utérine se prépare à s’évacuer, ton corps produit des prostaglandines qui font contracter et relâcher les muscles de l’utérus pour expulser cette muqueuse. Des taux plus élevés entraînent des contractions plus fortes et réduisent brièvement l’afflux sanguin vers le muscle, ce qui crée cette douleur ou cette sensation de crampe bien connue.",
+            "Les prostaglandines ne restent pas strictement dans l’utérus. Elles peuvent aussi agir sur les muscles voisins de l’intestin, ce qui explique pourquoi beaucoup de personnes remarquent des selles plus molles, des gaz ou des crampes abdominales dès le début des saignements. En parallèle, la chute des œstrogènes et de la progestérone peut déclencher des maux de tête, des seins sensibles, de la rétention d’eau et de la fatigue."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Des gestes du quotidien qui soulagent vraiment",
+          "paragraphs": [
+            "Tu n’as pas besoin d’une routine compliquée pour apaiser les symptômes courants des règles. La chaleur est l’un des outils les plus simples et les mieux validés : poser une bouillotte, un coussin chauffant ou un patch chaud sur le bas-ventre ou le bas du dos détend les muscles utérins et améliore la circulation locale. Une douche chaude ou un bain procurent souvent un réconfort comparable.",
+            "Le mouvement doux aide aussi beaucoup de personnes. Même une courte marche, quelques étirements légers ou une séance de yoga tranquille libèrent des endorphines, les antidouleurs naturels du corps, et détendent les hanches et le bas du dos. Bien t’hydrater et prendre des repas réguliers et équilibrés atténue les ballonnements et les coups de fatigue."
+          ],
+          "bullets": [
+            "Applique une chaleur douce sur le bas-ventre ou le bas du dos pendant 15 à 20 minutes à la fois.",
+            "Essaie une activité légère comme la marche, des étirements des hanches ou des exercices de respiration calme.",
+            "Bois de l’eau ou une tisane chaude au gingembre, à la menthe poivrée ou à la camomille en cas de nausées ou de ballonnements.",
+            "Accorde-toi un peu plus de sommeil et mets de côté les tâches non essentielles."
+          ]
+        },
+        {
+          "heading": "Médicaments sans ordonnance et bon moment",
+          "paragraphs": [
+            "Pour des crampes modérées, les antalgiques en vente libre peuvent faire une grande différence. Les anti-inflammatoires comme l’ibuprofène ou le naproxène réduisent directement la production de prostaglandines ; c’est pourquoi ils fonctionnent souvent mieux contre les crampes lorsqu’ils sont pris dès le début des saignements ou des premières douleurs légères, plutôt qu’en attendant que la douleur devienne intense.",
+            "Le paracétamol peut aussi soulager si les anti-inflammatoires irritent ton estomac ou ne te conviennent pas. Suis toujours la notice et demande conseil à un pharmacien ou un professionnel de santé si tu as des soucis d’estomac, de reins, de l’asthme ou si tu prends d’autres médicaments régulièrement."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Repérer ce qui fonctionne pour ton corps",
+          "paragraphs": [
+            "Les symptômes varient énormément d’une personne à l’autre et même d’un cycle à l’autre. Un mois, ce seront surtout les maux de tête et les seins sensibles ; un autre mois, le bas du dos et la digestion. Noter quels symptômes apparaissent, leur intensité et ce qui t’a aidé te permet de te préparer sereinement pour le cycle suivant.",
+            "Avec le temps, tu construis ta propre boîte à outils pratique : garder un antidouleur à portée de main avant le jour 1, prévoir des repas plus légers si les ballonnements s’invitent, ou porter des vêtements à taille souple quand le ventre est sensible."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Quand la douleur dépasse les crampes ordinaires",
+          "paragraphs": [
+            "Un mythe tenace laisse entendre aux personnes qui ont leurs règles que souffrir intensément fait simplement partie de la vie. C’est faux. Des crampes légères à modérées qui cèdent avec la chaleur, le repos ou un médicament courant sont fréquentes, mais une douleur qui gâche régulièrement ta journée mérite une vraie prise en charge médicale.",
+            "Prends rendez-vous avec un médecin ou une sage-femme si les crampes t’empêchent de travailler, d’étudier ou de dormir, si les options sans ordonnance soulagent à peine, si la douleur s’aggrave au fil du temps, ou si tu as des douleurs pelviennes en dehors des règles. Des affections comme l’endométriose, l’adénomyose ou les fibromes peuvent être traitées une fois reconnues. Ces informations sont générales et ne constituent pas un diagnostic personnel."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Les crampes, le mal de dos, les ballonnements et les troubles digestifs sont déclenchés par les prostaglandines et les variations hormonales normales.",
+        "La chaleur, le mouvement doux, l’hydratation et le repos soulagent souvent sensiblement les symptômes.",
+        "Les anti-inflammatoires sans ordonnance agissent mieux pris tôt ; demande conseil en pharmacie pour vérifier ce qui te convient.",
+        "Une douleur qui perturbe ton quotidien à chaque cycle n’est pas une fatalité et mérite d’être discutée avec un professionnel de santé."
+      ]
+    },
+    "tr": {
+      "title": "Regl belirtileri ve öz bakım",
+      "summary": "Kramplar, bel ağrısı, şişkinlik, baş ağrısı ve sindirim değişiklikleri regl döneminde sık görülür. Neden ortaya çıktıklarını bilmek pratik çözümler bulmana ve ağrının ne zaman tıbbi bakım gerektirdiğini fark etmene yardımcı olur.",
+      "sections": [
+        {
+          "heading": "Regl belirtileri neden ortaya çıkar",
+          "paragraphs": [
+            "Tıpta dismenore olarak bilinen regl krampları, prostaglandin adı verilen hormon benzeri doğal kimyasallardan kaynaklanır. Rahim iç tabakan dökülmeye hazırlanırken vücudun, rahim kaslarının kasılıp gevşeyerek bu tabakayı dışarı itmesini sağlayan prostaglandinleri üretir. Daha yüksek prostaglandin seviyeleri daha güçlü kasılmalara yol açar ve kasa giden kan akışını kısa süreli azaltarak o tanıdık sızı ya da kramp hissini yaratır.",
+            "Prostaglandinler yalnızca rahimde kalmaz. Yakındaki bağırsak kaslarını da etkileyebilir; bu yüzden birçok kişi kanama başlar başlamaz daha yumuşak dışkılama, gaz veya mide krampları yaşar. Aynı zamanda östrojen ve progesteronun düşmesi baş ağrısını, göğüs hassasiyetini, su tutulumunu ve yorgunluğu tetikleyebilir."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Gerçekten işe yarayan günlük rahatlatıcılar",
+          "paragraphs": [
+            "Yaygın regl belirtilerini yatıştırmak için karmaşık bir rutine ihtiyacın yok. Sıcaklık, elindeki en basit ve kanıtı en güçlü yöntemlerden biridir: alt karnına veya beline elektrikli ısıtıcı yastık, sıcak su torbası ya da ısı bandı koymak rahim kaslarını gevşetir ve o bölgedeki kan dolaşımını artırır. Sıcak bir duş veya banyo da benzer bir rahatlama sağlar.",
+            "Yumuşak hareketler de birçok kişiye iyi gelir. Kısa bir yürüyüş, hafif esneme veya dinlendirici yoga bile vücudunun kendi ağrı kesici habercileri olan endorfinleri salgılar ve kalça ile beldeki tutulmayı hafifletir. Bol su içmek ve düzenli, dengeli öğünler yemek şişkinliği ve enerji düşüşlerini yumuşatabilir."
+          ],
+          "bullets": [
+            "Alt karnına veya beline tek seferde 15 ila 20 dakika düzenli sıcaklık uygula.",
+            "Yürüyüş, kalça esnetme veya sakin nefes egzersizleri gibi hafif hareketleri dene.",
+            "Bulantı ve şişkinlik için su ya da zencefil, nane veya papatya gibi ılık bitki çayları yudumla.",
+            "Biraz daha uzun uyumaya ve acil olmayan işleri ertelemeye kendine izin ver."
+          ]
+        },
+        {
+          "heading": "Reçetesiz seçenekler ve zamanlama",
+          "paragraphs": [
+            "Orta şiddetteki kramplarda reçetesiz ağrı kesiciler büyük fark yaratabilir. İbuprofen veya naproksen gibi iltihap giderici ilaçlar doğrudan prostaglandin üretimini azaltır; bu yüzden ağrının zirve yapmasını beklemek yerine kanama ya da hafif sızı başlar başlamaz alındıklarında kramplarda genellikle daha iyi sonuç verirler.",
+            "İltihap giderici ilaçlar mideni rahatsız ediyorsa veya senin için uygun değilse parasetamol de ağrıyı hafifletebilir. Her zaman prospektüs talimatlarına uy; mide sorunun, böbrek rahatsızlığın, astımın varsa veya düzenli başka ilaçlar kullanıyorsan bir eczacıya ya da doktora danış."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Vücuduna neyin iyi geldiğini takip etmek",
+          "paragraphs": [
+            "Belirtiler kişiden kişiye, hatta döngüden döngüye büyük ölçüde değişir. Bir ay ağırlıklı olarak baş ağrısı ve göğüs hassasiyetiyle uğraşırken başka bir ay bel ağrısı ve sindirim değişimleri öne çıkabilir. Hangi belirtilerin ortaya çıktığını, ne kadar yoğun hissettirdiğini ve neyin iyi geldiğini kaydetmek bir sonraki döngüye sakince hazırlanmanı sağlar.",
+            "Zamanla kendi pratik bakım çantanı oluşturabilirsin: 1. günden önce ağrı kesicini el altında tutmak, şişkinlik geldiğinde daha hafif öğünler planlamak veya karnın hassasken beli sıkmayan rahat kıyafetler seçmek gibi."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Ağrı sıradan kramplardan fazlası olduğunda",
+          "paragraphs": [
+            "Yaygın bir mit, regl olan kişilere şiddetli ağrının hayatın normal bir parçası olduğunu söyler. Oysa öyle değildir. Isı, dinlenme veya standart reçetesiz ilaçlara yanıt veren hafif ve orta şiddette kramplar sık görülür, ancak gününü düzenli olarak altüst eden ağrılar gerçek bir tıbbi değerlendirmeyi hak eder.",
+            "Kramplar çalışmanı, ders çalışmanı veya uyumanı engelliyorsa, reçetesiz seçenekler neredeyse hiç işe yaramıyorsa, ağrın zamanla giderek artıyorsa ya da regl dışındaki günlerde de kasık ağrın oluyorsa bir doktor veya ebeden randevu al. Endometriozis, adenomiyozis veya miyom gibi durumlar fark edildiğinde tedavi edilebilir. Bu yazı genel bilgilendirmedir, kişisel bir tanı değildir."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Kramplar, bel ağrısı, şişkinlik ve bağırsak değişiklikleri prostaglandinlerden ve normal hormon dalgalanmalarından kaynaklanır.",
+        "Sıcaklık, hafif hareket, yeterli sıvı alımı ve dinlenme belirtileri çoğu zaman belirgin şekilde hafifletir.",
+        "Reçetesiz iltihap giderici ilaçlar erken alındığında en iyi etkiyi gösterir; senin için neyin güvenli olduğunu bir eczacıya sor.",
+        "Her döngüde günlük hayatını aksatan ağrılara katlanmak zorunda değilsin; bir sağlık uzmanıyla konuşmaya değer."
+      ]
+    },
+    "ru": {
+      "title": "Симптомы во время менструации и забота о себе",
+      "summary": "Спазмы, боль в пояснице, вздутие, головные боли и изменения пищеварения часто сопровождают менструацию. Понимание их причин помогает найти действенное облегчение и заметить, когда боль требует внимания врача.",
+      "sections": [
+        {
+          "heading": "Почему появляются симптомы во время месячных",
+          "paragraphs": [
+            "Менструальные спазмы, которые в медицине называют дисменореей, вызываются природными гормоноподобными веществами (простагландинами). Когда эндометрий готовится к отслоению, организм вырабатывает простагландины, заставляющие мышцы матки сжиматься и расслабляться, чтобы вывести слизистую оболочку. Более высокий уровень простагландинов вызывает более сильные сокращения и на короткое время снижает приток крови к мышце, создавая знакомое тянущее или спазмирующее ощущение.",
+            "Простагландины действуют не только на матку. Они могут влиять и на соседние мышцы кишечника, поэтому многие люди замечают более мягкий стул, газообразование или спазмы в животе прямо в начале кровотечения. В то же время снижение уровня эстрогена и прогестерона способно вызывать головные боли, чувствительность груди, задержку жидкости и усталость."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Простые способы облегчить состояние каждый день",
+          "paragraphs": [
+            "Чтобы смягчить обычные симптомы менструации, не нужны сложные ритуалы. Тепло считается одним из самых простых и хорошо изученных инструментов: грелка, бутылка с горячей водой или согревающий пластырь на низ живота или поясницу расслабляют мышцы матки и улучшают местное кровообращение. Тёплый душ или ванна часто дают похожий эффект.",
+            "Мягкое движение тоже помогает многим людям. Даже короткая прогулка, лёгкая растяжка или спокойная йога стимулируют выработку эндорфинов, собственных обезболивающих веществ организма, и снимают скованность в бёдрах и пояснице. Достаточное количество воды и регулярное, сбалансированное питание помогают уменьшить вздутие и резкие спады энергии."
+          ],
+          "bullets": [
+            "Прикладывай умеренное тепло к низу живота или пояснице на время от 15 до 20 минут за раз.",
+            "Попробуй лёгкое движение: прогулку, растяжку бёдер или спокойные дыхательные упражнения.",
+            "При тошноте и вздутии пей воду или тёплый травяной чай, например имбирный, мятный или ромашковый.",
+            "Разреши себе поспать чуть дольше и отложить необязательные дела."
+          ]
+        },
+        {
+          "heading": "Безрецептурные средства и подходящее время приёма",
+          "paragraphs": [
+            "При умеренных спазмах безрецептурные обезболивающие могут заметно облегчить состояние. Противовоспалительные препараты, такие как ибупрофен или напроксен, напрямую снижают выработку простагландинов, поэтому от спазмов они часто работают лучше, если принять их сразу при начале кровотечения или лёгкой боли, не дожидаясь её пика.",
+            "Парацетамол также может уменьшить боль, если противовоспалительные средства раздражают желудок или тебе не подходят. Всегда следуй инструкции на упаковке и проконсультируйся с фармацевтом или врачом, если у тебя есть проблемы с желудком, почками, астма или ты регулярно принимаешь другие лекарства."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Отслеживай, что помогает именно твоему телу",
+          "paragraphs": [
+            "Симптомы сильно различаются у разных людей и даже от цикла к циклу. В одном месяце могут беспокоить в основном головная боль и чувствительность груди, а в другом возможны боль в пояснице и изменения пищеварения. Если отмечать, какие симптомы появляются, насколько они сильны и что принесло облегчение, к следующему циклу можно подготовиться спокойно и заранее.",
+            "Со временем у тебя сложится собственный практичный набор помощников: держать обезболивающее под рукой до 1-го дня, планировать более лёгкие блюда при склонности к вздутию или выбирать одежду со свободным поясом, когда живот особенно чувствителен."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Когда боль означает больше, чем обычные спазмы",
+          "paragraphs": [
+            "Распространённый миф внушает людям, у которых есть менструация, что сильная боль считается просто частью жизни. Это не так. Лёгкие и умеренные спазмы, которые проходят от тепла, отдыха или обычных безрецептурных средств, действительно встречаются часто, но боль, которая регулярно выбивает тебя из колеи, заслуживает настоящей медицинской помощи.",
+            "Запишись к врачу или акушерке, если спазмы мешают работать, учиться или спать, если безрецептурные препараты почти не помогают, если боль со временем становится сильнее или если боль в тазу появляется вне менструации. Такие состояния, как эндометриоз, аденомиоз или миомы, поддаются лечению, когда их вовремя выявляют. Это общая информация, а не индивидуальный диагноз."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Спазмы, боль в пояснице, вздутие и изменения пищеварения вызваны простагландинами и естественными гормональными колебаниями.",
+        "Тепло, мягкое движение, достаточное питьё и отдых часто заметно облегчают симптомы.",
+        "Безрецептурные противовоспалительные препараты лучше всего работают при раннем приёме; уточни у фармацевта, что безопасно для тебя.",
+        "Боль, которая каждый цикл нарушает повседневную жизнь, не нужно просто терпеть. Её стоит обсудить с врачом."
+      ]
+    }
+  }
+}

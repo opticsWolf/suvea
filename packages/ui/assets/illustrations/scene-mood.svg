@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path fill="var(--il-bg-1)" d="M0 0h360v240h-360Z"/>
+  <path fill="var(--il-bg-3)" d="M0 0h92v240h-92Z"/>
+  <path fill="var(--il-bg-2)" d="M236 0h124v240h-124Z"/>
+  <circle cx="64" cy="72" r="42" fill="var(--il-sun)"/>
+  <circle cx="26" cy="24" r="7" fill="var(--il-sun)"/>
+  <path stroke="var(--il-line)" stroke-width="1.4" d="M104 0V26M110 0V14M222 0V54H244M14 154C28 140 42 152 34 162S20 160 27 152"/>
+  <g fill="var(--il-line)"><circle cx="112" cy="36" r="2"/><circle cx="206" cy="24" r="2.5"/><circle cx="196" cy="36" r="1.5"/><circle cx="24" cy="126" r="2"/><circle cx="16" cy="136" r="1.5"/></g>
+  <path fill="var(--il-hair-3)" d="M262 58C246 58 244 36 260 34C262 14 290 10 297 25C311 16 328 29 321 42C336 43 334 58 320 58Z"/>
+  <path fill="var(--il-hair-3-s)" d="M262 58C253 58 249 52 250 45C266 53 304 53 330 48C330 54 326 58 320 58Z"/>
+  <path fill="var(--il-c-s)" d="M270 65C264 73 265 78 270 78S276 73 270 65Z"/>
+  <path fill="var(--il-c-s)" d="M292 69C286 77 287 82 292 82S298 77 292 69Z"/>
+  <path fill="var(--il-c-s)" d="M314 65C308 73 309 78 314 78S320 73 314 65Z"/>
+  <path fill="var(--il-hair-2)" d="M97 92C90 40 140 14 180 44C206 64 218 98 252 100C290 102 312 76 360 90V180C330 160 306 182 280 188C246 196 222 178 206 164C200 196 180 208 158 208C116 200 100 140 97 92Z"/>
+  <path fill="var(--il-hair-2-l)" d="M170 52C196 76 208 116 246 122C286 128 318 100 360 112V134C322 122 292 146 254 144C214 142 192 110 178 90Z"/>
+  <path stroke="var(--il-hair-2-l)" stroke-width="2" d="M184 118C204 152 236 168 270 164C304 160 326 142 360 154M190 136C212 166 240 180 274 176C304 172 324 158 346 164M176 146C186 160 190 174 184 190M168 156C176 170 176 184 170 198"/>
+  <path stroke="var(--il-hair-2)" stroke-width="2" d="M190 84C206 110 224 130 252 132C290 134 318 110 360 122"/>
+  <g transform="translate(318 252) rotate(-24) scale(0.9)"><path fill="var(--il-c)" d="M0 0C-30-18-34-62-6-100C22-78 28-30 0 0Z"/><path fill="var(--il-c-s)" d="M0 0C-2-34-10-70-6-100C22-78 28-30 0 0Z"/></g>
+  <g transform="translate(326 252) rotate(18) scale(0.8)"><path fill="var(--il-d)" d="M0 0C-30-18-34-62-6-100C22-78 28-30 0 0Z"/><path fill="var(--il-d-s)" d="M0 0C-2-34-10-70-6-100C22-78 28-30 0 0Z"/></g>
+  <g transform="translate(276 128) scale(0.8)"><path fill="var(--il-sun)" d="M0-3C-9-9-8-20 0-21C8-20 9-9 0-3Z"/><path fill="var(--il-sun)" d="M0-3C-9-9-8-20 0-21C8-20 9-9 0-3Z" transform="rotate(72)"/><path fill="var(--il-sun)" d="M0-3C-9-9-8-20 0-21C8-20 9-9 0-3Z" transform="rotate(144)"/><path fill="var(--il-sun)" d="M0-3C-9-9-8-20 0-21C8-20 9-9 0-3Z" transform="rotate(216)"/><path fill="var(--il-sun)" d="M0-3C-9-9-8-20 0-21C8-20 9-9 0-3Z" transform="rotate(288)"/><circle cx="0" cy="0" r="5" fill="var(--il-d-s)"/></g>
+  <path fill="var(--il-skin-4-s)" d="M126 116H156L162 156H118Z"/>
+  <path fill="var(--il-skin-4)" d="M112 148C126 158 152 158 166 148L176 154C168 176 114 176 102 154Z"/>
+  <path fill="var(--il-c)" d="M36 240C36 194 58 162 102 151C114 172 166 174 177 151C222 162 246 196 248 240Z"/>
+  <path fill="var(--il-c-s)" d="M177 151C222 162 246 196 248 240H196C202 208 196 178 172 159Z"/>
+  <g transform="translate(136 207) rotate(-26) scale(1.1)"><path fill="var(--il-skin-4)" d="M-7-12C6-13 12-17 21-19C28-20 30-14 24-11L18-8H34C40-8 40-1 34-1H37C43 0 42 7 36 7H34C39 8 38 14 32 14C20 17 8 15-7 12Z"/><path stroke="var(--il-skin-4-s)" stroke-width="1.7" d="M34-1H22M36 7H23"/></g>
+  <path stroke="var(--il-c-s)" stroke-width="37" d="M80 194C62 224 76 232 98 226L136 207" stroke-linecap="butt"/><path stroke="var(--il-c)" stroke-width="33" d="M80 194C62 224 76 232 98 226L136 207" stroke-linecap="butt"/><circle cx="80" cy="194" r="16.5" fill="var(--il-c)"/><circle cx="65" cy="185" r="1.1" fill="var(--il-c-s)"/><circle cx="95" cy="203" r="1.1" fill="var(--il-c-s)"/><path stroke="var(--il-c-s)" stroke-width="4" d="M0 -16.5V16.5" transform="translate(136 207) rotate(-26.6)"/>
+  <g transform="translate(138 94) rotate(-9) scale(1)"><path fill="var(--il-skin-4)" d="M-28-12C-30 14-18 36-2 36C16 36 29 14 28-12C27-38-27-38-28-12Z"/><g fill="var(--il-blush)" opacity=".6"><circle cx="-20.5" cy="13" r="5.5"/><circle cx="12.5" cy="13" r="5.5"/></g><path stroke="var(--il-ink)" stroke-width="2.2" d="M-23 3q5.5 5 11 0M4 3q5.5 5 11 0"/><path stroke="var(--il-ink)" stroke-width="2.2" d="M-23-9q5-4 11-1M4-10q6-3 11 1"/><path stroke="var(--il-skin-4-s)" stroke-width="2.2" d="M-5 5q-5 7 0 8"/><path fill="var(--il-red)" d="M-11 21q4-3 7-1q3-2 7 1q-7 7-14 0Z"/><path fill="var(--il-hair-2)" d="M-31 8C-42-30-18-49 4-47C30-45 40-18 32 18C30 0 20-14-4-31C-8-18-24-8-31 8Z"/><path stroke="var(--il-hair-2-l)" stroke-width="2" d="M-2-33C-8-24-20-17-26-7M4-32C16-26 26-16 31 0M4-40C16-36 28-28 32-14"/></g>
+</svg>

@@ -1,0 +1,434 @@
+{
+  "id": "c04-life-stages",
+  "section": "health",
+  "icon": "person",
+  "triggers": [
+    "insights"
+  ],
+  "disclaimer": "health_facts",
+  "sources": [
+    "who",
+    "acog",
+    "nhs"
+  ],
+  "art": "scene-life-stages",
+  "section_art": [
+    "spot-sprout",
+    "spot-bouquet",
+    "spot-hands",
+    "spot-butterfly",
+    "spot-support"
+  ],
+  "color": "l",
+  "locales": {
+    "en": {
+      "title": "Your cycle across life stages",
+      "summary": "Your menstrual cycle is not meant to stay frozen in one pattern forever. From puberty through pregnancy, postpartum, contraception changes, and menopause, shifting rhythms are a normal part of life.",
+      "sections": [
+        {
+          "heading": "First periods and the early years",
+          "paragraphs": [
+            "The first menstrual period, called menarche, commonly arrives anywhere between ages 9 and 15, though timing varies widely by family history and body development. During the first two to three years after menarche, the hormonal signaling pathway between the brain and ovaries is still practicing its rhythm.",
+            "Because of that learning curve, cycles in adolescence often range from 21 to 45 days and may skip months now and then. Even though early irregularity is common, very heavy bleeding, severe pain, or going more than three months without a period after cycles have started are still worth checking with a clinician."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Settling into adulthood and contraceptive changes",
+          "paragraphs": [
+            "Through the twenties and thirties, many people settle into their most consistent personal baseline, though stress, career changes, travel, and health shifts still leave their mark. This is also a stage when many people start, switch, or stop hormonal contraception.",
+            "Stopping hormonal birth control does not permanently harm fertility, though it can take one to three months for spontaneous ovulation and your baseline cycle to settle back in, and occasionally longer after contraceptive injections. Notice how your body feels without expecting an instant snapback."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Pregnancy, pregnancy loss, and postpartum",
+          "paragraphs": [
+            "During pregnancy, periods stop while the uterine lining stays in place to nourish the pregnancy. After birth, bleeding called lochia lasts for several weeks as the uterus heals and shrinks; lochia is postpartum healing discharge rather than a regular period.",
+            "When menstrual periods return depends heavily on feeding patterns and individual hormones. People who are not breastfeeding often see their first period within 6 to 12 weeks after birth, while exclusive breastfeeding can suppress ovulation for months. Because ovulation happens about two weeks before the first postpartum period arrives, pregnancy is possible even before bleeding returns. Cycles also need a few weeks to reset after a miscarriage or abortion. You can read more in the article on abortion."
+          ],
+          "bullets": [
+            "Early teen years: wider cycle ranges (21 to 45 days) as ovulation matures.",
+            "Adulthood: steadier personal baseline, still responsive to life stress and contraception.",
+            "Postpartum and breastfeeding: wide variation in when periods return; ovulation can happen before the first bleed.",
+            "Perimenopause: shifting lengths, flow changes, and new symptoms over several years before menopause."
+          ]
+        },
+        {
+          "heading": "Perimenopause and menopause",
+          "paragraphs": [
+            "Perimenopause is the transition leading up to menopause, often beginning in the forties and lasting several years. Estrogen and progesterone fluctuate unevenly rather than dropping smoothly. Early on, cycles may become slightly shorter; later they often spread out, skip months, or vary between light and heavy flow.",
+            "Some people also experience hot flashes, night sweats, sleep disruption, vaginal dryness, joint aches, or mood changes during this transition. Menopause itself is defined as 12 consecutive months without a period. Effective support is available if symptoms interfere with your comfort, from lifestyle adjustments to hormone therapy or non-hormonal options."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Honoring transitions and knowing when to ask",
+          "paragraphs": [
+            "Changes across life stages are normal biological transitions, never signs that your body is failing. Giving yourself grace and tracking new patterns helps you stay grounded as your needs evolve.",
+            "At any age, reach out to a doctor or midwife for sudden drastic changes, very heavy bleeding, severe pain, bleeding after 12 months of menopause, or if you have not had a first period by age 15. This article is general information and not a personal diagnosis."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Menstrual patterns naturally evolve from puberty through adulthood, postpartum, and menopause.",
+        "Irregularity in the first few years after menarche and during perimenopause is common as hormone signaling shifts.",
+        "After birth, ovulation can return before your first period arrives, so plan contraception if you want to avoid pregnancy.",
+        "Sudden drastic changes, severe pain, heavy bleeding, or any bleeding after menopause should be checked by a clinician."
+      ],
+      "daily": [
+        { "section": 1, "text": "Stopping hormonal birth control does not permanently harm fertility, though your natural ovulation can take one to three months to settle back in." },
+        { "section": 2, "text": "After birth, ovulation happens about two weeks before your first returning period, meaning pregnancy is possible even before bleeding comes back." },
+        { "section": 3, "text": "Perimenopause often starts in the forties and lasts several years, with uneven hormone swings rather than a smooth drop before menopause arrives." }
+      ]
+    },
+    "de": {
+      "title": "Dein Zyklus in verschiedenen Lebensphasen",
+      "summary": "Dein Menstruationszyklus bleibt nicht ein Leben lang unverändert. Von der Pubertät über Schwangerschaft, Stillzeit und Verhütungswechsel bis zu den Wechseljahren sind neue Rhythmen ganz normal.",
+      "sections": [
+        {
+          "heading": "Die erste Periode und die frühen Jahre",
+          "paragraphs": [
+            "Die allererste Periode, auch Menarche genannt, setzt meist zwischen dem 9. und 15. Lebensjahr ein, abhängig von Veranlagung und körperlicher Entwicklung. In den ersten zwei bis drei Jahren danach übt das Zusammenspiel zwischen Gehirn und Eierstöcken noch seinen Takt.",
+            "Deshalb liegen Zyklen in der Jugend oft zwischen 21 und 45 Tagen und können zwischendurch pausieren. Auch wenn anfängliche Unregelmäßigkeiten normal sind, sollten sehr starke Blutungen, heftige Schmerzen oder mehr als drei Monate Pause nach bereits eingespielten Zyklen ärztlich angesehen werden."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Erwachsenenalter und Verhütungswechsel",
+          "paragraphs": [
+            "In den Zwanzigern und Dreißigern finden viele Menschen ihren stabilsten persönlichen Rhythmus, auch wenn Stress, Jobwechsel, Reisen oder Infekte weiterhin Spuren hinterlassen. In diese Zeit fallen oft auch der Beginn, Wechsel oder das Absetzen hormoneller Verhütung.",
+            "Das Absetzen hormoneller Verhütungsmittel schadet der Fruchtbarkeit nicht dauerhaft. Es kann aber ein bis drei Monate dauern, nach der Dreimonatsspritze auch länger, bis sich spontane Eisprünge und dein eigener Zyklus wieder einpendeln. Gib deinem Körper dabei Zeit, ohne sofortige Regelmäßigkeit zu erwarten."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Schwangerschaft, Fehlgeburt und Zeit nach der Geburt",
+          "paragraphs": [
+            "Während einer Schwangerschaft bleibt die Periode aus, weil die Gebärmutterschleimhaut bestehen bleibt. Nach der Geburt tritt für mehrere Wochen der Wochenfluss auf, während die Gebärmutter heilt; das ist eine Wundheilung und noch keine reguläre Menstruation.",
+            "Wann die Periode zurückkehrt, hängt stark vom Stillen und den individuellen Hormonen ab. Ohne Stillen setzt die erste Periode oft nach 6 bis 12 Wochen wieder ein, während ausschließliches Stillen den Eisprung über Monate unterdrücken kann. Weil der erste Eisprung rund zwei Wochen vor der ersten Blutung stattfindet, ist eine erneute Schwangerschaft schon vor der ersten Periode möglich. Auch nach einer Fehlgeburt oder einem Schwangerschaftsabbruch braucht der Zyklus einige Wochen zur Neuordnung. Mehr dazu steht im Artikel zum Schwangerschaftsabbruch."
+          ],
+          "bullets": [
+            "Jugendjahre: breitere Zyklusspanne von 21 bis 45 Tagen, während sich der Eisprung einspielt.",
+            "Erwachsenenalter: stabilerer Grundrhythmus, der dennoch auf Stress und Verhütung reagiert.",
+            "Nach der Geburt und in der Stillzeit: sehr unterschiedlicher Neubeginn; Eisprung kann vor der ersten Blutung liegen.",
+            "Perimenopause: wechselnde Zykluslängen, veränderte Blutungen und neue Begleiterscheinungen vor den Wechseljahren."
+          ]
+        },
+        {
+          "heading": "Perimenopause und Menopause",
+          "paragraphs": [
+            "Die Perimenopause ist die mehrjährige Übergangszeit vor den Wechseljahren, die oft in den Vierzigern beginnt. Östrogen und Progesteron sinken dabei nicht gleichmäßig, sondern schwanken deutlich. Zuerst werden Zyklen oft etwas kürzer; später dehnen sie sich aus, fallen gelegentlich aus oder wechseln zwischen sehr leicht und sehr stark.",
+            "Begleitend können Hitzewallungen, Nachtschweiß, Schlafstörungen, vaginale Trockenheit, Gelenkbeschwerden oder Stimmungsschwankungen auftreten. Von Menopause spricht man nach zwölf vollen Monaten ohne Periode. Wenn Beschwerden deinen Alltag belasten, gibt es wirksame Unterstützung von Lebensstilanpassungen bis hin zu hormonellen oder hormonfreien Therapien."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Übergänge annehmen und bei Bedarf abklären",
+          "paragraphs": [
+            "Veränderungen im Verlauf der Lebensphasen sind natürliche biologische Übergänge und niemals ein Versagen deines Körpers. Dich selbst wohlwollend zu beobachten hilft dir, neue Bedürfnisse rechtzeitig wahrzunehmen.",
+            "Such in jedem Alter das Gespräch mit einer Ärztin, einem Arzt oder einer Hebamme bei plötzlichen starken Veränderungen, sehr starken Blutungen, heftigen Schmerzen, jeder Blutung nach zwölf Monaten Menopause oder wenn bis zum 15. Lebensjahr noch keine erste Periode eingesetzt hat. Diese Texte ersetzen keine Diagnose."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Zyklusmuster verändern sich ganz natürlich von der Pubertät über Erwachsenenalter und Wochenbett bis zur Menopause.",
+        "Unregelmäßigkeiten in den ersten Jahren nach der Menarche und in der Perimenopause sind normale Übergänge.",
+        "Nach einer Geburt kann ein Eisprung vor der ersten Periode stattfinden; denke bei Bedarf früh an Verhütung.",
+        "Plötzliche starke Veränderungen, heftige Schmerzen, sehr starke Blutungen oder Blutungen nach der Menopause gehören ärztlich abgeklärt."
+      ],
+      "daily": [
+        { "section": 1, "text": "Das Absetzen hormoneller Verhütung schadet der Fruchtbarkeit nicht dauerhaft; dein eigener Eisprung braucht danach oft ein bis drei Monate zur Umstellung." },
+        { "section": 2, "text": "Nach einer Geburt liegt der erste Eisprung etwa zwei Wochen vor der ersten Periode. Eine Schwangerschaft ist also schon vor der ersten Blutung möglich." },
+        { "section": 3, "text": "Die Perimenopause beginnt oft in den Vierzigern und dauert mehrere Jahre, mit deutlichen Hormonschwankungen statt einem gleichmäßigen Absinken." }
+      ]
+    },
+    "it": {
+      "title": "Il tuo ciclo nelle diverse fasi della vita",
+      "summary": "Il ciclo mestruale non è pensato per restare identico per sempre. Dalla pubertà attraverso gravidanza, post-parto, cambi di contraccezione e menopausa, i cambiamenti di ritmo sono una parte naturale della vita.",
+      "sections": [
+        {
+          "heading": "Le prime mestruazioni e i primi anni",
+          "paragraphs": [
+            "La prima mestruazione, chiamata menarca, arriva comunemente tra i 9 e i 15 anni, anche se i tempi variano molto in base alla storia familiare e allo sviluppo corporeo. Nei primi due o tre anni dopo il menarca, il circuito ormonale tra cervello e ovaie sta ancora prendendo confidenza con il proprio ritmo.",
+            "Per questo periodo di assestamento, i cicli in adolescenza variano spesso tra 21 e 45 giorni e possono saltare qualche mese di tanto in tanto. Anche se l'irregolarità iniziale è comune, flussi molto abbondanti, dolori forti o pause superiori a tre mesi una volta avviato il ciclo meritano comunque una visita medica."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Assestamento nell'età adulta e cambi di contraccezione",
+          "paragraphs": [
+            "Tra i vent'anni e i trent'anni molte persone trovano il proprio ritmo personale più stabile, anche se stress, cambi di lavoro, viaggi e salute continuano a lasciare il segno. Questa è anche la fase in cui molte persone iniziano, cambiano o interrompono la contraccezione ormonale.",
+            "Interrompere un contraccettivo ormonale non danneggia in modo permanente la fertilità, ma possono servire da uno a tre mesi prima che l'ovulazione spontanea e il tuo ciclo abituale si riassestino, e talvolta di più dopo le iniezioni contraccettive. Osserva come reagisce il tuo corpo senza pretendere un ritorno istantaneo."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Gravidanza, perdita di gravidanza e post-parto",
+          "paragraphs": [
+            "Durante la gravidanza le mestruazioni si fermano mentre il rivestimento uterino resta al suo posto per sostenere la gestazione. Dopo il parto, le perdite chiamate lochiazioni durano diverse settimane mentre l'utero guarisce e si riduce: si tratta di perdite di guarigione post-parto, non di una normale mestruazione.",
+            "Il momento in cui tornano le mestruazioni dipende molto dall'allattamento e dagli ormoni individuali. Chi non allatta al seno vede spesso tornare il primo flusso entro un periodo da 6 a 12 settimane dal parto, mentre l'allattamento esclusivo può sospendere l'ovulazione per mesi. Poiché l'ovulazione avviene circa due settimane prima della prima mestruazione post-parto, una gravidanza è possibile anche prima che ricompaia il sangue. Il ciclo ha bisogno di alcune settimane per riassestarsi anche dopo un aborto spontaneo o volontario. Puoi leggere di più nell'articolo sull'aborto e l'interruzione di gravidanza."
+          ],
+          "bullets": [
+            "Adolescenza: intervalli più ampi (da 21 a 45 giorni) mentre l'ovulazione matura.",
+            "Età adulta: ritmo personale più stabile, ma comunque sensibile a stress e contraccezione.",
+            "Post-parto e allattamento: grande variabilità nel ritorno del flusso; l'ovulazione può precedere la prima mestruazione.",
+            "Perimenopausa: durate mutevoli, variazioni del flusso e nuovi sintomi negli anni che precedono la menopausa."
+          ]
+        },
+        {
+          "heading": "Perimenopausa e menopausa",
+          "paragraphs": [
+            "La perimenopausa è la transizione che conduce alla menopausa; spesso inizia nei quarant'anni e dura diversi anni. Estrogeni e progesterone oscillano in modo irregolare invece di scendere in linea retta. All'inizio i cicli possono accorciarsi leggermente; più avanti tendono ad allungarsi, saltare mesi o alternare flussi leggeri e molto abbondanti.",
+            "Alcune persone sperimentano anche vampate di calore, sudorazioni notturne, sonno frammentato, secchezza vaginale, dolori articolari o cambi d'umore durante questa transizione. La menopausa vera e propria si definisce dopo 12 mesi consecutivi senza mestruazioni. Se i sintomi disturbano il tuo benessere, esistono supporti efficaci che vanno dagli accorgimenti quotidiani fino alle terapie ormonali o non ormonali."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Accogliere i cambiamenti e sapere quando chiedere aiuto",
+          "paragraphs": [
+            "I cambiamenti attraverso le fasi della vita sono transizioni biologiche normali, mai il segnale che il tuo corpo sta fallendo. Trattarti con gentilezza e registrare i nuovi schemi ti aiuta a restare con i piedi per terra mentre cambiano le tue esigenze.",
+            "A qualsiasi età, rivolgiti a un medico o a un'ostetrica in caso di cambiamenti improvvisi e drastici, flussi molto abbondanti, dolore forte, qualsiasi sanguinamento dopo 12 mesi di menopausa o se non hai avuto la prima mestruazione entro i 15 anni. Questo articolo fornisce informazioni generali e non sostituisce una diagnosi personale."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "L'andamento mestruale evolve naturalmente dalla pubertà fino all'età adulta, al post-parto e alla menopausa.",
+        "Le irregolarità nei primi anni dopo il menarca e durante la perimenopausa sono comuni mentre cambiano i segnali ormonali.",
+        "Dopo il parto l'ovulazione può tornare prima delle prime mestruazioni, quindi valuta la contraccezione se vuoi evitare una gravidanza.",
+        "Cambi improvvisi, dolore intenso, sanguinamenti molto abbondanti o qualsiasi perdita dopo la menopausa vanno valutati da un medico."
+      ]
+    },
+    "es": {
+      "title": "Tu ciclo en las distintas etapas de la vida",
+      "summary": "Tu ciclo menstrual no está hecho para quedarse congelado en un solo patrón para siempre. Desde la pubertad hasta el embarazo, el posparto, los cambios de anticonceptivos y la menopausia, los cambios de ritmo son parte normal de la vida.",
+      "sections": [
+        {
+          "heading": "Los primeros periodos y los primeros años",
+          "paragraphs": [
+            "La primera menstruación, llamada menarquia, suele llegar entre los 9 y los 15 años, aunque el momento varía mucho según los antecedentes familiares y el desarrollo corporal. Durante los primeros dos o tres años tras la menarquia, la vía de señalización hormonal entre el cerebro y los ovarios sigue practicando su ritmo.",
+            "Debido a esa etapa de aprendizaje, los ciclos en la adolescencia suelen oscilar entre 21 y 45 días y pueden saltarse meses de vez en cuando. Aunque la irregularidad inicial es común, el sangrado muy abundante, el dolor intenso o pasar más de tres meses sin periodo una vez iniciados los ciclos siguen mereciendo consulta con un profesional de la salud."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Asentarse en la edad adulta y cambios de anticonceptivos",
+          "paragraphs": [
+            "A lo largo de los veinte y los treinta, muchas personas se estabilizan en su referencia personal más constante, aunque el estrés, los cambios laborales, los viajes y las variaciones de salud siguen dejando huella. Esta es también una etapa en la que muchas personas empiezan, cambian o dejan la anticoncepción hormonal.",
+            "Dejar los anticonceptivos hormonales no daña la fertilidad de forma permanente, aunque puede llevar de uno a tres meses hasta que se restablezcan la ovulación espontánea y tu ciclo base, y a veces más tras inyecciones anticonceptivas. Observa cómo se siente tu cuerpo sin esperar un reajuste instantáneo."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Embarazo, pérdida gestacional y posparto",
+          "paragraphs": [
+            "Durante el embarazo, los periodos se detienen mientras el revestimiento del útero permanece en su lugar para sostener la gestación. Después del parto, un sangrado llamado loquios dura varias semanas mientras el útero sana y reduce su tamaño; los loquios son secreción de curación posparto y no un periodo regular.",
+            "El regreso de la menstruación depende mucho de la alimentación del bebé y de las hormonas de cada persona. Quienes no amamantan suelen ver su primer periodo entre 6 y 12 semanas después del parto, mientras que la lactancia exclusiva puede suprimir la ovulación durante meses. Como la ovulación ocurre unas dos semanas antes de que llegue el primer periodo posparto, es posible un embarazo incluso antes de que vuelva el sangrado. Los ciclos también necesitan unas semanas para reajustarse tras un aborto espontáneo o voluntario. Puedes leer más en el artículo sobre el aborto y la interrupción del embarazo."
+          ],
+          "bullets": [
+            "Primeros años de adolescencia: rangos más amplios de ciclo (21 a 45 días) mientras madura la ovulación.",
+            "Edad adulta: referencia personal más estable, aunque sigue respondiendo al estrés vital y a los anticonceptivos.",
+            "Posparto y lactancia: gran variación en cuándo vuelven los periodos; la ovulación puede ocurrir antes del primer sangrado.",
+            "Perimenopausia: cambios de duración, variaciones en el flujo y nuevos síntomas durante varios años antes de la menopausia."
+          ]
+        },
+        {
+          "heading": "Perimenopausia y menopausia",
+          "paragraphs": [
+            "La perimenopausia es la transición previa a la menopausia; suele empezar en los cuarenta y durar varios años. El estrógeno y la progesterona fluctúan de forma desigual en lugar de bajar suavemente. Al principio, los ciclos pueden acortarse un poco; más adelante suelen espaciarse, saltarse meses o alternar entre flujo ligero y abundante.",
+            "Algunas personas también experimentan sofocos, sudores nocturnos, alteraciones del sueño, sequedad vaginal, molestias articulares o cambios de humor durante esta transición. La menopausia se define como 12 meses consecutivos sin periodo. Si los síntomas afectan tu comodidad, existe apoyo eficaz, desde ajustes en el estilo de vida hasta terapia hormonal u opciones sin hormonas."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Acompañar las transiciones y saber cuándo consultar",
+          "paragraphs": [
+            "Los cambios a lo largo de las etapas de la vida son transiciones biológicas normales, nunca señales de que tu cuerpo esté fallando. Tratarte con amabilidad y registrar nuevos patrones te ayuda a mantener los pies en la tierra a medida que evolucionan tus necesidades.",
+            "A cualquier edad, consulta con un profesional médico o una matrona ante cambios bruscos repentinos, sangrado muy abundante, dolor intenso, sangrado tras 12 meses de menopausia o si no has tenido tu primera menstruación al llegar a los 15 años. Este artículo es información general y no un diagnóstico personal."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Los patrones menstruales evolucionan de forma natural desde la pubertad hasta la edad adulta, el posparto y la menopausia.",
+        "La irregularidad en los primeros años tras la menarquia y durante la perimenopausia es común mientras cambia la señalización hormonal.",
+        "Después del parto, la ovulación puede volver antes que el primer periodo, así que planifica la anticoncepción si deseas evitar un embarazo.",
+        "Los cambios drásticos repentinos, el dolor intenso, el sangrado abundante o cualquier sangrado tras la menopausia deben ser revisados por un profesional de la salud."
+      ]
+    },
+    "fr": {
+      "title": "Ton cycle au fil des étapes de la vie",
+      "summary": "Ton cycle menstruel n’est pas figé dans un seul schéma pour toute la vie. De la puberté à la grossesse, au post-partum, aux changements de contraception et à la ménopause, voir son rythme évoluer est tout à fait naturel.",
+      "sections": [
+        {
+          "heading": "Les premières règles et les premières années",
+          "paragraphs": [
+            "Les premières règles, appelées ménarche, arrivent généralement entre 9 et 15 ans, même si le moment varie beaucoup selon l’histoire familiale et le développement du corps. Durant les deux à trois premières années, la communication hormonale entre le cerveau et les ovaires continue d’apprendre son rythme.",
+            "À cause de cette phase d’apprentissage, les cycles à l’adolescence s’étendent souvent de 21 à 45 jours et peuvent sauter un mois de temps en temps. Même si cette irrégularité initiale est fréquente, des saignements très abondants, des douleurs sévères ou plus de trois mois sans règles une fois les cycles lancés méritent quand même un avis médical."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "L’âge adulte et les changements de contraception",
+          "paragraphs": [
+            "Dans la vingtaine et la trentaine, beaucoup de personnes trouvent leur rythme personnel le plus stable, même si le stress, les changements professionnels, les voyages et les petits soucis de santé laissent toujours leur empreinte. C’est aussi souvent une période où l’on commence, change ou arrête une contraception hormonale.",
+            "Arrêter une contraception hormonale ne nuit pas durablement à la fertilité, même s’il faut parfois un à trois mois, et occasionnellement un peu plus après des injections contraceptives, pour que l’ovulation spontanée et ton rythme naturel se remettent en place. Observe ce que tu ressens sans exiger un retour immédiat."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Grossesse, perte de grossesse et post-partum",
+          "paragraphs": [
+            "Pendant une grossesse, les règles s’arrêtent tandis que la muqueuse utérine reste en place pour soutenir son développement. Après la naissance, des saignements appelés lochies durent plusieurs semaines le temps que l’utérus cicatrise et retrouve sa taille ; il s’agit d’un écoulement de cicatrisation et non de règles ordinaires.",
+            "Le retour des règles dépend beaucoup du mode d’alimentation du bébé et des hormones de chaque personne. Sans allaitement, les premières règles reviennent souvent entre 6 et 12 semaines après la naissance, alors que l’allaitement exclusif peut suspendre l’ovulation pendant plusieurs mois. Comme l’ovulation survient environ deux semaines avant le retour des premières règles, une grossesse est possible avant même de saigner à nouveau. Le cycle a aussi besoin de quelques semaines pour se rééquilibrer après une fausse couche ou une interruption de grossesse. Tu peux en lire plus dans l’article sur l’interruption de grossesse (IVG)."
+          ],
+          "bullets": [
+            "Début de l’adolescence : fourchette de cycle plus large (21 à 45 jours) pendant que l’ovulation mûrit.",
+            "Âge adulte : rythme personnel plus régulier, tout en restant sensible au stress et à la contraception.",
+            "Post-partum et allaitement : délai très variable avant le retour des règles ; l’ovulation peut revenir avant le premier saignement.",
+            "Périménopause : variations de durée, changements de flux et nouveaux symptômes pendant plusieurs années avant la ménopause."
+          ]
+        },
+        {
+          "heading": "Périménopause et ménopause",
+          "paragraphs": [
+            "La périménopause est la période de transition vers la ménopause, qui commence souvent dans la quarantaine et s’étend sur plusieurs années. Les œstrogènes et la progestérone fluctuent alors de manière irrégulière plutôt que de diminuer doucement. Au début, les cycles peuvent se raccourcir un peu ; plus tard, ils s’espacent souvent, sautent des mois ou alternent entre flux léger et abondant.",
+            "Certaines personnes connaissent aussi des bouffées de chaleur, des sueurs nocturnes, des troubles du sommeil, une sécheresse vaginale, des douleurs articulaires ou des variations d’humeur durant cette transition. La ménopause elle-même correspond à 12 mois consécutifs sans règles. Un accompagnement efficace existe, des ajustements du quotidien jusqu’aux traitements hormonaux ou non hormonaux, si les symptômes gênent ton confort."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Accueillir ces transitions et savoir quand demander conseil",
+          "paragraphs": [
+            "Les changements au fil des âges sont des transitions biologiques normales, jamais le signe que ton corps faillit. Te traiter avec bienveillance et noter les nouveaux rythmes t’aide à garder tes repères à mesure que tes besoins évoluent.",
+            "À tout âge, consulte un médecin ou une sage-femme en cas de changement brutal, de saignement très abondant, de douleur intense, de tout saignement après 12 mois de ménopause, ou en l’absence de premières règles à 15 ans. Cet article offre des informations générales et ne remplace pas un diagnostic personnel."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Le rythme menstruel évolue naturellement de la puberté à l’âge adulte, au post-partum et jusqu’à la ménopause.",
+        "Les irrégularités des premières années après la ménarche et de la périménopause sont courantes pendant que les signaux hormonaux changent.",
+        "Après un accouchement, l’ovulation peut revenir avant les premières règles : prévois une contraception si tu veux éviter une grossesse.",
+        "Tout changement brutal, douleur sévère, saignement abondant ou saignement après la ménopause doit être vérifié par un professionnel de santé."
+      ]
+    },
+    "tr": {
+      "title": "Yaşam evreleri boyunca döngün",
+      "summary": "Adet döngünün sonsuza dek tek bir düzende donup kalması beklenmez. Ergenlikten gebeliğe, doğum sonrasına, korunma yöntemi değişikliklerine ve menopoza kadar değişen ritimler hayatın normal bir parçasıdır.",
+      "sections": [
+        {
+          "heading": "İlk regller ve erken yıllar",
+          "paragraphs": [
+            "Menarş adı verilen ilk regl kanaması genellikle 9 ila 15 yaşları arasında herhangi bir zamanda başlar, ancak zamanlama aile öyküsüne ve bedensel gelişime göre büyük ölçüde değişir. Menarştan sonraki ilk iki üç yılda beyin ile yumurtalıklar arasındaki hormonal iletişim hattı hâlâ ritmini oturtmaya çalışıyordur.",
+            "Bu öğrenme süreci nedeniyle ergenlikteki döngüler çoğu zaman 21 ila 45 gün arasında değişir ve ara sıra bir iki ay atlayabilir. Başlangıçtaki düzensizlik yaygın olsa da çok yoğun kanama, şiddetli ağrı veya döngüler başladıktan sonra üç aydan uzun süre regl görmemek yine de bir sağlık uzmanına danışmaya değer."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Yetişkinliğe yerleşme ve korunma değişiklikleri",
+          "paragraphs": [
+            "Yirmili ve otuzlu yaşlarda birçok kişi en tutarlı kişisel düzenine oturur; ancak stres, kariyer değişiklikleri, seyahat ve sağlık dalgalanmaları yine de izini bırakır. Bu dönem aynı zamanda birçok kişinin hormonal korunmaya başladığı, yöntem değiştirdiği veya bıraktığı bir evredir.",
+            "Hormonal doğum kontrolünü bırakmak doğurganlığa kalıcı zarar vermez; ancak kendiliğinden yumurtlamanın ve kendi temel döngünün yeniden oturması bir ila üç ay, doğum kontrol iğnelerinden sonra ise bazen biraz daha uzun sürebilir. Anında eski hâline dönmesini beklemeden vücudunun nasıl hissettiğini gözlemle."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Gebelik, gebelik kaybı ve doğum sonrası",
+          "paragraphs": [
+            "Gebelik boyunca rahim iç tabakası gebeliği beslemek için yerinde kaldığından regller durur. Doğumdan sonra rahim iyileşip küçülürken loşi adı verilen kanama birkaç hafta sürer; loşi düzenli bir regl değil, doğum sonrası iyileşme akıntısıdır.",
+            "Regllerin ne zaman geri döneceği büyük ölçüde besleme düzenine ve bireysel hormonlara bağlıdır. Emzirmeyen kişilerde ilk regl genellikle doğumdan sonraki 6 ila 12 hafta içinde başlarken, yalnızca anne sütüyle emzirme yumurtlamayı aylarca baskılayabilir. Yumurtlama doğum sonrası ilk reglden yaklaşık iki hafta önce gerçekleştiği için kanama geri dönmeden önce bile gebelik mümkündür. Düşük veya kürtaj sonrasında da döngülerin yeniden toparlanması birkaç hafta alır. Daha fazlasını gebeliğin sonlandırılması hakkındaki yazıda okuyabilirsin."
+          ],
+          "bullets": [
+            "Erken ergenlik yılları: yumurtlama olgunlaşırken daha geniş döngü aralıkları (21 ila 45 gün).",
+            "Yetişkinlik: daha sabit bir kişisel düzen, ancak yine de yaşam stresi ve korunma yöntemlerinden etkilenir.",
+            "Doğum sonrası ve emzirme: reglin dönüş zamanı kişiden kişiye çok değişir; ilk kanamadan önce yumurtlama olabilir.",
+            "Perimenopoz: menopozdan önceki birkaç yıl boyunca değişen süreler, farklılaşan akış ve yeni belirtiler."
+          ]
+        },
+        {
+          "heading": "Perimenopoz ve menopoz",
+          "paragraphs": [
+            "Perimenopoz, genellikle kırklı yaşlarda başlayan ve birkaç yıl süren menopoza geçiş dönemidir. Östrojen ve progesteron pürüzsüzce düşmek yerine inişli çıkışlı dalgalanır. Başlangıçta döngüler biraz kısalabilir; daha sonra genellikle araları açılır, bazı aylar atlanır veya hafif ile yoğun kanama arasında gidip gelir.",
+            "Bazı kişiler bu geçiş sırasında sıcak basmaları, gece terlemeleri, uyku bölünmesi, vajinal kuruluk, eklem sızıları veya ruh hâli değişiklikleri de yaşar. Menopozun kendisi art arda 12 ay boyunca regl görmemek olarak tanımlanır. Belirtiler konforunu etkiliyorsa yaşam tarzı düzenlemelerinden hormon tedavisine veya hormonsuz seçeneklere kadar etkili destekler mevcuttur."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Geçişlere saygı duymak ve ne zaman soru soracağını bilmek",
+          "paragraphs": [
+            "Yaşam evreleri boyunca yaşanan değişimler doğal biyolojik geçişlerdir, asla vücudunun yetersiz kaldığının işareti değildir. Kendine şefkat göstermek ve yeni örüntüleri takip etmek, ihtiyaçların dönüştükçe dengede kalmana yardımcı olur.",
+            "Hangi yaşta olursan ol ani ve keskin değişiklikler, çok yoğun kanama, şiddetli ağrı, 12 aylık menopozun ardından görülen herhangi bir kanama veya 15 yaşına kadar ilk reglin başlamaması durumunda bir doktor ya da ebeye ulaş. Bu yazı genel bilgilendirmedir, kişisel bir tanı değildir."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Regl örüntüleri ergenlikten yetişkinliğe, doğum sonrasına ve menopoza kadar doğal olarak evrilir.",
+        "Menarştan sonraki ilk birkaç yılda ve perimenopozda hormon sinyalleri değişirken düzensizlik yaygındır.",
+        "Doğumdan sonra ilk reglin gelmeden önce yumurtlama dönebilir; gebelikten korunmak istiyorsan önceden plan yap.",
+        "Ani keskin değişiklikler, şiddetli ağrı, yoğun kanama veya menopoz sonrası her türlü kanama bir sağlık uzmanınca değerlendirilmelidir."
+      ]
+    },
+    "ru": {
+      "title": "Твой цикл на разных этапах жизни",
+      "summary": "Менструальный цикл не обязан оставаться неизменным всю жизнь. От полового созревания через беременность, послеродовой период, смену контрацепции и до менопаузы меняющиеся ритмы цикла совершенно нормальны.",
+      "sections": [
+        {
+          "heading": "Первые менструации и ранние годы",
+          "paragraphs": [
+            "Первая менструация, называемая менархе, обычно приходит в возрасте от 9 до 15 лет, хотя сроки сильно зависят от наследственности и особенностей развития тела. В первые два или три года после менархе гормональная связь между мозгом и яичниками ещё только оттачивает свой ритм.",
+            "Из-за этой настройки циклы в подростковом возрасте часто длятся от 21 до 45 дней и иногда пропускают месяцы. Хотя ранняя нерегулярность встречается часто, очень обильные кровотечения, сильная боль или перерыв более трёх месяцев после того, как цикл уже начался, всё равно стоит обсудить с врачом."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Становление во взрослом возрасте и смена контрацепции",
+          "paragraphs": [
+            "В двадцать и тридцать лет у многих людей цикл выходит на наиболее устойчивую личную норму, хотя стресс, перемены в работе, поездки и состояние здоровья по-прежнему оставляют свой след. На этот же период часто приходится начало, смена или отмена гормональной контрацепции.",
+            "Прекращение приёма гормональной контрацепции не наносит постоянного вреда фертильности, однако на восстановление спонтанной овуляции и привычного цикла может уйти от одного до трёх месяцев, а после контрацептивных инъекций иногда и больше. Наблюдай за ощущениями тела, не требуя мгновенного возврата к прежнему графику."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Беременность, потеря беременности и послеродовой период",
+          "paragraphs": [
+            "Во время беременности менструации прекращаются, пока эндометрий остаётся на месте и поддерживает развитие плода. После родов в течение нескольких недель идут выделения, называемые лохиями, пока матка заживает и сокращается; лохии связаны с послеродовым восстановлением, а не с обычной менструацией.",
+            "Когда вернутся месячные, сильно зависит от характера кормления и индивидуального гормонального фона. У людей, которые не кормят грудью, первая менструация часто приходит в период от 6 до 12 недель после родов, а исключительное грудное вскармливание способно подавлять овуляцию на месяцы. Поскольку овуляция происходит примерно за две недели до первой послеродовой менструации, беременность возможна ещё до возвращения кровотечений. После выкидыша или аборта циклу тоже требуется несколько недель, чтобы восстановиться. Подробнее можно прочитать в статье о прерывании беременности."
+          ],
+          "bullets": [
+            "Ранний подростковый возраст: более широкий диапазон цикла (от 21 до 45 дней), пока созревает овуляция.",
+            "Взрослый возраст: более стабильная личная норма, по-прежнему чувствительная к стрессу и контрацепции.",
+            "После родов и при грудном вскармливании: сроки возвращения месячных очень разные; овуляция может случиться раньше первой менструации.",
+            "Перименопауза: меняющаяся длина цикла, колебания обильности и новые симптомы в течение нескольких лет до менопаузы."
+          ]
+        },
+        {
+          "heading": "Перименопауза и менопауза",
+          "paragraphs": [
+            "Перименопаузой называют переходный период перед менопаузой, который часто начинается в сорок с лишним лет и длится несколько лет. Уровни эстрогена и прогестерона при этом не снижаются плавно, а колеблются неравномерно. Сначала циклы могут стать немного короче, а позже растягиваются, пропускают месяцы или чередуют скудные и обильные выделения.",
+            "Некоторые люди в этот переходный период также сталкиваются с приливами, ночной потливостью, нарушениями сна, сухостью влагалища, болями в суставах или перепадами настроения. Сама менопауза определяется как 12 месяцев подряд без менструации. Если симптомы мешают комфорту, доступна эффективная поддержка: от коррекции образа жизни до гормональной или негормональной терапии."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Уважение к переменам и понимание, когда обратиться за помощью",
+          "paragraphs": [
+            "Изменения на разных этапах жизни отражают естественные биологические переходы и вовсе не говорят о том, что тело подводит. Бережное отношение к себе и отслеживание новых особенностей помогают сохранять опору по мере того, как меняются твои потребности.",
+            "В любом возрасте обратись к врачу или акушерке при резких сильных переменах, очень обильных кровотечениях, сильной боли, любом кровотечении после 12 месяцев менопаузы или если первая менструация не началась к 15 годам. Эта статья даёт общую информацию и не заменяет личный диагноз."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Характер менструаций естественно меняется от полового созревания через взрослый возраст и послеродовой период до менопаузы.",
+        "Нерегулярность в первые годы после менархе и в период перименопаузы вполне обычна при перестройке гормональных сигналов.",
+        "После родов овуляция может вернуться раньше первой менструации, поэтому заранее продумай контрацепцию, если не планируешь беременность.",
+        "Резкие изменения, сильную боль, обильное кровотечение или любое кровотечение после менопаузы нужно обсудить с врачом."
+      ]
+    }
+  }
+}

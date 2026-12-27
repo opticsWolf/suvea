@@ -1,0 +1,435 @@
+{
+  "id": "b05-fertility-awareness",
+  "section": "fertility",
+  "icon": "alert-triangle",
+  "triggers": [
+    "fertility_view"
+  ],
+  "disclaimer": "fertility_or_sexual_health",
+  "sources": [
+    "cdc",
+    "acog",
+    "nhs",
+    "who"
+  ],
+  "art": "scene-fertility-awareness",
+  "section_art": [
+    "spot-book",
+    "spot-calendar",
+    "spot-thermometer",
+    "spot-condom",
+    "spot-support"
+  ],
+  "color": "f",
+  "locales": {
+    "en": {
+      "title": "Fertility awareness and pregnancy prevention",
+      "summary": "Fertility awareness-based methods track body signs to identify fertile days, but casual calendar tracking is not reliable contraception. Preventing pregnancy safely requires either structured training and consistency or a reliable contraceptive method.",
+      "sections": [
+        {
+          "heading": "What fertility awareness actually means",
+          "paragraphs": [
+            "Fertility awareness means observing daily biological signs such as cervical mucus, basal body temperature, and sometimes urinary hormone levels to identify which days of a cycle pregnancy is possible and which days are unlikely to be fertile. People use this knowledge for body literacy, to time conception, or as part of structured fertility awareness-based methods for avoiding pregnancy.",
+            "It is very important to separate true evidence-based fertility awareness methods from casual calendar or rhythm tracking. Simply glancing at an app's predicted fertile days is a calendar estimate, not a complete fertility awareness method."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Why calendar and rhythm methods fall short",
+          "paragraphs": [
+            "Calendar and rhythm methods assume your current cycle will behave like your past cycles. Because ovulation can easily shift earlier or later due to stress, illness, travel, poor sleep, or changing life stages, predicting fertile days purely from past dates carries meaningful real-world failure rates.",
+            "Even a single cycle where ovulation arrives four days early can turn what looked like a safe day on a calendar into a fertile day. That risk is even higher if your cycles are irregular, under 26 days, over 32 days, postpartum, or transitioning off hormonal birth control."
+          ],
+          "bullets": [
+            "Calendar-only estimates cannot detect an early ovulation before it happens.",
+            "Typical real-world effectiveness of fertility awareness methods is significantly lower than perfect-use numbers.",
+            "App predictions are designed for general cycle awareness, not as standalone contraception.",
+            "No fertility awareness method offers any protection against sexually transmitted infections."
+          ]
+        },
+        {
+          "heading": "What structured methods require",
+          "paragraphs": [
+            "Structured approaches such as the symptothermal method combine daily basal body temperature readings with daily cervical mucus checks and follow strict rules to confirm when ovulation has truly passed. During fertile or uncertain days, users must abstain from vaginal sex or consistently use a barrier method such as condoms.",
+            "Using these methods effectively requires proper instruction from a certified educator or clinician, daily tracking discipline, clear communication with partners, and a realistic plan for what happens during sick days, shift work, or irregular cycles when signs become unreadable."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Comparing your pregnancy prevention options",
+          "paragraphs": [
+            "If avoiding pregnancy is a high priority right now, choosing a method that fits your actual lifestyle matters far more than choosing what sounds ideal in theory. Highly reliable options include copper and hormonal IUDs, contraceptive implants, pills, patches, rings, injections, and consistent condom use.",
+            "Some people who prefer hormone-free contraception choose a copper IUD, or combine barrier methods like condoms with fertility awareness for added comfort and STI protection. There is no moral hierarchy to contraception; the best method is the one you feel good using consistently."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Making an informed choice with support",
+          "paragraphs": [
+            "Calendar and rhythm methods are not reliable on their own for preventing pregnancy. If you want to prevent pregnancy, use a reliable contraceptive method or speak with a doctor, midwife, or sexual health clinic to review options tailored to your health and goals.",
+            "If you are curious about learning a formal symptothermal method, look for a certified instructor rather than guessing from an app screen, and keep emergency contraception and backup condoms in mind whenever plans shift. This information is educational and not personal medical advice."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Calendar and rhythm methods are not reliable on their own for pregnancy prevention because ovulation can shift unexpectedly.",
+        "Structured fertility awareness methods require formal training, daily symptom tracking, and consistent abstinence or barrier use on fertile days.",
+        "Fertility awareness never protects against STIs; condoms are needed for STI protection.",
+        "For reliable pregnancy prevention, use a proven contraceptive method or speak with a doctor, midwife, or clinic."
+      ],
+      "daily": [
+        { "section": 1, "text": "Calendar estimates cannot spot an early ovulation before it happens. Just one cycle ovulating four days early turns a seemingly safe day into a fertile one." },
+        { "section": 2, "text": "Structured symptothermal methods pair daily temperature and mucus checks with strict rules, certified instruction, and barriers or abstinence on fertile days." },
+        { "section": 3, "text": "There is no moral ranking of birth control methods. The best option is simply one that fits your real life and that you feel good using consistently." }
+      ]
+    },
+    "de": {
+      "title": "Fruchtbarkeitsbewusstsein und Verhütung",
+      "summary": "Methoden der natürlichen Familienplanung nutzen tägliche Körperzeichen, um fruchtbare Tage zu erkennen, aber reines Kalendertracking ist keine sichere Verhütung. Für verlässlichen Schutz brauchst du eine sichere Methode oder fundierte Anleitung.",
+      "sections": [
+        {
+          "heading": "Was Fruchtbarkeitsbewusstsein wirklich bedeutet",
+          "paragraphs": [
+            "Fruchtbarkeitsbewusstsein bedeutet, tägliche körperliche Signale wie Zervixschleim, Basaltemperatur und manchmal Hormontests zu beobachten, um fruchtbare und unfruchtbare Tage im Zyklus einzugrenzen. Viele nutzen dieses Wissen, um ihren Körper besser zu verstehen, einen Kinderwunsch zu unterstützen oder im Rahmen regelbasierter Methoden zur Empfängnisverhütung.",
+            "Dabei ist eine klare Unterscheidung entscheidend: Wissenschaftlich fundierte Methoden wie die symptothermale Methode sind etwas völlig anderes als lockeres Kalender- oder Rhythmustracking. Ein Blick auf geschätzte fruchtbare Tage in einer App ist nur eine grobe Prognose und keine vollwertige Verhütungsmethode."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Warum Kalender- und Rhythmusmethoden unsicher sind",
+          "paragraphs": [
+            "Kalender- und Rhythmusmethoden gehen davon aus, dass dein aktueller Zyklus genau wie die vorherigen verläuft. Weil sich der Eisprung durch Stress, Krankheit, Reisen, Schlafmangel oder Lebensumbrüche leicht vorziehen oder verzögern kann, haben reine Kalendermethoden im Alltag spürbare Versagensraten.",
+            "Schon ein einziger Zyklus, in dem der Eisprung vier Tage früher stattfindet, kann aus einem vermeintlich sicheren Kalendertag einen fruchtbaren Tag machen. Noch unzuverlässiger werden Schätzungen bei unregelmäßigen Zyklen, nach einer Geburt, in der Stillzeit oder direkt nach dem Absetzen hormoneller Verhütung."
+          ],
+          "bullets": [
+            "Reine Kalendermethoden erkennen einen vorgezogenen Eisprung nicht rechtzeitig.",
+            "Die reale Alltagssicherheit von Fruchtbarkeitsmethoden liegt deutlich unter theoretischen Idealwerten.",
+            "App-Vorhersagen dienen der allgemeinen Orientierung, nicht als alleinige Verhütung.",
+            "Keine Methode des Fruchtbarkeitsbewusstseins schützt vor sexuell übertragbaren Infektionen."
+          ]
+        },
+        {
+          "heading": "Was strukturierte Methoden voraussetzen",
+          "paragraphs": [
+            "Strukturierte Verfahren wie die symptothermale Methode kombinieren tägliche Basaltemperaturmessungen mit der Beobachtung des Zervixschleims nach festen Auswertungsregeln, um sicher festzustellen, wann der Eisprung vorbei ist. An fruchtbaren oder unklaren Tagen verzichten Anwenderinnen und Anwender auf vaginalen Sex oder nutzen konsequent Barrieremethoden wie Kondome.",
+            "Für eine sichere Anwendung braucht es eine fundierte Einweisung durch zertifizierte Beraterinnen, Berater oder medizinisches Fachpersonal, tägliche Routine, klare Absprachen mit Partnerpersonen und einen realistischen Plan für Tage mit Fieber, wenig Schlaf, Schichtdienst oder unregelmäßigen Zyklen, an denen einzelne Zeichen schwer auszuwerten sind. Gerade in den ersten Übungszyklen ist es besonders sinnvoll, zusätzlich zuverlässig zu verhüten, bis du dich mit allen Regeln wirklich sicher fühlst."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Verhütungsoptionen ehrlich vergleichen",
+          "paragraphs": [
+            "Wenn du eine Schwangerschaft gerade sicher ausschließen möchtest, zählt vor allem eine Methode, die realistisch zu deinem Alltag passt. Sehr zuverlässige Optionen sind etwa Kupferspirale, Hormonspirale, Implantat, Pille, Pflaster, Ring, Dreimonatsspritze sowie konsequent angewendete Kondome.",
+            "Wer hormonfrei verhüten möchte, wählt oft eine Kupferspirale oder kombiniert Kondome mit Zyklusbeobachtung für doppelte Klarheit und STI-Schutz. Keine Verhütungsart ist moralisch besser als eine andere; gut ist, was zu dir passt und sich sicher anwenden lässt."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Gut informiert entscheiden",
+          "paragraphs": [
+            "Kalender- und Rhythmusmethoden sind allein nicht zuverlässig, um eine Schwangerschaft zu verhindern. Nutze zur sicheren Verhütung eine verlässliche Verhütungsmethode oder sprich mit einer Ärztin, einem Arzt, einer Hebamme oder einer Beratungsstelle über die Optionen, die zu deiner Gesundheit und deinem Leben passen.",
+            "Wenn du eine strukturierte symptothermale Methode erlernen willst, suche dir eine anerkannte Einführung statt dich auf App-Anzeigen zu verlassen, und denke für unklare Tage an Kondome oder im Notfall an Notfallverhütung. Diese Informationen ersetzen keine persönliche ärztliche Beratung."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Kalender- und Rhythmusmethoden allein sind keine sichere Verhütung, weil sich der Eisprung unerwartet verschieben kann.",
+        "Strukturierte Fruchtbarkeitsmethoden erfordern fundierte Anleitung, tägliche Beobachtung und konsequenten Schutz an fruchtbaren Tagen.",
+        "Fruchtbarkeitsbewusstsein schützt nicht vor STIs; dafür sind Kondome erforderlich.",
+        "Für sichere Schwangerschaftsverhütung nutze eine zuverlässige Methode oder lass dich ärztlich beraten."
+      ],
+      "daily": [
+        { "section": 1, "text": "Kalenderprognosen erkennen keinen vorgezogenen Eisprung: Kommt er nur vier Tage früher, wird ein scheinbar sicherer Tag schnell fruchtbar." },
+        { "section": 2, "text": "Symptothermale Methoden verbinden tägliche Temperatur- und Schleimregeln mit Anleitung sowie Kondomen oder Verzicht an fruchtbaren Tagen." },
+        { "section": 3, "text": "Keine Verhütungsmethode ist moralisch besser als eine andere. Gut ist, was realistisch zu deinem Alltag passt und sich für dich sicher anwenden lässt." }
+      ]
+    },
+    "it": {
+      "title": "Consapevolezza della fertilità e prevenzione della gravidanza",
+      "summary": "I metodi basati sulla consapevolezza della fertilità osservano i segnali corporei per individuare i giorni fertili, ma il semplice monitoraggio su calendario non è un contraccettivo affidabile. Prevenire una gravidanza in sicurezza richiede formazione strutturata e costanza oppure un metodo contraccettivo affidabile.",
+      "sections": [
+        {
+          "heading": "Cosa significa davvero consapevolezza della fertilità",
+          "paragraphs": [
+            "La consapevolezza della fertilità consiste nell'osservare ogni giorno segnali biologici come il muco cervicale, la temperatura basale e talvolta i livelli ormonali nelle urine per individuare i giorni del ciclo in cui una gravidanza è possibile e quelli in cui è improbabile. Le persone usano queste conoscenze per capire meglio il proprio corpo, mirare al concepimento o applicare metodi strutturati per evitare una gravidanza.",
+            "È fondamentale distinguere i veri metodi di consapevolezza della fertilità basati su evidenze scientifiche dal semplice monitoraggio informale su calendario o metodo del ritmo. Dare un'occhiata ai giorni fertili previsti da un'app è soltanto una stima da calendario, non un metodo completo di consapevolezza della fertilità."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Perché i metodi del calendario e del ritmo non bastano",
+          "paragraphs": [
+            "I metodi del calendario e del ritmo partono dal presupposto che il ciclo attuale si comporterà esattamente come quelli passati. Poiché l'ovulazione può anticipare o ritardare facilmente per stress, malattie, viaggi, sonno scarso o cambi di fase della vita, prevedere i giorni fertili solo dalle date passate comporta tassi di fallimento significativi nella pratica quotidiana.",
+            "Basta un singolo ciclo in cui l'ovulazione arriva quattro giorni prima per trasformare quello che sembrava un giorno sicuro sul calendario in un giorno fertile. Il rischio è ancora più alto se hai cicli irregolari, inferiori a 26 giorni o superiori a 32 giorni, nel post-parto o quando interrompi un contraccettivo ormonale."
+          ],
+          "bullets": [
+            "Le stime basate solo sul calendario non possono rilevare in tempo un'ovulazione anticipata.",
+            "L'efficacia reale nell'uso tipico dei metodi di consapevolezza della fertilità è sensibilmente più bassa rispetto ai dati di uso perfetto.",
+            "Le previsioni delle app servono per conoscere il proprio ciclo, non come contraccettivo autonomo.",
+            "Nessun metodo di consapevolezza della fertilità offre protezione contro le infezioni sessualmente trasmissibili."
+          ]
+        },
+        {
+          "heading": "Cosa richiedono i metodi strutturati",
+          "paragraphs": [
+            "Approcci strutturati come il metodo sintotermico combinano la misurazione quotidiana della temperatura basale con l'osservazione giornaliera del muco cervicale, seguendo regole rigorose per confermare quando l'ovulazione è davvero terminata. Nei giorni fertili o incerti è necessario astenersi dai rapporti vaginali oppure usare con costanza un metodo di barriera come il preservativo.",
+            "Applicare efficacemente questi metodi richiede una formazione adeguata con un insegnante certificato o un professionista sanitario, disciplina nel monitoraggio quotidiano, comunicazione chiara con il partner e un piano realistico per giorni di malattia, lavoro su turni o cicli irregolari in cui i segnali diventano difficili da leggere."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Confrontare le opzioni per evitare una gravidanza",
+          "paragraphs": [
+            "Se evitare una gravidanza è una priorità alta in questo momento, scegliere un metodo adatto al tuo stile di vita reale conta molto più di ciò che sembra ideale in teoria. Tra le opzioni altamente affidabili ci sono spirale al rame e spirale ormonale, impianto sottocutaneo, pillole, cerotti, anelli vaginali, iniezioni e uso costante del preservativo.",
+            "Chi preferisce una contraccezione senza ormoni sceglie spesso la spirale al rame, oppure combina metodi di barriera come il preservativo con la consapevolezza della fertilità per maggiore tranquillità e protezione dalle IST. Non esiste alcuna gerarchia morale tra i contraccettivi: il metodo migliore è quello che ti fa stare bene e che riesci a usare con costanza."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Prendere una scelta informata con supporto",
+          "paragraphs": [
+            "I metodi del calendario e del ritmo da soli non sono affidabili per prevenire una gravidanza. Se desideri prevenire una gravidanza, usa un metodo contraccettivo affidabile oppure parla con un medico, un'ostetrica o un consultorio per valutare le opzioni più adatte alla tua salute e ai tuoi obiettivi.",
+            "Se ti incuriosisce imparare un metodo sintotermico strutturato, cerca un istruttore certificato anziché andare a tentativi dallo schermo di un'app, e tieni sempre presenti i preservativi di riserva e la contraccezione d'emergenza se i piani cambiano. Queste informazioni hanno scopo educativo e non sostituiscono un parere medico personale."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "I metodi del calendario e del ritmo da soli non sono affidabili per evitare una gravidanza perché l'ovulazione può spostarsi senza preavviso.",
+        "I metodi strutturati di consapevolezza della fertilità richiedono formazione formale, monitoraggio quotidiano e astinenza o barriere costanti nei giorni fertili.",
+        "La consapevolezza della fertilità non protegge mai dalle IST; per proteggersi servono i preservativi.",
+        "Per una prevenzione affidabile della gravidanza usa un metodo contraccettivo comprovato o parla con un medico, un'ostetrica o un consultorio."
+      ]
+    },
+    "es": {
+      "title": "Conocimiento de la fertilidad y prevención del embarazo",
+      "summary": "Los métodos basados en el conocimiento de la fertilidad siguen señales corporales para identificar los días fértiles, pero el seguimiento informal de calendario no es un anticonceptivo fiable. Evitar un embarazo de forma segura requiere formación estructurada y constancia, o un método anticonceptivo fiable.",
+      "sections": [
+        {
+          "heading": "Qué significa realmente el conocimiento de la fertilidad",
+          "paragraphs": [
+            "El conocimiento de la fertilidad consiste en observar a diario señales biológicas como el moco cervical, la temperatura basal corporal y, a veces, los niveles hormonales en orina para identificar qué días del ciclo es posible un embarazo y en qué días es improbable la fertilidad. Muchas personas usan este saber para conocer mejor su cuerpo, buscar un embarazo o como parte de métodos estructurados para evitar el embarazo.",
+            "Es muy importante diferenciar los métodos de conocimiento de la fertilidad basados en evidencia del seguimiento informal de calendario o del ritmo. Mirar simplemente los días fértiles previstos en una aplicación es una estimación de calendario, no un método completo de conocimiento de la fertilidad."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Por qué los métodos de calendario y del ritmo se quedan cortos",
+          "paragraphs": [
+            "Los métodos de calendario y del ritmo asumen que tu ciclo actual se comportará igual que los anteriores. Como la ovulación puede adelantarse o retrasarse fácilmente por estrés, enfermedad, viajes, falta de sueño o cambios vitales, predecir los días fértiles solo a partir de fechas pasadas conlleva tasas de fallo considerables en la vida real.",
+            "Incluso un solo ciclo en el que la ovulación llegue cuatro días antes puede convertir lo que parecía un día seguro en el calendario en un día fértil. Ese riesgo es todavía mayor si tus ciclos son irregulares, duran menos de 26 días o más de 32, estás en el posparto o acabas de dejar la anticoncepción hormonal."
+          ],
+          "bullets": [
+            "Las estimaciones basadas solo en el calendario no pueden detectar una ovulación temprana antes de que ocurra.",
+            "La eficacia real en el uso típico de los métodos de conocimiento de la fertilidad es significativamente menor que las cifras de uso perfecto.",
+            "Las predicciones de una app sirven para conocer tu ciclo en general, no como anticoncepción independiente.",
+            "Ningún método de conocimiento de la fertilidad ofrece protección contra las infecciones de transmisión sexual."
+          ]
+        },
+        {
+          "heading": "Qué exigen los métodos estructurados",
+          "paragraphs": [
+            "Los enfoques estructurados como el método sintotérmico combinan mediciones diarias de temperatura basal corporal con la observación diaria del moco cervical y siguen reglas estrictas para confirmar cuándo ha pasado realmente la ovulación. Durante los días fértiles o inciertos, es necesario abstenerse de sexo vaginal o utilizar de forma constante un método de barrera como el preservativo.",
+            "Aplicar estos métodos de manera eficaz requiere instrucción adecuada por parte de un educador certificado o profesional de la salud, disciplina diaria de registro, comunicación clara con la pareja y un plan realista para días de enfermedad, trabajo por turnos o ciclos irregulares en los que las señales dejan de ser legibles."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Comparar tus opciones para prevenir el embarazo",
+          "paragraphs": [
+            "Si evitar un embarazo es una prioridad importante ahora mismo, elegir un método que encaje con tu estilo de vida real importa mucho más que elegir lo que suena ideal en teoría. Entre las opciones muy fiables se encuentran los DIU de cobre y hormonales, los implantes anticonceptivos, las píldoras, los parches, los anillos, las inyecciones y el uso constante del preservativo.",
+            "Algunas personas que prefieren una anticoncepción sin hormonas eligen un DIU de cobre, o combinan métodos de barrera como el preservativo con el conocimiento de la fertilidad para mayor tranquilidad y protección frente a ITS. No existe una jerarquía moral entre anticonceptivos; el mejor método es aquel que te sientes bien usando con constancia."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Tomar una decisión informada con apoyo",
+          "paragraphs": [
+            "Los métodos de calendario y del ritmo no son fiables por sí solos para evitar un embarazo. Si quieres prevenir un embarazo, utiliza un método anticonceptivo fiable o habla con un profesional médico, una matrona o un centro de salud sexual para revisar opciones adaptadas a tu salud y tus objetivos.",
+            "Si tienes curiosidad por aprender un método sintotérmico formal, busca una persona instructora certificada en lugar de adivinar desde la pantalla de una app, y ten siempre presentes los preservativos de respaldo y la anticoncepción de urgencia cuando cambien los planes. Esta información es educativa y no sustituye el consejo médico personal."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Los métodos de calendario y del ritmo no son fiables por sí solos para prevenir el embarazo porque la ovulación puede cambiar sin aviso.",
+        "Los métodos estructurados de conocimiento de la fertilidad requieren formación formal, registro diario de señales y abstinencia o barrera constante en días fértiles.",
+        "El conocimiento de la fertilidad nunca protege contra las ITS; los preservativos son necesarios para protegerse frente a ITS.",
+        "Para prevenir un embarazo de forma fiable, utiliza un método anticonceptivo comprobado o habla con un profesional médico, una matrona o un centro de salud."
+      ]
+    },
+    "fr": {
+      "title": "Observation du cycle et prévention d’une grossesse",
+      "summary": "Les méthodes d’observation du cycle suivent des signes corporels pour repérer les jours fertiles, mais un suivi informel par calendrier n’est pas une contraception fiable. Prévenir une grossesse en sécurité demande soit une formation structurée et une grande rigueur, soit une méthode contraceptive reconnue.",
+      "sections": [
+        {
+          "heading": "Ce que recouvre vraiment l’observation de la fertilité",
+          "paragraphs": [
+            "L’observation de la fertilité consiste à suivre chaque jour des signes biologiques comme la glaire cervicale, la température basale et parfois des tests hormonaux urinaires pour distinguer les jours du cycle où une grossesse est possible de ceux où la fertilité est très improbable. Les personnes utilisent cette connaissance pour mieux comprendre leur corps, cibler une conception ou dans le cadre de méthodes structurées visant à éviter une grossesse.",
+            "Il est essentiel de bien distinguer les véritables méthodes d’observation fondées sur des preuves du simple suivi par calendrier ou de la méthode du rythme. Jeter un œil aux jours fertiles estimés par une application reste une estimation de calendrier, pas une méthode complète de gestion de la fertilité."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Pourquoi les méthodes du calendrier et du rythme ne suffisent pas",
+          "paragraphs": [
+            "Les méthodes du calendrier et du rythme partent du principe que ton cycle actuel va se dérouler comme les précédents. Comme l’ovulation peut facilement avancer ou reculer à cause du stress, d’une maladie, d’un voyage, d’un manque de sommeil ou d’une étape de vie, prédire les jours fertiles uniquement à partir des dates passées comporte un taux d’échec notable dans la vie réelle.",
+            "Il suffit d’un seul cycle où l’ovulation arrive quatre jours plus tôt pour qu’un jour supposé sûr sur le calendrier soit en réalité fertile. Ce risque est encore plus grand si tes cycles sont irréguliers, plus courts que 26 jours, plus longs que 32 jours, après un accouchement ou juste après l’arrêt d’une contraception hormonale."
+          ],
+          "bullets": [
+            "Les estimations basées uniquement sur le calendrier ne peuvent pas détecter une ovulation précoce avant qu’elle ne survienne.",
+            "Dans la pratique courante, l’efficacité réelle des méthodes d’observation est nettement inférieure aux chiffres théoriques d’utilisation parfaite.",
+            "Les prévisions d’une application servent à mieux connaître son cycle, pas de contraception autonome.",
+            "Aucune méthode d’observation de la fertilité ne protège contre les infections sexuellement transmissibles."
+          ]
+        },
+        {
+          "heading": "Ce qu’exigent les méthodes structurées",
+          "paragraphs": [
+            "Les approches structurées, comme la méthode symptothermique, combinent la prise quotidienne de la température basale et l’observation journalière de la glaire cervicale, avec des règles strictes pour confirmer que l’ovulation est bien passée. Pendant les jours fertiles ou incertains, il faut s’abstenir de rapports vaginaux ou utiliser systématiquement une méthode barrière comme le préservatif.",
+            "Utiliser ces méthodes efficacement demande une véritable formation auprès d’une personne certifiée ou d’un professionnel de santé, une régularité quotidienne, une communication claire avec ses partenaires et un plan réaliste pour les jours de maladie, de travail de nuit ou de cycles irréguliers où les signes deviennent difficiles à lire."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Comparer tes options pour éviter une grossesse",
+          "paragraphs": [
+            "Si éviter une grossesse est une priorité aujourd’hui, choisir une méthode qui correspond vraiment à ton rythme de vie compte bien plus que de viser ce qui semble idéal en théorie. Parmi les options très fiables figurent les stérilets au cuivre ou hormonaux, l’implant contraceptif, la pilule, le patch, l’anneau, les injections et l’usage systématique du préservatif.",
+            "Certaines personnes qui préfèrent une contraception sans hormones choisissent un stérilet au cuivre, ou associent le préservatif à l’observation du cycle pour plus de sérénité et une protection contre les IST. Il n’existe aucune hiérarchie morale entre les contraceptions : la meilleure méthode est celle que tu te sens bien d’utiliser régulièrement."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Faire un choix éclairé avec un accompagnement",
+          "paragraphs": [
+            "Les méthodes du calendrier et du rythme ne sont pas fiables seules pour éviter une grossesse. Si tu souhaites prévenir une grossesse, utilise une méthode contraceptive reconnue ou parle avec un médecin, une sage-femme ou un centre de santé sexuelle afin d’explorer les options adaptées à ta santé et à tes envies.",
+            "Si tu as envie d’apprendre une méthode symptothermique encadrée, tourne-toi vers une personne formée plutôt que de deviner à partir d’un écran d’application, et garde en tête les préservatifs de secours et la contraception d’urgence si les plans changent. Ces informations sont éducatives et ne remplacent pas un avis médical personnel."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Les méthodes du calendrier et du rythme ne sont pas fiables seules pour éviter une grossesse, car l’ovulation peut se décaler sans prévenir.",
+        "Les méthodes structurées d’observation demandent une formation, un suivi quotidien rigoureux et une abstinence ou une protection barrière systématique les jours fertiles.",
+        "L’observation de la fertilité ne protège jamais contre les IST ; seul le préservatif assure cette protection.",
+        "Pour éviter une grossesse de façon fiable, utilise une méthode contraceptive éprouvée ou consulte un médecin, une sage-femme ou un centre de santé."
+      ]
+    },
+    "tr": {
+      "title": "Doğurganlık farkındalığı ve gebelikten korunma",
+      "summary": "Doğurganlık farkındalığına dayalı yöntemler doğurgan günleri belirlemek için beden işaretlerini izler, ancak gelişigüzel takvim takibi güvenilir bir korunma değildir. Gebelikten güvenle korunmak için ya yapılandırılmış eğitim ve tutarlılık ya da güvenilir bir korunma yöntemi gerekir.",
+      "sections": [
+        {
+          "heading": "Doğurganlık farkındalığı aslında ne anlama gelir",
+          "paragraphs": [
+            "Doğurganlık farkındalığı, bir döngüde hangi günlerde gebeliğin mümkün olduğunu ve hangi günlerin doğurgan olma ihtimalinin düşük olduğunu belirlemek için servikal mukus, bazal vücut sıcaklığı ve bazen idrar hormon düzeyleri gibi günlük biyolojik işaretleri gözlemlemek anlamına gelir. İnsanlar bu bilgiyi beden okuryazarlığı için, gebelik zamanlamasında ya da gebelikten korunmaya yönelik yapılandırılmış doğurganlık farkındalığı yöntemlerinin bir parçası olarak kullanır.",
+            "Kanıta dayalı gerçek doğurganlık farkındalığı yöntemlerini gelişigüzel takvim veya ritim takibinden net biçimde ayırmak çok önemlidir. Bir uygulamanın tahmin ettiği doğurgan günlere kısaca göz atmak yalnızca bir takvim tahminidir, eksiksiz bir doğurganlık farkındalığı yöntemi değildir."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Takvim ve ritim yöntemleri neden yetersiz kalır",
+          "paragraphs": [
+            "Takvim ve ritim yöntemleri, mevcut döngünün geçmiş döngülerin gibi davranacağını varsayar. Yumurtlama stres, hastalık, seyahat, kötü uyku veya yaşam dönemlerindeki değişiklikler nedeniyle kolayca öne ya da arkaya kayabildiği için doğurgan günleri yalnızca geçmiş tarihlere göre tahmin etmek gerçek hayatta belirgin başarısızlık oranları taşır.",
+            "Yumurtlamanın dört gün erken geldiği tek bir döngü bile takvimde güvenli görünen bir günü doğurgan bir güne çevirebilir. Döngülerin düzensizse, 26 günden kısaysa, 32 günden uzunsa, doğum sonrası dönemdeysen veya hormonal doğum kontrolünü yeni bıraktıysan bu risk daha da yüksektir."
+          ],
+          "bullets": [
+            "Yalnızca takvime dayalı tahminler erken bir yumurtlamayı gerçekleşmeden önce fark edemez.",
+            "Doğurganlık farkındalığı yöntemlerinin günlük hayattaki tipik etkinliği, kusursuz kullanım oranlarından belirgin biçimde düşüktür.",
+            "Uygulama tahminleri tek başına doğum kontrolü için değil, genel döngü farkındalığı için tasarlanmıştır.",
+            "Hiçbir doğurganlık farkındalığı yöntemi cinsel yolla bulaşan enfeksiyonlara karşı koruma sağlamaz."
+          ]
+        },
+        {
+          "heading": "Yapılandırılmış yöntemler neler gerektirir",
+          "paragraphs": [
+            "Semptotermal yöntem gibi yapılandırılmış yaklaşımlar günlük bazal vücut sıcaklığı ölçümlerini günlük servikal mukus kontrolleriyle birleştirir ve yumurtlamanın gerçekten geçtiğini doğrulamak için katı kurallar uygular. Doğurgan veya belirsiz günlerde kullanıcıların vajinal seksten kaçınması ya da prezervatif gibi bir bariyer yöntemini tutarlı biçimde kullanması gerekir.",
+            "Bu yöntemleri etkili şekilde uygulamak; sertifikalı bir eğitmen veya sağlık uzmanından doğru eğitim almayı, her gün disiplinli takip yapmayı, partnerlerle açık iletişim kurmayı ve işaretlerin okunamaz hâle geldiği hastalık günleri, vardiyalı çalışma ya da düzensiz döngüler için gerçekçi bir plana sahip olmayı gerektirir."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Gebelikten korunma seçeneklerini karşılaştırmak",
+          "paragraphs": [
+            "Şu an gebelikten korunmak senin için yüksek bir öncelikse teoride kulağa harika gelen bir yöntem yerine gerçek yaşam tarzına uyan bir yöntem seçmek çok daha önemlidir. Oldukça güvenilir seçenekler arasında bakırlı ve hormonlu spiraller, doğum kontrol implantları, haplar, bantlar, halkalar, iğneler ve tutarlı prezervatif kullanımı bulunur.",
+            "Hormonsuz korunmayı tercih eden bazı kişiler bakırlı spiral seçer veya ek rahatlık ve cinsel yolla bulaşan enfeksiyonlardan korunma için prezervatif gibi bariyer yöntemlerini doğurganlık farkındalığıyla birleştirir. Korunma yöntemleri arasında ahlaki bir sıralama yoktur; en iyi yöntem, düzenli olarak kullanırken kendini iyi hissettiğin yöntemdir."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Destek alarak bilinçli bir seçim yapmak",
+          "paragraphs": [
+            "Takvim ve ritim yöntemleri tek başına gebelikten korunmak için güvenilir değildir. Gebeliği önlemek istiyorsan güvenilir bir korunma yöntemi kullan ya da sağlığına ve hedeflerine uygun seçenekleri gözden geçirmek için bir doktor, ebe veya cinsel sağlık kliniğiyle konuş.",
+            "Resmî bir semptotermal yöntemi öğrenmeyi merak ediyorsan bir uygulama ekranından tahmin yürütmek yerine sertifikalı bir eğitmen bul; planlar değiştiğinde acil korunma yöntemlerini ve yedek prezervatifleri her zaman aklında tut. Bu bilgiler eğitim amaçlıdır, kişisel tıbbi tavsiye değildir."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Yumurtlama beklenmedik şekilde kayabildiği için takvim ve ritim yöntemleri tek başına gebelikten korunmada güvenilir değildir.",
+        "Yapılandırılmış doğurganlık farkındalığı yöntemleri düzenli eğitim, günlük belirti takibi ve doğurgan günlerde tutarlı kaçınma veya bariyer kullanımı gerektirir.",
+        "Doğurganlık farkındalığı cinsel yolla bulaşan enfeksiyonlara karşı koruma sağlamaz; bunun için prezervatif gerekir.",
+        "Güvenilir gebelikten korunma için kanıtlanmış bir korunma yöntemi kullan ya da bir doktor, ebe veya klinikle görüş."
+      ]
+    },
+    "ru": {
+      "title": "Распознавание плодности и предотвращение беременности",
+      "summary": "Методы распознавания плодности опираются на отслеживание телесных признаков фертильных дней, но обычное календарное отслеживание не является надёжной контрацепцией. Для безопасной защиты от беременности нужны либо системное обучение и строгая дисциплина, либо проверенный метод контрацепции.",
+      "sections": [
+        {
+          "heading": "Что на самом деле означает распознавание плодности",
+          "paragraphs": [
+            "Распознавание плодности основано на ежедневном наблюдении за биологическими сигналами, такими как цервикальная слизь, базальная температура тела и иногда уровень гормонов в моче, чтобы определять дни цикла, когда беременность возможна и когда она маловероятна. Люди используют эти знания для лучшего понимания своего тела, для планирования зачатия или в рамках структурированных методов распознавания плодности для предотвращения беременности.",
+            "Крайне важно отличать настоящие научно обоснованные методы распознавания плодности от обычного календарного или ритмического отслеживания. Простой взгляд на прогнозируемые приложением фертильные дни даёт лишь календарную оценку, а не полноценный метод распознавания плодности."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Почему календарный и ритмический методы подводят",
+          "paragraphs": [
+            "Календарный и ритмический методы исходят из того, что твой текущий цикл пойдёт точно так же, как прошлые. Поскольку овуляция легко сдвигается раньше или позже из-за стресса, болезни, переездов, недосыпа или смены жизненного этапа, прогнозирование фертильных дней исключительно по прошлым датам даёт ощутимый процент ошибок в реальной жизни.",
+            "Даже одного цикла, в котором овуляция придёт на четыре дня раньше, достаточно, чтобы день, выглядевший в календаре безопасным, оказался фертильным. Риск ещё выше, если циклы нерегулярны, короче 26 или длиннее 32 дней, после родов или при отказе от гормональной контрацепции."
+          ],
+          "bullets": [
+            "Одни лишь календарные прогнозы не способны заметить раннюю овуляцию до того, как она случится.",
+            "Реальная повседневная эффективность методов распознавания плодности заметно ниже показателей идеального применения.",
+            "Прогнозы в приложениях созданы для общего понимания цикла, а не как самостоятельная контрацепция.",
+            "Ни один метод распознавания плодности не защищает от инфекций, передающихся половым путём."
+          ]
+        },
+        {
+          "heading": "Чего требуют структурированные методы",
+          "paragraphs": [
+            "Структурированные подходы, например симптотермальный метод, сочетают ежедневное измерение базальной температуры с ежедневной оценкой цервикальной слизи и следуют строгим правилам, подтверждающим, что овуляция действительно завершилась. В фертильные или неопределённые дни необходимо воздерживаться от вагинального секса или последовательно использовать барьерный метод, например презервативы.",
+            "Чтобы применять такие методы эффективно, нужны полноценное обучение у сертифицированного инструктора или врача, ежедневная дисциплина ведения записей, открытые договорённости с партнёром и реалистичный план на дни болезни, сменной работы или нерегулярных циклов, когда признаки невозможно надёжно прочитать."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Сравнение вариантов защиты от беременности",
+          "paragraphs": [
+            "Если сейчас для тебя особенно важно избежать беременности, выбор метода, который подходит твоему реальному образу жизни, гораздо важнее того, что звучит идеально в теории. К высоконадёжным вариантам относятся медная и гормональная внутриматочные спирали, контрацептивные импланты, таблетки, пластыри, кольца, инъекции и последовательное использование презервативов.",
+            "Некоторые люди, предпочитающие негормональную контрацепцию, выбирают медную спираль или сочетают барьерные методы вроде презервативов с наблюдением за циклом для дополнительного спокойствия и защиты от ИППП. В контрацепции нет моральной иерархии: лучше всего подходит тот метод, которым тебе комфортно и надёжно пользоваться постоянно."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Осознанный выбор при поддержке специалистов",
+          "paragraphs": [
+            "Календарный и ритмический методы сами по себе ненадёжны для предотвращения беременности. Если ты хочешь избежать беременности, используй надёжный метод контрацепции или обсуди с врачом, акушеркой либо в клинике репродуктивного здоровья варианты, подходящие для твоего здоровья и целей.",
+            "Если тебе интересно освоить официальный симптотермальный метод, найди сертифицированного инструктора вместо того, чтобы гадать по экрану приложения, и помни о запасных презервативах и экстренной контрацепции на случай изменения планов. Эта информация носит образовательный характер и не заменяет личную медицинскую консультацию."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Календарный и ритмический методы сами по себе ненадёжны для защиты от беременности, потому что овуляция может сдвинуться неожиданно.",
+        "Структурированные методы распознавания плодности требуют официального обучения, ежедневного отслеживания признаков и строгого воздержания или барьерной защиты в фертильные дни.",
+        "Методы распознавания плодности никогда не защищают от ИППП. Для этого нужны презервативы.",
+        "Для надёжного предотвращения беременности используй проверенный метод контрацепции или обратись к врачу, акушерке либо в клинику."
+      ]
+    }
+  }
+}

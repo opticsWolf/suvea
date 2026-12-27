@@ -1,0 +1,2 @@
+NSCameraUsageDescription = "Süvea nutzt die Kamera nur, um beim Verbinden deiner Geräte den QR-Code zu scannen, und speichert oder sendet keine Fotos.";
+NSFaceIDUsageDescription = "Süvea nutzt Face ID nur, um die App zu entsperren, und erhält keine Gesichtsdaten. Deine Passphrase funktioniert weiterhin.";

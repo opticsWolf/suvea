@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path fill="var(--il-bg-2)" d="M3 25C1 11 12 2 25 2C38 2 47 12 46 25C45 38 36 46 24 46C12 46 4 38 3 25Z"/>
+  <path stroke="var(--il-c-s)" stroke-width="2.8" d="M24 46V30"/>
+  <path stroke="var(--il-c)" stroke-width="3" d="M24 45C18 45 12 42 9 37M24 45C30 45 36 42 39 37"/>
+  <path fill="var(--il-e-s)" d="M0-3L-6-14L-2.6-13.5L0-18L2.6-13.5L6-14Z" transform="translate(24 21)"/>
+  <path fill="var(--il-e-s)" d="M0-3L-6-14L-2.6-13.5L0-18L2.6-13.5L6-14Z" transform="translate(24 21) rotate(51.4)"/>
+  <path fill="var(--il-e-s)" d="M0-3L-6-14L-2.6-13.5L0-18L2.6-13.5L6-14Z" transform="translate(24 21) rotate(102.8)"/>
+  <path fill="var(--il-e-s)" d="M0-3L-6-14L-2.6-13.5L0-18L2.6-13.5L6-14Z" transform="translate(24 21) rotate(154.2)"/>
+  <path fill="var(--il-e-s)" d="M0-3L-6-14L-2.6-13.5L0-18L2.6-13.5L6-14Z" transform="translate(24 21) rotate(205.6)"/>
+  <path fill="var(--il-e-s)" d="M0-3L-6-14L-2.6-13.5L0-18L2.6-13.5L6-14Z" transform="translate(24 21) rotate(257)"/>
+  <path fill="var(--il-e-s)" d="M0-3L-6-14L-2.6-13.5L0-18L2.6-13.5L6-14Z" transform="translate(24 21) rotate(308.4)"/>
+  <path stroke="var(--il-tear)" stroke-width="3.4" d="M24.0 17.0L24.0 11.5M27.1 18.5L31.4 15.1M27.9 21.9L33.3 23.1M25.7 24.6L28.1 29.6M22.3 24.6L19.9 29.6M20.1 21.9L14.7 23.1M20.9 18.5L16.6 15.1"/>
+  <circle cx="24" cy="21" r="4.6" fill="var(--il-a-s)"/>
+  <circle cx="22.4" cy="19.8" r="1.2" fill="var(--il-b)"/>
+  <circle cx="25.8" cy="20.4" r="1.2" fill="var(--il-b)"/>
+  <circle cx="23.8" cy="23" r="1.2" fill="var(--il-b)"/>
+</svg>

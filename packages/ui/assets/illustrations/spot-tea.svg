@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path fill="var(--il-bg-1)" d="M22 86C16 44 56 12 104 14C154 16 188 48 184 90C180 130 144 150 98 148C52 146 26 126 22 86Z"/><circle cx="48" cy="48" r="17" fill="var(--il-sun)"/>
+  <g transform="translate(31 142) rotate(-18) scale(0.7)"><path fill="var(--il-c)" d="M0 0C-30-18-34-62-6-100C22-78 28-30 0 0Z"/><path fill="var(--il-c-s)" d="M0 0C-2-34-10-70-6-100C22-78 28-30 0 0Z"/></g><g transform="translate(171 140) rotate(24) scale(0.6)"><path fill="var(--il-d)" d="M0 0C-30-18-34-62-6-100C22-78 28-30 0 0Z"/><path fill="var(--il-d-s)" d="M0 0C-2-34-10-70-6-100C22-78 28-30 0 0Z"/></g>
+  <path stroke="var(--il-b-s)" stroke-width="11" d="M132 78C164 68 164 116 126 110"/>
+  <path fill="var(--il-b)" d="M56 62H136V104C136 126 122 134 96 134S56 126 56 104Z"/>
+  <path fill="var(--il-b-s)" d="M112 62H136V104C136 126 122 134 96 134C116 122 120 92 112 62Z"/>
+  <ellipse cx="96" cy="63" rx="38" ry="8" fill="var(--il-hair-2-l)"/>
+  <path stroke="var(--il-line)" stroke-width="4" d="M80 48q-9-9 0-18t0-16M104 48q-9-9 0-18t0-16" opacity=".7"/>
+  <path stroke="var(--il-sun)" stroke-width="2.4" d="M72 66V84"/>
+  <path fill="var(--il-sun)" d="M64 84H80V104H64Z"/>
+  <g transform="translate(72 101) scale(0.1)"><path fill="var(--il-c)" d="M0 0C-30-18-34-62-6-100C22-78 28-30 0 0Z"/><path fill="var(--il-c-s)" d="M0 0C-2-34-10-70-6-100C22-78 28-30 0 0Z"/></g>
+</svg>

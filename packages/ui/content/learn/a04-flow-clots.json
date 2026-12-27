@@ -1,0 +1,441 @@
+{
+  "id": "a04-flow-clots",
+  "section": "menstruation",
+  "icon": "drop",
+  "triggers": [
+    "period_detail"
+  ],
+  "disclaimer": "health_facts",
+  "sources": [
+    "acog",
+    "nhs",
+    "cdc"
+  ],
+  "art": "scene-flow-clots",
+  "section_art": [
+    "spot-drop",
+    "spot-petals",
+    "spot-magnifier",
+    "spot-products",
+    "spot-clipboard"
+  ],
+  "color": "p",
+  "locales": {
+    "en": {
+      "title": "Flow, clots and what is normal",
+      "summary": "Period flow can range from light to heavy and shifts in color and texture across your bleed. Small clots are common on heavier days, while very heavy bleeding deserves medical care.",
+      "sections": [
+        {
+          "heading": "Why flow changes from day to day",
+          "paragraphs": [
+            "No two periods look identical, even in the same body. One cycle might feel light and easy, while the next starts with two heavier days before tapering off. Flow depends on how thick the uterine lining grew during the cycle and how quickly your uterus sheds it.",
+            "It is also very common to notice a brief gush when you stand up after sitting or sleeping. Gravity lets fluid pool inside the vagina while you lie down, and it comes out all at once when you move. That sensation can feel startling, even when your overall flow is completely typical."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "What different colors mean",
+          "paragraphs": [
+            "Menstrual blood changes color mostly based on how long it takes to leave your body and react with oxygen. Bright red blood usually shows up on heavier days when flow is brisk. Dark red, maroon, or brown blood is older blood that oxidized on its way out, which is especially common at the beginning or end of a period.",
+            "Pinkish fluid often happens when light blood mixes with clear cervical fluid. Grayish discharge with a strong odor, itching, or irritation is different from normal period color shifts and is worth having a clinician check for an infection."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Understanding menstrual clots",
+          "paragraphs": [
+            "Menstrual clots are soft, gel-like clumps made of blood, uterine lining tissue, and natural clotting proteins. Your body normally releases anticoagulants to keep menstrual fluid thin, but on your heaviest days blood can leave the uterus faster than those helpers can break it down, forming small clots.",
+            "Passing occasional small clots, up to about the size of a quarter or roughly 2.5 centimeters across, is very common during heavy flow days and usually nothing to worry about. Clots that look dark red or almost black are simply older clotted blood."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Practical signs of heavy menstrual bleeding",
+          "paragraphs": [
+            "Because it is hard to measure flow in milliliters at home, clinicians look at how bleeding affects your daily life and how often you need to change products. Heavy menstrual bleeding, sometimes called menorrhagia, is common and very treatable once you know what is causing it.",
+            "Losing a lot of blood over several cycles can also lower your iron stores, leading to iron-deficiency anemia. Tracking how often you change pads, tampons, or cups gives a doctor clear, helpful information."
+          ],
+          "bullets": [
+            "Soaking through one or more pads or tampons every hour for two or more hours in a row.",
+            "Needing to use double protection, such as a tampon plus a pad, just to prevent leaks during regular activities.",
+            "Waking up during the night to change period products.",
+            "Regularly passing clots larger than a quarter.",
+            "Feeling unusually tired, dizzy, weak, or short of breath during or after your period."
+          ]
+        },
+        {
+          "heading": "When to see a doctor or midwife",
+          "paragraphs": [
+            "If heavy flow makes you plan your wardrobe, work, or social life around bathroom access, you deserve support. Causes range from harmless hormone shifts to fibroids, polyps, thyroid changes, or bleeding disorders, and many effective treatments exist.",
+            "Reach out to a doctor or midwife if your bleeding matches the heavy signs above, lasts longer than 8 days, or changes suddenly. Seek prompt medical care if you soak through two pads per hour for two hours, feel faint, or could be pregnant while bleeding heavily. This is general information, not a diagnosis."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Flow naturally varies from light to heavy and from bright red to dark brown as blood moves at different speeds.",
+        "Occasional small clots up to the size of a quarter are common on heavier days.",
+        "Soaking through a pad or tampon every hour for two or more hours, or passing large clots regularly, warrants a medical check.",
+        "Heavy bleeding can cause low iron, so mention tiredness, dizziness, or shortness of breath to a clinician."
+      ],
+      "daily": [
+        { "section": 0, "text": "A sudden gush when you stand up after sleeping or sitting is common: gravity lets menstrual fluid pool while you rest, then release all at once." },
+        { "section": 2, "text": "Occasional small clots up to about 2.5 cm across are common on heavy days, when menstrual blood leaves the uterus faster than natural thinners can act." },
+        { "section": 3, "text": "Soaking through a pad or tampon every hour for two or more hours, or feeling dizzy and very tired, are clear signs to check in with a doctor or midwife." }
+      ]
+    },
+    "de": {
+      "title": "Blutungsstärke, Klümpchen und was normal ist",
+      "summary": "Die Stärke, Farbe und Konsistenz deiner Periode verändern sich im Verlauf der Blutung. Kleine Blutklümpchen sind an stärkeren Tagen häufig, sehr starke Blutungen solltest du ärztlich abklären lassen.",
+      "sections": [
+        {
+          "heading": "Warum die Blutung von Tag zu Tag wechselt",
+          "paragraphs": [
+            "Keine Periode sieht exakt aus wie die andere, selbst im selben Körper. Ein Zyklus kann leicht und unauffällig verlaufen, während der nächste mit zwei stärkeren Tagen beginnt und dann abflaut. Wie stark du blutest, hängt davon ab, wie dick sich die Gebärmutterschleimhaut aufgebaut hat und wie rasch sie abgestoßen wird.",
+            "Es ist auch ganz normal, beim Aufstehen nach längerem Sitzen oder Schlafen plötzlich einen Schwall zu spüren. Durch die Schwerkraft sammelt sich Flüssigkeit im Liegen in der Vagina und fließt beim Aufstehen auf einmal ab. Das kann erschrecken, selbst wenn die Gesamtmenge völlig normal ist."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Was verschiedene Farben bedeuten",
+          "paragraphs": [
+            "Die Farbe von Menstruationsblut hängt vor allem davon ab, wie schnell es den Körper verlässt und wie lange es mit Sauerstoff reagiert. Helles Rot zeigt sich oft an stärkeren Tagen mit zügigem Fluss. Dunkles Rot oder Braun ist älteres Blut, das auf dem Weg nach draußen oxidiert ist, typisch zu Beginn oder am Ende der Periode.",
+            "Rosafarbene Flüssigkeit entsteht häufig, wenn leichtes Blut sich mit klarem Zervixschleim mischt. Gräulicher Ausfluss mit starkem Geruch, Juckreiz oder Brennen gehört nicht zu normalen Farbwechseln der Periode und sollte ärztlich auf eine Infektion geprüft werden."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Blutklümpchen richtig einordnen",
+          "paragraphs": [
+            "Blutklümpchen, auch Koagel genannt, sind weiche, gelartige Stückchen aus Blut, Schleimhautgewebe und natürlichen Gerinnungsstoffen. Normalerweise produziert der Körper Stoffe, die das Menstruationsblut flüssig halten. An besonders starken Tagen verlässt das Blut die Gebärmutter manchmal schneller, als diese Helfer wirken können, sodass sich kleine Klümpchen bilden.",
+            "Gelegentliche kleinere Klümpchen bis etwa zur Größe einer Zwei-Euro-Münze, also rund 2,5 Zentimeter, sind an starken Tagen weit verbreitet und meistens harmlos. Sehr dunkle oder fast schwarze Klümpchen sind einfach älteres geronnenes Blut."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Praktische Zeichen für eine sehr starke Blutung",
+          "paragraphs": [
+            "Weil niemand zu Hause die genaue Milliliterzahl misst, orientieren sich Ärztinnen und Ärzte daran, wie oft du Produkte wechseln musst und wie sehr die Blutung deinen Alltag einschränkt. Sehr starke Menstruationsblutungen, medizinisch Hypermenorrhö genannt, kommen häufig vor und lassen sich meist gut behandeln.",
+            "Ein hoher Blutverlust über mehrere Zyklen kann außerdem deine Eisenspeicher leeren und zu Eisenmangel führen. Wenn du notierst, wie oft du Binden, Tampons oder eine Tasse wechselst, liefert das für ein Gespräch klare Anhaltspunkte."
+          ],
+          "bullets": [
+            "Du blutest zwei oder mehr Stunden hintereinander jede Stunde durch eine Binde oder einen Tampon.",
+            "Du brauchst im normalen Alltag ständig doppelten Schutz, etwa Tampon und Binde gleichzeitig.",
+            "Du musst nachts aufstehen, um Periodenprodukte zu wechseln.",
+            "Du bemerkst regelmäßig Klümpchen, die größer als eine Zwei-Euro-Münze sind.",
+            "Du fühlst dich während oder nach der Periode auffällig müde, schwindelig, schwach oder kurzatmig."
+          ]
+        },
+        {
+          "heading": "Wann du ärztlichen Rat suchen solltest",
+          "paragraphs": [
+            "Wenn eine starke Blutung dazu führt, dass du Kleidung, Arbeit oder Freizeit nach der nächsten Toilette planst, hast du Anspruch auf Unterstützung. Mögliche Ursachen reichen von harmlosen Hormonschwankungen bis zu Myomen, Polypen, Schilddrüsenveränderungen oder Gerinnungsstörungen, und es gibt viele wirksame Behandlungsmöglichkeiten.",
+            "Wende dich an eine Ärztin, einen Arzt oder eine Hebamme, wenn die genannten Warnzeichen auf dich zutreffen, deine Blutung länger als 8 Tage dauert oder sich plötzlich stark verändert. Hol dir rasch medizinische Hilfe, wenn dir schwindelig wird, du über zwei Stunden extrem stark blutest oder eine Schwangerschaft möglich ist. Diese Infos ersetzen keine Diagnose."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Stärke und Farbe wechseln ganz normal von hellrot bis dunkelbraun, je nachdem wie schnell das Blut abfließt.",
+        "Gelegentliche kleine Klümpchen bis etwa Zwei-Euro-Größe sind an stärkeren Tagen verbreitet.",
+        "Stündliches Durchbluten über zwei oder mehr Stunden oder regelmäßig größere Klümpchen sollten ärztlich abgeklärt werden.",
+        "Starke Blutungen können zu Eisenmangel führen; sprich Müdigkeit, Schwindel oder Kurzatmigkeit beim Arztbesuch an."
+      ],
+      "daily": [
+        { "section": 0, "text": "Ein plötzlicher Schwall beim Aufstehen ist ganz normal: Im Liegen oder Sitzen sammelt sich Flüssigkeit und fließt durch die Schwerkraft auf einmal ab." },
+        { "section": 2, "text": "Kleine Blutklümpchen bis etwa Zwei-Euro-Größe sind an starken Tagen häufig, wenn das Blut schneller abfließt, als der Körper es flüssig halten kann." },
+        { "section": 3, "text": "Ist zwei Stunden lang jede Stunde eine Binde oder ein Tampon voll oder dir schwindelig? Dann sprich mit Ärztin, Arzt oder Hebamme." }
+      ]
+    },
+    "it": {
+      "title": "Flusso, coaguli e cosa è normale",
+      "summary": "Il flusso mestruale può andare da leggero ad abbondante e cambia colore e consistenza lungo i giorni delle mestruazioni. Piccoli coaguli sono comuni nei giorni più intensi, mentre un sanguinamento molto abbondante merita attenzione medica.",
+      "sections": [
+        {
+          "heading": "Perché il flusso cambia di giorno in giorno",
+          "paragraphs": [
+            "Nessuna mestruazione è identica a un'altra, nemmeno nello stesso corpo. Un ciclo può sembrare leggero e semplice, mentre il successivo inizia con due giorni intensi prima di attenuarsi. Il flusso dipende dallo spessore raggiunto dal rivestimento uterino in quel ciclo e dalla velocità con cui l'utero lo rilascia.",
+            "È anche molto comune avvertire una breve fuoriuscita più decisa quando ti alzi dopo aver passato del tempo in posizione seduta o a dormire. La gravità permette al fluido di raccogliersi nella vagina mentre rimani in posizione distesa, per poi uscire tutto insieme quando ti muovi. Quella sensazione può sorprendere, anche se il tuo flusso complessivo è del tutto normale."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Cosa indicano i diversi colori",
+          "paragraphs": [
+            "Il sangue mestruale cambia colore soprattutto in base a quanto tempo impiega a uscire dal corpo e a reagire con l'ossigeno. Il rosso vivo compare di solito nei giorni più intensi, quando il flusso è rapido. Il rosso scuro, bordeaux o marrone è sangue meno recente che si è ossidato lungo il percorso, molto frequente all'inizio o alla fine delle mestruazioni.",
+            "Un fluido rosato compare spesso quando un po' di sangue si mescola al muco cervicale trasparente. Perdite grigiastre accompagnate da odore forte, prurito o irritazione non fanno invece parte delle normali variazioni mestruali e meritano una valutazione medica per escludere un'infezione."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Capire i coaguli mestruali",
+          "paragraphs": [
+            "I coaguli mestruali sono piccoli grumi morbidi e gelatinosi formati da sangue, frammenti di rivestimento uterino e naturali proteine della coagulazione. Di solito il corpo rilascia anticoagulanti per mantenere fluido il sangue mestruale, ma nei giorni più abbondanti il sangue può lasciare l'utero più velocemente di quanto questi fattori riescano ad agire, formando piccoli coaguli.",
+            "Espellere occasionalmente piccoli coaguli, fino alle dimensioni di una moneta da 2 euro o circa 2,5 centimetri di diametro, è molto comune nei giorni di flusso intenso e di solito non è preoccupante. I coaguli rosso scuro o quasi neri sono semplicemente sangue coagulato meno recente."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Segnali pratici di un flusso molto abbondante",
+          "paragraphs": [
+            "Poiché a casa è difficile misurare il flusso in millilitri, i medici valutano quanto il sanguinamento incide sulla tua vita quotidiana e quanto spesso devi cambiare i prodotti mestruali. Le mestruazioni molto abbondanti, talvolta chiamate menorragia, sono frequenti e molto spesso curabili una volta individuata la causa.",
+            "Perdere molto sangue per diversi cicli può anche abbassare le riserve di ferro e portare ad anemia sideropenica. Annotare quante volte cambi assorbenti, tamponi o coppetta offre al medico informazioni chiare e utili."
+          ],
+          "bullets": [
+            "Riempire completamente uno o più assorbenti o tamponi ogni ora per due o più ore consecutive.",
+            "Dover usare una doppia protezione, ad esempio tampone e assorbente insieme, solo per evitare perdite nelle attività normali.",
+            "Doverti svegliare di notte per cambiare i prodotti mestruali.",
+            "Espellere regolarmente coaguli più grandi di una moneta da 2 euro.",
+            "Avvertire stanchezza insolita, debolezza, capogiri o fiato corto durante o dopo le mestruazioni."
+          ]
+        },
+        {
+          "heading": "Quando consultare un medico o un'ostetrica",
+          "paragraphs": [
+            "Se un flusso abbondante ti costringe a pianificare abbigliamento, lavoro o vita sociale in base alla vicinanza di un bagno, meriti supporto. Le cause spaziano da semplici variazioni ormonali a fibromi, polipi, alterazioni della tiroide o disturbi della coagulazione, ed esistono molti trattamenti efficaci.",
+            "Rivolgiti a un medico o a un'ostetrica se il tuo sanguinamento corrisponde ai segnali di flusso abbondante sopra indicati, dura più di 8 giorni o cambia all'improvviso. Cerca assistenza medica tempestiva se riempi due assorbenti all'ora per due ore, avverti sensazione di svenimento o potrebbe esserci una gravidanza mentre sanguini abbondantemente. Queste sono informazioni generali, non una diagnosi."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Il flusso varia naturalmente da leggero ad abbondante e da rosso vivo a marrone scuro a seconda della velocità con cui esce il sangue.",
+        "Piccoli coaguli occasionali fino alle dimensioni di una moneta da 2 euro sono comuni nei giorni più intensi.",
+        "Riempire un assorbente o un tampone ogni ora per due o più ore, o avere spesso coaguli grandi, merita un controllo medico.",
+        "Un flusso abbondante può ridurre le riserve di ferro: segnala a un medico stanchezza, capogiri o fiato corto."
+      ]
+    },
+    "es": {
+      "title": "Flujo, coágulos y qué es normal",
+      "summary": "El flujo menstrual puede ir de ligero a abundante y cambiar de color y textura a lo largo del sangrado. Los coágulos pequeños son comunes en los días más abundantes, mientras que el sangrado muy abundante merece atención médica.",
+      "sections": [
+        {
+          "heading": "Por qué el flujo cambia de un día a otro",
+          "paragraphs": [
+            "Ningún periodo es exactamente igual a otro, ni siquiera en el mismo cuerpo. Un ciclo puede sentirse ligero y sencillo, mientras que el siguiente empieza con dos días más abundantes antes de ir disminuyendo. El flujo depende de cuán grueso se formó el revestimiento del útero durante el ciclo y de la rapidez con la que el útero lo desprende.",
+            "También es muy común notar una salida repentina de flujo cuando te levantas después de llevar un rato sin moverte o durmiendo. La gravedad hace que el líquido se acumule dentro de la vagina al permanecer en posición horizontal y salga de golpe al moverte. Esa sensación puede sorprender, incluso cuando tu flujo general es completamente típico."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Qué significan los distintos colores",
+          "paragraphs": [
+            "La sangre menstrual cambia de color sobre todo según el tiempo que tarda en salir del cuerpo y reaccionar con el oxígeno. La sangre rojo brillante suele aparecer en los días más abundantes, cuando el flujo es rápido. La sangre rojo oscuro, granate o marrón es sangre más antigua que se oxidó al salir, algo muy común al principio o al final del periodo.",
+            "El fluido rosado suele darse cuando una pequeña cantidad de sangre se mezcla con moco cervical transparente. En cambio, un flujo grisáceo con olor fuerte, picor o irritación no forma parte de los cambios normales de color del periodo y conviene que un profesional de la salud lo revise para descartar una infección."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Entender los coágulos menstruales",
+          "paragraphs": [
+            "Los coágulos menstruales son pequeños grumos blandos y gelatinosos formados por sangre, tejido del revestimiento uterino y proteínas naturales de coagulación. Tu cuerpo suele liberar anticoagulantes para mantener líquido el flujo menstrual, pero en los días más abundantes la sangre puede salir del útero más rápido de lo que esas sustancias alcanzan a descomponerla, formando pequeños coágulos.",
+            "Expulsar pequeños coágulos ocasionales, hasta más o menos el tamaño de una moneda grande, de unos 2,5 centímetros de diámetro, es muy habitual en los días de flujo abundante y normalmente no es motivo de preocupación. Los coágulos de color rojo muy oscuro o casi negro son simplemente sangre coagulada más antigua."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Señales prácticas de sangrado menstrual abundante",
+          "paragraphs": [
+            "Como es difícil medir el flujo en mililitros en casa, el personal sanitario se fija en cómo el sangrado afecta tu vida diaria y con qué frecuencia necesitas cambiar de producto. El sangrado menstrual abundante, a veces llamado menorragia, es frecuente y muy tratable una vez que se conoce la causa.",
+            "Perder mucha sangre a lo largo de varios ciclos también puede reducir tus reservas de hierro y provocar anemia ferropénica. Anotar con qué frecuencia cambias tus toallas menstruales, tampones o copa le ofrece a tu médico información clara y muy útil."
+          ],
+          "bullets": [
+            "Empapar una o más toallas menstruales o tampones cada hora durante dos o más horas seguidas.",
+            "Necesitar doble protección, como un tampón y una toalla menstrual a la vez, solo para evitar fugas durante tus actividades normales.",
+            "Despertarte durante la noche para cambiar de producto menstrual.",
+            "Expulsar con regularidad coágulos más grandes que una moneda grande, de unos 2,5 centímetros.",
+            "Sentir un cansancio inusual, mareos, debilidad o falta de aire durante o después del periodo."
+          ]
+        },
+        {
+          "heading": "Cuándo consultar con un profesional médico o una matrona",
+          "paragraphs": [
+            "Si el flujo abundante te obliga a planificar tu ropa, tu trabajo o tu vida social según el acceso a un baño, mereces apoyo. Las causas van desde cambios hormonales benignos hasta miomas, pólipos, alteraciones tiroideas o trastornos de la coagulación, y existen muchos tratamientos eficaces.",
+            "Consulta con un profesional médico o una matrona si tu sangrado coincide con las señales anteriores, dura más de 8 días o cambia de repente. Busca atención médica urgente si empapas dos toallas menstruales por hora durante dos horas, sientes que te vas a desmayar o existe la posibilidad de un embarazo mientras sangras abundantemente. Esta es información general, no un diagnóstico."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "El flujo varía de forma natural de ligero a abundante y de rojo brillante a marrón oscuro según la velocidad a la que sale la sangre.",
+        "Los coágulos pequeños ocasionales de hasta unos 2,5 centímetros son frecuentes en los días más abundantes.",
+        "Empapar una toalla menstrual o un tampón cada hora durante dos o más horas, o expulsar coágulos grandes con frecuencia, merece una revisión médica.",
+        "El sangrado abundante puede bajar los niveles de hierro, así que comenta con un profesional si notas cansancio, mareos o falta de aire."
+      ]
+    },
+    "fr": {
+      "title": "Flux, caillots et ce qui est normal",
+      "summary": "Le flux menstruel varie de léger à abondant et change de couleur et de texture au fil des règles. De petits caillots sont fréquents les jours plus abondants, tandis que des saignements très abondants méritent un suivi médical.",
+      "sections": [
+        {
+          "heading": "Pourquoi le flux change d’un jour à l’autre",
+          "paragraphs": [
+            "Deux épisodes de règles ne sont jamais tout à fait identiques, même dans un même corps. Un cycle peut sembler léger et facile, tandis que le suivant commence par deux jours plus intenses avant de s’apaiser. Le flux dépend de l’épaisseur atteinte par la muqueuse utérine durant le cycle et de la rapidité avec laquelle ton utérus l’évacue.",
+            "Il est aussi très courant de sentir un bref flot lorsque tu te lèves après avoir été en position assise ou allongée. Par gravité, le liquide s’accumule dans le vagin en position allongée, puis sort d’un seul coup quand tu bouges. Cette sensation peut surprendre, même lorsque ton flux global est parfaitement normal."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Ce que signifient les différentes couleurs",
+          "paragraphs": [
+            "La couleur du sang menstruel dépend surtout du temps qu’il met à quitter ton corps et à réagir avec l’oxygène. Un sang rouge vif apparaît souvent les jours plus abondants, lorsque l’écoulement est rapide. Un sang rouge foncé, bordeaux ou brun est du sang plus ancien qui s’est oxydé en chemin, ce qui est particulièrement courant au début ou à la fin des règles.",
+            "Un liquide rosé survient souvent quand un saignement léger se mélange à de la glaire cervicale claire. En revanche, des pertes grisâtres accompagnées d’une odeur forte, de démangeaisons ou d’irritations ne relèvent pas des variations normales des règles et méritent l’avis d’un professionnel de santé pour écarter une infection."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Comprendre les caillots menstruels",
+          "paragraphs": [
+            "Les caillots menstruels sont de petits amas mous, à la texture gélatineuse, composés de sang, de tissus de la muqueuse utérine et de protéines naturelles de coagulation. Normalement, ton corps libère des anticoagulants pour garder le flux liquide, mais les jours les plus abondants le sang peut quitter l’utérus plus vite que ces substances n’ont le temps d’agir, ce qui forme de petits caillots.",
+            "Évacuer de temps en temps de petits caillots, jusqu’à la taille d’une pièce de 2 euros environ, soit autour de 2,5 centimètres de diamètre, est très fréquent les jours de flux abondant et généralement sans gravité. Des caillots rouge très foncé ou presque noirs sont simplement du sang coagulé un peu plus ancien."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Les signes concrets de règles très abondantes",
+          "paragraphs": [
+            "Comme il est difficile de mesurer son flux en millilitres chez soi, les professionnels de santé regardent surtout comment les saignements pèsent sur ton quotidien et à quelle fréquence tu dois changer de protection. Les règles très abondantes, parfois appelées ménorragies, sont fréquentes et se soignent très bien une fois la cause identifiée.",
+            "Perdre beaucoup de sang sur plusieurs cycles peut aussi épuiser tes réserves de fer et entraîner une anémie ferriprive. Noter la fréquence à laquelle tu changes de serviette, de tampon ou de coupe donne au médecin des repères clairs et très utiles."
+          ],
+          "bullets": [
+            "Traverser une ou plusieurs serviettes ou un ou plusieurs tampons chaque heure pendant deux heures d’affilée ou plus.",
+            "Devoir porter une double protection, comme un tampon et une serviette ensemble, simplement pour éviter les fuites lors d’activités ordinaires.",
+            "Devoir te réveiller la nuit pour changer de protection menstruelle.",
+            "Évacuer régulièrement des caillots plus grands qu’une pièce de 2 euros.",
+            "Ressentir une fatigue inhabituelle, des vertiges, une faiblesse ou un essoufflement pendant ou après tes règles."
+          ]
+        },
+        {
+          "heading": "Quand consulter un médecin ou une sage-femme",
+          "paragraphs": [
+            "Si un flux abondant t’oblige à organiser tes tenues, ton travail ou tes sorties en fonction de l’accès aux toilettes, tu mérites du soutien. Les causes vont de simples variations hormonales à des fibromes, des polypes, des déséquilibres thyroïdiens ou des troubles de la coagulation, et il existe de nombreux traitements efficaces.",
+            "Prends rendez-vous avec un médecin ou une sage-femme si tes saignements correspondent aux signes ci-dessus, durent plus de 8 jours ou changent brusquement. Consulte rapidement si tu traverses deux serviettes par heure pendant deux heures, si tu te sens près du malaise ou si une grossesse est possible avec un saignement abondant. Ces informations sont générales et ne remplacent pas un diagnostic."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Le flux varie naturellement de léger à abondant et du rouge vif au brun foncé selon la vitesse d’écoulement du sang.",
+        "Des petits caillots occasionnels, jusqu’à la taille d’une pièce de 2 euros, sont courants les jours les plus abondants.",
+        "Traverser une serviette ou un tampon chaque heure pendant au moins deux heures, ou évacuer souvent de gros caillots, justifie un avis médical.",
+        "Des règles très abondantes peuvent faire chuter le fer : mentionne toute fatigue, vertige ou essoufflement à un professionnel de santé."
+      ]
+    },
+    "tr": {
+      "title": "Kanama yoğunluğu, pıhtılar ve normal olanlar",
+      "summary": "Regl kanaması hafiften yoğuna uzanabilir ve günler içinde renk ile doku değiştirebilir. Yoğun günlerde küçük pıhtılar yaygındır; çok yoğun kanamalar ise tıbbi değerlendirme gerektirir.",
+      "sections": [
+        {
+          "heading": "Akış neden günden güne değişir",
+          "paragraphs": [
+            "Aynı bedende bile birbirinin tıpatıp aynısı iki regl yaşanmaz. Bir döngü hafif ve kolay geçerken bir sonraki, iki yoğun günle başlayıp ardından hafifleyebilir. Akışın yoğunluğu, döngü boyunca rahim iç tabakasının ne kadar kalınlaştığına ve rahminin bu tabakayı ne kadar hızlı döktüğüne bağlıdır.",
+            "Oturduktan veya uyuduktan sonra ayağa kalktığında ani bir akış hissetmen de çok yaygındır. Yerçekimi nedeniyle sen uzanırken sıvı vajinanın içinde birikir ve hareket ettiğinde bir anda dışarı çıkar. Genel akışın tamamen normal olsa bile bu his şaşırtıcı gelebilir."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Farklı renkler ne anlama gelir",
+          "paragraphs": [
+            "Regl kanının rengi çoğunlukla vücudundan çıkmasının ne kadar sürdüğüne ve oksijenle ne kadar tepkimeye girdiğine göre değişir. Parlak kırmızı kan genellikle akışın hızlı olduğu yoğun günlerde görülür. Koyu kırmızı, bordo veya kahverengi kan ise çıkarken oksitlenmiş daha eski kandır ve özellikle reglin başında ya da sonunda sık rastlanır.",
+            "Pembemsi sıvı çoğu zaman hafif kanamanın berrak rahim ağzı sıvısıyla karışması sonucu oluşur. Keskin kokulu, kaşıntı ya da tahrişle birlikte görülen grimsi akıntı ise normal regl renk değişimlerinden farklıdır ve bir enfeksiyon ihtimaline karşı sağlık uzmanına görünmeye değer."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Regl pıhtılarını anlamak",
+          "paragraphs": [
+            "Regl pıhtıları; kan, rahim iç tabakası dokusu ve doğal pıhtılaşma proteinlerinden oluşan yumuşak, jel kıvamında parçacıklardır. Vücudun normalde regl sıvısını akışkan tutmak için pıhtı önleyici maddeler salgılar, ancak en yoğun günlerde kan rahimden bu yardımcıların parçalayabileceğinden daha hızlı çıkarak küçük pıhtılar oluşturabilir.",
+            "Yoğun kanama günlerinde ara sıra 1 TL bozuk para büyüklüğüne kadar, yani yaklaşık 2,5 santimetre çapında küçük pıhtılar gelmesi oldukça yaygındır ve genellikle endişelenecek bir durum değildir. Koyu kırmızı ya da neredeyse siyah görünen pıhtılar yalnızca pıhtılaşmış daha eski kandır."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Yoğun regl kanamasının pratik işaretleri",
+          "paragraphs": [
+            "Evde kanamayı mililitre cinsinden ölçmek zor olduğu için sağlık uzmanları kanamanın günlük hayatını nasıl etkilediğine ve ürünlerini ne sıklıkla değiştirmen gerektiğine bakar. Tıpta menoraji olarak da adlandırılan yoğun regl kanaması yaygındır ve nedeni anlaşıldığında oldukça iyi tedavi edilebilir.",
+            "Birkaç döngü boyunca fazla kan kaybetmek demir depolarını da düşürerek demir eksikliği anemisine yol açabilir. Ped, tampon veya regl kabını ne sıklıkla değiştirdiğini kaydetmek doktora net ve faydalı bilgi sunar."
+          ],
+          "bullets": [
+            "Üst üste iki saat veya daha uzun süre boyunca her saat bir ya da daha fazla pedi veya tamponu tamamen doldurmak.",
+            "Sıradan günlük aktivitelerde bile sızıntıyı önlemek için tampon artı ped gibi çift koruma kullanmak zorunda kalmak.",
+            "Gece boyunca regl ürünü değiştirmek için uyanmak zorunda kalmak.",
+            "Düzenli olarak 1 TL bozuk paradan büyük pıhtılar düşürmek.",
+            "Regl sırasında veya sonrasında alışılmadık derecede yorgun, başı dönmüş, hâlsiz ya da nefes nefese hissetmek."
+          ]
+        },
+        {
+          "heading": "Ne zaman bir doktor veya ebeye görünmelisin",
+          "paragraphs": [
+            "Yoğun kanama yüzünden kıyafetlerini, işini ya da sosyal planlarını tuvalet erişimine göre ayarlamak zorunda kalıyorsan destek görmeyi hak ediyorsun. Nedenler zararsız hormon dalgalanmalarından miyomlara, poliplere, tiroit değişimlerine veya pıhtılaşma bozukluklarına kadar uzanabilir ve birçok etkili tedavi seçeneği vardır.",
+            "Kanaman yukarıdaki yoğun kanama işaretlerine uyuyorsa, 8 günden uzun sürüyorsa veya aniden değiştiyse bir doktor ya da ebeye ulaş. İki saat boyunca saatte iki ped dolduruyorsan, bayılacak gibi hissediyorsan veya yoğun kanama varken hamile olma ihtimalin varsa vakit kaybetmeden tıbbi yardım al. Bu yazı genel bilgilendirmedir, tanı değildir."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Akış doğal olarak hafiften yoğuna, kanın hareket hızına göre de parlak kırmızıdan koyu kahverengiye değişebilir.",
+        "Yoğun günlerde ara sıra 1 TL bozuk para büyüklüğüne kadar küçük pıhtılar görülmesi yaygındır.",
+        "İki saat veya daha uzun süre her saat bir ped ya da tampon doldurmak veya düzenli büyük pıhtılar düşürmek tıbbi kontrol gerektirir.",
+        "Yoğun kanama demir düşüklüğüne yol açabilir; bu yüzden yorgunluk, baş dönmesi veya nefes darlığını sağlık uzmanına mutlaka söyle."
+      ]
+    },
+    "ru": {
+      "title": "Обильность выделений, сгустки и что считать нормой",
+      "summary": "Обильность, цвет и консистенция менструальных выделений меняются в течение месячных. Небольшие сгустки в обильные дни совершенно обычны, а вот очень сильное кровотечение требует внимания врача.",
+      "sections": [
+        {
+          "heading": "Почему обильность меняется день ото дня",
+          "paragraphs": [
+            "Даже у одного и того же человека две менструации редко выглядят совершенно одинаково. Один цикл может пройти легко и почти незаметно, а следующий начаться с двух обильных дней и затем пойти на спад. Интенсивность выделений зависит от того, насколько толстым вырос эндометрий в этом цикле и как быстро матка его отслаивает.",
+            "Также совершенно нормально почувствовать резкий выход жидкости, когда ты встаёшь после долгого сидения или сна. Под действием силы тяжести жидкость скапливается во влагалище, пока ты лежишь, и выходит сразу при смене положения. Это ощущение может напугать, даже если общий объём выделений абсолютно нормальный."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Что означают разные цвета выделений",
+          "paragraphs": [
+            "Цвет менструальной крови в основном зависит от того, сколько времени ей понадобилось, чтобы выйти наружу и провзаимодействовать с кислородом. Ярко-красная кровь чаще появляется в более обильные дни, когда кровоток активный. Тёмно-красный, бордовый или коричневый цвет указывает на более старую кровь, успевшую окислиться на выходе, что особенно типично для начала или конца месячных.",
+            "Розоватые выделения нередко появляются, когда небольшое количество крови смешивается с прозрачной цервикальной жидкостью. А вот сероватые выделения с резким запахом, зудом или раздражением не относятся к обычным цветовым оттенкам менструации. Их стоит показать врачу, чтобы исключить инфекцию."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Как относиться к менструальным сгусткам",
+          "paragraphs": [
+            "Менструальные сгустки выглядят как мягкие желеобразные комочки, состоящие из крови, кусочков эндометрия и природных белков свёртывания. В норме организм вырабатывает антикоагулянты, которые сохраняют менструальную жидкость жидкой, но в самые обильные дни кровь иногда выходит из матки быстрее, чем эти вещества успевают её расщепить, и образуются небольшие сгустки.",
+            "Небольшие сгустки примерно размером с пятирублёвую монету, около 2,5 сантиметра в диаметре, иногда выходят в дни обильных выделений. Это встречается очень часто и обычно не представляет опасности. Тёмно-красный или почти чёрный цвет сгустков означает, что это просто более старая свернувшаяся кровь."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Практические признаки обильного кровотечения",
+          "paragraphs": [
+            "Поскольку дома трудно измерить объём крови в миллилитрах, врачи ориентируются на то, как кровотечение влияет на твою повседневную жизнь и как часто приходится менять средства гигиены. Обильные менструальные кровотечения, которые врачи иногда называют меноррагией, встречаются часто и хорошо поддаются лечению, когда установлена причина.",
+            "Значительная потеря крови на протяжении нескольких циклов также может истощать запасы железа и приводить к железодефицитной анемии. Записи о том, как часто ты меняешь прокладки, тампоны или чашу, дадут врачу чёткую и полезную картину."
+          ],
+          "bullets": [
+            "Прокладка или тампон полностью пропитываются каждый час в течение двух и более часов подряд.",
+            "Приходится постоянно использовать двойную защиту, например тампон вместе с прокладкой, просто чтобы избежать протеканий в обычных делах.",
+            "Нужно просыпаться ночью, чтобы поменять средства гигиены.",
+            "Регулярно выходят сгустки крупнее пятирублёвой монеты.",
+            "Во время или после менструации ощущается необычная усталость, головокружение, слабость или одышка."
+          ]
+        },
+        {
+          "heading": "Когда обратиться к врачу или акушерке",
+          "paragraphs": [
+            "Если из-за обильных месячных приходится подстраивать одежду, работу или встречи под близость туалета, ты заслуживаешь помощи. Причины бывают разными: от безобидных гормональных колебаний до миом, полипов, изменений в работе щитовидной железы или нарушений свёртываемости крови. Для многих из них есть эффективное лечение.",
+            "Обратись к врачу или акушерке, если твои выделения соответствуют признакам обильного кровотечения выше, длятся дольше 8 дней или резко изменились. Немедленно обратись за медицинской помощью, если за час пропитываются две прокладки на протяжении двух часов, появляется предобморочное состояние или при сильном кровотечении возможна беременность. Это общая информация, а не диагноз."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Обильность и цвет естественно меняются от скудных к обильным и от ярко-красного к тёмно-коричневому в зависимости от скорости выхода крови.",
+        "Периодические небольшие сгустки размером до пятирублёвой монеты (около 2,5 см) вполне обычны в самые обильные дни.",
+        "Полное пропитывание прокладки или тампона каждый час на протяжении двух и более часов либо регулярные крупные сгустки требуют консультации врача.",
+        "Обильные кровотечения могут снижать уровень железа, поэтому обязательно расскажи врачу об усталости, головокружении или одышке."
+      ]
+    }
+  }
+}

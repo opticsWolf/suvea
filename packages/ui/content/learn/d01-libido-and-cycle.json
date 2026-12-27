@@ -1,0 +1,435 @@
+{
+  "id": "d01-libido-and-cycle",
+  "section": "sexual_wellbeing",
+  "icon": "fire",
+  "triggers": [
+    "insights",
+    "period_detail"
+  ],
+  "disclaimer": "general_info",
+  "sources": [
+    "who",
+    "nhs",
+    "ama"
+  ],
+  "art": "scene-libido",
+  "section_art": [
+    "spot-wave",
+    "spot-people",
+    "spot-journal",
+    "spot-candle",
+    "spot-stethoscope"
+  ],
+  "color": "o",
+  "locales": {
+    "en": {
+      "title": "Libido and your cycle",
+      "summary": "Sexual desire naturally rises and falls across the cycle for many people, shaped by hormones, stress, rest, relationships, and mood. High, low, steady, or shifting desire are all valid.",
+      "sections": [
+        {
+          "heading": "How hormones can nudge desire across the month",
+          "paragraphs": [
+            "Libido simply means your interest in sexual thoughts, touch, or activity, whether solo or with a partner. Because estrogen, progesterone, and small amounts of testosterone fluctuate across your menstrual cycle, many people notice gentle waves in desire from week to week.",
+            "Often, desire feels higher in the late follicular phase and around ovulation, when estrogen and testosterone peak and natural lubrication increases. During the luteal phase, higher progesterone and premenstrual fatigue can quiet desire for some people, while others actually feel a burst of arousal right before or during their period due to increased pelvic blood flow and relief from hormone tension."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Why there is no single normal libido pattern",
+          "paragraphs": [
+            "Hormones are only one ingredient in sexual desire. Even if your textbook cycle chart suggests peak desire at mid-cycle, real life rarely follows a graph. Sleep, chronic stress, mental load, medications, relationship safety, self-confidence, and privacy often play a much bigger role than hormones alone.",
+            "People also differ naturally in how desire works. Some experience spontaneous desire that shows up out of the blue, while many experience responsive desire, meaning interest builds only after relaxed touch, closeness, or context gets going. And for asexual or low-desire people, having little or no sexual interest can be a completely healthy baseline."
+          ],
+          "bullets": [
+            "High libido, low libido, shifting libido, and asexual experiences are all normal human variations.",
+            "Spontaneous desire and responsive desire are both common, healthy ways arousal starts.",
+            "Stress, exhaustion, hormonal contraception, and some antidepressants can noticeably soften libido.",
+            "Feeling horny during your period is very common and completely normal."
+          ]
+        },
+        {
+          "heading": "Noticing your own rhythm without pressure",
+          "paragraphs": [
+            "Tracking desire lightly alongside energy, sleep, and mood can help you spot what helps you feel connected to your body. You might notice, for instance, that desire dips whenever you sleep poorly or feel overwhelmed at work, rather than on a specific cycle day.",
+            "Avoid turning libido into a scorecard. Wanting sex less often than a partner, or less often than you did last year, does not mean something is broken. Curiosity works far better than self-criticism."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Supporting desire when you want a boost",
+          "paragraphs": [
+            "If you personally miss having more desire, start with the basics that lower stress on your nervous system: rest, feeling emotionally safe, unhurried time, and space without performance pressure. Solo exploration can also be a relaxed way to stay in touch with what feels good in your own body.",
+            "Open communication with partners takes the guesswork out of mismatched rhythms. Sharing what phase of energy you are in, or asking for non-sexual affection when you are tired, builds trust and keeps intimacy welcoming."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "When a shift in libido is worth checking",
+          "paragraphs": [
+            "A change in sexual desire is only a problem if it bothers you. If a sudden or lasting drop in libido causes you distress, started right after a new medication or hormonal contraceptive, or comes with pain during sex, vaginal dryness, deep fatigue, or persistent low mood, bring it up with a doctor, midwife, or sex therapist.",
+            "Sexual wellbeing is a legitimate part of healthcare, and clinicians can check reversible causes such as medication side effects, thyroid or iron changes, or pelvic pain."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Hormone shifts across the cycle often influence libido, with many people noticing peaks around ovulation or during their period.",
+        "There is no single normal level or pattern of desire; high, low, responsive, shifting, and absent desire are all valid.",
+        "Stress, sleep, mental load, relationship safety, and medications affect libido just as strongly as hormones.",
+        "If a sudden or ongoing change in desire bothers you, a doctor, midwife, or therapist can help explore gentle, practical causes."
+      ],
+      "daily": [
+        { "section": 0, "text": "While many people notice higher libido around ovulation, others feel a burst of desire right before or during their period from increased pelvic blood flow." },
+        { "section": 1, "text": "Desire does not always appear out of the blue. Many people experience responsive desire, where interest builds only after relaxed touch or closeness starts." },
+        { "section": 4, "text": "A shift in sexual desire is only a problem if it bothers you. If a lasting drop upsets you, a clinician can check reversible causes like medicines or low iron." }
+      ]
+    },
+    "de": {
+      "title": "Libido und dein Zyklus",
+      "summary": "Sexuelle Lust steigt und sinkt bei vielen Menschen ganz natürlich im Laufe des Zyklus und wird von Hormonen, Stress, Schlaf, Beziehungen und Stimmung geprägt. Viel, wenig, stabile oder wechselnde Lust sind völlig in Ordnung.",
+      "sections": [
+        {
+          "heading": "Wie Hormone die Lust im Monat beeinflussen können",
+          "paragraphs": [
+            "Libido beschreibt einfach dein Interesse an sexuellen Gedanken, Berührungen oder Aktivität, egal ob allein oder mit Partnerpersonen. Weil Östrogen, Progesteron und kleine Mengen Testosteron im Verlauf des Zyklus schwanken, bemerken viele Menschen sanfte Wellen bei ihrer Lust.",
+            "Häufig fühlt sich das Verlangen in der späten Follikelphase und rund um den Eisprung stärker an, wenn Östrogen und Testosteron hoch sind und der Körper mehr natürliche Feuchtigkeit bildet. In der Lutealphase kann Progesteron oder Müdigkeit die Lust bei manchen dämpfen, während andere gerade kurz vor oder während der Periode besonders viel Lust verspüren, unter anderem durch die stärkere Durchblutung im Becken."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Warum es kein einziges normales Lustmuster gibt",
+          "paragraphs": [
+            "Hormone sind nur ein Teil der Gleichung. Selbst wenn Zyklusgrafiken den Höhepunkt oft in der Zyklusmitte zeigen, richtet sich der Alltag selten nach einer Kurve. Schlaf, Dauerstress, Mental Load, Medikamente, Geborgenheit in der Beziehung, Selbstvertrauen und Privatsphäre prägen die Lust oft viel stärker als Hormone allein.",
+            "Auch wie Lust entsteht, unterscheidet sich von Mensch zu Mensch. Manche erleben spontane Lust aus dem Nichts, während viele responsive Lust kennen, die erst nach entspannter Nähe, Berührung oder dem passenden Kontext wächst. Und für asexuelle Menschen oder Menschen mit geringer Lust ist wenig oder kein sexuelles Interesse eine völlig gesunde Grundhaltung."
+          ],
+          "bullets": [
+            "Starke Lust, geringe Lust, wechselnde Lust und Asexualität sind alles normale menschliche Spielarten.",
+            "Spontane und responsive Lust sind beide ganz normale Wege, wie Erregung entsteht.",
+            "Stress, Erschöpfung, hormonelle Verhütung und manche Antidepressiva können die Libido spürbar dämpfen.",
+            "Während der Periode viel Lust zu haben ist sehr verbreitet und völlig normal."
+          ]
+        },
+        {
+          "heading": "Den eigenen Rhythmus ohne Druck beobachten",
+          "paragraphs": [
+            "Wenn du deine Lust locker neben Energie, Schlaf und Stimmung festhältst, merkst du oft schnell, was dich mit deinem Körper verbindet. Vielleicht fällt dir auf, dass dein Verlangen eher nach kurzen Nächten oder stressigen Arbeitswochen abflaut als an einem bestimmten Zyklustag.",
+            "Mach aus deiner Libido keine Leistungsbewertung. Weniger Lust zu haben als eine Partnerperson oder weniger als noch im letzten Jahr bedeutet nicht, dass mit dir etwas nicht stimmt. Neugier hilft dir immer weiter als Selbstkritik."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Was unterstützt, wenn du dir mehr Lust wünschst",
+          "paragraphs": [
+            "Wenn du selbst merkst, dass dir mehr Lust fehlt, beginne bei Dingen, die dein Nervensystem beruhigen: Erholung, emotionale Sicherheit, Zeit ohne Hektik und Räume ohne Leistungsdruck. Auch entspanntes Erkunden mit dir selbst kann helfen, wieder zu spüren, was sich gut anfühlt.",
+            "Offene Gespräche mit Partnerpersonen nehmen den Druck aus unterschiedlichen Bedürfnissen. Zu teilen, wie viel Energie gerade da ist, oder nach zärtlicher Nähe ohne Sex zu fragen, schafft Vertrauen und hält Intimität entspannt."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Wann ein Gespräch mit Fachpersonen hilft",
+          "paragraphs": [
+            "Eine Veränderung deiner sexuellen Lust ist nur dann ein Thema, wenn sie dich persönlich belastet. Wenn ein plötzlicher oder anhaltender Lustverlust dich stört, direkt nach einem neuen Medikament oder einer Verhütungsmethode begonnen hat oder mit Schmerzen beim Sex, Trockenheit, starker Erschöpfung oder gedrückter Stimmung einhergeht, sprich es bei einer Ärztin, einem Arzt, einer Hebamme oder in einer Sexualberatung an.",
+            "Sexuelles Wohlbefinden gehört ganz selbstverständlich zur Gesundheit, und oft lassen sich einfache Ursachen wie Nebenwirkungen, Schilddrüsen- oder Eisenwerte gut klären."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Hormonschwankungen im Zyklus prägen die Lust oft mit, häufig mit Hochs rund um den Eisprung oder während der Periode.",
+        "Es gibt kein einziges normales Lustniveau: starke, geringe, responsive, wechselnde und ausbleibende Lust sind alle legitim.",
+        "Stress, Schlaf, Mental Load, Beziehungssicherheit und Medikamente wirken oft genauso stark wie Hormone.",
+        "Wenn dich eine anhaltende Veränderung deiner Libido belastet, können Ärztinnen, Ärzte oder Beratungsstellen behutsam helfen."
+      ],
+      "daily": [
+        { "section": 0, "text": "Viele spüren um den Eisprung mehr Lust, andere kurz vor oder während der Periode. Mit ein Grund dafür ist die stärkere Durchblutung im Becken." },
+        { "section": 1, "text": "Lust kommt nicht immer aus dem Nichts: Viele erleben responsive Lust, die erst wächst, wenn entspannte Nähe, Berührung oder der passende Moment beginnen." },
+        { "section": 4, "text": "Veränderte Lust ist nur dann ein Thema, wenn sie dich belastet. Bei störendem Lustverlust lassen sich oft Ursachen wie Medikamente oder Eisenwerte klären." }
+      ]
+    },
+    "it": {
+      "title": "Libido e ciclo mestruale",
+      "summary": "Il desiderio sessuale sale e scende naturalmente lungo il ciclo per molte persone, influenzato da ormoni, stress, riposo, relazioni e umore. Desiderio alto, basso, costante o variabile sono tutti ugualmente validi.",
+      "sections": [
+        {
+          "heading": "Come gli ormoni possono influenzare il desiderio durante il mese",
+          "paragraphs": [
+            "La libido indica semplicemente il tuo interesse verso pensieri, carezze o attività sessuali, da soli o con un partner. Poiché estrogeni, progesterone e piccole quantità di testosterone oscillano lungo il ciclo mestruale, molte persone avvertono onde naturali di desiderio di settimana in settimana.",
+            "Spesso il desiderio si fa più vivo nella tarda fase follicolare e attorno all'ovulazione, quando estrogeni e testosterone raggiungono il picco e aumenta la lubrificazione naturale. Nella fase luteale, progesterone più alto e stanchezza premestruale possono attenuare la voglia in alcune persone, mentre altre sentono un picco di eccitazione subito prima o durante le mestruazioni grazie al maggiore afflusso di sangue nella zona pelvica e al sollievo dalla tensione ormonale."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Perché non esiste un unico schema normale di libido",
+          "paragraphs": [
+            "Gli ormoni sono solo uno degli ingredienti del desiderio sessuale. Anche se un grafico da manuale suggerisce un picco a metà ciclo, la vita reale segue raramente un grafico. Sonno, stress cronico, carico mentale, farmaci, sicurezza nella relazione, fiducia in sé e privacy pesano spesso molto più degli ormoni da soli.",
+            "Anche il modo in cui nasce il desiderio varia naturalmente da persona a persona. Alcune provano desiderio spontaneo che arriva all'improvviso, mentre molte sperimentano desiderio responsivo, cioè un interesse che si accende solo dopo contatto rilassato, vicinanza o il giusto contesto. Inoltre, per chi è asessuale o ha un desiderio basso, provare poco o nessun interesse sessuale può essere una normalità del tutto sana."
+          ],
+          "bullets": [
+            "Libido alta, bassa, mutevole e vissuto asessuale sono tutte variazioni umane normali.",
+            "Desiderio spontaneo e desiderio responsivo sono entrambi modi comuni e sani in cui nasce l'eccitazione.",
+            "Stress, stanchezza, contraccezione ormonale e alcuni antidepressivi possono ridurre sensibilmente la libido.",
+            "Provare molta voglia durante le mestruazioni è molto comune e completamente normale."
+          ]
+        },
+        {
+          "heading": "Osservare il tuo ritmo senza pressione",
+          "paragraphs": [
+            "Annotare il desiderio senza rigidità accanto a energia, sonno e umore ti aiuta a capire cosa ti fa sentire in sintonia con il tuo corpo. Potresti accorgerti, ad esempio, che la voglia cala ogni volta che dormi poco o hai settimane pesanti al lavoro, più che in un giorno specifico del ciclo.",
+            "Evita di trasformare la libido in una pagella. Avere voglia di sesso meno spesso del partner, o meno rispetto all'anno scorso, non significa che ci sia qualcosa di sbagliato. La curiosità funziona molto meglio dell'autocritica."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Sostenere il desiderio quando ne senti la mancanza",
+          "paragraphs": [
+            "Se senti personalmente il desiderio di avere più voglia, parti dalle basi che calmano il sistema nervoso: riposo, sicurezza emotiva, tempo senza fretta e uno spazio libero dalla pressione da prestazione. Anche l'esplorazione in autonomia può essere un modo rilassato per restare in contatto con ciò che fa stare bene il tuo corpo.",
+            "La comunicazione aperta con i partner elimina i fraintendimenti quando i ritmi non coincidono. Condividere quanta energia hai in quel momento, o chiedere affetto non sessuale quando senti stanchezza, costruisce fiducia e mantiene l'intimità accogliente."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Quando vale la pena valutare un cambiamento della libido",
+          "paragraphs": [
+            "Un cambiamento del desiderio sessuale è un problema solo se fa star male te. Se un calo improvviso o duraturo ti crea disagio, è iniziato subito dopo un nuovo farmaco o contraccettivo ormonale, oppure si accompagna a dolore durante il sesso, secchezza vaginale, forte stanchezza o umore basso persistente, parlane con un medico, un'ostetrica o un sessuologo.",
+            "Il benessere sessuale fa parte a pieno titolo della salute, e i professionisti possono valutare cause reversibili come effetti collaterali di farmaci, variazioni di tiroide o ferro oppure dolore pelvico."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Le variazioni ormonali lungo il ciclo influenzano spesso la libido, con picchi frequenti intorno all'ovulazione o durante le mestruazioni.",
+        "Non esiste un unico livello o schema normale di desiderio: libido alta, bassa, responsiva, variabile o assente sono tutte valide.",
+        "Stress, sonno, carico mentale, serenità nella relazione e farmaci influiscono sul desiderio quanto gli ormoni.",
+        "Se un cambiamento improvviso o persistente del desiderio ti pesa, un medico, un'ostetrica o un terapeuta possono aiutarti con delicatezza e concretezza."
+      ]
+    },
+    "es": {
+      "title": "La libido y tu ciclo",
+      "summary": "El deseo sexual sube y baja de forma natural a lo largo del ciclo para muchas personas, influido por las hormonas, el estrés, el descanso, las relaciones y el estado de ánimo. Un deseo alto, bajo, estable o cambiante es completamente válido.",
+      "sections": [
+        {
+          "heading": "Cómo pueden influir las hormonas en el deseo durante el mes",
+          "paragraphs": [
+            "La libido simplemente significa tu interés en pensamientos, caricias o actividad sexual, ya sea a solas o en pareja. Como el estrógeno, la progesterona y pequeñas cantidades de testosterona fluctúan a lo largo del ciclo menstrual, muchas personas notan oleadas suaves de deseo de una semana a otra.",
+            "Con frecuencia, el deseo se siente más alto al final de la fase folicular y alrededor de la ovulación, cuando el estrógeno y la testosterona alcanzan su pico y aumenta la lubricación natural. Durante la fase lútea, la progesterona más alta y el cansancio premenstrual pueden calmar el deseo en algunas personas, mientras que otras sienten justo un repunte de excitación antes o durante el periodo debido al mayor flujo sanguíneo pélvico y al alivio de la tensión hormonal."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Por qué no existe un único patrón normal de libido",
+          "paragraphs": [
+            "Las hormonas son solo un ingrediente del deseo sexual. Aunque un gráfico teórico del ciclo sugiera un pico de deseo a mitad de mes, la vida real rara vez sigue una curva fija. El sueño, el estrés crónico, la carga mental, los medicamentos, la seguridad en la relación, la confianza personal y la privacidad suelen pesar mucho más que las hormonas solas.",
+            "Las personas también difieren de forma natural en cómo funciona su deseo. Algunas experimentan deseo espontáneo que surge sin aviso, mientras que muchas viven un deseo responsivo, lo que significa que el interés crece solo después de empezar con caricias relajadas, cercanía o el contexto adecuado. Y para personas asexuales o con bajo deseo, tener poco o ningún interés sexual puede ser una referencia completamente saludable."
+          ],
+          "bullets": [
+            "Una libido alta, baja, cambiante o las experiencias asexuales son todas variaciones humanas normales.",
+            "Tanto el deseo espontáneo como el deseo responsivo son formas comunes y saludables en que comienza la excitación.",
+            "El estrés, el agotamiento, la anticoncepción hormonal y algunos antidepresivos pueden atenuar notablemente la libido.",
+            "Sentir mucho deseo durante el periodo es muy común y completamente normal."
+          ]
+        },
+        {
+          "heading": "Notar tu propio ritmo sin presiones",
+          "paragraphs": [
+            "Registrar el deseo sin rigidez junto con la energía, el sueño y el ánimo puede ayudarte a descubrir qué te hace sentir conexión con tu cuerpo. Podrías notar, por ejemplo, que el deseo baja cuando duermes mal o sientes saturación en el trabajo, más que en un día concreto del ciclo.",
+            "Evita convertir la libido en una puntuación. Querer sexo con menos frecuencia que una pareja, o con menos frecuencia que el año pasado, no significa que algo esté roto. La curiosidad funciona mucho mejor que la autocrítica."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Apoyar el deseo cuando te apetece darle un impulso",
+          "paragraphs": [
+            "Si personalmente echas de menos tener más deseo, empieza por lo básico que calma tu sistema nervioso: descanso, seguridad emocional, tiempo sin prisas y un espacio libre de presión por el rendimiento. La exploración a solas también puede ser una manera relajada de mantener el contacto con lo que se siente bien en tu cuerpo.",
+            "La comunicación abierta con tus parejas elimina las conjeturas cuando los ritmos no coinciden. Compartir en qué nivel de energía te encuentras, o pedir afecto no sexual cuando tienes cansancio, construye confianza y mantiene la intimidad acogedora."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Cuándo conviene revisar un cambio en la libido",
+          "paragraphs": [
+            "Un cambio en el deseo sexual solo es un problema si a ti te molesta. Si una caída repentina o duradera de la libido te preocupa, empezó justo después de iniciar un nuevo medicamento o anticonceptivo hormonal, o viene acompañada de dolor durante el sexo, sequedad vaginal, cansancio profundo o ánimo bajo persistente, coméntalo con un profesional médico, una matrona o un especialista en terapia sexual.",
+            "El bienestar sexual es una parte legítima del cuidado de la salud, y los profesionales pueden revisar causas reversibles como efectos secundarios de medicamentos, cambios en la tiroides o el hierro, o dolor pélvico."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Los cambios hormonales del ciclo suelen influir en la libido, y muchas personas notan picos cerca de la ovulación o durante el periodo.",
+        "No existe un único nivel o patrón normal de deseo; el deseo alto, bajo, responsivo, cambiante o ausente es válido.",
+        "El estrés, el sueño, la carga mental, la seguridad en la relación y los medicamentos afectan la libido tanto como las hormonas.",
+        "Si un cambio repentino o sostenido en el deseo te molesta, un profesional médico, una matrona o un terapeuta puede ayudarte a explorar causas prácticas."
+      ]
+    },
+    "fr": {
+      "title": "Libido et cycle menstruel",
+      "summary": "Le désir sexuel monte et descend naturellement au fil du cycle chez beaucoup de personnes, influencé par les hormones, le stress, le repos, les relations et l’humeur. Un désir fort, discret, stable ou changeant est toujours légitime.",
+      "sections": [
+        {
+          "heading": "Comment les hormones peuvent influencer le désir au fil du mois",
+          "paragraphs": [
+            "La libido désigne simplement ton intérêt pour les pensées, les gestes ou les activités sexuelles, en solo ou avec un partenaire. Comme les œstrogènes, la progestérone et une petite quantité de testostérone fluctuent tout au long du cycle menstruel, beaucoup de personnes remarquent de douces vagues de désir d’une semaine à l’autre.",
+            "Souvent, le désir paraît plus présent en fin de phase folliculaire et autour de l’ovulation, lorsque les œstrogènes et la testostérone atteignent leur pic et que la lubrification naturelle augmente. Pendant la phase lutéale, une progestérone plus élevée et la fatigue prémenstruelle peuvent calmer le désir chez certaines personnes, tandis que d’autres ressentent au contraire un regain d’excitation juste avant ou pendant leurs règles grâce à un afflux sanguin pelvien accru et au relâchement de la tension hormonale."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Pourquoi il n’existe pas un seul rythme normal de libido",
+          "paragraphs": [
+            "Les hormones ne sont qu’un ingrédient parmi d’autres du désir sexuel. Même si un schéma théorique place le pic de désir en milieu de cycle, la vraie vie suit rarement une courbe parfaite. Le sommeil, le stress chronique, la charge mentale, les médicaments, la sécurité affective, la confiance en soi et l’intimité jouent souvent un rôle bien plus grand que les hormones seules.",
+            "La manière dont naît le désir varie aussi naturellement d’une personne à l’autre. Certaines connaissent un désir spontané qui surgit sans prévenir, tandis que beaucoup vivent surtout un désir réactif, qui s’éveille une fois les caresses, la détente ou le contexte installés. Et pour les personnes asexuelles ou ayant peu de désir, ressentir peu ou pas d’intérêt sexuel constitue un équilibre parfaitement sain."
+          ],
+          "bullets": [
+            "Une libido élevée, faible, fluctuante ou une expérience asexuelle font toutes partie de la diversité humaine normale.",
+            "Le désir spontané et le désir réactif sont tous deux des façons courantes et saines dont l’excitation commence.",
+            "Le stress, l’épuisement, une contraception hormonale ou certains antidépresseurs peuvent nettement atténuer la libido.",
+            "Avoir très envie de sexe pendant ses règles est très fréquent et complètement normal."
+          ]
+        },
+        {
+          "heading": "Observer ton propre rythme sans pression",
+          "paragraphs": [
+            "Noter légèrement ton niveau de désir en parallèle de ton énergie, de ton sommeil et de ton humeur peut t’aider à repérer ce qui te reconnecte à ton corps. Tu remarqueras peut-être, par exemple, que ton désir baisse surtout après de mauvaises nuits ou une semaine professionnelle chargée plutôt qu’à un jour précis du cycle.",
+            "Évite de transformer la libido en bulletin de notes. Avoir envie moins souvent qu’un partenaire, ou moins souvent que l’an dernier, ne veut pas dire que quelque chose ne va pas. La curiosité aide toujours bien plus que l’autocritique."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Soutenir le désir si tu souhaites le raviver",
+          "paragraphs": [
+            "Si le manque de désir te pèse personnellement, commence par les bases qui apaisent ton système nerveux : le repos, la sécurité émotionnelle, du temps sans précipitation et un espace sans pression de performance. L’exploration en solo peut aussi être une manière détendue de rester en lien avec ce qui te fait du bien.",
+            "Parler ouvertement avec tes partenaires évite les malentendus face à des rythmes différents. Partager ton niveau d’énergie du moment, ou demander de la tendresse non sexuelle quand la fatigue est là, renforce la confiance et garde l’intimité accueillante."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Quand une variation de libido mérite d’en parler",
+          "paragraphs": [
+            "Un changement de désir sexuel n’est un problème que s’il te dérange. Si une baisse soudaine ou durable de libido te pèse, a commencé juste après un nouveau médicament ou une contraception hormonale, ou s’accompagne de douleurs pendant les rapports, de sécheresse vaginale, d’une grande fatigue ou d’une baisse de moral persistante, parle-en à un médecin, une sage-femme ou un sexologue.",
+            "Le bien-être sexuel fait pleinement partie de la santé, et un professionnel peut vérifier des causes réversibles comme un effet secondaire médicamenteux, un déséquilibre thyroïdien ou de fer, ou une douleur pelvienne."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Les variations hormonales du cycle influencent souvent la libido, avec pour beaucoup des pics autour de l’ovulation ou pendant les règles.",
+        "Il n’existe ni niveau ni schéma unique de désir normal : élevé, faible, réactif, changeant ou absent, tout est légitime.",
+        "Le stress, le sommeil, la charge mentale, la sécurité relationnelle et les médicaments pèsent tout autant que les hormones.",
+        "Si un changement soudain ou durable de désir te pèse, un médecin, une sage-femme ou un thérapeute peut t’aider à explorer des pistes concrètes et bienveillantes."
+      ]
+    },
+    "tr": {
+      "title": "Libido ve döngün",
+      "summary": "Cinsel istek birçok kişi için hormonlar, stres, dinlenme, ilişkiler ve ruh hâliyle şekillenerek döngü boyunca doğal olarak yükselip alçalır. Yüksek, düşük, sabit veya değişen isteklerin hepsi geçerlidir.",
+      "sections": [
+        {
+          "heading": "Hormonlar ay boyunca isteği nasıl etkileyebilir",
+          "paragraphs": [
+            "Libido kısaca ister tek başına ister bir partnerle cinsel düşüncelere, dokunuşa veya aktiviteye duyduğun ilgi demektir. Östrojen, progesteron ve küçük miktarlardaki testosteron adet döngün boyunca dalgalandığı için birçok kişi haftadan haftaya isteğinde yumuşak iniş çıkışlar fark eder.",
+            "İstek çoğu zaman geç foliküler fazda ve yumurtlama civarında, östrojen ile testosteron zirve yapıp doğal ıslaklık arttığında daha yüksek hissedilir. Luteal fazda yükselen progesteron ve regl öncesi yorgunluk bazı kişilerde isteği sakinleştirebilirken, bazıları artan pelvik kan akışı ve hormon geriliminin azalması nedeniyle reglden hemen önce veya regl sırasında belirgin bir uyarılma artışı hisseder."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Neden tek bir normal libido örüntüsü yoktur",
+          "paragraphs": [
+            "Hormonlar cinsel isteğin yalnızca bir bileşenidir. Ders kitabı döngü grafikleri isteğin döngü ortasında zirve yaptığını öne sürse de gerçek hayat nadiren bir grafiği izler. Uyku, kronik stres, zihinsel yük, ilaçlar, ilişkide güvende hissetmek, öz güven ve mahremiyet çoğu zaman tek başına hormonlardan çok daha büyük rol oynar.",
+            "İnsanlar isteğin nasıl ortaya çıktığı konusunda da doğal olarak farklıdır. Bazıları durup dururken beliren kendiliğinden istek yaşarken, birçok kişi tepkisel istek deneyimler; yani ilgi ancak rahat bir dokunuş, yakınlık veya uygun bir ortam başladıktan sonra büyür. Aseksüel veya düşük istekli kişiler içinse çok az cinsel ilgi duymak ya da hiç duymamak tamamen sağlıklı bir temel durum olabilir."
+          ],
+          "bullets": [
+            "Yüksek libido, düşük libido, değişen libido ve aseksüel deneyimler tamamen normal insan çeşitlilikleridir.",
+            "Kendiliğinden istek ve tepkisel istek, uyarılmanın başlamasının ikisi de yaygın ve sağlıklı yollarıdır.",
+            "Stres, tükenmişlik, hormonal korunma ve bazı antidepresanlar libidoyu belirgin biçimde azaltabilir.",
+            "Regl döneminde yüksek cinsel istek hissetmek çok yaygındır ve tamamen normaldir."
+          ]
+        },
+        {
+          "heading": "Baskı kurmadan kendi ritmini fark etmek",
+          "paragraphs": [
+            "İsteğini enerji, uyku ve ruh hâlinle birlikte hafifçe kaydetmek, bedeninle bağ kurmana neyin yardımcı olduğunu görmeni sağlar. Örneğin isteğinin belirli bir döngü gününden çok kötü uyuduğun ya da işte bunaldığın zamanlarda düştüğünü fark edebilirsin.",
+            "Libidoyu bir karne hâline getirmekten kaçın. Bir partnerden daha az sıklıkta ya da geçen yıl olduğundan daha az seks istemek bir şeylerin bozuk olduğu anlamına gelmez. Merak, öz eleştiriden her zaman çok daha iyi işler."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Canlandırmak istediğinde isteği desteklemek",
+          "paragraphs": [
+            "Kendi adına daha fazla istek duymayı özlüyorsan sinir sistemindeki stresi azaltan temellerle başla: dinlenme, duygusal olarak güvende hissetme, acele etmeyen zamanlar ve performans baskısının olmadığı alanlar. Kendi kendine keşif yapmak da bedeninde neyin iyi hissettirdiğini hatırlamanın rahat bir yolu olabilir.",
+            "Partnerlerle açık iletişim, uyuşmayan ritimlerdeki tahmin yürütme yükünü ortadan kaldırır. Enerjinin hangi evrede olduğunu paylaşmak ya da yorgunken cinsel olmayan şefkat istemek güveni büyütür ve yakınlığı davetkâr tutar."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Libidodaki bir değişim ne zaman kontrol edilmeye değer",
+          "paragraphs": [
+            "Cinsel istekteki bir değişim yalnızca seni rahatsız ediyorsa bir sorundur. Libidoda ani veya kalıcı bir düşüş seni üzüyorsa, yeni bir ilaca ya da hormonal korunma yöntemine başladıktan hemen sonra ortaya çıktıysa veya seks sırasında ağrı, vajinal kuruluk, derin yorgunluk ya da süregelen düşük ruh hâliyle birlikte geliyorsa bunu bir doktor, ebe veya cinsel terapistle konuş.",
+            "Cinsel iyi oluş sağlık hizmetlerinin meşru bir parçasıdır; uzmanlar ilaç yan etkileri, tiroit veya demir değişiklikleri ya da pelvik ağrı gibi geri döndürülebilir nedenleri inceleyebilir."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Döngü boyunca yaşanan hormon değişimleri libidoyu sıklıkla etkiler; birçok kişi yumurtlama civarında veya regl sırasında yükseliş fark eder.",
+        "Tek bir normal istek düzeyi veya örüntüsü yoktur; yüksek, düşük, tepkisel, değişken ve hiç olmayan isteklerin hepsi geçerlidir.",
+        "Stres, uyku, zihinsel yük, ilişkide güvende hissetmek ve ilaçlar libidoyu en az hormonlar kadar güçlü etkiler.",
+        "İstekteki ani veya süregelen bir değişim seni rahatsız ediyorsa bir doktor, ebe veya terapist nazik ve pratik nedenleri araştırmana yardımcı olabilir."
+      ]
+    },
+    "ru": {
+      "title": "Либидо и твой цикл",
+      "summary": "Сексуальное желание у многих людей естественно повышается и снижается на протяжении цикла под влиянием гормонов, стресса, отдыха, отношений и настроения. Высокое, низкое, стабильное или переменчивое желание абсолютно нормально.",
+      "sections": [
+        {
+          "heading": "Как гормоны могут влиять на желание в течение месяца",
+          "paragraphs": [
+            "Либидо просто означает твой интерес к сексуальным мыслям, прикосновениям или активности, наедине с собой или с партнёром. Поскольку уровни эстрогена, прогестерона и небольшого количества тестостерона колеблются в течение менструального цикла, многие люди замечают плавные волны желания от недели к неделе.",
+            "Часто желание ощущается сильнее в конце фолликулярной фазы и около овуляции, когда эстроген и тестостерон достигают пика, а естественной смазки становится больше. В лютеиновой фазе более высокий прогестерон и предменструальная усталость могут приглушать желание у одних людей, тогда как другие, наоборот, ощущают прилив возбуждения прямо перед менструацией или во время неё благодаря усиленному притоку крови к органам таза и спаду гормонального напряжения."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Почему не существует единственной нормы либидо",
+          "paragraphs": [
+            "На сексуальное желание влияют далеко не только гормоны. Даже если учебная схема цикла обещает пик влечения в середине цикла, реальная жизнь редко следует графику. Сон, хронический стресс, умственная нагрузка, лекарства, чувство безопасности в отношениях, уверенность в себе и наличие личного пространства часто играют куда большую роль, чем одни только гормоны.",
+            "Кроме того, у разных людей само желание устроено по-разному. У одних возникает спонтанное желание словно само по себе, а многие испытывают отзывчивое желание, когда интерес разгорается только после спокойных прикосновений, близости или подходящей обстановки. А для асексуальных людей или людей с низким либидо слабый интерес к сексу или его отсутствие совершенно здоровы и нормальны."
+          ],
+          "bullets": [
+            "Высокое либидо, низкое либидо, переменчивое желание и асексуальность одинаково нормальны и естественны для людей.",
+            "И спонтанное, и отзывчивое желание одинаково обычны и здоровы: возбуждение естественно возникает обоими способами.",
+            "Стресс, истощение, гормональная контрацепция и некоторые антидепрессанты могут заметно снижать либидо.",
+            "Испытывать сильное желание во время менструации очень распространено и совершенно нормально."
+          ]
+        },
+        {
+          "heading": "Замечай свой ритм без давления",
+          "paragraphs": [
+            "Если мягко отслеживать желание наряду с уровнем энергии, сном и настроением, проще заметить, что именно помогает тебе чувствовать контакт со своим телом. Например, ты можешь обнаружить, что желание спадает всякий раз после плохого сна или перегруза на работе, а вовсе не в конкретный день цикла.",
+            "Не превращай либидо в таблицу оценок. Хотеть секса реже, чем партнёр, или реже, чем год назад, не означает, что с тобой что-то сломалось. Любопытство всегда работает гораздо лучше самокритики."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Как поддержать желание, если хочется его усилить",
+          "paragraphs": [
+            "Если именно тебе не хватает большего желания, начни с основ, которые снимают нагрузку с нервной системы: отдых, эмоциональная безопасность, время без спешки и отсутствие давления «показать результат». Исследование себя наедине также может стать спокойным способом снова почувствовать, что приносит твоему телу удовольствие.",
+            "Открытый разговор с партнёром избавляет от догадок, когда ваши ритмы не совпадают. Если делиться тем, сколько у тебя сейчас сил, или просить несексуальной нежности, когда ты устала или устал, это укрепляет доверие и сохраняет близость тёплой."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Когда изменения либидо стоит обсудить со специалистом",
+          "paragraphs": [
+            "Изменение сексуального желания становится проблемой только тогда, когда оно беспокоит именно тебя. Если внезапное или стойкое снижение либидо вызывает дискомфорт, началось сразу после нового препарата или гормональной контрацепции либо сопровождается болью при сексе, сухостью влагалища, глубокой усталостью или стойким сниженным настроением, обсуди это с врачом, акушеркой или сексологом.",
+            "Сексуальное благополучие занимает полноценное место в заботе о здоровье, и специалисты помогут проверить обратимые причины, такие как побочные эффекты лекарств, изменения щитовидной железы или уровня железа либо тазовая боль."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Гормональные сдвиги в течение цикла часто влияют на либидо, и многие замечают подъёмы вокруг овуляции или во время менструации.",
+        "Единой нормы уровня или рисунка желания нет: высокое, низкое, отзывчивое, переменчивое и отсутствующее желание одинаково естественны.",
+        "Стресс, сон, ментальная нагрузка, безопасность в отношениях и лекарства влияют на либидо не меньше, чем гормоны.",
+        "Если внезапное или длительное изменение желания тебя беспокоит, врач, акушерка или терапевт помогут бережно разобраться в возможных причинах."
+      ]
+    }
+  }
+}

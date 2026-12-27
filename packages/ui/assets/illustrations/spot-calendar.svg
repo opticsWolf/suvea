@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path fill="var(--il-bg-1)" d="M22 86C16 44 56 12 104 14C154 16 188 48 184 90C180 130 144 150 98 148C52 146 26 126 22 86Z"/><circle cx="158" cy="44" r="17" fill="var(--il-sun)"/>
+  <g transform="translate(34 140) rotate(-20) scale(0.7)"><path fill="var(--il-c)" d="M0 0C-30-18-34-62-6-100C22-78 28-30 0 0Z"/><path fill="var(--il-c-s)" d="M0 0C-2-34-10-70-6-100C22-78 28-30 0 0Z"/></g>
+  <g transform="translate(172 138) rotate(24) scale(0.6)"><path fill="var(--il-b)" d="M0 0C-30-18-34-62-6-100C22-78 28-30 0 0Z"/><path fill="var(--il-b-s)" d="M0 0C-2-34-10-70-6-100C22-78 28-30 0 0Z"/></g>
+  <path fill="var(--il-a-s)" d="M62 38H140Q146 38 146 44V122Q146 128 140 128H62Q56 128 56 122V44Q56 38 62 38Z"/>
+  <path fill="var(--il-sun)" d="M62 38H140Q146 38 146 44V118Q146 124 140 124H62Q56 124 56 118V44Q56 38 62 38Z"/>
+  <path fill="var(--il-red-l)" d="M56 60V44Q56 38 62 38H140Q146 38 146 44V60Z"/>
+  <path stroke="var(--il-ink)" stroke-width="5" d="M78 32V44M124 32V44"/>
+  <circle cx="70" cy="74" r="5" fill="var(--il-bg-2)"/><circle cx="85.5" cy="74" r="5" fill="var(--il-bg-2)"/><circle cx="101" cy="74" r="5" fill="var(--il-red)"/><circle cx="116.5" cy="74" r="5" fill="var(--il-red)"/><circle cx="132" cy="74" r="5" fill="var(--il-red)"/><circle cx="70" cy="89" r="5" fill="var(--il-red)"/><circle cx="85.5" cy="89" r="5" fill="var(--il-bg-2)"/><circle cx="101" cy="89" r="5" fill="var(--il-bg-2)"/><circle cx="116.5" cy="89" r="5" fill="var(--il-bg-2)"/><circle cx="132" cy="89" r="5" fill="var(--il-bg-2)"/><circle cx="70" cy="104" r="5" fill="var(--il-c)"/><circle cx="85.5" cy="104" r="5" fill="var(--il-c)"/><circle cx="101" cy="104" r="5" fill="var(--il-bg-2)"/><circle cx="116.5" cy="104" r="5" fill="var(--il-bg-2)"/><circle cx="132" cy="104" r="5" fill="var(--il-bg-2)"/>
+</svg>

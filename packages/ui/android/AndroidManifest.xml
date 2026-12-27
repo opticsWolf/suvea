@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Süvea Android manifest (referenced by Dioxus.toml [application]
+  android_manifest). dx 0.7.10 cannot inject `<application>` attributes from a
+  single config key (raw.application is not rendered), so this mirrors dx's
+  generated manifest with these changes:
+
+    android:allowBackup="false"   privacy
+    android:theme                 follows the phone's dark mode, see
+                                  icon-res/values/suvea_theme.xml
+    android:launchMode and        `tao` can only create one window per process
+    android:configChanges         and aborts on a second one. So Android must
+                                  never open a second one or rebuild the first,
+                                  e.g. when dark mode or the text size changes.
+
+  Keep it in sync with dx's template when upgrading dx.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Default permission + POST_NOTIFICATIONS from Dioxus.toml [permissions]. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- Camera is requested at runtime only while the pairing Scan view is open. -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <!-- Biometric unlock (strong biometrics only, optional alongside passphrase). -->
+    <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+    <!-- Android forgets alarms when the phone restarts. -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <application
+        android:allowBackup="false"
+        android:hasCode="true"
+        android:icon="@mipmap/suvea_launcher"
+        android:roundIcon="@mipmap/suvea_launcher_round"
+        android:extractNativeLibs="true"
+        android:allowNativeHeapPointerTagging="false"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/SuveaTheme"
+        android:networkSecurityConfig="@xml/network_security_config">
+        <activity
+            android:configChanges="mcc|mnc|locale|layoutDirection|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize|density|uiMode|fontScale|fontWeightAdjustment|colorMode|grammaticalGender"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:launchMode="singleTask"
+            android:name="dev.dioxus.main.MainActivity">
+            <meta-data android:name="android.app.lib_name" android:value="main" />
+            <meta-data android:name="android.app.func_name" android:value="ANativeActivity_onCreate" />
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <!-- Shows reminders while the app is closed. Only Android itself may call it. -->
+        <receiver
+            android:name="dev.dioxus.main.ReminderReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

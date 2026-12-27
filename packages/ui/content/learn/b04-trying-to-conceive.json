@@ -1,0 +1,435 @@
+{
+  "id": "b04-trying-to-conceive",
+  "section": "fertility",
+  "icon": "heart",
+  "triggers": [
+    "fertility_view"
+  ],
+  "disclaimer": "fertility_or_sexual_health",
+  "sources": [
+    "cdc",
+    "acog",
+    "nhs",
+    "who"
+  ],
+  "art": "scene-trying-to-conceive",
+  "section_art": [
+    "spot-candle",
+    "spot-food",
+    "spot-time",
+    "spot-hands",
+    "spot-stethoscope"
+  ],
+  "color": "f",
+  "locales": {
+    "en": {
+      "title": "Trying to conceive",
+      "summary": "If you are hoping to get pregnant, timing sex during your fertile window and caring for your baseline health are great first steps. Conception often takes time, and support is available whenever you need it.",
+      "sections": [
+        {
+          "heading": "Timing without turning sex into a chore",
+          "paragraphs": [
+            "When trying to conceive, the simple goal is having sperm waiting in the reproductive tract around the time an egg is released. Because sperm can live for up to 5 days in fertile cervical mucus, you do not need to pinpoint one exact hour of ovulation.",
+            "Having vaginal sex (or home insemination, if that is your path) every 1 to 2 days across your fertile window gives strong coverage without putting all the pressure on a single calendar day. Watching for clear, stretchy cervical mucus or using LH tests can help if your cycles vary in length."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Preparing your body ahead of time",
+          "paragraphs": [
+            "One of the most valuable steps you can take before conceiving is starting a folic acid supplement of 400 micrograms per day. Start at least 1 month before pregnancy, ideally 3 months before, and continue through the first 12 weeks. Folic acid helps protect a developing baby's brain and spine in the very earliest weeks of pregnancy, often before a missed period. Some people need a higher dose, so ask a doctor or midwife what fits your health history.",
+            "A preconception checkup with a doctor or midwife is also worthwhile. They can review any prescription medicines you take, confirm your vaccinations are up to date, check baseline health markers such as thyroid or iron levels, and tailor advice for any chronic conditions."
+          ],
+          "bullets": [
+            "Take a daily folic acid supplement (or a prenatal vitamin containing folic acid) before you start trying.",
+            "Cut out smoking and vaping, limit or avoid alcohol, and review regular medications with a clinician.",
+            "If you use lubricants, look for ones labeled fertility-friendly, as some standard lubricants can slow sperm down.",
+            "Partner health matters too: sleep, balanced nutrition, avoiding tobacco, and limiting excessive heat around the testes support sperm quality."
+          ]
+        },
+        {
+          "heading": "Why patience is completely normal",
+          "paragraphs": [
+            "Even when two people are healthy and time everything well, pregnancy does not usually happen on the first try. Only a portion of well-timed cycles result in conception, and many couples conceive naturally within 6 to 12 months.",
+            "The two-week wait between ovulation and an expected period can feel emotionally intense, especially if every cramp or wave of tiredness starts to look like a sign. Early pregnancy symptoms overlap heavily with ordinary luteal-phase progesterone symptoms, so taking a home pregnancy test around the day of a missed period gives the clearest answer."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Looking after your emotional wellbeing",
+          "paragraphs": [
+            "Trying to conceive can bring excitement, hope, frustration, and vulnerability all at once. Talking openly with a partner, friend, or counselor about how the process feels helps prevent intimacy from becoming purely scheduled and stressful.",
+            "Remember that trying to conceive looks different for everyone, including solo parents by choice, queer couples, and people using donor sperm or assisted reproduction. Every family-building path deserves warm, respectful care."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "When to check in with a clinician",
+          "paragraphs": [
+            "General guidelines suggest speaking with a doctor or fertility specialist if you have been trying for 12 months without conceiving when under age 35, or after 6 months if you are 35 or older. You do not have to wait that long, however, if you already know you have irregular or absent periods, endometriosis, PCOS, past pelvic infections, or concerns about sperm health.",
+            "Also keep in mind that if your plans change and you want to prevent pregnancy, calendar estimates are not reliable contraception on their own and require a reliable contraceptive method. This content is general information, not personal medical advice."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Having sex or inseminating every 1 to 2 days during your fertile window gives strong coverage without needing one exact day.",
+        "Start a daily folic acid supplement before conceiving, avoid smoking, limit alcohol, and review medications with a clinician.",
+        "It is completely normal for conception to take several months; many couples conceive within a year.",
+        "Check in with a doctor after 12 months of trying under age 35, after 6 months at 35 or older, or sooner if cycles are irregular."
+      ],
+      "daily": [
+        { "section": 0, "text": "When trying to conceive, you do not need to hit one exact hour: sex or insemination every 1 to 2 days across your fertile window gives strong coverage." },
+        { "section": 1, "text": "Daily folic acid (400 micrograms) helps protect early brain and spine development. Start at least 1 month (ideally 3) before pregnancy, through week 12." },
+        { "section": 2, "text": "Early pregnancy signs overlap heavily with normal progesterone symptoms before a period, so a test around a missed period gives the clearest answer." }
+      ]
+    },
+    "de": {
+      "title": "Kinderwunsch und schwanger werden",
+      "summary": "Wenn du schwanger werden möchtest, sind das Timing rund um dein fruchtbares Fenster und gute Vorbereitung hilfreiche erste Schritte. Schwanger zu werden braucht oft etwas Zeit, und Unterstützung steht dir jederzeit offen.",
+      "sections": [
+        {
+          "heading": "Gutes Timing ohne Leistungsdruck",
+          "paragraphs": [
+            "Bei einem Kinderwunsch geht es im Kern darum, dass Spermien bereitstehen, wenn die Eizelle freigesetzt wird. Weil Spermien im fruchtbaren Zervixschleim bis zu 5 Tage überleben können, musst du nicht die eine exakte Stunde des Eisprungs treffen.",
+            "Vaginaler Sex oder eine Insemination alle 1 bis 2 Tage während des fruchtbaren Fensters deckt den optimalen Zeitraum sehr gut ab, ohne allen Druck auf einen einzigen Kalendertag zu legen. Klarer, spinnbarer Zervixschleim oder LH-Tests können zusätzlich Orientierung geben, besonders bei schwankenden Zyklen."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Den Körper gut vorbereiten",
+          "paragraphs": [
+            "Einer der wichtigsten Schritte schon vor einer Schwangerschaft ist die Einnahme von 400 Mikrogramm Folsäure pro Tag. Beginne damit mindestens 1 Monat vor der Schwangerschaft, am besten 3 Monate vorher, und nimm sie bis zum Ende der 12. Schwangerschaftswoche. Folsäure unterstützt die sehr frühe Entwicklung von Gehirn und Rückenmark, oft noch bevor die Periode überhaupt ausbleibt. Manche Menschen brauchen eine höhere Dosis; eine ärztliche Praxis oder Hebamme berät dich dazu.",
+            "Auch ein kurzes Vorgespräch bei einer Ärztin, einem Arzt oder einer Hebamme lohnt sich. Dabei lassen sich regelmäßige Medikamente prüfen, der Impfschutz aktualisieren, Basiswerte wie Schilddrüse oder Eisen kontrollieren und Fragen zu Vorerkrankungen klären."
+          ],
+          "bullets": [
+            "Beginne schon vor dem Start mit täglicher Folsäure oder einem passenden Präparat mit Folsäure.",
+            "Verzichte auf Rauchen und Vapen, reduziere oder meide Alkohol und besprich Medikamente ärztlich.",
+            "Falls ihr Gleitgel nutzt, wähle ein kinderwunschfreundliches Produkt, da manche herkömmlichen Gele Spermien bremsen können.",
+            "Auch die Gesundheit der Partnerperson zählt: Schlaf, ausgewogene Ernährung, Rauchverzicht und das Vermeiden starker Hitze an den Hoden unterstützen die Spermienqualität."
+          ]
+        },
+        {
+          "heading": "Warum Geduld ganz normal ist",
+          "paragraphs": [
+            "Selbst wenn beide Personen gesund sind und das Timing stimmt, klappt es meistens nicht sofort im ersten Zyklus. Nur ein Teil gut getimter Zyklen führt zu einer Schwangerschaft, und bei vielen Paaren dauert es auf natürlichem Weg 6 bis 12 Monate.",
+            "Die zwei Wochen zwischen Eisprung und erwarteter Periode können emotional ganz schön lang sein, besonders wenn sich jedes Ziehen wie ein Zeichen anfühlt. Frühe Schwangerschaftsanzeichen ähneln normalen Progesteron-Symptomen sehr stark, sodass ein Schwangerschaftstest rund um den Tag der ausbleibenden Periode am aussagekräftigsten ist."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Auf dein seelisches Wohlbefinden achten",
+          "paragraphs": [
+            "Ein Kinderwunsch bringt oft Vorfreude, Hoffnung, Ungeduld und Verletzlichkeit gleichzeitig mit sich. Offen mit der Partnerperson, Freundinnen, Freunden oder einer Beratungsstelle über diese Gefühle zu sprechen hilft, damit Nähe nicht nur nach Kalender stattfindet.",
+            "Familiengründung sieht für alle anders aus, ob allein, als queeres Paar, mit Samenspende oder mit medizinischer Unterstützung. Jeder Weg verdient wertschätzende, respektvolle Begleitung."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Wann ärztliche Unterstützung sinnvoll ist",
+          "paragraphs": [
+            "Als grobe Orientierung empfehlen Fachgesellschaften ein Gespräch mit einer Ärztin, einem Arzt oder einer Kinderwunschpraxis, wenn unter 35 Jahren nach 12 Monaten keine Schwangerschaft eingetreten ist, oder ab 35 Jahren nach 6 Monaten. Du musst aber nicht so lange warten, wenn du bereits sehr unregelmäßige oder ausbleibende Perioden, Endometriose, PCOS, frühere Beckeninfektionen oder Fragen zur Spermienqualität hast.",
+            "Falls sich deine Pläne ändern und du eine Schwangerschaft verhindern willst, denk daran, dass reine Kalenderprognosen keine sichere Verhütung sind und eine verlässliche Verhütungsmethode nötig ist. Diese Informationen ersetzen keine persönliche medizinische Beratung."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Sex oder Insemination alle 1 bis 2 Tage im fruchtbaren Fenster deckt die fruchtbaren Tage zuverlässig ab.",
+        "Starte schon vorab mit täglicher Folsäure, verzichte auf Rauchen, schränke Alkohol ein und prüfe Medikamente ärztlich.",
+        "Es ist völlig normal, wenn es mehrere Monate dauert; viele Paare werden innerhalb eines Jahres schwanger.",
+        "Lass dich unter 35 nach 12 Monaten, ab 35 nach 6 Monaten oder bei unregelmäßigen Zyklen schon früher ärztlich beraten."
+      ],
+      "daily": [
+        { "section": 0, "text": "Bei Kinderwunsch musst du keine exakte Stunde treffen: Sex oder Insemination alle 1 bis 2 Tage im fruchtbaren Fenster deckt die Tage gut ab." },
+        { "section": 1, "text": "400 Mikrogramm Folsäure täglich fördern die Entwicklung von Gehirn und Rückenmark: mindestens 1 Monat, am besten 3 Monate vor der Schwangerschaft bis Woche 12." },
+        { "section": 2, "text": "Frühe Schwangerschaftszeichen ähneln normalen Progesteron-Symptomen vor der Periode sehr stark. Am klarsten ist ein Test rund um die fällige Periode." }
+      ]
+    },
+    "it": {
+      "title": "Cercare una gravidanza",
+      "summary": "Se speri di iniziare una gravidanza, concentrare i rapporti nella finestra fertile e prenderti cura della tua salute di base sono ottimi primi passi. Il concepimento richiede spesso tempo, e il supporto medico è disponibile ogni volta che ne hai bisogno.",
+      "sections": [
+        {
+          "heading": "Scegliere i giorni giusti senza trasformare il sesso in un dovere",
+          "paragraphs": [
+            "Quando si cerca una gravidanza, l'obiettivo semplice è fare in modo che gli spermatozoi siano già presenti nell'apparato riproduttivo intorno al momento in cui viene rilasciato l'ovulo. Poiché gli spermatozoi possono vivere fino a 5 giorni nel muco cervicale fertile, non serve individuare l'ora esatta dell'ovulazione.",
+            "Avere rapporti vaginali (o praticare un'inseminazione domiciliare, se è il tuo percorso) ogni 1 o 2 giorni lungo tutta la finestra fertile offre un'ottima copertura senza scaricare tutta la pressione su un unico giorno sul calendario. Osservare il muco cervicale trasparente e filante o usare test LH può aiutare se i tuoi cicli variano in durata."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Preparare il corpo in anticipo",
+          "paragraphs": [
+            "Uno dei passi più preziosi prima del concepimento è iniziare un integratore quotidiano di 400 microgrammi di acido folico al giorno: almeno 1 mese prima della gravidanza, idealmente 3 mesi prima, e fino alla fine della 12ª settimana. L'acido folico aiuta a proteggere lo sviluppo di cervello e colonna vertebrale del feto nelle primissime settimane di gravidanza, spesso ancora prima del ritardo delle mestruazioni. Alcune persone hanno bisogno di una dose più alta, quindi chiedi a un medico o a un'ostetrica cosa è più adatto alla tua storia clinica.",
+            "Vale la pena fare anche una visita preconcezionale con un medico o un'ostetrica. Potrete rivedere eventuali farmaci assunti regolarmente, verificare che le vaccinazioni siano aggiornate, controllare parametri di base come tiroide o ferro e adattare i consigli a eventuali condizioni croniche."
+          ],
+          "bullets": [
+            "Assumi ogni giorno un integratore di acido folico (o un multivitaminico prenatale che lo contenga) prima di iniziare a cercare una gravidanza.",
+            "Elimina fumo e sigarette elettroniche, limita o evita l'alcol e verifica con un medico i farmaci che prendi abitualmente.",
+            "Se usi lubrificanti, scegli quelli indicati come compatibili con la fertilità, perché alcuni prodotti comuni possono rallentare gli spermatozoi.",
+            "Anche la salute del partner conta: sonno, alimentazione equilibrata, niente tabacco e limitare il calore eccessivo attorno ai testicoli sostengono la qualità dello sperma."
+          ]
+        },
+        {
+          "heading": "Perché avere pazienza è del tutto normale",
+          "paragraphs": [
+            "Anche quando due persone sono in salute e scelgono bene i tempi, la gravidanza di solito non arriva al primo tentativo. Solo una parte dei cicli ben mirati porta al concepimento, e molte coppie concepiscono naturalmente entro un periodo da 6 a 12 mesi.",
+            "Le due settimane di attesa tra l'ovulazione e le mestruazioni previste possono risultare emotivamente intense, soprattutto se ogni crampo o ondata di stanchezza sembra un possibile segnale. I primi sintomi di gravidanza si sovrappongono moltissimo ai normali sintomi da progesterone della fase luteale, quindi fare un test di gravidanza domestico intorno al giorno del ritardo dà la risposta più chiara."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Prenderti cura del tuo benessere emotivo",
+          "paragraphs": [
+            "Cercare una gravidanza può portare entusiasmo, speranza, frustrazione e vulnerabilità tutto nello stesso momento. Parlare apertamente con il partner, un'amica, un amico o un professionista di come vivi questo percorso aiuta a evitare che l'intimità diventi puramente programmata e fonte di stress.",
+            "Ricorda che cercare una gravidanza assume forme diverse per ogni persona, inclusi genitori single per scelta, coppie queer e chi ricorre a donazione di gameti o procreazione medicalmente assistita. Ogni percorso verso la famiglia merita accoglienza, cura e rispetto."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Quando confrontarti con un professionista sanitario",
+          "paragraphs": [
+            "Le linee guida generali suggeriscono di parlare con un medico o uno specialista della fertilità se provi a concepire da 12 mesi senza successo prima dei 35 anni, oppure dopo 6 mesi dai 35 anni in su. Non devi però aspettare così tanto se sai già di avere cicli molto irregolari o assenti, endometriosi, PCOS, passate infezioni pelviche o dubbi sulla qualità del liquido seminale.",
+            "Tieni inoltre presente che, se i tuoi piani cambiano e desideri evitare una gravidanza, le stime del calendario da sole non sono una contraccezione affidabile e serve un metodo contraccettivo sicuro. Questi contenuti hanno scopo informativo e non sostituiscono un parere medico personale."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Avere rapporti o effettuare l'inseminazione ogni 1 o 2 giorni durante la finestra fertile garantisce una buona copertura senza dover centrare un singolo giorno.",
+        "Inizia un integratore quotidiano di acido folico prima del concepimento, evita il fumo, limita l'alcol e verifica i farmaci con un medico.",
+        "È del tutto normale che servano diversi mesi per concepire; molte coppie riescono entro un anno.",
+        "Rivolgiti a un medico dopo 12 mesi di tentativi sotto i 35 anni, dopo 6 mesi dai 35 anni in su, o prima se i cicli sono irregolari."
+      ]
+    },
+    "es": {
+      "title": "Buscar un embarazo",
+      "summary": "Si deseas lograr un embarazo, coordinar las relaciones durante tu ventana fértil y cuidar tu salud de base son excelentes primeros pasos. Concebir suele llevar tiempo, y cuentas con apoyo siempre que lo necesites.",
+      "sections": [
+        {
+          "heading": "Elegir el momento sin convertir el sexo en una obligación",
+          "paragraphs": [
+            "Al buscar un embarazo, el objetivo sencillo es que haya espermatozoides esperando en el aparato reproductor alrededor del momento en que se libera el óvulo. Como los espermatozoides pueden vivir hasta 5 días en el moco cervical fértil, no necesitas acertar la hora exacta de la ovulación.",
+            "Tener sexo vaginal (o inseminación en casa, si ese es tu camino) cada 1 o 2 días a lo largo de tu ventana fértil ofrece una muy buena cobertura sin poner toda la presión en un único día del calendario. Observar si aparece moco cervical claro y elástico o usar pruebas de LH puede ayudar si tus ciclos varían de duración."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Preparar tu cuerpo con antelación",
+          "paragraphs": [
+            "Uno de los pasos más valiosos que puedes dar antes de concebir es empezar un suplemento diario de 400 microgramos de ácido fólico al día: al menos 1 mes antes del embarazo, idealmente 3 meses antes, y durante las primeras 12 semanas. El ácido fólico ayuda a proteger el cerebro y la columna vertebral del bebé en desarrollo durante las primeras semanas de embarazo, a menudo antes incluso de notar un retraso menstrual. Algunas personas necesitan una dosis más alta, así que pregunta a un profesional de la salud o a una matrona qué se ajusta a tu historial.",
+            "También vale la pena hacer una consulta preconcepcional con un profesional médico o una matrona. Podrán revisar cualquier medicamento con receta que tomes, confirmar que tus vacunas están al día, comprobar valores básicos como la tiroides o el hierro y adaptar las recomendaciones a cualquier afección crónica."
+          ],
+          "bullets": [
+            "Toma un suplemento diario de ácido fólico (o un complejo prenatal con ácido fólico) antes de empezar a intentarlo.",
+            "Deja de fumar y vapear, limita o evita el alcohol y revisa tus medicamentos habituales con un profesional de la salud.",
+            "Si usas lubricantes, busca los etiquetados como aptos para la fertilidad, ya que algunos lubricantes estándar pueden frenar a los espermatozoides.",
+            "La salud de tu pareja también cuenta: dormir bien, llevar una alimentación equilibrada, evitar el tabaco y limitar el calor excesivo en los testículos favorece la calidad del esperma."
+          ]
+        },
+        {
+          "heading": "Por qué la paciencia es completamente normal",
+          "paragraphs": [
+            "Incluso cuando dos personas gozan de buena salud y eligen bien los días, el embarazo no suele llegar al primer intento. Solo una parte de los ciclos bien sincronizados acaba en concepción, y muchas parejas conciben de forma natural en un plazo de 6 a 12 meses.",
+            "Las dos semanas de espera entre la ovulación y la fecha esperada del periodo pueden sentirse muy intensas emocionalmente, sobre todo si cada cólico o ráfaga de cansancio empieza a parecer una señal. Los primeros síntomas de embarazo se superponen mucho con los síntomas habituales de la progesterona en la fase lútea, así que hacer una prueba de embarazo en casa hacia el día de la falta ofrece la respuesta más clara."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Cuidar tu bienestar emocional",
+          "paragraphs": [
+            "Buscar un embarazo puede traer ilusión, esperanza, frustración y vulnerabilidad todo a la vez. Hablar con sinceridad con tu pareja, una amistad o un profesional de apoyo emocional sobre cómo vives el proceso ayuda a evitar que la intimidad se vuelva puramente programada y estresante.",
+            "Recuerda que buscar un embarazo se ve distinto para cada persona, incluidas las familias monoparentales por elección, las parejas queer y quienes recurren a esperma de donante o reproducción asistida. Cada camino para formar una familia merece una atención cálida y respetuosa."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Cuándo consultar con un profesional de la salud",
+          "paragraphs": [
+            "Las pautas generales sugieren hablar con un profesional médico o especialista en fertilidad si llevas 12 meses intentando concebir y tienes menos de 35 años, o después de 6 meses si tienes 35 años o más. Sin embargo, no tienes que esperar tanto si ya sabes que tienes ciclos irregulares o ausentes, endometriosis, SOP, antecedentes de infecciones pélvicas o dudas sobre la salud espermática.",
+            "Ten también presente que, si tus planes cambian y quieres evitar un embarazo, las estimaciones de calendario no son un anticonceptivo fiable por sí solas y se necesita un método anticonceptivo eficaz. Este contenido es información general, no consejo médico personal."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Tener relaciones o inseminar cada 1 o 2 días durante tu ventana fértil da una cobertura sólida sin necesitar un único día exacto.",
+        "Empieza un suplemento diario de ácido fólico antes de concebir, evita el tabaco, limita el alcohol y revisa tus medicamentos con un profesional.",
+        "Es completamente normal que concebir lleve varios meses; muchas parejas logran el embarazo en el plazo de un año.",
+        "Consulta con un médico tras 12 meses de búsqueda antes de los 35 años, tras 6 meses a partir de los 35, o antes si tus ciclos son irregulares."
+      ]
+    },
+    "fr": {
+      "title": "Essayer de concevoir",
+      "summary": "Si tu espères démarrer une grossesse, cibler la fenêtre fertile et prendre soin de ta santé globale sont d’excellents premiers pas. Concevoir demande souvent du temps, et un accompagnement reste disponible dès que tu en ressens le besoin.",
+      "sections": [
+        {
+          "heading": "Bien choisir le moment sans transformer le sexe en corvée",
+          "paragraphs": [
+            "Quand on essaie de concevoir, l’objectif simple est que des spermatozoïdes soient déjà présents dans l’appareil reproducteur au moment où un ovule est libéré. Puisque les spermatozoïdes peuvent vivre jusqu’à 5 jours dans une glaire cervicale fertile, tu n’as pas besoin de viser l’heure exacte de l’ovulation.",
+            "Avoir des rapports vaginaux (ou pratiquer une insémination à domicile, si c’est ton parcours) tous les 1 à 2 jours durant la fenêtre fertile offre une excellente couverture sans faire peser toute la pression sur un seul jour du calendrier. Surveiller la glaire transparente et étirable ou utiliser des tests de LH peut aider si la durée de tes cycles varie."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Préparer ton corps en amont",
+          "paragraphs": [
+            "L’une des démarches les plus utiles avant une grossesse consiste à prendre un complément de 400 microgrammes d’acide folique par jour. Il est recommandé de commencer au moins 1 mois avant la grossesse, idéalement 3 mois avant, et de continuer pendant les 12 premières semaines. L’acide folique aide à protéger le développement du cerveau et de la colonne vertébrale du futur bébé dès les toutes premières semaines, souvent avant même un retard de règles. Certaines personnes ont besoin d’une dose plus élevée : demande à un médecin ou à une sage-femme ce qui convient à ta situation.",
+            "Une consultation préconceptionnelle avec un médecin ou une sage-femme vaut aussi vraiment la peine. Ce rendez-vous permet de vérifier tes traitements habituels, de faire le point sur tes vaccins, de contrôler certains marqueurs de base comme la thyroïde ou le fer, et d’adapter les conseils si tu as une pathologie chronique."
+          ],
+          "bullets": [
+            "Prends de l’acide folique chaque jour (ou un complément prénatal qui en contient) avant de débuter les essais.",
+            "Arrête le tabac et le vapotage, limite ou évite l’alcool, et passe tes médicaments en revue avec un professionnel de santé.",
+            "Si tu utilises un lubrifiant, choisis-en un compatible avec la fertilité, car certains lubrifiants classiques ralentissent les spermatozoïdes.",
+            "La santé du partenaire compte aussi : le sommeil, une alimentation équilibrée, l’arrêt du tabac et le fait d’éviter la chaleur excessive au niveau des testicules soutiennent la qualité du sperme."
+          ]
+        },
+        {
+          "heading": "Pourquoi la patience est tout à fait normale",
+          "paragraphs": [
+            "Même lorsque deux personnes sont en bonne santé et choisissent bien le moment, la grossesse n’arrive généralement pas au premier essai. Seule une partie des cycles bien ciblés aboutit à une conception, et beaucoup de couples conçoivent naturellement dans un délai de 6 à 12 mois.",
+            "Les deux semaines d’attente entre l’ovulation et la date prévue des règles peuvent sembler intenses émotionnellement, surtout quand chaque tiraillement ou vague de fatigue ressemble à un signe. Les tout premiers symptômes de grossesse se confondent beaucoup avec les effets habituels de la progestérone en phase lutéale : faire un test de grossesse vers le jour d’un retard de règles donne la réponse la plus fiable."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Prendre soin de ton équilibre émotionnel",
+          "paragraphs": [
+            "Essayer de concevoir peut mêler enthousiasme, espoir, frustration et vulnérabilité. Parler ouvertement de ce que tu ressens avec ton partenaire, un proche ou un thérapeute aide à éviter que l’intimité ne devienne purement programmée et source de stress.",
+            "Rappelle-toi aussi que le désir d’enfant prend des formes très variées : parcours solo, couples queers, don de sperme ou procréation médicalement assistée. Chaque projet familial mérite un accompagnement chaleureux et respectueux."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Quand consulter un professionnel de santé",
+          "paragraphs": [
+            "En règle générale, on recommande de consulter un médecin ou un spécialiste de la fertilité après 12 mois d’essais sans grossesse avant 35 ans, ou après 6 mois à partir de 35 ans. Tu n’as toutefois pas besoin d’attendre aussi longtemps si tu sais déjà que tes règles sont irrégulières ou absentes, si tu as de l’endométriose, un SOPK, des antécédents d’infection pelvienne ou des questions concernant la qualité du sperme.",
+            "Garde aussi à l’esprit que si tes projets changent et que tu souhaites éviter une grossesse, les estimations de calendrier ne constituent pas une contraception fiable seules et nécessitent une méthode contraceptive reconnue. Ce contenu est informatif et ne remplace pas un avis médical personnel."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Des rapports ou inséminations tous les 1 à 2 jours durant la fenêtre fertile offrent de très bonnes chances sans devoir viser un jour précis.",
+        "Commence l’acide folique au quotidien avant la conception, évite le tabac, limite l’alcool et fais le point sur tes traitements avec un professionnel.",
+        "Il est tout à fait normal que la conception prenne plusieurs mois ; beaucoup de couples conçoivent au cours de la première année.",
+        "Consulte après 12 mois d’essais avant 35 ans, après 6 mois dès 35 ans, ou plus tôt en cas de cycles irréguliers."
+      ]
+    },
+    "tr": {
+      "title": "Gebe kalmaya çalışmak",
+      "summary": "Hamile kalmayı umuyorsan doğurganlık pencerende zamanlama yapmak ve temel sağlığına özen göstermek harika ilk adımlardır. Gebelik çoğu zaman biraz zaman alır ve ihtiyaç duyduğun her an destek alabilirsin.",
+      "sections": [
+        {
+          "heading": "Cinselliği bir göreve dönüştürmeden zamanlama yapmak",
+          "paragraphs": [
+            "Gebe kalmaya çalışırken temel hedef, yumurta serbest bırakıldığı sırada üreme yolunda spermlerin hazır beklemesidir. Spermler doğurgan rahim ağzı akıntısında 5 güne kadar yaşayabildiği için yumurtlamanın tam saatini tutturmaya çalışmana gerek yoktur.",
+            "Doğurganlık penceren boyunca her 1 ila 2 günde bir vajinal seks yapmak (veya senin yolun buysa evde tohumlama) tüm baskıyı tek bir takvim gününe yüklemeden güçlü bir kapsama sağlar. Döngü uzunluğun değişiyorsa berrak ve esnek rahim ağzı akıntısını izlemek veya LH testleri kullanmak yol gösterebilir."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Vücudunu önceden hazırlamak",
+          "paragraphs": [
+            "Gebe kalmadan önce atabileceğin en değerli adımlardan biri günde 400 mikrogram folik asit takviyesine başlamaktır: gebelikten en az 1 ay önce, ideal olarak 3 ay önce ve ilk 12 hafta boyunca. Folik asit, çoğu zaman henüz reglin bile gecikmediği en erken gebelik haftalarında gelişen bebeğin beyin ve omurgasını korumaya yardımcı olur. Bazı kişilerin daha yüksek bir doza ihtiyacı olabilir; sağlık geçmişine neyin uygun olduğunu bir doktora veya ebeye sor.",
+            "Bir doktor veya ebe ile gebelik öncesi kontrol görüşmesi yapmak da çok yararlıdır. Kullandığın reçeteli ilaçları gözden geçirebilir, aşılarının güncel olduğunu doğrulayabilir, tiroit veya demir seviyeleri gibi temel sağlık göstergelerini kontrol edebilir ve kronik bir durumun varsa sana özel öneriler sunabilirler."
+          ],
+          "bullets": [
+            "Denemeye başlamadan önce günlük folik asit takviyesi (veya folik asit içeren gebelik öncesi vitamin) almaya başla.",
+            "Sigara ve elektronik sigarayı bırak, alkolü sınırla ya da tamamen kes ve düzenli ilaçlarını bir sağlık uzmanıyla gözden geçir.",
+            "Kayganlaştırıcı kullanıyorsan doğurganlık dostu ibaresi olanları seç, çünkü bazı standart kayganlaştırıcılar spermleri yavaşlatabilir.",
+            "Partner sağlığı da önemlidir: düzenli uyku, dengeli beslenme, tütünden uzak durma ve testis çevresinde aşırı ısıdan kaçınma sperm kalitesini destekler."
+          ]
+        },
+        {
+          "heading": "Sabırlı olmanın tamamen normal olması",
+          "paragraphs": [
+            "İki kişi sağlıklı olduğunda ve zamanlama çok iyi yapıldığında bile gebelik genellikle ilk denemede gerçekleşmez. İyi zamanlanmış döngülerin yalnızca bir kısmı gebelikle sonuçlanır ve birçok çift 6 ila 12 ay içinde doğal yolla gebe kalır.",
+            "Yumurtlama ile beklenen regl arasındaki iki haftalık bekleme süresi duygusal açıdan yoğun geçebilir; özellikle her kramp veya yorgunluk dalgası bir işaret gibi görünmeye başladığında. Erken gebelik belirtileri sıradan luteal faz progesteron belirtileriyle çok fazla örtüşür; bu yüzden beklenen reglin geciktiği gün civarında evde gebelik testi yapmak en net yanıtı verir."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Duygusal iyi oluşuna özen göstermek",
+          "paragraphs": [
+            "Gebe kalmaya çalışmak heyecan, umut, hayal kırıklığı ve kırılganlığı bir arada getirebilir. Sürecin nasıl hissettirdiğini partnerinle, bir arkadaşınla veya bir danışmanla açıkça konuşmak, yakınlığın yalnızca takvime bağlı ve stresli bir işe dönüşmesini önlemeye yardımcı olur.",
+            "Gebe kalmaya çalışmanın herkes için farklı göründüğünü unutma: kendi tercihiyle tek ebeveyn olmak isteyenler, kuir çiftler, donör sperm kullananlar veya yardımcı üreme yöntemlerine başvuranlar. Aile kurmanın her yolu sıcak ve saygılı bir bakımı hak eder."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Ne zaman bir sağlık uzmanına başvurmalısın",
+          "paragraphs": [
+            "Genel kılavuzlar, 35 yaşın altındaysan 12 ay boyunca gebe kalamadığında, 35 yaş ve üzerindeysen 6 ay sonra bir doktor veya üreme sağlığı uzmanıyla görüşmeni önerir. Ancak düzensiz ya da hiç olmayan regllerin, endometriozisin, PKOS'un, geçmiş pelvik enfeksiyonların veya sperm sağlığıyla ilgili endişelerin zaten varsa bu kadar beklemek zorunda değilsin.",
+            "Planların değişir ve gebelikten korunmak istersen takvim tahminlerinin tek başına güvenilir bir korunma yöntemi olmadığını ve güvenilir bir korunma yöntemi gerektiğini de aklında tut. Bu içerik genel bilgilendirmedir, kişisel tıbbi tavsiye değildir."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Doğurganlık penceren boyunca her 1 ila 2 günde bir seks veya tohumlama yapmak, tek bir kesin güne ihtiyaç duymadan güçlü bir kapsama sağlar.",
+        "Gebe kalmadan önce günlük folik asit takviyesine başla, sigaradan uzak dur, alkolü sınırla ve ilaçlarını bir uzmanla gözden geçir.",
+        "Gebe kalmanın birkaç ay sürmesi tamamen normaldir; birçok çift bir yıl içinde gebe kalır.",
+        "35 yaş altında 12 ay, 35 yaş ve üstünde 6 ay denedikten sonra ya da döngülerin düzensizse daha erken bir doktora danış."
+      ]
+    },
+    "ru": {
+      "title": "Планирование беременности",
+      "summary": "Если ты хочешь забеременеть, удачный выбор дней в фертильном окне и забота о базовом здоровье станут отличными первыми шагами. Зачатие часто требует времени, и поддержка доступна всегда, когда она понадобится.",
+      "sections": [
+        {
+          "heading": "Выбор времени без превращения секса в обязанность",
+          "paragraphs": [
+            "При планировании беременности простая цель состоит в том, чтобы сперматозоиды уже находились в репродуктивном тракте к моменту выхода яйцеклетки. Поскольку сперматозоиды способны жить до 5 дней в фертильной цервикальной слизи, тебе не нужно высчитывать один конкретный час овуляции.",
+            "Вагинальный секс (или домашняя инсеминация, если это твой путь) каждые 1 или 2 дня на протяжении фертильного окна отлично перекрывает нужный период, не сваливая всё давление на один календарный день. Наблюдение за прозрачной тягучей цервикальной слизью или тесты на ЛГ могут дополнительно помочь, если длина циклов колеблется."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Подготовка организма заранее",
+          "paragraphs": [
+            "Ещё до зачатия очень важно начать ежедневный приём 400 микрограммов фолиевой кислоты: минимум за 1 месяц до беременности, в идеале за 3 месяца, и продолжать его первые 12 недель. Фолиевая кислота помогает защитить формирующиеся головной и спинной мозг будущего ребёнка в самые первые недели беременности, часто ещё до задержки менструации. Некоторым людям нужна более высокая доза, поэтому уточни у врача или акушерки, что подходит именно тебе.",
+            "Также полезно пройти консультацию перед планированием у врача или акушерки. Специалист проверит рецептурные препараты, которые ты принимаешь, убедится в актуальности прививок, оценит базовые показатели вроде функции щитовидной железы или уровня железа и даст индивидуальные рекомендации при хронических состояниях."
+          ],
+          "bullets": [
+            "Начни ежедневно принимать фолиевую кислоту (или витамины для планирующих с фолиевой кислотой) ещё до начала попыток.",
+            "Откажись от курения и вейпов, ограничь или исключи алкоголь и обсуди постоянные лекарства с врачом.",
+            "Если ты используешь смазку, выбирай лубриканты с пометкой о совместимости с планированием зачатия, так как часть обычных смазок замедляет сперматозоиды.",
+            "Здоровье партнёра тоже важно: сон, сбалансированное питание, отказ от табака и избегание перегрева в области яичек поддерживают качество спермы."
+          ]
+        },
+        {
+          "heading": "Почему проявлять терпение совершенно нормально",
+          "paragraphs": [
+            "Даже когда оба человека здоровы и точно попадают в фертильные дни, беременность обычно не наступает с первой попытки. Лишь часть удачно спланированных циклов приводит к зачатию, и многие пары беременеют естественным путём в течение первых 6, а нередко и до 12 месяцев.",
+            "Две недели ожидания между овуляцией и предполагаемой менструацией могут ощущаться эмоционально напряжёнными, особенно если каждый спазм или приступ усталости кажется намёком. Ранние признаки беременности во многом совпадают с обычными симптомами прогестерона в лютеиновой фазе, поэтому домашний тест на беременность ближе ко дню задержки даст самый точный ответ."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Забота о своём эмоциональном состоянии",
+          "paragraphs": [
+            "Планирование беременности способно приносить одновременно воодушевление, надежду, усталость и уязвимость. Открытый разговор с партнёром, близким другом или психологом о том, как ты проживаешь этот период, помогает не превратить близость в строгое расписание и источник стресса.",
+            "Помни, что путь к родительству у всех разный, включая самостоятельное родительство по выбору, квир-пары и людей, использующих донорскую сперму или вспомогательные репродуктивные технологии. Каждый способ создать семью заслуживает тёплой и уважительной поддержки."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Когда стоит обратиться к врачу",
+          "paragraphs": [
+            "Общие рекомендации советуют проконсультироваться с врачом или репродуктологом, если беременность не наступает в течение 12 месяцев попыток в возрасте до 35 лет или после 6 месяцев, если тебе 35 лет и больше. Однако не нужно ждать так долго, если ты уже знаешь о нерегулярных или отсутствующих месячных, эндометриозе, СПКЯ, перенесённых воспалениях органов малого таза или сомнениях в качестве спермы.",
+            "Также имей в виду: если твои планы изменятся и ты захочешь предотвратить беременность, календарные прогнозы сами по себе не являются надёжной контрацепцией и потребуется проверенный метод защиты. Этот материал носит общий информационный характер и не заменяет личную медицинскую консультацию."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Секс или инсеминация каждые 1 или 2 дня в течение фертильного окна обеспечивают надёжный охват без привязки к одному конкретному дню.",
+        "Начни ежедневно принимать фолиевую кислоту ещё до зачатия, откажись от курения, ограничь алкоголь и проверь лекарства с врачом.",
+        "Совершенно нормально, если зачатие занимает несколько месяцев; многие пары беременеют в пределах года.",
+        "Обратись к врачу через 12 месяцев попыток в возрасте до 35 лет, через 6 месяцев в возрасте 35 лет и старше или раньше при нерегулярном цикле."
+      ]
+    }
+  }
+}

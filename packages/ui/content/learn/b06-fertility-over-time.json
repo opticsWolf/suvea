@@ -1,0 +1,434 @@
+{
+  "id": "b06-fertility-over-time",
+  "section": "fertility",
+  "icon": "hourglass",
+  "triggers": [
+    "insights"
+  ],
+  "disclaimer": "health_facts",
+  "sources": [
+    "acog",
+    "nhs",
+    "who"
+  ],
+  "art": "scene-fertility-over-time",
+  "section_art": [
+    "spot-time",
+    "spot-sprout",
+    "spot-bouquet",
+    "spot-butterfly",
+    "spot-signpost"
+  ],
+  "color": "f",
+  "locales": {
+    "en": {
+      "title": "How fertility changes over time",
+      "summary": "Fertility and cycle patterns naturally evolve across your life, from the settling years of your teens and twenties through gradual changes in your thirties and forties to menopause.",
+      "sections": [
+        {
+          "heading": "Why egg supply changes across a lifetime",
+          "paragraphs": [
+            "People with ovaries are born with all the egg follicles they will ever have. From puberty onward, groups of follicles begin developing each cycle, usually one matures and ovulates, and the rest naturally fade away. Over decades, both the total number of eggs and the share of eggs with typical chromosomes gradually decrease.",
+            "This change is a normal part of human biology, not a sudden cliff you fall off on a specific birthday. Every person's timeline is shaped by genetics, overall health, and life factors, so broad age patterns describe averages rather than a personal countdown."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Your teens and twenties",
+          "paragraphs": [
+            "In the first few years after your first period, cycles are often irregular because the brain-ovary hormone loop is still maturing and not every cycle includes ovulation. Even so, pregnancy is still possible whenever ovulation happens.",
+            "Through the twenties and early thirties, cycles tend to settle into their most predictable personal rhythm, and overall biological fertility is generally at its highest. Tracking during these years builds a helpful baseline of what feels normal for you."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Your thirties and forties",
+          "paragraphs": [
+            "Many people conceive and have healthy pregnancies well into their thirties and early forties. At the same time, fertility gradually begins to decline during the mid-to-late thirties and more noticeably in the forties, which can mean it takes longer to conceive and miscarriage risk slowly rises.",
+            "Cycle patterns can also shift subtly long before periods stop. In your late thirties or forties, the follicular phase often shortens first, making cycles a few days tighter before later becoming longer, skipped, or heavier during perimenopause, the transition leading up to menopause."
+          ],
+          "bullets": [
+            "Teens: cycles may be irregular as ovulation establishes itself.",
+            "Twenties and early thirties: typically steadier cycles and highest average fertility.",
+            "Mid-to-late thirties and forties: gradual fertility decline; cycles may shorten first, then grow irregular.",
+            "Perimenopause: unpredictable ovulation means pregnancy is still possible until menopause is confirmed."
+          ]
+        },
+        {
+          "heading": "Menopause and contraception during transitions",
+          "paragraphs": [
+            "Menopause is reached when you have gone 12 full months in a row without a menstrual period, without another medical cause. For most people this happens in their late forties or early fifties, though it can occur earlier due to genetics, surgery, or medical treatments.",
+            "During perimenopause, irregular periods make cycle predictions much less reliable. Because occasional ovulation can still happen unexpectedly, people who do not wish to become pregnant should keep using reliable contraception until a clinician confirms it is safe to stop."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Planning on your own terms",
+          "paragraphs": [
+            "Knowing how fertility shifts is meant to give you options, never panic. Whether you want children soon, hope to wait, are unsure, or know you never want children, understanding your timeline helps you make choices that fit your life.",
+            "If you have questions about family planning, egg freezing, early menopause in your family, or noticeable changes in your cycles at any age, a doctor, midwife, or fertility specialist can walk through your options clearly and without pressure. This is general information, not a personal diagnosis."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Fertility shifts gradually across life rather than dropping overnight on a single birthday.",
+        "Cycles often steady in the twenties and early thirties, then gradually change in the late thirties and forties as egg supply decreases.",
+        "Irregular cycles during the teens or perimenopause make ovulation harder to predict, so pregnancy can still occur.",
+        "A doctor or fertility specialist can offer personalized guidance for family planning or cycle changes at any age."
+      ],
+      "daily": [
+        { "section": 0, "text": "Fertility does not drop off a cliff on one birthday. Egg supply decreases gradually over decades, and every person's timeline is shaped by their own biology." },
+        { "section": 2, "text": "Before periods ever skip in perimenopause, cycles in the late thirties or forties often shorten slightly first as the follicular phase tightens." },
+        { "section": 3, "text": "Menopause is reached after 12 consecutive months without a period. Until then, unexpected ovulation in perimenopause still makes pregnancy possible." }
+      ]
+    },
+    "de": {
+      "title": "Wie sich Fruchtbarkeit im Laufe des Lebens verändert",
+      "summary": "Fruchtbarkeit und Zyklusmuster verändern sich ganz natürlich über das Leben hinweg, von den ersten Jahren in Jugend und Zwanzigern über allmähliche Veränderungen ab Mitte dreißig bis zu den Wechseljahren.",
+      "sections": [
+        {
+          "heading": "Warum sich die Eizellreserve im Leben verändert",
+          "paragraphs": [
+            "Menschen mit Eierstöcken werden mit allen Eibläschen geboren, die sie im Leben haben werden. Ab der Pubertät beginnen in jedem Zyklus mehrere Follikel zu reifen, meist springt eine Eizelle, und die übrigen bilden sich natürlich zurück. Über die Jahrzehnte nehmen sowohl die Gesamtzahl der Eizellen als auch der Anteil chromosomal unauffälliger Eizellen allmählich ab.",
+            "Das ist ein ganz normaler Teil menschlicher Biologie und kein plötzlicher Abbruch an einem bestimmten Geburtstag. Der persönliche Verlauf hängt stark von Genetik, Gesundheit und Lebensumständen ab, weshalb Altersangaben immer nur Durchschnittswerte zeigen und keinen individuellen Countdown."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Jugend und Zwanziger",
+          "paragraphs": [
+            "In den ersten Jahren nach der ersten Periode sind Zyklen häufig unregelmäßig, weil sich das Zusammenspiel zwischen Gehirn und Eierstöcken erst einpendelt und nicht jeder Zyklus einen Eisprung hat. Sobald ein Eisprung stattfindet, ist eine Schwangerschaft dennoch möglich.",
+            "In den Zwanzigern und frühen Dreißigern finden viele Zyklen ihren stabilsten persönlichen Rhythmus, und die biologische Fruchtbarkeit ist im Durchschnitt am höchsten. Wer in diesen Jahren den eigenen Zyklus beobachtet, lernt gut kennen, was für den eigenen Körper typisch ist."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Dreißiger und Vierziger",
+          "paragraphs": [
+            "Viele Menschen werden weit in ihren Dreißigern und frühen Vierzigern schwanger und erleben gesunde Schwangerschaften. Gleichzeitig nimmt die Fruchtbarkeit ab Mitte bis Ende dreißig langsam und in den Vierzigern deutlicher ab. Das kann bedeuten, dass es etwas länger dauert, schwanger zu werden, und das Risiko für Fehlgeburten leicht ansteigt.",
+            "Auch das Zyklusmuster verändert sich oft schon lange vor dem Ausbleiben der Periode. Ab Ende dreißig oder in den Vierzigern verkürzt sich häufig zuerst die Follikelphase, sodass Zyklen einige Tage kürzer werden, bevor sie in der Perimenopause, der Übergangsphase zu den Wechseljahren, länger, unregelmäßiger oder stärker werden können."
+          ],
+          "bullets": [
+            "Jugend: oft noch unregelmäßige Zyklen, während sich der Eisprung einspielt.",
+            "Zwanziger und frühe Dreißiger: meist stabilere Zyklen und im Schnitt höchste Fruchtbarkeit.",
+            "Mitte dreißig bis Vierziger: schrittweiser Rückgang der Fruchtbarkeit; Zyklen werden oft erst kürzer, dann unregelmäßiger.",
+            "Perimenopause: unberechenbare Eisprünge bedeuten, dass Schwangerschaften weiterhin möglich sind."
+          ]
+        },
+        {
+          "heading": "Wechseljahre und Verhütung im Übergang",
+          "paragraphs": [
+            "Die Menopause ist erreicht, wenn zwölf volle Monate am Stück keine Periode mehr aufgetreten ist und keine andere medizinische Ursache vorliegt. Bei den meisten Menschen geschieht das Ende vierzig oder Anfang fünfzig, manchmal aber auch früher, etwa familiär bedingt oder nach medizinischen Behandlungen.",
+            "In der Perimenopause werden Zyklusprognosen durch schwankende Längen deutlich ungenauer. Da vereinzelte Eisprünge unerwartet vorkommen können, sollten Menschen, die nicht schwanger werden möchten, weiter zuverlässig verhüten, bis eine Ärztin oder ein Arzt Entwarnung gibt."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Planen im eigenen Tempo",
+          "paragraphs": [
+            "Wissen über die Entwicklung der Fruchtbarkeit soll dir Spielraum geben und keine Panik machen. Egal ob du bald Kinder möchtest, später planen willst, noch unentschlossen bist oder sicher keine Kinder möchtest: Klarheit hilft dir, Entscheidungen nach deinen eigenen Werten zu treffen.",
+            "Bei Fragen zu Familienplanung, Social Freezing, frühen Wechseljahren in der Familie oder spürbaren Zyklusveränderungen kann eine Ärztin, ein Arzt, eine Hebamme oder eine Kinderwunschberatung alles ruhig und ohne Druck mit dir besprechen. Diese Infos ersetzen keine persönliche Diagnose."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Fruchtbarkeit verändert sich allmählich über das Leben und bricht nicht plötzlich an einem einzelnen Geburtstag ab.",
+        "Zyklen sind in den Zwanzigern und frühen Dreißigern oft am stabilsten und verändern sich ab Ende dreißig und in den Vierzigern schrittweise.",
+        "Unregelmäßige Zyklen in der Jugend oder Perimenopause machen den Eisprung schwerer vorhersagbar; Schwangerschaften bleiben möglich.",
+        "Ärztinnen, Ärzte und Fachberatungen unterstützen dich in jedem Alter bei Fragen zu Zyklus und Lebensplanung."
+      ],
+      "daily": [
+        { "section": 0, "text": "Fruchtbarkeit bricht nicht plötzlich an einem Geburtstag ab. Die Eizellreserve nimmt allmählich über Jahrzehnte ab, und jeder Verlauf ist individuell." },
+        { "section": 2, "text": "Lange bevor Perioden ausfallen, werden Zyklen ab Ende dreißig oder in den Vierzigern oft erst einige Tage kürzer, weil sich die Follikelphase verkürzt." },
+        { "section": 3, "text": "Die Menopause ist erst nach zwölf vollen Monaten ohne Periode erreicht. Bis dahin sind in der Perimenopause weiter unerwartete Eisprünge möglich." }
+      ]
+    },
+    "it": {
+      "title": "Come cambia la fertilità nel tempo",
+      "summary": "La fertilità e l'andamento del ciclo evolvono naturalmente lungo tutto l'arco della vita, dagli anni di assestamento tra adolescenza e vent'anni fino ai cambiamenti graduali tra i trenta e i quaranta e alla menopausa.",
+      "sections": [
+        {
+          "heading": "Perché la riserva ovarica cambia lungo la vita",
+          "paragraphs": [
+            "Le persone con ovaie nascono già con tutti i follicoli ovarici che avranno nella vita. Dalla pubertà in avanti, a ogni ciclo gruppi di follicoli iniziano a svilupparsi: di solito uno matura e ovula, mentre gli altri si riassorbono naturalmente. Nel corso dei decenni diminuiscono gradualmente sia il numero totale di ovuli sia la quota di ovuli con cromosomi tipici.",
+            "Questo cambiamento è una parte normale della biologia umana, non un dirupo improvviso da cui si cade il giorno di un compleanno preciso. Il percorso di ogni persona dipende da genetica, salute generale e fattori di vita, quindi le fasce d'età descrivono medie generali e non un conto alla rovescia personale."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Adolescenza e vent'anni",
+          "paragraphs": [
+            "Nei primi anni dopo le prime mestruazioni i cicli sono spesso irregolari, perché il dialogo ormonale tra cervello e ovaie sta ancora maturando e non ogni ciclo include un'ovulazione. Ciò nonostante, ogni volta che avviene un'ovulazione una gravidanza è comunque possibile.",
+            "Tra i vent'anni e i primi trent'anni i cicli tendono ad assestarsi nel loro ritmo personale più prevedibile, e la fertilità biologica complessiva è in genere al massimo. Seguire il ciclo in questi anni costruisce un utile punto di riferimento su ciò che è normale per il tuo corpo."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Trent'anni e quarant'anni",
+          "paragraphs": [
+            "Molte persone concepiscono e vivono gravidanze sane fino ai trent'anni avanzati e ai primi quarant'anni. Allo stesso tempo, la fertilità inizia a calare gradualmente tra i trentacinque e i quarant'anni e in modo più marcato dopo i quaranta, il che può tradursi in tempi più lunghi per concepire e in un lento aumento del rischio di aborto spontaneo.",
+            "Anche l'andamento del ciclo può cambiare in modo sottile molto prima che le mestruazioni si fermino. Verso la fine dei trent'anni o nei quarant'anni spesso si accorcia prima la fase follicolare, rendendo i cicli di qualche giorno più brevi, prima che diventino più lunghi, saltati o più abbondanti durante la perimenopausa, la fase di transizione che precede la menopausa."
+          ],
+          "bullets": [
+            "Adolescenza: i cicli possono essere irregolari mentre l'ovulazione si stabilizza.",
+            "Vent'anni e primi trent'anni: cicli di solito più regolari e fertilità media più elevata.",
+            "Seconda metà dei trent'anni e quarant'anni: calo graduale della fertilità; i cicli possono prima accorciarsi e poi diventare irregolari.",
+            "Perimenopausa: ovulazioni imprevedibili significano che una gravidanza è ancora possibile finché la menopausa non è confermata."
+          ]
+        },
+        {
+          "heading": "Menopausa e contraccezione nelle fasi di transizione",
+          "paragraphs": [
+            "La menopausa si raggiunge quando sono trascorsi 12 mesi interi consecutivi senza mestruazioni, in assenza di altre cause mediche. Per la maggior parte delle persone avviene verso la fine dei quarant'anni o l'inizio dei cinquant'anni, anche se può presentarsi prima per fattori genetici, interventi chirurgici o terapie mediche.",
+            "Durante la perimenopausa le mestruazioni irregolari rendono le previsioni sul ciclo molto meno affidabili. Poiché un'ovulazione occasionale può ancora verificarsi all'improvviso, chi non desidera una gravidanza dovrebbe continuare a usare una contraccezione affidabile finché un medico non conferma che si può interrompere in sicurezza."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Pianificare secondo i tuoi tempi",
+          "paragraphs": [
+            "Conoscere come evolve la fertilità serve a darti opzioni e consapevolezza, mai panico. Sia che tu voglia figli presto, speri di aspettare, abbia dubbi o sappia di non volere mai figli, capire questi ritmi ti aiuta a fare scelte in linea con la tua vita.",
+            "Se hai domande su pianificazione familiare, congelamento degli ovociti, menopausa precoce in famiglia o cambiamenti evidenti del ciclo a qualsiasi età, un medico, un'ostetrica o uno specialista della fertilità può illustrarti le tue opzioni con chiarezza e senza pressioni. Queste sono informazioni generali, non una diagnosi personale."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "La fertilità cambia gradualmente nel corso della vita e non crolla all'improvviso al compimento di un singolo compleanno.",
+        "I cicli tendono a stabilizzarsi tra i venti e i primi trent'anni, per poi cambiare gradualmente verso la fine dei trenta e nei quarant'anni con la diminuzione della riserva ovarica.",
+        "Cicli irregolari in adolescenza o in perimenopausa rendono più difficile prevedere l'ovulazione, quindi una gravidanza può comunque avvenire.",
+        "Un medico o uno specialista della fertilità può offrire un orientamento personalizzato per pianificazione familiare o cambi del ciclo a qualsiasi età."
+      ]
+    },
+    "es": {
+      "title": "Cómo cambia la fertilidad con el tiempo",
+      "summary": "La fertilidad y los patrones del ciclo evolucionan de forma natural a lo largo de la vida, desde los años de ajuste en la adolescencia y la veintena, pasando por cambios graduales en los treinta y cuarenta, hasta la menopausia.",
+      "sections": [
+        {
+          "heading": "Por qué la reserva ovárica cambia a lo largo de la vida",
+          "paragraphs": [
+            "Las personas con ovarios nacen con todos los folículos ováricos que tendrán en su vida. A partir de la pubertad, grupos de folículos comienzan a desarrollarse en cada ciclo; normalmente uno madura y ovula, y el resto se reabsorbe de forma natural. A lo largo de las décadas, tanto la cantidad total de óvulos como la proporción de óvulos con cromosomas típicos disminuyen gradualmente.",
+            "Este cambio es una parte normal de la biología humana, no un precipicio repentino al que caes en un cumpleaños concreto. La cronología de cada persona está marcada por la genética, la salud general y factores de vida, por lo que las pautas generales por edad describen promedios y no una cuenta regresiva personal."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "La adolescencia y los veinte",
+          "paragraphs": [
+            "En los primeros años después de la primera menstruación, los ciclos suelen ser irregulares porque el circuito hormonal entre el cerebro y los ovarios aún está madurando y no todos los ciclos incluyen ovulación. Aun así, el embarazo sigue siendo posible siempre que ocurre una ovulación.",
+            "Durante los veinte y principios de los treinta, los ciclos suelen asentarse en su ritmo personal más predecible y la fertilidad biológica general suele estar en su punto más alto. Llevar un registro durante estos años construye una referencia muy útil sobre qué es lo normal para ti."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Los treinta y los cuarenta",
+          "paragraphs": [
+            "Muchas personas conciben y tienen embarazos saludables bien entrados los treinta y a principios de los cuarenta. Al mismo tiempo, la fertilidad comienza a descender gradualmente a mediados y finales de los treinta y de forma más notable en los cuarenta, lo que puede implicar que lleve más tiempo concebir y que el riesgo de aborto espontáneo aumente poco a poco.",
+            "Los patrones del ciclo también pueden cambiar de forma sutil mucho antes de que cesen los periodos. Hacia finales de los treinta o en los cuarenta, la fase folicular suele acortarse primero, haciendo los ciclos unos días más cortos antes de volverse más largos, irregulares o abundantes durante la perimenopausia, la transición previa a la menopausia."
+          ],
+          "bullets": [
+            "Adolescencia: los ciclos pueden ser irregulares mientras la ovulación se va consolidando.",
+            "Veinte y principios de los treinta: ciclos habitualmente más estables y mayor fertilidad promedio.",
+            "Mediados y finales de los treinta y cuarenta: descenso gradual de la fertilidad; los ciclos pueden acortarse primero y luego volverse irregulares.",
+            "Perimenopausia: la ovulación impredecible significa que el embarazo sigue siendo posible hasta que se confirme la menopausia."
+          ]
+        },
+        {
+          "heading": "Menopausia y anticoncepción durante las transiciones",
+          "paragraphs": [
+            "La menopausia se alcanza cuando han pasado 12 meses completos seguidos sin menstruación, sin otra causa médica. Para la mayoría de las personas esto ocurre hacia finales de los cuarenta o principios de los cincuenta, aunque puede llegar antes por genética, cirugía o tratamientos médicos.",
+            "Durante la perimenopausia, los periodos irregulares hacen que las predicciones del ciclo sean mucho menos fiables. Como todavía puede darse una ovulación ocasional de forma inesperada, quienes no desean un embarazo deben seguir usando un método anticonceptivo fiable hasta que un profesional de la salud confirme que es seguro dejarlo."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Planificar a tu propio ritmo",
+          "paragraphs": [
+            "Saber cómo evoluciona la fertilidad sirve para darte opciones, nunca para generar pánico. Ya sea que quieras tener hijos pronto, prefieras esperar, tengas dudas o sepas que nunca quieres tener hijos, entender tu propia línea de tiempo te ayuda a tomar decisiones acordes con tu vida.",
+            "Si tienes preguntas sobre planificación familiar, congelación de óvulos, menopausia temprana en tu familia o cambios notables en tus ciclos a cualquier edad, un profesional médico, una matrona o un especialista en fertilidad puede repasar tus opciones contigo con claridad y sin presiones. Esta es información general, no un diagnóstico personal."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "La fertilidad cambia de forma gradual a lo largo de la vida en lugar de caer de la noche a la mañana en un cumpleaños concreto.",
+        "Los ciclos suelen estabilizarse en los veinte y principios de los treinta, y cambiar gradualmente hacia finales de los treinta y en los cuarenta conforme disminuye la reserva ovárica.",
+        "Los ciclos irregulares en la adolescencia o la perimenopausia hacen más difícil predecir la ovulación, por lo que aún puede haber embarazo.",
+        "Un profesional médico o especialista en fertilidad puede ofrecerte orientación personalizada sobre planificación familiar o cambios del ciclo a cualquier edad."
+      ]
+    },
+    "fr": {
+      "title": "Comment la fertilité évolue au fil du temps",
+      "summary": "La fertilité et les cycles évoluent naturellement tout au long de la vie, des années de mise en place à l’adolescence et dans la vingtaine jusqu’aux changements progressifs de la trentaine, de la quarantaine et de la ménopause.",
+      "sections": [
+        {
+          "heading": "Pourquoi la réserve d’ovules évolue toute la vie",
+          "paragraphs": [
+            "Les personnes qui ont des ovaires naissent avec l’ensemble des follicules ovariens qu’elles auront au cours de leur vie. À partir de la puberté, un groupe de follicules commence à se développer à chaque cycle : généralement un seul arrive à maturité et est libéré à l’ovulation, tandis que les autres disparaissent naturellement. Au fil des décennies, le nombre total d’ovules comme la proportion d’ovules ayant des chromosomes typiques diminuent progressivement.",
+            "Cette évolution est une étape normale de la biologie humaine, pas une falaise soudaine au détour d’un anniversaire précis. Le rythme de chaque personne dépend de sa génétique, de sa santé générale et de son parcours de vie ; les grandes tendances par âge décrivent donc des moyennes et non un compte à rebours personnel."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "À l’adolescence et dans la vingtaine",
+          "paragraphs": [
+            "Durant les premières années suivant les premières règles, les cycles sont souvent irréguliers parce que le dialogue hormonal entre le cerveau et les ovaires continue de mûrir et que tous les cycles ne comportent pas d’ovulation. Malgré tout, une grossesse reste possible dès qu’une ovulation a lieu.",
+            "Dans la vingtaine et au début de la trentaine, les cycles trouvent généralement leur rythme personnel le plus prévisible, et la fertilité biologique moyenne est à son niveau le plus élevé. Suivre son cycle durant ces années permet de se constituer un repère précieux sur ce qui est habituel pour son corps."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Dans la trentaine et la quarantaine",
+          "paragraphs": [
+            "Beaucoup de personnes conçoivent et vivent des grossesses en pleine santé bien avancées dans la trentaine ou au début de la quarantaine. En même temps, la fertilité diminue progressivement à partir du milieu ou de la fin de la trentaine, puis plus nettement dans la quarantaine, ce qui peut allonger le temps nécessaire pour concevoir et faire monter peu à peu le risque de fausse couche.",
+            "L’allure des cycles change aussi souvent de façon subtile bien avant l’arrêt des règles. Vers la fin de la trentaine ou dans la quarantaine, la phase folliculaire a souvent tendance à se raccourcir en premier, rendant les cycles plus courts de quelques jours avant qu’ils ne deviennent plus longs, espacés ou abondants pendant la périménopause, la phase de transition vers la ménopause."
+          ],
+          "bullets": [
+            "Adolescence : cycles parfois irréguliers le temps que l’ovulation s’installe.",
+            "Vingtaine et début de trentaine : cycles généralement plus stables et fertilité moyenne la plus élevée.",
+            "Milieu à fin de trentaine et quarantaine : baisse progressive de la fertilité ; cycles parfois plus courts d’abord, puis plus irréguliers.",
+            "Périménopause : une ovulation imprévisible signifie qu’une grossesse reste possible tant que la ménopause n’est pas confirmée."
+          ]
+        },
+        {
+          "heading": "Ménopause et contraception pendant les transitions",
+          "paragraphs": [
+            "On parle de ménopause lorsqu’il s’est écoulé 12 mois complets d’affilée sans règles, en l’absence d’autre cause médicale. Pour la majorité des personnes, cela arrive vers la fin de la quarantaine ou le début de la cinquantaine, même si elle peut survenir plus tôt pour des raisons génétiques, chirurgicales ou liées à certains traitements.",
+            "Pendant la périménopause, des règles irrégulières rendent les prévisions de cycle beaucoup moins fiables. Comme une ovulation ponctuelle peut encore se produire par surprise, les personnes qui ne souhaitent pas de grossesse doivent continuer d’utiliser une contraception fiable jusqu’à ce qu’un professionnel de santé confirme qu’elle peut être arrêtée sans risque."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Planifier selon tes propres choix",
+          "paragraphs": [
+            "Comprendre comment la fertilité évolue sert à t’offrir des options, jamais à créer de la panique. Que tu veuilles des enfants bientôt, que tu préfères attendre, que tu hésites encore ou que tu saches ne pas en vouloir, connaître ces repères t’aide à faire des choix alignés avec ta vie.",
+            "Si tu as des questions sur un projet parental, la préservation d’ovocytes, une ménopause précoce dans ta famille ou des changements notables dans tes cycles à n’importe quel âge, un médecin, une sage-femme ou un spécialiste de la fertilité peut présenter tes options clairement et sans pression. Ces informations sont générales et ne remplacent pas un diagnostic personnel."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "La fertilité évolue progressivement au fil de la vie, sans chuter du jour au lendemain à un anniversaire précis.",
+        "Les cycles sont souvent plus réguliers dans la vingtaine et au début de la trentaine, puis évoluent peu à peu vers la fin de la trentaine et dans la quarantaine à mesure que la réserve d’ovules baisse.",
+        "Les cycles irréguliers à l’adolescence ou en périménopause rendent l’ovulation plus difficile à prévoir : une grossesse reste donc possible.",
+        "Un médecin ou un spécialiste de la fertilité peut t’offrir un accompagnement personnalisé pour tes projets ou tes changements de cycle à tout âge."
+      ]
+    },
+    "tr": {
+      "title": "Doğurganlık zaman içinde nasıl değişir",
+      "summary": "Doğurganlık ve döngü örüntüleri yaşam boyunca doğal olarak evrilir; ergenlik ve yirmili yaşlardaki oturma sürecinden otuzlu ve kırklı yaşlardaki kademeli değişimlere ve menopoza kadar uzanır.",
+      "sections": [
+        {
+          "heading": "Yumurta rezervi yaşam boyunca neden değişir",
+          "paragraphs": [
+            "Yumurtalıkları olan kişiler, hayatları boyunca sahip olacakları tüm yumurta folikülleriyle birlikte doğarlar. Ergenlikten itibaren her döngüde bir grup folikül gelişmeye başlar; genellikle biri olgunlaşıp yumurtlar, geri kalanlar ise doğal olarak gerileyip kaybolur. On yıllar içinde hem toplam yumurta sayısı hem de tipik kromozom yapısına sahip yumurtaların oranı kademeli olarak azalır.",
+            "Bu değişim insan biyolojisinin normal bir parçasıdır, belirli bir doğum gününde aniden düşülen bir uçurum değildir. Herkesin zaman çizelgesi genetik yapı, genel sağlık ve yaşam etkenleriyle şekillenir; bu yüzden geniş yaş örüntüleri kişisel bir geri sayımı değil, genel ortalamaları anlatır."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Ergenlik ve yirmili yaşlar",
+          "paragraphs": [
+            "İlk reglden sonraki ilk birkaç yılda beyin-yumurtalık hormon döngüsü hâlâ olgunlaşmakta olduğundan ve her döngüde yumurtlama gerçekleşmediğinden döngüler çoğu zaman düzensizdir. Buna rağmen yumurtlama gerçekleştiği her an gebelik yine de mümkündür.",
+            "Yirmili yaşlarda ve otuzların başında döngüler genellikle en öngörülebilir kişisel ritmine oturur ve genel biyolojik doğurganlık çoğunlukla en yüksek düzeyindedir. Bu yıllarda takip yapmak, senin için neyin normal hissettirdiğine dair faydalı bir temel oluşturur."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Otuzlu ve kırklı yaşlar",
+          "paragraphs": [
+            "Birçok kişi otuzlu yaşlarının ortasından sonlarına ve kırklı yaşlarının başlarına kadar gebe kalır ve sağlıklı gebelikler yaşar. Aynı zamanda doğurganlık otuzların ortasından sonlarına doğru kademeli olarak, kırklı yaşlarda ise daha belirgin biçimde azalmaya başlar; bu da gebe kalmanın daha uzun sürebileceği ve düşük riskinin yavaşça artabileceği anlamına gelir.",
+            "Döngü örüntüleri de regller kesilmeden çok önce ince biçimde değişebilir. Otuzlarının sonlarında veya kırklı yaşlarında önce foliküler faz kısalıp döngüleri birkaç gün sıkılaştırabilir; ardından menopoza giden geçiş dönemi olan perimenopozda döngüler uzayabilir, atlayabilir veya daha yoğun hâle gelebilir."
+          ],
+          "bullets": [
+            "Ergenlik: yumurtlama düzene otururken döngüler düzensiz olabilir.",
+            "Yirmili yaşlar ve otuzların başı: genellikle daha istikrarlı döngüler ve ortalama olarak en yüksek doğurganlık.",
+            "Otuzların ortasından sonuna ve kırklı yaşlar: doğurganlıkta kademeli azalma; döngüler önce kısalıp sonra düzensizleşebilir.",
+            "Perimenopoz: öngörülemeyen yumurtlama nedeniyle menopoz kesinleşene kadar gebelik hâlâ mümkündür."
+          ]
+        },
+        {
+          "heading": "Menopoz ve geçiş dönemlerinde korunma",
+          "paragraphs": [
+            "Başka bir tıbbi neden olmaksızın art arda tam 12 ay boyunca regl görmediğinde menopoza ulaşılmış olur. Çoğu kişi için bu kırklı yaşların sonlarında veya ellili yaşların başlarında gerçekleşir; ancak genetik nedenler, ameliyatlar veya tıbbi tedaviler yüzünden daha erken de görülebilir.",
+            "Perimenopoz döneminde düzensiz regller döngü tahminlerini çok daha az güvenilir hâle getirir. Beklenmedik aralıklarla yumurtlama hâlâ gerçekleşebileceği için hamile kalmak istemeyen kişilerin, bir sağlık uzmanı bırakmanın güvenli olduğunu doğrulayana dek güvenilir bir korunma yöntemi kullanmayı sürdürmesi gerekir."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Kendi koşullarında plan yapmak",
+          "paragraphs": [
+            "Doğurganlığın nasıl değiştiğini bilmek sana panik değil, seçenek sunmak içindir. İster yakında çocuk sahibi olmak iste, ister beklemeyi um, ister kararsız ol, ister hiç çocuk istemediğinden emin ol; kendi zaman çizelgeni anlamak hayatına uyan seçimler yapmana yardımcı olur.",
+            "Aile planlaması, yumurta dondurma, ailende erken menopoz öyküsü veya herhangi bir yaşta döngülerindeki belirgin değişiklikler hakkında soruların varsa bir doktor, ebe veya üreme sağlığı uzmanı seçeneklerini baskı olmadan ve net biçimde seninle konuşabilir. Bu yazı genel bilgilendirmedir, kişisel bir tanı değildir."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Doğurganlık tek bir doğum gününde bir gecede düşmek yerine yaşam boyunca kademeli olarak değişir.",
+        "Döngüler yirmili yaşlarda ve otuzların başında genellikle oturur; yumurta rezervi azaldıkça otuzların sonunda ve kırklı yaşlarda yavaşça değişir.",
+        "Ergenlik veya perimenopozdaki düzensiz döngüler yumurtlamayı öngörmeyi zorlaştırır, bu yüzden gebelik yine de oluşabilir.",
+        "Bir doktor veya üreme sağlığı uzmanı, her yaşta aile planlaması veya döngü değişiklikleri konusunda sana özel rehberlik sunabilir."
+      ]
+    },
+    "ru": {
+      "title": "Как фертильность меняется со временем",
+      "summary": "Фертильность и характер цикла естественно меняются на протяжении жизни: от становления в подростковом возрасте и двадцати лет через постепенные сдвиги в тридцать и сорок до менопаузы.",
+      "sections": [
+        {
+          "heading": "Почему запас яйцеклеток меняется в течение жизни",
+          "paragraphs": [
+            "Люди с яичниками рождаются сразу со всеми фолликулами, которые у них когда-либо будут. Начиная с полового созревания в каждом цикле запускается развитие группы фолликулов: обычно один созревает и овулирует, а остальные естественно угасают. С десятилетиями постепенно уменьшается как общее количество яйцеклеток, так и доля яйцеклеток с типичным набором хромосом.",
+            "Это естественная часть биологии человека, а не резкий обрыв в какой-то конкретный день рождения. Индивидуальный график каждого человека формируется под влиянием генетики, общего здоровья и жизненных факторов, поэтому возрастные закономерности описывают лишь средние тенденции, а не личный обратный отсчёт."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Подростковый возраст и двадцать с небольшим",
+          "paragraphs": [
+            "В первые несколько лет после самой первой менструации циклы нередко бывают нерегулярными, потому что гормональная связь между мозгом и яичниками ещё созревает и не в каждом цикле происходит овуляция. Тем не менее беременность всё равно возможна всякий раз, когда овуляция случается.",
+            "В двадцать с лишним и начале тридцати циклы обычно выходят на свой самый предсказуемый личный ритм, а общая биологическая фертильность, как правило, находится на самом высоком уровне. Отслеживание цикла в эти годы помогает сформировать полезное представление о том, что является нормой именно для тебя."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Тридцать и сорок лет",
+          "paragraphs": [
+            "Многие люди беременеют и вынашивают здоровые беременности далеко за тридцать и в начале сорока. В то же время фертильность начинает постепенно снижаться в возрасте от середины до конца тридцати лет и более заметно после сорока, из-за чего зачатие может занимать больше времени, а риск выкидыша плавно возрастает.",
+            "Характер цикла тоже может тонко меняться задолго до прекращения менструаций. Ближе к концу тридцати или в сорок лет сначала нередко укорачивается фолликулярная фаза, делая циклы на несколько дней короче, прежде чем позже, в период перименопаузы перед менопаузой, они станут длиннее, начнут пропускаться или станут обильнее."
+          ],
+          "bullets": [
+            "Подростковый возраст: циклы могут быть нерегулярными, пока устанавливается овуляция.",
+            "Двадцать и начало тридцати: обычно более ровные циклы и самая высокая средняя фертильность.",
+            "Возраст от середины до конца тридцати и сорок лет: постепенное снижение фертильности; циклы сначала могут становиться короче, а затем нерегулярными.",
+            "Перименопауза: непредсказуемая овуляция означает, что беременность всё ещё возможна, пока менопауза не подтверждена."
+          ]
+        },
+        {
+          "heading": "Менопауза и контрацепция в переходный период",
+          "paragraphs": [
+            "Менопауза наступает тогда, когда менструаций нет 12 полных месяцев подряд при отсутствии другой медицинской причины. У большинства людей это происходит ближе к пятидесяти или в начале пятидесяти лет, хотя может наступить и раньше из-за генетики, операций или медицинского лечения.",
+            "В период перименопаузы нерегулярные месячные делают прогнозы цикла гораздо менее точными. Поскольку редкие овуляции всё ещё могут происходить неожиданно, людям, которые не хотят забеременеть, стоит продолжать пользоваться надёжной контрацепцией, пока врач не подтвердит, что её безопасно прекратить."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Планирование на своих условиях",
+          "paragraphs": [
+            "Знание о том, как меняется фертильность, нужно для того, чтобы дать тебе выбор, а не вызывать панику. Независимо от того, хочешь ли ты детей скоро, планируешь отложить это на потом, ещё сомневаешься или точно знаешь, что не хочешь детей, понимание своих ориентиров помогает принимать решения в согласии со своей жизнью.",
+            "Если у тебя есть вопросы о планировании семьи, заморозке яйцеклеток, ранней менопаузе в семье или заметных изменениях цикла в любом возрасте, врач, акушерка или репродуктолог спокойно и без давления разберут с тобой все варианты. Это общая информация, а не индивидуальный диагноз."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Фертильность меняется постепенно на протяжении жизни, а не обрывается за одну ночь в конкретный день рождения.",
+        "Циклы часто стабилизируются в двадцать и начале тридцати, а затем плавно меняются к концу тридцати и в сорок лет по мере уменьшения запаса яйцеклеток.",
+        "Нерегулярные циклы в подростковом возрасте и перименопаузе затрудняют прогноз овуляции, но беременность остаётся возможной.",
+        "Врач или репродуктолог может дать индивидуальные рекомендации по планированию семьи или изменениям цикла в любом возрасте."
+      ]
+    }
+  }
+}

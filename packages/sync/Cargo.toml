@@ -1,0 +1,30 @@
+[package]
+name = "menstrual-sync"
+version.workspace = true
+edition = "2021"
+license-file = "../../LICENSE.md"
+publish = false
+description = "Iroh P2P transport for Süvea snapshot sync"
+
+[dependencies]
+# P2P QUIC transport: dial-by-public-key, hole punching, relay fallback.
+# 0.98: iroh-base pins ed25519-dalek =3.0.0-pre.6 (the pre.1 pinned by 0.97
+# does not compile against the final pkcs8 0.11 API).
+iroh = "0.98"
+tokio = { version = "1", features = ["rt", "macros", "io-util", "sync", "time"] }
+# Pairing code KDF + connection-bound proofs (pure Rust).
+argon2 = { version = "0.5", features = ["zeroize"] }
+hmac = "0.12"
+sha2 = "0.10"
+rand = "0.8"
+subtle = "2"
+zeroize = "1.8"
+# Device names are never cut inside an emoji.
+unicode-segmentation = "1.13"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "time", "sync"] }
+
+# Real-data-model convergence test: CRDT docs behind the SnapshotStore trait.
+menstrual-core = { path = "../core" }
+chrono = "0.4"

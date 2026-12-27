@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path fill="var(--il-bg-1)" d="M22 86C16 44 56 12 104 14C154 16 188 48 184 90C180 130 144 150 98 148C52 146 26 126 22 86Z"/><circle cx="146" cy="48" r="20" fill="var(--il-sun)"/>
+  <g transform="translate(34 138) rotate(-18) scale(0.7)"><path fill="var(--il-c)" d="M0 0C-30-18-34-62-6-100C22-78 28-30 0 0Z"/><path fill="var(--il-c-s)" d="M0 0C-2-34-10-70-6-100C22-78 28-30 0 0Z"/></g>
+  <g transform="translate(168 140) rotate(24) scale(0.6)"><path fill="var(--il-d)" d="M0 0C-30-18-34-62-6-100C22-78 28-30 0 0Z"/><path fill="var(--il-d-s)" d="M0 0C-2-34-10-70-6-100C22-78 28-30 0 0Z"/></g>
+  <g transform="translate(84 86) rotate(-10) scale(1.1)"><path fill="var(--il-red-s)" d="M-11-54H11L8-34H-8Z"/><path fill="var(--il-red-l)" d="M-34-24C-34-34-24-38-10-40H10C24-38 34-34 34-24V28C34 38 26 42 0 42S-34 38-34 28Z"/><path fill="var(--il-red)" d="M20-37C30-35 34-31 34-24V28C34 38 26 42 0 42C20 34 26 0 20-37Z" opacity=".5"/><path stroke="var(--il-red)" stroke-width="3" d="M-18-20V28M0-22V30M16-20V28"/></g>
+  <g transform="translate(142 116) scale(1.1)"><path stroke="var(--il-c-s)" stroke-width="5" d="M14-14C30-18 30 8 12 5"/><path fill="var(--il-c)" d="M-16-22H16V4C16 12 10 16 0 16S-16 12-16 4Z"/><path fill="var(--il-c-s)" d="M6-22H16V4C16 12 10 16 0 16C6 10 8 0 6-22Z"/><path stroke="var(--il-line)" stroke-width="2" d="M-6-30q-5-6 0-12t0-12M6-30q-5-6 0-12t0-12" opacity=".7"/></g>
+</svg>

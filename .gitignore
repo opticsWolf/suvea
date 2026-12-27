@@ -1,0 +1,19 @@
+# Rust
+/target
+**/*.rs.bk
+Cargo.lock.bak
+
+# App output
+svea_export.json
+*.log
+
+# Runtime data dir (CRDT snapshot + SQLite cache)
+svea_data/
+target/debug/svea_data/
+
+# okfgraph (holds an access token)
+.okfgraph/
+
+# OS
+.DS_Store
+Thumbs.db

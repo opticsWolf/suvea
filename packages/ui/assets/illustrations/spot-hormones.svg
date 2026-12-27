@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path fill="var(--il-bg-1)" d="M22 86C16 44 56 12 104 14C154 16 188 48 184 90C180 130 144 150 98 148C52 146 26 126 22 86Z"/><circle cx="152" cy="42" r="17" fill="var(--il-sun)"/>
+  <path stroke="var(--il-a)" stroke-width="13" d="M26 104C48 104 56 44 82 44S112 112 134 112S164 86 178 86"/>
+  <path stroke="var(--il-red-l)" stroke-width="9" d="M26 80C50 80 58 118 82 118S118 60 138 60S166 98 178 104"/>
+  <circle cx="82" cy="44" r="11" fill="var(--il-a-s)"/><circle cx="82" cy="44" r="5" fill="var(--il-sun)"/>
+  <circle cx="134" cy="112" r="11" fill="var(--il-a-s)"/><circle cx="134" cy="112" r="5" fill="var(--il-sun)"/>
+  <circle cx="82" cy="118" r="11" fill="var(--il-red)"/><circle cx="82" cy="118" r="5" fill="var(--il-sun)"/>
+  <circle cx="138" cy="60" r="11" fill="var(--il-red)"/><circle cx="138" cy="60" r="5" fill="var(--il-sun)"/>
+  <g fill="var(--il-line)"><circle cx="108" cy="34" r="3.5"/><circle cx="54" cy="56" r="3"/><circle cx="56" cy="128" r="3.5"/><circle cx="110" cy="132" r="3"/><circle cx="164" cy="126" r="3.5"/></g>
+</svg>

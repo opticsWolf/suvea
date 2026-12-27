@@ -1,0 +1,538 @@
+{
+  "id": "c05-abortion",
+  "section": "health",
+  "icon": "heart",
+  "triggers": [
+    "insights"
+  ],
+  "disclaimer": "health_facts",
+  "quiet": true,
+  "sources": [
+    "who",
+    "acog",
+    "nhs"
+  ],
+  "art": "scene-your-decision",
+  "section_art": [
+    "spot-care",
+    "spot-two-ways",
+    "spot-talk",
+    "spot-recovery",
+    "spot-call",
+    "spot-company"
+  ],
+  "color": "l",
+  "locales": {
+    "en": {
+      "title": "Abortion: clear, factual information",
+      "summary": "An abortion is a common medical way to end a pregnancy. Whether you are weighing your options, recovering, supporting someone, or looking for facts, this guide explains care and when to get help.",
+      "sections": [
+        {
+          "heading": "What an abortion is",
+          "paragraphs": [
+            "An abortion ends a pregnancy using medicines or a medical procedure. It is a common health service worldwide. According to the World Health Organization, abortion is very safe when carried out with a recommended method suited to the stage of pregnancy, by someone with the needed information or skills.",
+            "People of every age, gender, and life situation have abortions, and no reason is needed here. Whether you are deciding, have had an abortion, have experienced a miscarriage, or are curious, you deserve calm, accurate facts without judgment."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Two ways: medicines or a procedure",
+          "paragraphs": [
+            "A medication abortion uses two prescribed medicines. Mifepristone stops the pregnancy from growing and prepares the uterus; misoprostol (a hormone-like medicine called a prostaglandin) causes cramping and bleeding so pregnancy tissue leaves the body. Depending on the stage of pregnancy and local services, this happens in a clinic or at home with medical guidance.",
+            "A procedural abortion (sometimes called surgical) is usually a same-day clinic visit. Earlier in pregnancy, vacuum aspiration uses a thin tube through the cervix (the opening of the uterus) and gentle suction under local numbing, sedation, or anesthesia. No cut is needed. Later on, dilation and evacuation uses suction and instruments. Which method is possible depends on how far along the pregnancy is, your health, and where you live."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Finding good advice and care",
+          "paragraphs": [
+            "Feeling unsure is fine. Continuing a pregnancy, adoption, and abortion are all options, and nobody else may push or decide for you. Earlier care carries lower risk and more options, so asking early helps. Laws, time limits, and whether counseling is required differ between countries and change over time. Check with a doctor, midwife, recognized counseling service, or an official health website.",
+            "Some places look like neutral clinics or advice centers while trying to talk people out of abortion. Checking who runs a service helps you spot them:"
+          ],
+          "bullets": [
+            "Vague names like pregnancy resource or options centers that avoid saying whether they provide or refer for abortion care.",
+            "Free pregnancy tests or ultrasounds offered by staff who are not licensed medical professionals.",
+            "Pressure or false medical claims, such as saying abortion causes breast cancer, depression, or infertility."
+          ]
+        },
+        {
+          "heading": "Afterwards: your body and your cycle",
+          "paragraphs": [
+            "Belly cramps for a few days and bleeding or spotting from several days up to a few weeks are normal; sanitary pads make it easier to see how much you are bleeding. Your next period usually returns in 4 to 6 weeks, though ovulation can return sooner, in rare cases after about ten days. Pregnancy is therefore possible before your next period. If your period is not back after two months, ask a doctor.",
+            "An uncomplicated abortion does not normally harm future fertility or later pregnancies. Because your hormone rhythm takes time to settle, your first few cycles can vary, so cycle-app forecasts may be off for a while."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "When to get help quickly",
+          "paragraphs": [
+            "Serious complications are uncommon and treatable when caught early. Call your emergency number or go to an emergency clinic right away for heavy bleeding, fainting, or severe symptoms (do not drive yourself), and contact your clinic or doctor promptly for other warning signs:"
+          ],
+          "bullets": [
+            "Emergency: very heavy bleeding that soaks two or more large (maxi) pads per hour, for two hours in a row.",
+            "Emergency: fainting.",
+            "Fever (above 38 °C / 100.4 °F) or chills.",
+            "Strong belly or back pain that does not get better with pain medicine.",
+            "Unusual or foul-smelling vaginal discharge.",
+            "Flu-like symptoms or feeling unwell for more than 24 hours.",
+            "Little or no bleeding within 24 hours of the second medicine.",
+            "Still feeling pregnant after about a week."
+          ]
+        },
+        {
+          "heading": "Feelings and support",
+          "paragraphs": [
+            "Relief, sadness, both at once, or feeling neutral are all normal. No particular feeling is expected, and abortion does not increase the risk of later mental health conditions. A trusted friend, doctor, or neutral counseling service can offer space to talk. If you are supporting someone else, listen without pushing, respect their privacy, and ask what practical help feels welcome.",
+            "What you write down in Süvea is always up to you. How your entries are protected is explained in the article “Your data, your privacy”. This article is general information, not personal medical advice."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Abortion is common and very safe when done with a WHO-recommended method suited to the stage of pregnancy.",
+        "The two options are medicines or a medical procedure; which fits depends on stage of pregnancy, health, and local care.",
+        "Periods usually return in 4 to 6 weeks, pregnancy is possible before then, and an uncomplicated abortion does not normally harm fertility.",
+        "Get urgent help for heavy bleeding (two or more large pads an hour for two hours), fever above 38 °C / 100.4 °F, severe pain, unusual discharge, fainting, or ongoing pregnancy signs."
+      ],
+      "daily": []
+    },
+    "de": {
+      "title": "Schwangerschaftsabbruch: sachliche Informationen",
+      "summary": "Ein Schwangerschaftsabbruch ist ein häufiger medizinischer Weg, eine Schwangerschaft zu beenden. Ob du überlegst, dich erholst, jemanden begleitest oder Fakten suchst: Hier erfährst du das Wichtigste.",
+      "sections": [
+        {
+          "heading": "Was ein Schwangerschaftsabbruch ist",
+          "paragraphs": [
+            "Ein Schwangerschaftsabbruch, im Alltag oft auch Abtreibung genannt, beendet eine Schwangerschaft mit Medikamenten oder durch einen medizinischen Eingriff. Weltweit gehört er zu den häufigen medizinischen Behandlungen. Laut Weltgesundheitsorganisation (WHO) ist er sehr sicher, wenn eine empfohlene Methode passend zur Schwangerschaftswoche von jemandem mit den nötigen Fachkenntnissen durchgeführt wird.",
+            "Menschen jeden Alters und in ganz unterschiedlichen Lebenslagen haben einen Schwangerschaftsabbruch; niemand schuldet dafür Gründe. Ob du entscheidest, einen Abbruch oder eine Fehlgeburt erlebt hast oder dich informierst: Du verdienst ruhige, sachliche Fakten ohne Urteil."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Zwei Wege: Medikamente oder ein Eingriff",
+          "paragraphs": [
+            "Beim medikamentösen Abbruch verschreibt eine Ärztin oder ein Arzt zwei Wirkstoffe. Mifepriston stoppt die Weiterentwicklung der Schwangerschaft und bereitet die Gebärmutter vor; ein Prostaglandin (meist Misoprostol) löst Krämpfe und Blutungen aus, sodass das Schwangerschaftsgewebe abgeht. Je nach Schwangerschaftswoche und Wohnort geschieht das in einer Praxis oder mit ärztlicher Begleitung zu Hause.",
+            "Ein operativer Abbruch erfolgt meist ambulant am selben Tag. Früher in der Schwangerschaft ist die Absaugmethode üblich: Unter örtlicher Betäubung, Sedierung oder Kurznarkose entfernt ein dünnes Röhrchen durch den Gebärmutterhals das Gewebe sanft, ohne äußeren Schnitt. Später kommen Absaugung und Instrumente zum Einsatz. Welche Methode infrage kommt, hängt von Schwangerschaftswoche, Gesundheit und örtlichem Angebot ab."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Gute Beratung und Hilfe finden",
+          "paragraphs": [
+            "Unsicher zu sein ist völlig in Ordnung. Die Schwangerschaft fortzusetzen, eine Adoption und ein Schwangerschaftsabbruch sind alle möglichen Wege, und niemand darf dich drängen. Frühe Versorgung ist medizinisch risikoärmer und lässt mehr Spielraum, daher hilft frühzeitiges Nachfragen. Gesetze, Fristen und Beratungsregeln unterscheiden sich zwischen Ländern und ändern sich. Verlässliche Infos geben Ärztinnen, Ärzte, Hebammen, anerkannte Beratungsstellen oder offizielle Gesundheitsportale.",
+            "Manche Stellen wirken wie neutrale Beratung, versuchen aber, Menschen von einem Abbruch abzubringen. Daran erkennst du sie:"
+          ],
+          "bullets": [
+            "Vage Namen, die offenlassen, ob dort medizinisch beraten oder an Praxen verwiesen wird.",
+            "Kostenlose Tests oder Ultraschall ohne approbiertes medizinisches Fachpersonal.",
+            "Druck oder falsche medizinische Behauptungen, etwa die unzutreffende Aussage, ein Abbruch verursache Brustkrebs, Depressionen oder Unfruchtbarkeit."
+          ]
+        },
+        {
+          "heading": "Danach: dein Körper und dein Zyklus",
+          "paragraphs": [
+            "Unterleibskrämpfe für einige Tage und Blutungen oder Schmierblutungen über einige Tage bis mehrere Wochen sind normal; mit Binden siehst du gut, wie stark du blutest. Die nächste Periode kommt meist nach vier bis sechs Wochen. Ein Eisprung ist jedoch schon früher möglich, vereinzelt bereits ab zehn Tagen. Eine neue Schwangerschaft kann daher schon vor der nächsten Periode eintreten. Ist die Periode nach zwei Monaten noch nicht da, lass das ärztlich abklären.",
+            "Ein komplikationsloser Schwangerschaftsabbruch schadet nach aktuellem Wissensstand der späteren Fruchtbarkeit normalerweise nicht. Weil sich die Hormone neu einspielen, können die ersten Zyklen abweichen und App-Vorhersagen vorübergehend ungenau sein."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Wann du schnell Hilfe holen solltest",
+          "paragraphs": [
+            "Schwere Komplikationen sind selten und früh gut behandelbar. Ruf bei sehr starken Blutungen, Ohnmacht oder schweren Beschwerden sofort den Notruf oder lass dich in eine Notaufnahme bringen (fahre nicht selbst). Melde dich bei anderen Warnzeichen rasch in deiner Praxis oder Klinik:"
+          ],
+          "bullets": [
+            "Notfall: sehr starke Blutungen, bei denen du zwei oder mehr große Binden pro Stunde durchblutest, zwei Stunden hintereinander.",
+            "Notfall: Ohnmacht.",
+            "Fieber über 38 °C oder Schüttelfrost.",
+            "Starke Unterbauch- oder Rückenschmerzen, die trotz Schmerzmitteln nicht nachlassen.",
+            "Ungewöhnlicher oder unangenehm riechender Ausfluss.",
+            "Grippeähnliche Beschwerden oder Unwohlsein länger als 24 Stunden.",
+            "Kaum oder keine Blutung innerhalb von 24 Stunden nach dem zweiten Medikament.",
+            "Anhaltende Schwangerschaftszeichen nach etwa einer Woche."
+          ]
+        },
+        {
+          "heading": "Gefühle und Unterstützung",
+          "paragraphs": [
+            "Erleichterung, Trauer, beides zugleich oder Neutralität: Alle Gefühle sind normal, keines wird erwartet, und ein Abbruch allein erhöht nicht das Risiko für spätere psychische Erkrankungen. Vertraute Menschen, Praxen oder neutrale Beratungsstellen können unterstützen. Wenn du jemanden begleitest, höre ohne Drängen zu, wahre die Vertraulichkeit und frage, was praktisch hilft.",
+            "Was du in Süvea festhältst, bestimmst allein du. Wie deine Einträge geschützt sind, steht im Artikel „Deine Daten, deine Privatsphäre“. Dieser Artikel bietet allgemeine Informationen und ersetzt keinen ärztlichen Rat."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Ein Schwangerschaftsabbruch ist häufig und bei einer von der WHO empfohlenen, fachgerechten Durchführung sehr sicher.",
+        "Es gibt Medikamente oder einen medizinischen Eingriff; was möglich ist, hängt von Schwangerschaftswoche, Gesundheit und Ort ab.",
+        "Die Periode kommt meist nach vier bis sechs Wochen, eine neue Schwangerschaft ist schon davor möglich, und ein komplikationsloser Abbruch schadet der Fruchtbarkeit normalerweise nicht.",
+        "Hole rasch ärztliche Hilfe oder rufe den Notruf bei sehr starken Blutungen (zwei oder mehr große Binden pro Stunde über zwei Stunden), Fieber über 38 °C, starken Schmerzen, auffälligem Ausfluss, Ohnmacht oder bleibenden Schwangerschaftszeichen."
+      ],
+      "daily": []
+    },
+    "it": {
+      "title": "Aborto e interruzione di gravidanza: informazioni chiare",
+      "summary": "L'interruzione di gravidanza è un modo medico comune per terminare una gravidanza. Che tu stia valutando le tue opzioni, recuperando, sostenendo qualcuno o cercando fatti chiari, qui trovi come funzionano le cure e quando chiedere aiuto.",
+      "sections": [
+        {
+          "heading": "Che cos'è un'interruzione di gravidanza",
+          "paragraphs": [
+            "Un'interruzione volontaria di gravidanza (IVG), spesso chiamata nel linguaggio quotidiano anche aborto, termina una gravidanza tramite farmaci o una procedura medica. È una prestazione sanitaria comune in tutto il mondo. Secondo l'Organizzazione Mondiale della Sanità (OMS), è molto sicura quando viene eseguita con un metodo raccomandato adatto alla fase della gravidanza, da qualcuno con le informazioni o competenze necessarie.",
+            "Persone di ogni età, genere e situazione di vita interrompono una gravidanza, e qui nessuno deve dare spiegazioni. Che tu stia decidendo, abbia vissuto un'interruzione di gravidanza o un aborto spontaneo, o voglia semplicemente informarti, meriti fatti calmi e accurati senza giudizio."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Due modalità: farmaci o procedura medica",
+          "paragraphs": [
+            "L'interruzione farmacologica utilizza due farmaci prescritti da un medico. Il mifepristone blocca lo sviluppo della gravidanza e prepara l'utero; il misoprostolo (un farmaco simile a un ormone chiamato prostaglandina) provoca crampi e sanguinamento affinché il tessuto della gravidanza venga espulso. A seconda della settimana di gravidanza e dei servizi locali, questo avviene in clinica o a casa con assistenza medica.",
+            "L'interruzione strumentale (a volte chiamata chirurgica) prevede di solito una visita ambulatoriale in giornata. Nelle prime fasi, l'aspirazione a vuoto utilizza un sottile tubicino attraverso la cervice (l'apertura dell'utero) e una leggera aspirazione, in anestesia locale, sedazione o anestesia generale, senza alcun taglio. Più avanti nella gravidanza si ricorre a dilatazione ed evacuazione con aspirazione e strumenti dedicati. Quale metodo sia disponibile dipende dalle settimane di gravidanza, dalla tua salute e da dove vivi."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Trovare consulenza e cure affidabili",
+          "paragraphs": [
+            "Avere dubbi è del tutto normale. Proseguire la gravidanza, l'adozione e l'interruzione di gravidanza sono tutte opzioni reali, e nessun altro può fare pressione o decidere al posto tuo. Rivolgersi presto ai servizi comporta rischi minori e più scelte, quindi chiedere informazioni in anticipo aiuta. Leggi, limiti di tempo ed eventuali colloqui richiesti variano da un Paese all'altro e cambiano nel tempo: verifica con un medico, un'ostetrica, un consultorio o servizio di consulenza riconosciuto oppure un sito sanitario ufficiale.",
+            "Alcuni centri hanno l'aspetto di cliniche o sportelli neutrali, ma cercano di dissuadere le persone dall'interrompere la gravidanza. Verificare chi gestisce il servizio aiuta a riconoscerli:"
+          ],
+          "bullets": [
+            "Nomi vaghi come centri di ascolto o supporto alla gravidanza che evitano di dire chiaramente se offrono o indirizzano a servizi per l'IVG.",
+            "Test di gravidanza o ecografie gratuiti proposti da personale che non è composto da professionisti sanitari abilitati.",
+            "Pressioni o false affermazioni mediche, per esempio sostenere che l'IVG causi tumore al seno, depressione o infertilità."
+          ]
+        },
+        {
+          "heading": "Dopo: il tuo corpo e il tuo ciclo",
+          "paragraphs": [
+            "Crampi addominali per qualche giorno e sanguinamento o spotting da alcuni giorni fino a qualche settimana sono normali; gli assorbenti esterni aiutano a vedere quanto stai sanguinando. Le mestruazioni tornano di solito entro un periodo da 4 a 6 settimane, ma l'ovulazione può riprendere prima, in rari casi già dopo circa dieci giorni. Una nuova gravidanza è quindi possibile prima delle mestruazioni successive. Se le mestruazioni non tornano dopo due mesi, chiedi a un medico.",
+            "Un'interruzione di gravidanza senza complicazioni normalmente non compromette la fertilità futura né le gravidanze successive. Poiché il ritmo ormonale ha bisogno di tempo per riassestarsi, i primi cicli possono variare e le previsioni dell'app potrebbero essere meno precise per un po'."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Quando chiedere aiuto rapidamente",
+          "paragraphs": [
+            "Le complicazioni gravi sono rare e curabili se riconosciute presto. Chiama il numero di emergenza o vai subito al pronto soccorso in caso di sanguinamento molto abbondante, svenimento o sintomi gravi (non guidare tu), e contatta tempestivamente la clinica o il medico per gli altri segnali di allarme:"
+          ],
+          "bullets": [
+            "Emergenza: sanguinamento molto abbondante che impregna due o più assorbenti grandi (maxi) all'ora per due ore consecutive.",
+            "Emergenza: svenimento.",
+            "Febbre (oltre 38 °C) o brividi.",
+            "Forte dolore al basso ventre o alla schiena che non migliora con gli antidolorifici.",
+            "Perdite vaginali insolite o maleodoranti.",
+            "Sintomi simil-influenzali o malessere generale per più di 24 ore.",
+            "Sanguinamento scarso o assente entro 24 ore dal secondo farmaco.",
+            "Continuare a percepire sintomi di gravidanza dopo circa una settimana."
+          ]
+        },
+        {
+          "heading": "Emozioni e supporto",
+          "paragraphs": [
+            "Sollievo, tristezza, entrambi insieme o una sensazione neutra sono tutti normali: non esiste un modo atteso di sentirsi, e un'interruzione di gravidanza non aumenta il rischio di futuri disturbi psicologici. Una persona di fiducia, un medico o un servizio di consulenza neutrale possono offrire uno spazio di ascolto. Se sostieni qualcuno, ascolta senza spingere, rispetta la sua riservatezza e chiedi quale aiuto pratico sia gradito.",
+            "Ciò che annoti su Süvea dipende sempre da te. Come vengono protetti i tuoi dati è spiegato nell'articolo «I tuoi dati, la tua privacy». Questo articolo fornisce informazioni generali e non sostituisce un parere medico personale."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "L'interruzione di gravidanza è comune e molto sicura quando viene eseguita con un metodo raccomandato dall'OMS adatto alla fase della gravidanza.",
+        "Le due opzioni sono farmaci o procedura medica; quale sia adatta dipende dalle settimane di gravidanza, dalla salute e dai servizi locali.",
+        "Le mestruazioni tornano di solito in un periodo da 4 a 6 settimane, una nuova gravidanza è possibile già prima e un'IVG senza complicazioni normalmente non compromette la fertilità.",
+        "Chiedi aiuto urgente per sanguinamento molto abbondante (due o più assorbenti grandi all'ora per due ore), febbre oltre 38 °C, dolore forte, perdite insolite, svenimento o sintomi di gravidanza persistenti."
+      ],
+      "daily": []
+    },
+    "es": {
+      "title": "Aborto e interrupción del embarazo: información clara",
+      "summary": "La interrupción del embarazo es una forma médica habitual de terminar un embarazo. Tanto si estás valorando tus opciones como si te recuperas, acompañas a alguien o buscas datos claros, aquí te explicamos cómo funciona la atención y cuándo pedir ayuda.",
+      "sections": [
+        {
+          "heading": "Qué es una interrupción del embarazo",
+          "paragraphs": [
+            "Una interrupción voluntaria del embarazo, llamada habitualmente aborto, termina un embarazo mediante medicamentos o un procedimiento médico. Es una atención sanitaria frecuente en todo el mundo. Según la Organización Mundial de la Salud (OMS), es muy segura cuando se realiza con un método recomendado adecuado al tiempo de gestación, por alguien con la información o la formación necesarias.",
+            "Personas de todas las edades, géneros y situaciones de vida interrumpen un embarazo, y aquí no hace falta dar motivos. Tanto si estás decidiendo, has pasado por una interrupción o un aborto espontáneo, o tienes curiosidad, mereces datos serenos y precisos sin juicios."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Dos vías: medicamentos o un procedimiento",
+          "paragraphs": [
+            "La interrupción con medicamentos usa dos fármacos recetados por un profesional de la salud. La mifepristona detiene el avance del embarazo y prepara el útero; el misoprostol (un medicamento similar a una hormona llamado prostaglandina) provoca cólicos y sangrado para que el tejido del embarazo salga del cuerpo. Según el tiempo de embarazo y los servicios locales, se realiza en una clínica o en casa con orientación médica.",
+            "La interrupción mediante procedimiento (a veces llamada quirúrgica) suele ser una consulta ambulatoria en el mismo día. En etapas tempranas, la aspiración por vacío usa un tubo fino a través del cuello uterino (la abertura del útero) y una succión suave con anestesia local, sedación o anestesia general, sin cortes. Más adelante, la dilatación y evacuación combina succión e instrumentos médicos. Qué método es posible depende de las semanas de embarazo, tu salud y el lugar donde vives."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Encontrar buena orientación y atención",
+          "paragraphs": [
+            "Sentir dudas está bien. Continuar el embarazo, la adopción y la interrupción son opciones reales, y nadie más puede presionarte ni decidir por ti. La atención más temprana conlleva menos riesgo y más opciones, así que consultar pronto ayuda. Las leyes, los plazos y si se exige asesoramiento varían entre países y cambian con el tiempo: infórmate con un profesional médico, una matrona, un servicio de orientación reconocido o un sitio web oficial de salud.",
+            "Algunos lugares parecen clínicas o centros de orientación neutrales, pero buscan disuadir de interrumpir el embarazo. Comprobar quién gestiona el servicio ayuda a identificarlos:"
+          ],
+          "bullets": [
+            "Nombres vagos como centros de ayuda o de opciones ante el embarazo que evitan aclarar si ofrecen atención para el aborto o derivan a ella.",
+            "Pruebas de embarazo o ecografías gratuitas ofrecidas por personas que no son profesionales sanitarios acreditados.",
+            "Presión o afirmaciones médicas falsas, por ejemplo decir que interrumpir un embarazo causa cáncer de mama, depresión o infertilidad."
+          ]
+        },
+        {
+          "heading": "Después: tu cuerpo y tu ciclo",
+          "paragraphs": [
+            "Los cólicos abdominales durante unos días y el sangrado o manchado desde varios días hasta unas semanas son normales; usar toallas menstruales facilita ver cuánto estás sangrando. El siguiente periodo suele volver en 4 a 6 semanas, aunque la ovulación puede regresar antes, en casos poco frecuentes después de unos diez días. Por eso es posible un nuevo embarazo antes del próximo periodo. Si tu periodo no ha vuelto tras dos meses, consulta con un profesional médico.",
+            "Una interrupción sin complicaciones normalmente no afecta la fertilidad futura ni embarazos posteriores. Como tu ritmo hormonal necesita tiempo para reajustarse, los primeros ciclos pueden variar y las predicciones de la app pueden ser imprecisas durante un tiempo."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Cuándo pedir ayuda con rapidez",
+          "paragraphs": [
+            "Las complicaciones graves son poco frecuentes y se tratan bien cuando se detectan a tiempo. Llama al número de emergencias o acude de inmediato a urgencias ante sangrado muy abundante, desmayo o síntomas graves (no conduzcas tú), y contacta pronto con tu clínica o profesional médico ante otras señales de alerta:"
+          ],
+          "bullets": [
+            "Urgencia: sangrado muy abundante que empapa dos o más toallas menstruales grandes (maxi) por hora durante dos horas seguidas.",
+            "Urgencia: desmayo.",
+            "Fiebre (por encima de 38 °C) o escalofríos.",
+            "Dolor fuerte en el abdomen o la espalda que no mejora con analgésicos.",
+            "Flujo vaginal inusual o con mal olor.",
+            "Síntomas parecidos a los de la gripe o malestar general durante más de 24 horas.",
+            "Sangrado escaso o ausente dentro de las 24 horas posteriores al segundo medicamento.",
+            "Seguir notando síntomas de embarazo después de aproximadamente una semana."
+          ]
+        },
+        {
+          "heading": "Emociones y apoyo",
+          "paragraphs": [
+            "Alivio, tristeza, ambas cosas a la vez o sentirte neutral son reacciones normales: no se espera ninguna emoción concreta, y una interrupción del embarazo no aumenta el riesgo de problemas de salud mental posteriores. Una persona de confianza, un profesional médico o un servicio de orientación neutral pueden ofrecer un espacio para hablar. Si acompañas a alguien, escucha sin presionar, respeta su privacidad y pregunta qué ayuda práctica le vendría bien.",
+            "Lo que anotes en Süvea siempre depende de ti. Cómo se protegen tus registros se explica en el artículo «Tus datos, tu privacidad». Este artículo ofrece información general y no sustituye el consejo médico personal."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "La interrupción del embarazo es frecuente y muy segura cuando se realiza con un método recomendado por la OMS adecuado a la etapa del embarazo.",
+        "Las dos opciones son medicamentos o un procedimiento médico; cuál encaja depende del tiempo de embarazo, tu salud y los servicios locales.",
+        "El periodo suele volver en 4 a 6 semanas, es posible un embarazo antes de entonces y una interrupción sin complicaciones normalmente no daña la fertilidad.",
+        "Busca ayuda urgente ante sangrado muy abundante (dos o más toallas menstruales grandes por hora durante dos horas), fiebre por encima de 38 °C, dolor fuerte, flujo inusual, desmayo o síntomas de embarazo que continúan."
+      ],
+      "daily": []
+    },
+    "fr": {
+      "title": "Interruption de grossesse (IVG) : des informations claires",
+      "summary": "L’interruption de grossesse est une manière médicale courante de mettre fin à une grossesse. Que tu réfléchisses à tes choix, que tu te remettes, que tu accompagnes quelqu’un ou que tu cherches des faits clairs, ce guide explique les soins et quand demander de l’aide.",
+      "sections": [
+        {
+          "heading": "Qu’est-ce qu’une interruption de grossesse",
+          "paragraphs": [
+            "Une interruption volontaire de grossesse (IVG), aussi souvent appelée avortement, met fin à une grossesse à l’aide de médicaments ou d’une intervention médicale. C’est un soin courant dans le monde entier. Selon l’Organisation mondiale de la Santé (OMS), elle est très sûre lorsqu’elle est réalisée selon une méthode recommandée adaptée au stade de la grossesse, par une personne disposant des informations ou des compétences nécessaires.",
+            "Des personnes de tout âge, de tout genre et dans toutes les situations de vie ont recours à une IVG, sans avoir à se justifier ici. Que tu sois en train de décider, que tu aies vécu une IVG ou une fausse couche, ou que tu te renseignes par curiosité, tu mérites des faits calmes et fiables, sans jugement."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Deux méthodes : médicaments ou intervention",
+          "paragraphs": [
+            "L’IVG médicamenteuse repose sur deux médicaments prescrits par un professionnel de santé. La mifépristone arrête le développement de la grossesse et prépare l’utérus ; le misoprostol (un médicament proche d’une hormone, appelé prostaglandine) provoque des crampes et des saignements afin que les tissus de la grossesse soient évacués. Selon le stade de la grossesse et les services locaux, cela se déroule en clinique ou à domicile avec un suivi médical.",
+            "L’IVG instrumentale (parfois appelée chirurgicale) a généralement lieu en ambulatoire, avec retour chez soi le jour même. En début de grossesse, l’aspiration utilise un fin tube introduit par le col de l’utérus (l’ouverture de l’utérus) pour aspirer délicatement les tissus sous anesthésie locale, sédation ou anesthésie générale, sans aucune incision. Plus tard dans la grossesse, une dilatation et évacuation associe aspiration et instruments médicaux. La méthode possible dépend de l’avancement de la grossesse, de ta santé et de l’offre locale."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Trouver des conseils et des soins fiables",
+          "paragraphs": [
+            "Hésiter est tout à fait normal. Poursuivre la grossesse, l’adoption et l’IVG sont toutes des options, et personne d’autre ne peut te pousser ou décider à ta place. Une prise en charge plus précoce comporte moins de risques et laisse davantage de choix, donc demander conseil tôt aide. Les lois, les délais et les règles d’accompagnement varient d’un pays à l’autre et évoluent : renseigne-toi auprès d’un médecin, d’une sage-femme, d’un centre de conseil reconnu ou d’un site officiel de santé.",
+            "Certaines structures se présentent comme des cliniques ou des services d’écoute neutres tout en cherchant à dissuader d’avoir recours à une IVG. Vérifier qui gère le service aide à les repérer :"
+          ],
+          "bullets": [
+            "Des noms vagues comme centre d’écoute ou d’options autour de la grossesse qui évitent de préciser s’ils proposent ou orientent vers l’IVG.",
+            "Des tests de grossesse ou échographies gratuits proposés par des personnes qui ne sont pas des professionnels de santé agréés.",
+            "Des pressions ou de fausses affirmations médicales, par exemple prétendre que l’IVG provoque le cancer du sein, la dépression ou l’infertilité."
+          ]
+        },
+        {
+          "heading": "Après : ton corps et ton cycle",
+          "paragraphs": [
+            "Des crampes abdominales pendant quelques jours et des saignements ou spottings durant de quelques jours à plusieurs semaines sont normaux ; les serviettes hygiéniques aident à évaluer l’abondance des saignements. Tes règles reviennent généralement au bout de 4 à 6 semaines, mais l’ovulation peut reprendre plus tôt, dans de rares cas après environ dix jours. Une nouvelle grossesse est donc possible avant le retour des règles. Si tes règles ne sont pas revenues après deux mois, demande avis à un médecin.",
+            "Une IVG sans complication ne nuit normalement ni à la fertilité future ni aux grossesses ultérieures. Comme ton rythme hormonal met un peu de temps à se rééquilibrer, les premiers cycles peuvent varier et les prévisions de l’application peuvent être moins fiables pendant quelque temps."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Quand demander de l’aide rapidement",
+          "paragraphs": [
+            "Les complications graves sont rares et se soignent bien lorsqu’elles sont prises tôt. Appelle le numéro d’urgence ou rends-toi immédiatement aux urgences en cas de saignements très abondants, d’évanouissement ou de symptômes graves (ne conduis pas toi-même), et contacte rapidement ta clinique ou ton médecin pour les autres signes d’alerte :"
+          ],
+          "bullets": [
+            "Urgence : des saignements très abondants qui traversent deux grandes serviettes hygiéniques (maxi) ou plus par heure, pendant deux heures d’affilée.",
+            "Urgence : évanouissement.",
+            "Fièvre (au-dessus de 38 °C) ou frissons.",
+            "Fortes douleurs au ventre ou au dos qui ne s’atténuent pas avec des antidouleurs.",
+            "Pertes vaginales inhabituelles ou malodorantes.",
+            "Symptômes pseudo-grippaux ou malaise général pendant plus de 24 heures.",
+            "Saignements faibles ou absents dans les 24 heures suivant le second médicament.",
+            "Continuer à ressentir des signes de grossesse après environ une semaine."
+          ]
+        },
+        {
+          "heading": "Émotions et soutien",
+          "paragraphs": [
+            "Soulagement, tristesse, les deux à la fois ou neutralité : tout est normal, aucun ressenti particulier n’est attendu, et l’IVG n’augmente pas le risque de troubles psychiques ultérieurs. Un proche de confiance, un médecin ou un service de conseil neutre peut offrir un espace d’écoute. Si tu accompagnes quelqu’un, écoute sans insister, respecte sa confidentialité et demande quelle aide pratique lui conviendrait.",
+            "Ce que tu notes dans Süvea dépend toujours de toi. La manière dont tes entrées sont protégées est expliquée dans l’article « Tes données, ta vie privée ». Cet article fournit des informations générales et ne remplace pas un avis médical personnel."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "L’IVG est courante et très sûre lorsqu’elle est réalisée selon une méthode recommandée par l’OMS adaptée au stade de la grossesse.",
+        "Les deux options sont les médicaments ou une intervention médicale ; le choix possible dépend du stade de la grossesse, de ta santé et des soins locaux.",
+        "Les règles reviennent en général en 4 à 6 semaines, une grossesse est possible avant, et une IVG sans complication ne nuit normalement pas à la fertilité.",
+        "Demande une aide urgente en cas de saignements très abondants (deux grandes serviettes ou plus par heure pendant deux heures), fièvre au-dessus de 38 °C, douleurs intenses, pertes inhabituelles, évanouissement ou signes de grossesse persistants."
+      ],
+      "daily": []
+    },
+    "tr": {
+      "title": "Gebeliğin sonlandırılması: açık ve güvenilir bilgiler",
+      "summary": "Gebeliğin sonlandırılması, bir gebeliği bitirmenin yaygın bir tıbbi yoludur. Seçeneklerini değerlendiriyor, iyileşme sürecinde oluyor, birine destek veriyor veya net bilgiler arıyor olman fark etmeksizin bu rehber süreci ve ne zaman yardım isteyeceğini açıklar.",
+      "sections": [
+        {
+          "heading": "Gebeliğin sonlandırılması nedir",
+          "paragraphs": [
+            "Günlük dilde sıkça kürtaj olarak da anılan isteğe bağlı gebelik sonlandırma, bir gebeliğin ilaçlarla veya tıbbi bir işlemle sonlandırılmasıdır. Dünya genelinde yaygın bir sağlık hizmetidir. Dünya Sağlık Örgütü’ne (DSÖ) göre, gebelik haftasına uygun ve önerilen bir yöntemle, gerekli bilgi veya beceriye sahip biri tarafından yapıldığında çok güvenlidir.",
+            "Her yaştan, cinsiyetten ve yaşam koşulundan insan gebeliğini sonlandırabilir; burada kimseye gerekçe göstermek gerekmez. İster karar aşamasında ol, ister daha önce gebelik sonlandırma ya da düşük yaşamış ol, ister bilgi edinmek için oku: yargılamadan, sakin ve doğru bilgileri hak ediyorsun."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "İki yöntem: ilaçlar veya tıbbi işlem",
+          "paragraphs": [
+            "İlaçla gebelik sonlandırmada bir sağlık uzmanının reçete ettiği iki ilaç kullanılır. Mifepriston gebeliğin gelişimini durdurur ve rahmi hazırlar; misoprostol (prostaglandin adı verilen hormon benzeri bir ilaç) kasılma ve kanamaya yol açarak gebelik dokusunun vücuttan atılmasını sağlar. Gebelik haftasına ve yerel sağlık hizmetlerine bağlı olarak bu süreç bir klinikte ya da tıbbi yönlendirme eşliğinde evde gerçekleşebilir.",
+            "Girişimsel (bazen cerrahi olarak da adlandırılan) yöntem genellikle aynı gün eve dönülen kısa bir klinik işlemidir. Gebeliğin erken dönemlerinde standart yöntem vakum aspirasyondur: lokal uyuşturma, sedasyon veya genel anestezi altında rahim ağzından (rahmin açıklığından) ince bir tüple ve hafif vakumla doku alınır; herhangi bir kesi yapılmaz. Daha ileri haftalarda vakum ve tıbbi aletlerle dilatasyon ve tahliye uygulanır. Hangi yöntemin mümkün olduğu gebelik haftasına, sağlığına ve yaşadığın yere bağlıdır."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Güvenilir danışmanlık ve bakım bulmak",
+          "paragraphs": [
+            "Kararsız hissetmek tamamen normaldir. Gebeliği sürdürmek, evlat edindirme ve gebeliği sonlandırmak geçerli seçeneklerdir; hiç kimse sana baskı yapamaz ya da senin yerine karar veremez. Erken başvuru daha düşük risk ve daha fazla seçenek sunduğundan erkenden bilgi almak yardımcı olur. Yasalar, süre sınırları ve danışmanlık kuralları ülkeden ülkeye değişir ve zamanla güncellenebilir; güvenilir yerel bilgi için bir doktora, ebeye, yetkili bir danışmanlık merkezine veya resmî bir sağlık sitesine başvur.",
+            "Bazı yerler tarafsız bir klinik veya danışmanlık merkezi gibi görünse de kişileri gebeliği sonlandırmaktan vazgeçirmeye çalışır. Hizmeti kimin sunduğunu kontrol etmek onları fark etmene yardımcı olur:"
+          ],
+          "bullets": [
+            "Gebelik sonlandırma hizmeti verip vermediğini veya yönlendirme yapıp yapmadığını açıkça belirtmeyen muğlak merkez adları.",
+            "Yetkili sağlık profesyoneli olmayan kişilerce sunulan ücretsiz gebelik testi veya ultrason teklifleri.",
+            "Baskı kurulması veya gebelik sonlandırmanın meme kanserine, depresyona ya da kısırlığa yol açtığı gibi yanlış tıbbi iddialar."
+          ]
+        },
+        {
+          "heading": "Sonrası: bedenin ve döngün",
+          "paragraphs": [
+            "Birkaç gün süren karın krampları ile birkaç günden birkaç haftaya kadar sürebilen kanama veya lekelenme normaldir; ped kullanmak kanama miktarını takip etmeyi kolaylaştırır. Bir sonraki regl genellikle 4 ila 6 hafta içinde geri döner, ancak yumurtlama daha erken, nadir durumlarda yaklaşık on gün sonra yeniden başlayabilir. Bu nedenle bir sonraki reglden önce de gebelik mümkündür. Reglin iki ay geçmesine rağmen başlamadıysa bir doktora danış.",
+            "Komplikasyonsuz bir gebelik sonlandırma normalde gelecekteki doğurganlığa veya sonraki gebeliklere zarar vermez. Hormon ritminin yeniden oturması zaman aldığından ilk birkaç döngü değişken olabilir ve uygulama tahminleri bir süre sapabilir."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Ne zaman hızla yardım istemelisin",
+          "paragraphs": [
+            "Ciddi komplikasyonlar nadirdir ve erken fark edildiğinde tedavi edilebilir. Çok yoğun kanama, bayılma veya şiddetli belirtiler varsa hemen acil yardım numarasını ara ya da acil servise git (aracı kendin kullanma); diğer uyarı işaretleri için kliniğinle veya doktorunla vakit kaybetmeden iletişime geç:"
+          ],
+          "bullets": [
+            "Acil durum: arka arkaya iki saat boyunca saatte iki veya daha fazla büyük (maxi) pedi tamamen dolduran çok yoğun kanama.",
+            "Acil durum: bayılma.",
+            "Ateş (38 °C üzeri) veya üşüme ve titreme.",
+            "Ağrı kesicilerle geçmeyen şiddetli karın veya bel ağrısı.",
+            "Olağan dışı veya kötü kokulu vajinal akıntı.",
+            "24 saatten uzun süren grip benzeri belirtiler veya genel kırgınlık.",
+            "İkinci ilaçtan sonraki 24 saat içinde çok az kanama olması veya hiç kanama olmaması.",
+            "Yaklaşık bir hafta sonra gebelik belirtilerinin hâlâ sürmesi."
+          ]
+        },
+        {
+          "heading": "Duygular ve destek",
+          "paragraphs": [
+            "Rahatlama, üzüntü, ikisi bir arada ya da nötr hissetmek hepsi normaldir; senden belirli bir duygu beklenmez ve gebeliğin sonlandırılması ileride ruh sağlığı sorunları yaşama riskini artırmaz. Güvendiğin bir arkadaş, doktor veya tarafsız bir danışmanlık hizmeti konuşmak için alan sunabilir. Birine destek oluyorsan baskı yapmadan dinle, mahremiyetine saygı göster ve pratikte neyin iyi geleceğini sor.",
+            "Süvea’ya ne yazacağın her zaman sana bağlıdır. Kayıtlarının nasıl korunduğu “Verilerin, gizliliğin” yazısında anlatılır. Bu yazı genel bilgilendirme amaçlıdır, kişisel tıbbi tavsiye yerine geçmez."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Gebeliğin sonlandırılması yaygındır ve gebelik haftasına uygun, DSÖ tarafından önerilen bir yöntemle yapıldığında çok güvenlidir.",
+        "İki seçenek ilaçlar veya tıbbi işlemdir; hangisinin uygun olduğu gebelik haftasına, sağlığına ve yerel sağlık hizmetlerine bağlıdır.",
+        "Regl genellikle 4 ila 6 hafta içinde döner, öncesinde de gebelik mümkündür ve komplikasyonsuz bir işlem normalde doğurganlığa zarar vermez.",
+        "Çok yoğun kanama (arka arkaya iki saat boyunca saatte iki veya daha fazla büyük ped), 38 °C üzeri ateş, şiddetli ağrı, olağan dışı akıntı, bayılma veya süren gebelik belirtilerinde acilen yardım al."
+      ],
+      "daily": []
+    },
+    "ru": {
+      "title": "Прерывание беременности: чёткая и надёжная информация",
+      "summary": "Прерыванием беременности называют распространённый медицинский способ завершить беременность. Если ты обдумываешь выбор, восстанавливаешься, поддерживаешь близкого человека или ищешь точные факты, здесь собрано главное о помощи и тревожных признаках.",
+      "sections": [
+        {
+          "heading": "Что такое прерывание беременности",
+          "paragraphs": [
+            "Искусственное прерывание беременности, которое в повседневной речи часто называют абортом, завершает беременность с помощью препаратов или медицинской процедуры. Это распространённая медицинская помощь во всём мире. По данным Всемирной организации здравоохранения (ВОЗ), процедура очень безопасна, если применяется рекомендованный метод, подходящий по сроку беременности, под руководством специалиста с нужными знаниями и навыками.",
+            "Беременность прерывают люди любого возраста, гендера и в самых разных жизненных обстоятельствах, и здесь не нужно никому ничего объяснять. Неважно, принимаешь ли ты решение сейчас, переживаешь опыт прерывания или выкидыша или просто хочешь разобраться: ты заслуживаешь спокойных, точных фактов без осуждения."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Два способа: препараты или процедура",
+          "paragraphs": [
+            "Медикаментозное прерывание использует два препарата по назначению врача. Мифепристон останавливает развитие беременности и подготавливает матку; мизопростол (гормоноподобный препарат из группы простагландинов) вызывает сокращения и кровотечение, чтобы ткани беременности вышли из организма. В зависимости от срока и местных правил это проходит в клинике или дома под медицинским наблюдением.",
+            "Инструментальное (иногда говорят «хирургическое») прерывание обычно проводят амбулаторно в тот же день. На ранних сроках применяют вакуум-аспирацию: под местным обезболиванием, седацией или наркозом через шейку матки (вход в матку) вводят тонкую трубку и бережно удаляют ткани вакуумом, без разрезов. На более поздних сроках используют расширение и эвакуацию с помощью вакуума и инструментов. Доступный метод зависит от срока беременности, твоего здоровья и страны."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Где найти надёжный совет и помощь",
+          "paragraphs": [
+            "Сомневаться совершенно нормально. Продолжение беременности, передача на усыновление и прерывание одинаково остаются реальными вариантами, и никто другой не вправе давить или решать за тебя. Чем раньше обратиться, тем ниже риски и шире выбор, поэтому лучше не откладывать разговор. Законы, сроки и правила консультирования различаются в разных странах и могут меняться. Уточняй актуальные сведения у врача, акушерки, в официальной службе консультирования или на государственных медицинских порталах.",
+            "Некоторые организации выглядят как нейтральные клиники или консультации, но на самом деле они пытаются отговорить от прерывания. Проверка того, кто стоит за службой, помогает их распознать:"
+          ],
+          "bullets": [
+            "Расплывчатые названия вроде центров поддержки беременности, которые не говорят прямо, оказывают ли помощь по прерыванию и направляют ли в клиники.",
+            "Бесплатные тесты на беременность или УЗИ, которые проводят люди без лицензированного медицинского образования.",
+            "Давление или ложные медицинские утверждения, например заявления, будто прерывание вызывает рак груди, депрессию или бесплодие."
+          ]
+        },
+        {
+          "heading": "После процедуры: тело и цикл",
+          "paragraphs": [
+            "Схваткообразные боли внизу живота в течение нескольких дней и кровотечение или мажущие выделения от нескольких дней до нескольких недель вполне нормальны; прокладки помогают лучше оценивать объём крови. Следующая менструация обычно приходит в срок от 4 до 6 недель, но овуляция может вернуться раньше, в редких случаях примерно через десять дней. Значит, новая беременность возможна ещё до прихода месячных. Если менструация не вернулась через два месяца, обратись к врачу.",
+            "Прерывание без осложнений обычно не влияет на будущую фертильность и последующие беременности. Поскольку гормональному ритму нужно время на восстановление, первые циклы могут колебаться, а прогнозы приложения временно быть неточными."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Когда нужна срочная помощь",
+          "paragraphs": [
+            "Серьёзные осложнения редки и хорошо поддаются лечению при раннем обращении. При очень сильном кровотечении, обмороке или тяжёлых симптомах сразу звони по номеру экстренной помощи или езжай в неотложное отделение (не садись за руль самостоятельно), а при других тревожных признаках как можно скорее свяжись с клиникой или врачом:"
+          ],
+          "bullets": [
+            "Экстренно: очень обильное кровотечение, при котором две или более большие прокладки (макси) полностью пропитываются за час в течение двух часов подряд.",
+            "Экстренно: обморок.",
+            "Температура выше 38 °C или озноб.",
+            "Сильная боль в животе или пояснице, которая не уменьшается после приёма обезболивающих.",
+            "Необычные влагалищные выделения или выделения с неприятным запахом.",
+            "Гриппоподобные симптомы или плохое самочувствие дольше 24 часов.",
+            "Скудное кровотечение или его отсутствие в течение 24 часов после приёма второго препарата.",
+            "Сохраняющиеся признаки беременности примерно через неделю."
+          ]
+        },
+        {
+          "heading": "Чувства и поддержка",
+          "paragraphs": [
+            "Облегчение, грусть, оба чувства сразу или спокойная нейтральность нормальны: от тебя не ждут какой-то одной реакции, и само прерывание не повышает риск психических расстройств в будущем. Поддержку без осуждения может дать близкий человек, врач или нейтральная служба консультирования. Если ты поддерживаешь кого-то, слушай без давления, береги конфиденциальность и спроси, какая практическая помощь нужна.",
+            "Что записывать в Süvea, всегда решаешь только ты. Как защищены твои записи, объясняется в статье «Твои данные, твоя приватность». Эта статья содержит общую информацию и не заменяет личную консультацию врача."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Прерывание беременности распространено и очень безопасно при использовании рекомендованного ВОЗ метода, подходящего по сроку.",
+        "Есть два варианта: препараты или медицинская процедура; подходящий зависит от срока, здоровья и доступной помощи.",
+        "Месячные обычно возвращаются в срок от 4 до 6 недель, беременность возможна раньше этого срока, а процедура без осложнений обычно не вредит фертильности.",
+        "Срочно обратись за помощью при очень сильном кровотечении (две и более большие прокладки в час в течение двух часов), температуре выше 38 °C, сильной боли, необычных выделениях, обмороке или сохраняющихся признаках беременности."
+      ],
+      "daily": []
+    }
+  }
+}

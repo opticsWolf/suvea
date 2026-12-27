@@ -1,0 +1,7 @@
+[workspace]
+resolver = "2"
+members = ["packages/core", "packages/ui", "packages/sync"]
+
+# The version of the app and all its parts.
+[workspace.package]
+version = "0.9.0"

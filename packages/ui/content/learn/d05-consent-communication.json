@@ -1,0 +1,434 @@
+{
+  "id": "d05-consent-communication",
+  "section": "sexual_wellbeing",
+  "icon": "hand-waving",
+  "triggers": [
+    "insights"
+  ],
+  "disclaimer": "general_info",
+  "sources": [
+    "who",
+    "ama",
+    "nhs"
+  ],
+  "art": "scene-consent",
+  "section_art": [
+    "spot-hands",
+    "spot-talk",
+    "spot-tea",
+    "spot-boundary",
+    "spot-support"
+  ],
+  "color": "o",
+  "locales": {
+    "en": {
+      "title": "Consent and communication",
+      "summary": "Consent is a free, enthusiastic, ongoing yes that can be paused or withdrawn at any time. Clear, relaxed communication protects boundaries and makes intimacy genuinely better for everyone involved.",
+      "sections": [
+        {
+          "heading": "What real consent looks like",
+          "paragraphs": [
+            "Consent means freely and actively agreeing to whatever sexual or physical intimacy you choose to share. Real consent is never just the absence of a no, freezing up, staying quiet, or giving in to stop someone from sulking. It is a clear, mutual yes given without pressure, guilt, manipulation, or fear.",
+            "Consent is also specific and ongoing. Saying yes to kissing does not mean yes to taking off clothes; saying yes last Tuesday does not automatically mean yes tonight; and being in a long-term relationship or marriage never removes anyone's right to choose in the moment."
+          ],
+          "bullets": [
+            "Freely given: no pressure, nagging, guilt trips, or coercion, and everyone is awake and sober enough to decide clearly.",
+            "Reversible: you or your partner can slow down, pause, or stop at any moment for any reason.",
+            "Informed: everyone knows what is happening, including honesty about protection and boundaries.",
+            "Enthusiastic and specific: an active yes to each step, not passive compliance."
+          ]
+        },
+        {
+          "heading": "Why communication actually improves sex",
+          "paragraphs": [
+            "Many people worry that asking for consent or talking about preferences will kill the mood. In reality, clear check-ins usually do the opposite. Knowing your partner is genuinely into what is happening lets both people relax, stay present, and explore more freely.",
+            "Communication does not have to sound like a legal contract. Warm, playful, everyday questions keep intimacy natural: asking how something feels, checking whether someone likes a faster or softer touch, or sharing what is turning you on right now."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Talking outside the bedroom too",
+          "paragraphs": [
+            "Some conversations are much easier when you are fully clothed, calm, and not caught up in the heat of the moment. Talking ahead of time about contraception, STI testing, period comfort, turn-ons, hard limits, and what helps when one person feels tired takes huge guesswork out of intimacy.",
+            "Cycle shifts are a great example. Letting a partner know that your breasts feel tender before your period, or that you prefer cuddling over sex during heavy cramps, helps them care for you without taking a temporary no personally."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Respecting a no and handling nerves",
+          "paragraphs": [
+            "A healthy boundary deserves a calm, respectful response every single time. When someone says no, slows down, or pulls back, thanking them for telling you, stopping immediately, and staying warm builds deep trust. Pouting, arguing, or asking why over and over turns a healthy boundary into pressure.",
+            "On the flip side, saying no can still feel nerve-wracking if you were raised to be polite or avoid disappointing people. You never owe anyone an explanation or a medical excuse to decline touch or sex. Simply saying I am not in the mood tonight or let us stop here is complete on its own."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "If a boundary was crossed",
+          "paragraphs": [
+            "If someone ignored your no, pressured you into sex, removed a condom without your agreement, or touched you when you could not consent, that is never your fault. You deserve safety, belief, and support.",
+            "You can reach out to a trusted friend, a doctor or sexual health clinic, a counselor, or a confidential sexual assault or relationship support helpline in your area whenever you feel ready."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Consent is an active, freely given, specific yes. It is never silence, pressure, or the absence of a no.",
+        "Anyone can pause, slow down, or stop at any point, for any reason, even in a long-term relationship.",
+        "Warm, direct check-ins about comfort, pleasure, and limits make intimacy safer and more enjoyable.",
+        "If a boundary is ever crossed, it is never your fault, and confidential support is available."
+      ],
+      "daily": [
+        { "section": 0, "text": "Consent is specific and ongoing: saying yes to kissing does not mean yes to more, and anyone can slow down, pause, or stop at any moment." },
+        { "section": 2, "text": "Letting a partner know when cramps or tender breasts make cuddling nicer than sex takes the guesswork out and helps them not take a no personally." },
+        { "section": 3, "text": "You never owe anyone an explanation or a medical excuse to decline touch or sex. Simply saying you are not in the mood tonight is complete on its own." }
+      ]
+    },
+    "de": {
+      "title": "Konsens und Kommunikation",
+      "summary": "Konsens ist ein freiwilliges, eindeutiges und fortlaufendes Ja, das jederzeit pausiert oder zurückgezogen werden kann. Klare, entspannte Kommunikation schützt Grenzen und macht Nähe für alle Beteiligten spürbar besser.",
+      "sections": [
+        {
+          "heading": "Wie echter Konsens aussieht",
+          "paragraphs": [
+            "Konsens bedeutet, jeder körperlichen oder sexuellen Nähe freiwillig und aktiv zuzustimmen. Echter Konsens ist niemals nur das Ausbleiben eines Neins, Schweigen, Erstarren oder Nachgeben, damit jemand endlich Ruhe gibt. Er ist ein klares, gegenseitiges Ja ohne Druck, Schuldgefühle, Überreden oder Angst.",
+            "Konsens ist außerdem konkret und gilt immer nur für den Moment. Ein Ja zum Küssen ist kein automatisches Ja zum Ausziehen; ein Ja am letzten Dienstag bedeutet nicht automatisch Ja heute Abend; und auch eine lange Beziehung oder Ehe hebt das Recht auf freie Entscheidung niemals auf."
+          ],
+          "bullets": [
+            "Freiwillig: ohne Drängen, Beleidigtsein oder Druck, und alle sind wach und klar genug, um frei zu entscheiden.",
+            "Jederzeit widerrufbar: du oder deine Partnerperson könnt jeden Moment langsamer werden, pausieren oder stoppen.",
+            "Informiert: alle wissen, worauf sie sich einlassen, einschließlich Ehrlichkeit zu Verhütung und Grenzen.",
+            "Eindeutig und spezifisch: ein aktives Ja für jeden Schritt statt bloßem Geschehenlassen."
+          ]
+        },
+        {
+          "heading": "Warum offene Kommunikation Sex wirklich besser macht",
+          "paragraphs": [
+            "Viele befürchten, nachzufragen oder über Wünsche zu sprechen würde die Stimmung zerstören. Tatsächlich passiert meistens genau das Gegenteil: Zu wissen, dass dein Gegenüber sich wohlfühlt und wirklich Lust hat, lässt beide entspannen, im Moment bleiben und freier genießen.",
+            "Kommunikation muss überhaupt nicht steif oder förmlich klingen. Warme, direkte Fragen fügen sich ganz natürlich ein: fragen, wie sich eine Berührung anfühlt, ob es sanfter oder fester schöner ist, oder einfach teilen, was dir gerade besonders gefällt."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Auch außerhalb des Moments miteinander sprechen",
+          "paragraphs": [
+            "Manche Gespräche fallen viel leichter, wenn ihr angezogen und entspannt seid und nicht mitten in der Situation steckt. Vorab über Verhütung, STI-Tests, Periodenkomfort, Vorlieben, klare Grenzen und Wünsche bei Müdigkeit zu sprechen nimmt viel Unsicherheit aus der Intimität.",
+            "Zyklusveränderungen sind ein gutes Beispiel dafür. Wenn du teilst, dass deine Brüste vor der Periode empfindlich sind oder du bei starken Krämpfen lieber kuscheln möchtest, kann deine Partnerperson liebevoll darauf eingehen, ohne ein vorübergehendes Nein persönlich zu nehmen."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Ein Nein respektieren und eigene Grenzen aussprechen",
+          "paragraphs": [
+            "Eine Grenze verdient jedes einzelne Mal eine ruhige, respektvolle Reaktion. Wenn jemand Nein sagt, zögert oder Abstand braucht, sofort anzuhalten, freundlich zu bleiben und sich für die Offenheit zu bedanken schafft tiefes Vertrauen. Schmollen, Diskutieren oder wiederholtes Nachfragen verwandelt eine gesunde Grenze in Druck.",
+            "Umgekehrt kann ein Nein Überwindung kosten, wenn man gelernt hat, höflich zu sein und niemanden zu enttäuschen. Du schuldest niemandem eine Begründung oder eine medizinische Ausrede, um Berührung oder Sex abzulehnen. Ein einfaches Ich habe heute keine Lust oder Lass uns hier aufhören reicht vollkommen aus."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Wenn eine Grenze überschritten wurde",
+          "paragraphs": [
+            "Wenn jemand dein Nein ignoriert, dich zu Sex gedrängt, heimlich ein Kondom entfernt oder dich berührt hat, als du nicht zustimmen konntest, trägst du daran niemals die Schuld. Du verdienst Sicherheit, Verständnis und Unterstützung.",
+            "Du kannst dich jederzeit an eine vertraute Person, eine Arztpraxis, eine Beratungsstelle oder eine anonyme Hilfehotline gegen Gewalt wenden, sobald du dich dazu bereit fühlst."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Konsens ist ein aktives, freiwilliges und konkretes Ja, niemals Schweigen, Druck oder das bloße Fehlen eines Neins.",
+        "Jeder Mensch darf jederzeit pausieren, verlangsamen oder stoppen, auch in einer festen Beziehung.",
+        "Offene, liebevolle Rückfragen zu Wohlbefinden, Lust und Grenzen machen Nähe sicherer und genussvoller.",
+        "Wird eine Grenze überschritten, ist das niemals deine Schuld; vertrauliche Hilfe steht jederzeit offen."
+      ],
+      "daily": [
+        { "section": 0, "text": "Konsens gilt immer nur konkret für den Moment: Ein Ja zum Küssen ist kein Ja zu mehr, und jeder Mensch darf jederzeit langsamer werden, pausieren oder stoppen." },
+        { "section": 2, "text": "Zu teilen, wenn dir bei Krämpfen oder empfindlichen Brüsten Kuscheln lieber ist als Sex, nimmt Unsicherheit raus und verhindert Missverständnisse." },
+        { "section": 3, "text": "Du schuldest niemandem eine Begründung oder medizinische Ausrede für ein Nein. Ein einfaches „Ich habe heute keine Lust“ reicht vollkommen aus." }
+      ]
+    },
+    "it": {
+      "title": "Consenso e comunicazione",
+      "summary": "Il consenso è un sì libero, entusiasta e continuo che può essere messo in pausa o ritirato in qualsiasi momento. Una comunicazione chiara e rilassata protegge i confini e rende l'intimità davvero migliore per chiunque sia coinvolto.",
+      "sections": [
+        {
+          "heading": "Che aspetto ha il vero consenso",
+          "paragraphs": [
+            "Consenso significa acconsentire liberamente e attivamente a qualsiasi intimità fisica o sessuale si scelga di condividere. Il vero consenso non è mai la semplice assenza di un no, restare immobili, tacere o cedere per far smettere qualcuno di tenere il broncio. È un sì chiaro e reciproco dato senza pressioni, sensi di colpa, manipolazioni o paura.",
+            "Il consenso è anche specifico e continuo. Dire sì a un bacio non significa dire sì a spogliarsi; aver detto sì martedì scorso non significa automaticamente dire sì stasera; ed essere in una relazione lunga o sposarsi non toglie mai a nessuno il diritto di scegliere nel momento presente."
+          ],
+          "bullets": [
+            "Dato liberamente: nessuna pressione, insistenza, ricatto emotivo o coercizione, con tutte le persone sveglie e abbastanza lucide da decidere con chiarezza.",
+            "Reversibile: tu o il partner potete rallentare, fare una pausa o fermarvi in qualsiasi momento per qualunque motivo.",
+            "Informato: chi partecipa sa cosa sta succedendo, inclusa la sincerità su protezioni e confini.",
+            "Entusiasta e specifico: un sì attivo a ogni passaggio, non passiva accondiscendenza."
+          ]
+        },
+        {
+          "heading": "Perché la comunicazione migliora davvero il sesso",
+          "paragraphs": [
+            "Molte persone temono che chiedere il consenso o parlare di preferenze rovini l'atmosfera. In realtà, brevi domande chiare ottengono di solito l'effetto opposto. Sapere che il partner è davvero entusiasta di ciò che sta succedendo permette a entrambi di rilassarsi, restare nel momento ed esplorare più liberamente.",
+            "Comunicare non deve suonare come un contratto legale. Domande calde, giocose e quotidiane mantengono l'intimità naturale: chiedere come si sente un tocco, verificare se piace un ritmo più lento o più morbido, oppure condividere cosa ti sta piacendo in quel momento."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Parlarne anche fuori dalla camera da letto",
+          "paragraphs": [
+            "Alcune conversazioni sono molto più facili quando si è vestiti, calmi e non immersi nella foga del momento. Parlare in anticipo di contraccezione, test per le IST, comfort durante le mestruazioni, desideri, limiti netti e di cosa aiuta quando una persona è stanca toglie moltissima incertezza dall'intimità.",
+            "I cambiamenti del ciclo sono un ottimo esempio. Far sapere a un partner che il seno è sensibile prima delle mestruazioni, o che durante i crampi forti preferisci coccole invece del sesso, lo aiuta a prendersi cura di te senza prendere un no temporaneo sul personale."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Rispettare un no e gestire l'agitazione",
+          "paragraphs": [
+            "Un confine sano merita ogni singola volta una risposta calma e rispettosa. Quando qualcuno dice no, rallenta o si ritrae, ringraziare per averlo detto, fermarsi subito e mantenere un atteggiamento affettuoso costruisce una fiducia profonda. Tenere il broncio, discutere o chiedere continuamente perché trasforma un confine sano in pressione.",
+            "Dall'altro lato, dire no può comunque mettere agitazione se hai imparato a essere sempre gentile o a non deludere gli altri. Non devi mai a nessuno una spiegazione o una scusa medica per rifiutare un contatto o il sesso. Dire semplicemente stasera non me la sento oppure fermiamoci qui è già completo così com'è."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Se un confine è stato violato",
+          "paragraphs": [
+            "Se qualcuno ha ignorato il tuo no, ti ha spinto ad avere rapporti controvoglia, ha tolto il preservativo senza il tuo accordo o ti ha toccato quando non potevi dare il consenso, non è mai colpa tua. Meriti sicurezza, ascolto e supporto.",
+            "Puoi rivolgerti a un'amica o un amico di fiducia, a un medico o a un consultorio, a uno psicologo o a un centro antiviolenza e linea di ascolto riservata nella tua zona, appena te la senti."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Il consenso è un sì attivo, libero e specifico, mai il silenzio, la pressione o la semplice mancanza di un no.",
+        "Chiunque può fare una pausa, rallentare o fermarsi in qualsiasi momento e per qualsiasi motivo, anche in una relazione stabile.",
+        "Confronti caldi e diretti su benessere, piacere e limiti rendono l'intimità più sicura e piacevole.",
+        "Se un confine viene violato non è mai colpa tua, ed esiste sempre supporto riservato."
+      ]
+    },
+    "es": {
+      "title": "Consentimiento y comunicación",
+      "summary": "El consentimiento es un sí libre, entusiasta y continuo que puede pausarse o retirarse en cualquier momento. Una comunicación clara y relajada protege los límites y hace que la intimidad sea genuinamente mejor para todas las personas involucradas.",
+      "sections": [
+        {
+          "heading": "Cómo es el consentimiento real",
+          "paragraphs": [
+            "El consentimiento significa aceptar de forma libre y activa cualquier intimidad sexual o física que elijas compartir. El consentimiento real nunca es simplemente la ausencia de un no, quedarse en silencio o sin poder reaccionar, ni ceder para evitar que la otra persona se moleste. Es un sí claro y mutuo dado sin presiones, culpa, manipulación ni miedo.",
+            "El consentimiento también es específico y continuo. Decir que sí a besarse no significa sí a quitarse la ropa; decir que sí el martes pasado no significa automáticamente sí esta noche; y estar en una relación larga o en un matrimonio nunca quita el derecho de nadie a decidir en el momento."
+          ],
+          "bullets": [
+            "Dado libremente: sin presiones, insistencia, chantaje emocional ni coacción, y con todas las personas despiertas y suficientemente lúcidas para decidir con claridad.",
+            "Reversible: tú o tu pareja pueden ir más despacio, pausar o detenerse en cualquier momento y por cualquier motivo.",
+            "Informado: todas las personas saben qué está pasando, incluida la honestidad sobre protección y límites.",
+            "Entusiasta y específico: un sí activo en cada paso, no una aceptación pasiva."
+          ]
+        },
+        {
+          "heading": "Por qué la comunicación mejora realmente el sexo",
+          "paragraphs": [
+            "Muchas personas temen que pedir consentimiento o hablar sobre preferencias rompa el ambiente. En realidad, confirmar con claridad suele hacer justo lo contrario. Saber que tu pareja disfruta de verdad lo que está ocurriendo permite que ambas personas se relajen, estén presentes y exploren con más libertad.",
+            "La comunicación no tiene que sonar como un contrato legal. Preguntas cálidas, juguetonas y cotidianas mantienen la intimidad natural: preguntar cómo se siente algo, confirmar si prefieren un contacto más rápido o más suave, o compartir qué te está gustando en ese momento."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Hablar también fuera de la cama",
+          "paragraphs": [
+            "Algunas conversaciones son mucho más fáciles cuando están con ropa, en calma y sin el impulso del momento. Hablar con antelación sobre anticoncepción, pruebas de ITS, comodidad durante el periodo, lo que les gusta, límites claros y qué ayuda cuando alguien tiene cansancio quita muchísimas conjeturas de la intimidad.",
+            "Los cambios del ciclo son un gran ejemplo. Contarle a tu pareja que tienes los pechos sensibles antes del periodo, o que prefieres abrazos en lugar de sexo durante los días de cólicos fuertes, le ayuda a cuidarte sin tomarse un no temporal como algo personal."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Respetar un no y manejar los nervios",
+          "paragraphs": [
+            "Un límite sano merece una respuesta tranquila y respetuosa cada vez. Cuando alguien dice que no, baja el ritmo o se aparta, agradecerle por decirlo, detenerse de inmediato y mantener una actitud cálida construye una confianza profunda. Hacer mala cara, discutir o preguntar por qué una y otra vez convierte un límite sano en presión.",
+            "Por otro lado, decir que no todavía puede dar nervios si creciste intentando ser amable o evitar decepcionar a los demás. Nunca le debes a nadie una explicación ni una excusa médica para rechazar el contacto físico o el sexo. Decir simplemente que hoy no te apetece o que mejor paren aquí es completamente suficiente por sí solo."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Si se cruzó un límite",
+          "paragraphs": [
+            "Si alguien ignoró tu no, te presionó para tener sexo, se quitó un preservativo sin tu acuerdo o te tocó cuando no podías dar tu consentimiento, eso nunca es culpa tuya. Mereces seguridad, que te crean y apoyo.",
+            "Puedes acudir a una amistad de confianza, un profesional médico o un centro de salud sexual, un terapeuta o una línea confidencial de apoyo ante agresiones sexuales o violencia en la pareja en tu zona cuando sientas preparación para hacerlo."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "El consentimiento es un sí activo, libre y específico, nunca el silencio, la presión ni la simple ausencia de un no.",
+        "Cualquier persona puede pausar, ir más despacio o detenerse en cualquier momento y por cualquier motivo, incluso en una relación larga.",
+        "Preguntar con calidez y claridad sobre comodidad, placer y límites hace que la intimidad sea más segura y disfrutable.",
+        "Si alguna vez se cruza un límite, nunca es tu culpa y existe apoyo confidencial disponible."
+      ]
+    },
+    "fr": {
+      "title": "Consentement et communication",
+      "summary": "Le consentement est un oui libre, enthousiaste et continu, qui peut être mis en pause ou retiré à tout moment. Une communication claire et détendue protège les limites et rend l’intimité vraiment meilleure pour tout le monde.",
+      "sections": [
+        {
+          "heading": "À quoi ressemble un véritable consentement",
+          "paragraphs": [
+            "Le consentement signifie accepter librement et activement toute intimité physique ou sexuelle que tu choisis de partager. Un vrai consentement n’est jamais la simple absence d’un non, le fait de se figer, de se taire ou de céder pour éviter que quelqu’un boude. C’est un oui clair et mutuel, donné sans pression, sans culpabilisation, sans manipulation et sans peur.",
+            "Le consentement est aussi précis et continu. Dire oui à un baiser ne veut pas dire oui pour se déshabiller ; dire oui mardi dernier ne veut pas dire automatiquement oui ce soir ; et être en couple depuis longtemps ou marié ne retire jamais à personne le droit de choisir dans l’instant."
+          ],
+          "bullets": [
+            "Libre : sans pression, insistance, culpabilisation ni contrainte, et avec chacun assez éveillé et lucide pour décider clairement.",
+            "Réversible : toi ou ton partenaire pouvez ralentir, faire une pause ou arrêter à tout moment et pour n’importe quelle raison.",
+            "Éclairé : chacun sait ce qui se passe, y compris en toute honnêteté sur la protection et les limites.",
+            "Enthousiaste et précis : un oui actif à chaque étape, pas une acceptation passive."
+          ]
+        },
+        {
+          "heading": "Pourquoi communiquer rend vraiment le sexe meilleur",
+          "paragraphs": [
+            "Beaucoup de personnes craignent que demander le consentement ou parler de ses préférences casse l’ambiance. En réalité, prendre des nouvelles simplement produit presque toujours l’effet inverse. Savoir que l’autre a vraiment envie de ce qui se passe permet à chacun de se détendre, de rester présent et d’explorer plus librement.",
+            "La communication n’a pas à ressembler à un contrat juridique. Des questions chaleureuses, simples et ludiques gardent l’intimité très naturelle : demander ce que l’autre ressent, vérifier si une caresse est meilleure plus douce ou plus vive, ou dire tout simplement ce qui te plaît sur le moment."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Parler aussi en dehors de la chambre",
+          "paragraphs": [
+            "Certaines discussions sont beaucoup plus faciles quand on est habillé, détendu et en dehors du feu de l’action. Parler à l’avance de contraception, de dépistage des IST, du confort pendant les règles, de ses envies, de ses limites fermes et de ce qui aide quand la fatigue est là enlève beaucoup d’incertitudes.",
+            "Les variations du cycle en sont un excellent exemple. Prévenir un partenaire que tes seins sont sensibles avant tes règles, ou que tu préfères des câlins plutôt que du sexe les jours de fortes crampes, l’aide à prendre soin de toi sans prendre un non passager personnellement."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Respecter un non et oser poser ses limites",
+          "paragraphs": [
+            "Une limite saine mérite chaque fois une réaction calme et respectueuse. Quand quelqu’un dit non, ralentit ou prend du recul, le remercier de l’avoir dit, s’arrêter aussitôt et rester chaleureux bâtit une confiance solide. Bouder, insister ou demander sans cesse pourquoi transforme une limite saine en pression.",
+            "De l’autre côté, dire non peut rester stressant si on t’a appris à toujours être poli et à ne décevoir personne. Tu ne dois jamais ni explication ni excuse médicale pour refuser un geste ou un rapport. Dire simplement je n’en ai pas envie ce soir ou on s’arrête là suffit entièrement."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Si une limite a été franchie",
+          "paragraphs": [
+            "Si quelqu’un a ignoré ton non, t’a mis la pression pour avoir un rapport, a retiré un préservatif sans ton accord ou t’a touché alors que tu ne pouvais pas consentir, ce n’est jamais de ta faute. Tu mérites sécurité, écoute et soutien.",
+            "Tu peux te tourner vers un proche de confiance, un médecin ou un centre de santé sexuelle, un psychologue ou une ligne d’écoute confidentielle dédiée aux violences sexuelles ou conjugales dès que tu te sens prêt."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Le consentement est un oui actif, libre et précis, jamais le silence, la pression ou la simple absence d’un non.",
+        "Chacun peut ralentir, faire une pause ou arrêter à tout moment et pour n’importe quelle raison, même dans une relation longue.",
+        "Des échanges chaleureux et directs sur le confort, le plaisir et les limites rendent l’intimité plus sûre et plus agréable.",
+        "Si une limite est franchie, ce n’est jamais de ta faute, et une aide confidentielle existe."
+      ]
+    },
+    "tr": {
+      "title": "Rıza ve iletişim",
+      "summary": "Rıza, her an duraklatılabilen veya geri çekilebilen özgür, istekli ve süregelen bir evettir. Net ve rahat iletişim sınırları korur ve yakınlığı dâhil olan herkes için gerçekten daha iyi hâle getirir.",
+      "sections": [
+        {
+          "heading": "Gerçek rıza neye benzer",
+          "paragraphs": [
+            "Rıza, paylaşmayı seçtiğin herhangi bir cinsel veya fiziksel yakınlığa özgürce ve aktif biçimde onay vermek demektir. Gerçek rıza asla yalnızca hayır denmemesi, donup kalmak, sessiz kalmak ya da birinin surat asmasını durdurmak için boyun eğmek değildir. Baskı, suçluluk, manipülasyon veya korku olmadan verilen net, karşılıklı bir evettir.",
+            "Rıza aynı zamanda belirli bir eyleme özeldir ve süreklidir. Öpüşmeye evet demek soyunmaya evet demek değildir; geçen salı evet demek bu gece de otomatik olarak evet demek değildir; uzun süreli bir ilişkide ya da evlilikte olmak da hiç kimsenin o an seçme hakkını ortadan kaldırmaz."
+          ],
+          "bullets": [
+            "Özgürce verilir: baskı, ısrar, suçluluk yükleme veya zorlama yoktur ve herkes net karar verebilecek kadar uyanık ve ayıktır.",
+            "Geri alınabilir: sen veya partnerin herhangi bir nedenle her an yavaşlayabilir, duraklayabilir ya da durabilirsiniz.",
+            "Bilgilidir: korunma ve sınırlar konusunda dürüstlük dâhil olmak üzere herkes ne olup bittiğini bilir.",
+            "İstekli ve spesifiktir: pasif bir kabullenme değil, her adım için aktif bir evettir."
+          ]
+        },
+        {
+          "heading": "İletişim seksi neden gerçekten iyileştirir",
+          "paragraphs": [
+            "Birçok kişi rıza sormanın veya tercihlerden söz etmenin havayı bozacağından endişe eder. Oysa gerçekte açık kontrol soruları genellikle tam tersini yapar. Partnerinin olan bitenden gerçekten keyif aldığını bilmek iki tarafın da rahatlamasına, anda kalmasına ve daha özgürce keşfetmesine olanak tanır.",
+            "İletişimin resmî bir sözleşme gibi tınlamasına gerek yoktur. Sıcak, oyunbaz ve gündelik sorular yakınlığı doğal tutar: bir dokunuşun nasıl hissettirdiğini sormak, daha hızlı mı yoksa daha yumuşak mı hoşuna gittiğini kontrol etmek ya da şu an seni neyin heyecanlandırdığını paylaşmak gibi."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Yatak odası dışında da konuşmak",
+          "paragraphs": [
+            "Bazı konuşmalar üzeriniz giyinikken, sakinken ve anın hararetine kapılmamışken çok daha kolaydır. Doğum kontrolü, enfeksiyon testleri, regl dönemi rahatlığı, hoşlanılan şeyler, kesin sınırlar ve taraflardan biri yorgun hissettiğinde neyin iyi geldiği hakkında önceden konuşmak yakınlıktaki tahmin yürütme yükünü büyük ölçüde azaltır.",
+            "Döngü değişimleri bunun harika bir örneğidir. Regl öncesinde göğüslerinin hassaslaştığını ya da yoğun kramplar sırasında seks yerine sarılmayı tercih ettiğini partnerine söylemek, geçici bir hayırı kişisel algılamadan sana özen göstermesini kolaylaştırır."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Bir hayıra saygı duymak ve çekingenlikle başa çıkmak",
+          "paragraphs": [
+            "Sağlıklı bir sınır her seferinde sakin ve saygılı bir yanıtı hak eder. Biri hayır dediğinde, yavaşladığında veya geri çekildiğinde bunu söylediği için teşekkür etmek, hemen durmak ve sıcak kalmak derin bir güven kurar. Surat asmak, tartışmak veya defalarca neden diye sormak sağlıklı bir sınırı baskıya dönüştürür.",
+            "Öte yandan kibar olmaya ve insanları hayal kırıklığına uğratmamaya alışık yetiştirildiysen hayır demek hâlâ gergin hissettirebilir. Dokunuşu veya seksi reddetmek için hiç kimseye bir açıklama ya da tıbbi bir bahane borçlu değilsin. Basitçe bu gece havamda değilim veya burada duralım demek tek başına tamamen yeterlidir."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Bir sınır ihlal edildiyse",
+          "paragraphs": [
+            "Biri hayırını görmezden geldiyse, seni sekse zorladıysa, rızan olmadan prezervatifi çıkardıysa veya rıza veremeyecek durumdayken sana dokunduysa bu asla senin suçun değildir. Güvenliği, sana inanılmasını ve desteği hak ediyorsun.",
+            "Kendini hazır hissettiğin her an güvendiğin bir arkadaşına, bir doktora veya cinsel sağlık kliniğine, bir danışmana ya da bulunduğun yerdeki gizli bir cinsel şiddet veya ilişki destek hattına ulaşabilirsin."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Rıza aktif, özgürce verilen ve belirli bir eyleme yönelik evettir; asla sessizlik, baskı veya hayır denmemesi değildir.",
+        "Uzun süreli bir ilişkide bile herkes herhangi bir nedenle istediği anda duraklayabilir, yavaşlayabilir veya durabilir.",
+        "Konfor, haz ve sınırlar üzerine sıcak, doğrudan paylaşımlar yakınlığı daha güvenli ve keyifli hâle getirir.",
+        "Bir sınır ihlal edildiyse bu asla senin suçun değildir ve gizli destek her zaman erişilebilirdir."
+      ]
+    },
+    "ru": {
+      "title": "Согласие и общение",
+      "summary": "Согласие означает свободное, осознанное и продолжающееся «да», которое можно поставить на паузу или отозвать в любой момент. Ясное, спокойное общение защищает границы и делает близость по-настоящему лучше для всех.",
+      "sections": [
+        {
+          "heading": "Как выглядит настоящее согласие",
+          "paragraphs": [
+            "Согласие означает свободное и активное одобрение любой сексуальной или телесной близости, которую ты выбираешь разделить. Настоящее согласие никогда не бывает просто отсутствием «нет», оцепенением, молчанием или уступкой ради того, чтобы человек перестал обижаться. Это ясное, взаимное «да», данное без давления, чувства вины, манипуляций или страха.",
+            "Кроме того, согласие всегда конкретно и действует здесь и сейчас. Согласие на поцелуи не означает согласие раздеваться; согласие в прошлый вторник не означает автоматического согласия сегодня вечером; а длительные отношения или брак никогда не отменяют право каждого человека выбирать в конкретный момент."
+          ],
+          "bullets": [
+            "Свободное: без давления, уговоров, чувства вины или принуждения, когда оба человека в сознании и достаточно трезвы для осознанного решения.",
+            "Обратимое: ты или твой партнёр можете замедлиться, сделать паузу или остановиться в любой момент по любой причине.",
+            "Информированное: оба человека знают, что происходит, включая честность относительно защиты и границ.",
+            "Осознанное и конкретное: активное «да» каждому шагу, а не пассивное согласие."
+          ]
+        },
+        {
+          "heading": "Почему общение на самом деле делает секс лучше",
+          "paragraphs": [
+            "Многие переживают, что вопросы о согласии или разговор о предпочтениях испортят настрой. На деле внимательные уточнения обычно дают обратный эффект: понимание, что партнёру искренне нравится происходящее, позволяет обоим расслабиться, оставаться в моменте и свободнее исследовать удовольствие.",
+            "Общение вовсе не должно звучать как юридический договор. Тёплые, живые и естественные вопросы легко вписываются в близость: спросить, как ощущается прикосновение, хочется ли быстрее или нежнее, либо поделиться тем, что прямо сейчас тебя особенно заводит."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Разговаривать полезно и вне спальни",
+          "paragraphs": [
+            "Некоторые темы гораздо проще обсуждать, когда вы одеты, спокойны и не захвачены моментом. Заранее поговорить о контрацепции, анализах на ИППП, комфорте во время месячных, желаниях, жёстких границах и о том, что помогает, когда один из вас устал, снимает массу догадок из близости.",
+            "Изменения в течение цикла дают отличный пример. Если предупредить партнёра, что перед месячными грудь особенно чувствительна или что при сильных спазмах хочется объятий вместо секса, ему будет легче позаботиться о тебе, не принимая временное «нет» на свой счёт."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Уважение к «нет» и преодоление неловкости",
+          "paragraphs": [
+            "Здоровая граница каждый раз заслуживает спокойной и уважительной реакции. Когда человек говорит «нет», замедляется или отстраняется, благодарность за честность, немедленная остановка и сохранение тепла выстраивают глубокое доверие. Обиды, споры или бесконечные вопросы «почему» превращают границу в давление.",
+            "С другой стороны, сказать «нет» всё равно бывает волнительно, если тебя с детства учили быть вежливой или вежливым и никого не разочаровывать. Ты никому не обязана и не обязан давать объяснения или медицинские оправдания, чтобы отказаться от прикосновений или секса. Простых слов «я сегодня не в настроении» или «давай остановимся» полностью достаточно."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Если твои границы нарушили",
+          "paragraphs": [
+            "Если кто-то проигнорировал твоё «нет», склонил к сексу давлением, снял презерватив без твоего согласия или прикоснулся к тебе, когда ты не могла или не мог дать согласие, в этом никогда нет твоей вины. Ты заслуживаешь безопасности, доверия и поддержки.",
+            "Как только почувствуешь готовность, ты можешь обратиться к близкому другу, врачу или в клинику сексуального здоровья, к психологу либо на конфиденциальную линию помощи пострадавшим от насилия или давления в отношениях в твоём регионе."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Согласие означает активное, свободное и конкретное «да» и никогда не сводится к молчанию, давлению или отсутствию «нет».",
+        "Любой человек может сделать паузу, замедлиться или остановиться в любой момент по любой причине, даже в долгих отношениях.",
+        "Тёплые и прямые уточнения о комфорте, удовольствии и границах делают близость безопаснее и приятнее.",
+        "Если твои границы нарушили, в этом никогда нет твоей вины, и конфиденциальная поддержка всегда доступна."
+      ]
+    }
+  }
+}

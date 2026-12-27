@@ -1,0 +1,433 @@
+{
+  "id": "e03-body-positivity",
+  "section": "wellbeing",
+  "icon": "heart",
+  "triggers": [
+    "insights"
+  ],
+  "disclaimer": "general_info",
+  "sources": [
+    "who",
+    "ama"
+  ],
+  "art": "scene-body-positivity",
+  "section_art": [
+    "spot-dandelion",
+    "spot-mirror",
+    "spot-people",
+    "spot-tea",
+    "spot-bouquet"
+  ],
+  "color": "p",
+  "locales": {
+    "en": {
+      "title": "Body positivity and period positivity",
+      "summary": "Periods are an ordinary, healthy biological process, not a secret to hide or apologize for. Body positivity and period positivity mean meeting your body with basic respect and kindness in every phase.",
+      "sections": [
+        {
+          "heading": "Why periods were ever treated as taboo",
+          "paragraphs": [
+            "If you have ever tucked a tampon up your sleeve on the way to the bathroom, whispered the word period, or felt mortified about a leak on your jeans, you have felt period stigma up close. Across many cultures, old myths painted menstruation as unclean, shameful, or something to keep invisible.",
+            "None of those messages came from science. Menstruation is a healthy, ordinary bodily process shared by billions of people across the planet, including women, non-binary people, and transgender men. Hiding it does not make anyone more polite; it only makes asking for products, rest, or medical care harder than it should be."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Body positivity and body neutrality in daily life",
+          "paragraphs": [
+            "Body positivity starts from a simple idea: every body deserves dignity and respect, regardless of size, shape, weight, disability, skin texture, hair, gender, or how smoothly its cycle behaves. You do not need to feel thrilled about cramps or bloating to treat your body with kindness.",
+            "On days when loving your reflection feels unrealistic, body neutrality can feel much steadier. Instead of judging how your body looks during a bloated premenstrual week, you can simply notice how it is breathing, healing, and carrying you through the day, and speak to yourself the way you would speak to a close friend."
+          ],
+          "bullets": [
+            "Use plain, accurate words like period, blood, vulva, and cramps when you feel comfortable. Clear language weakens stigma.",
+            "Remember that leaks happen to almost everyone who menstruates; cold water and soap handle fabric, and nobody owes anyone embarrassment.",
+            "Notice how your body fluctuates naturally across the month: temporary bloating or fuller breasts are water and hormones, not failures.",
+            "Wear clothes that fit your body comfortably today rather than squeezing into clothes meant for a different week."
+          ]
+        },
+        {
+          "heading": "Making space for every menstruating person",
+          "paragraphs": [
+            "Period positivity is strongest when it includes everyone. Not everyone who has a period is a woman, and not every woman has a period. People with irregular cycles, heavy bleeding, chronic conditions like endometriosis, or hormone therapy that pauses bleeding are all part of the conversation.",
+            "Accessible restrooms with bins, honest product ads that show red liquid instead of blue, workplaces and schools that offer free supplies, and open conversations among friends and partners are slowly replacing secrecy with normal, everyday care."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Small ways to practice period kindness",
+          "paragraphs": [
+            "Changing a lifetime of subtle shame happens in small moments. Keep extra pads or tampons openly in your bag or bathroom without hiding them at the bottom of a drawer. Tell a friend plainly that you have cramps instead of inventing an excuse. Offer someone a spare product without whispering.",
+            "Every time you treat a period as an ordinary human fact rather than an embarrassing secret, you make the world a little easier for yourself and for the people around you."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "You deserve respect, full stop",
+          "paragraphs": [
+            "Your body does remarkable, quiet work every single day, even on the messy, tired, or completely ordinary days. Period shame and body shame are cultural habits, never facts about your worth.",
+            "Whether your period feels easy, annoying, gender-euphoric, gender-dysphoric, or just routine, you deserve accurate information, comfortable supplies, compassionate healthcare, and unconditional respect."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Periods are a normal, healthy bodily function. They are never dirty, shameful, or something you must hide.",
+        "Body positivity and body neutrality mean treating your changing body with the same kindness you would offer a friend.",
+        "Period positivity includes everyone who menstruates across all genders, body types, and cycle experiences.",
+        "Open language, comfortable clothes, and dropping secrecy help dismantle cultural shame for good."
+      ],
+      "daily": [
+        { "section": 1, "text": "Leaks happen to almost everyone who menstruates. Cold water and soap handle fabric, and temporary premenstrual bloating is water and hormones, not a flaw." },
+        { "section": 2, "text": "Not everyone who has a period is a woman, and not every woman has a period. Period positivity works best when it leaves room for every experience." },
+        { "section": 3, "text": "Small moments break old taboos: keeping pads openly in your bag or plainly telling a friend you have cramps makes periods easier for everyone around you." }
+      ]
+    },
+    "de": {
+      "title": "Body Positivity und Period Positivity",
+      "summary": "Die Periode ist eine ganz normale, gesunde Körperfunktion und kein Geheimnis, für das du dich verstecken oder entschuldigen musst. Body Positivity und Period Positivity bedeuten, deinem Körper in jeder Phase mit Respekt und Freundlichkeit zu begegnen.",
+      "sections": [
+        {
+          "heading": "Warum Perioden überhaupt zum Tabu wurden",
+          "paragraphs": [
+            "Wenn du schon einmal heimlich einen Tampon im Ärmel auf dem Weg zur Toilette versteckt, das Wort Periode geflüstert oder dich wegen eines Flecks auf der Hose zutiefst geschämt hast, hast du Periodenstigma direkt erlebt. Über Jahrhunderte stellten kulturelle Mythen die Menstruation als unrein, peinlich oder unsichtbar dar.",
+            "Nichts davon hat eine medizinische Grundlage. Menstruation ist ein alltäglicher, gesunder Vorgang, den Milliarden Menschen weltweit teilen, darunter Frauen, nicht-binäre Menschen und Trans-Männer. Sie zu verstecken macht niemanden höflicher; es erschwert nur unnötig, nach Produkten, Pausen oder ärztlicher Hilfe zu fragen."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Body Positivity und Body Neutrality im Alltag",
+          "paragraphs": [
+            "Body Positivity geht von einem einfachen Grundsatz aus: Jeder Körper verdient Würde und Respekt, unabhängig von Größe, Form, Gewicht, Behinderung, Hautbild, Behaarung, Geschlecht oder davon, wie reibungslos der Zyklus läuft. Du musst Krämpfe oder Blähungen überhaupt nicht toll finden, um freundlich mit deinem Körper umzugehen.",
+            "An Tagen, an denen strahlende Selbstliebe unrealistisch wirkt, ist Körperneutralität oft eine riesige Erleichterung. Statt deinen gewölbten Bauch vor der Periode streng zu bewerten, kannst du einfach wahrnehmen, was dein Körper für dich leistet, und so mit dir sprechen, wie du mit einer guten Freundin oder einem guten Freund sprechen würdest."
+          ],
+          "bullets": [
+            "Nutze klare, normale Worte wie Periode, Blut, Vulva und Krämpfe, wenn es sich für dich stimmig anfühlt; offene Sprache baut Tabus ab.",
+            "Auslaufen passiert fast allen Menschen, die menstruieren; kaltes Wasser und Seife helfen, und niemand muss sich dafür schämen.",
+            "Vorübergehende Wassereinlagerungen oder spannendere Brüste vor der Blutung sind Hormone und Wasser, kein Makel.",
+            "Trage Kleidung, die sich heute bequem anfühlt, statt dich in Hosen für eine andere Woche zu zwängen."
+          ]
+        },
+        {
+          "heading": "Raum für alle Menschen, die menstruieren",
+          "paragraphs": [
+            "Period Positivity ist am stärksten, wenn sie alle einschließt. Nicht alle Menschen mit Periode sind Frauen, und nicht alle Frauen haben eine Periode. Auch Menschen mit unregelmäßigen Zyklen, starken Blutungen, chronischen Erkrankungen wie Endometriose oder einer Hormontherapie ohne Blutung gehören ganz selbstverständlich dazu.",
+            "Gut ausgestattete Toiletten mit Mülleimern, ehrliche Produktwerbung mit roter statt blauer Flüssigkeit, kostenlose Periodenprodukte in Schulen oder am Arbeitsplatz und offene Gespräche im Freundeskreis ersetzen alte Heimlichtuerei Schritt für Schritt durch normalen Alltag."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Kleine Schritte zu mehr Freundlichkeit im Alltag",
+          "paragraphs": [
+            "Alte Scham löst sich vor allem in kleinen alltäglichen Momenten auf. Bewahre Binden oder Tampons ganz normal in deiner Tasche oder im Bad auf, statt sie zu verstecken. Sag im Freundeskreis ruhig offen, dass du Periodenkrämpfe hast, statt eine Ausrede zu erfinden. Gib jemandem eine Binde weiter, ohne zu flüstern.",
+            "Jedes Mal, wenn du deine Periode als gewöhnliche menschliche Tatsache behandelst statt als peinliches Geheimnis, machst du den Alltag für dich und andere ein Stück entspannter."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Du verdienst Respekt, ohne Wenn und Aber",
+          "paragraphs": [
+            "Dein Körper leistet jeden Tag stille, bemerkenswerte Arbeit, auch an müden, chaotischen oder ganz gewöhnlichen Tagen. Periodenscham und Körperscham sind anerzogene Gewohnheiten und sagen niemals etwas über deinen Wert aus.",
+            "Ganz gleich, ob sich deine Periode leicht, lästig, in deinem Geschlecht bestärkend, belastend oder einfach alltäglich anfühlt: Du verdienst verlässliche Informationen, angenehme Produkte, respektvolle medizinische Betreuung und bedingungslose Wertschätzung."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Die Periode ist eine normale, gesunde Körperfunktion und niemals unrein, peinlich oder versteckenswert.",
+        "Body Positivity und Body Neutrality bedeuten, deinen Körper mit derselben Freundlichkeit zu behandeln wie eine gute Freundin oder einen guten Freund.",
+        "Period Positivity schließt alle Menschen ein, unabhängig von Geschlecht, Körperform oder Zyklusverlauf.",
+        "Klare Sprache, bequeme Kleidung und Offenheit helfen dabei, anerzogene Scham Stück für Stück abzulegen."
+      ],
+      "daily": [
+        { "section": 1, "text": "Auslaufen passiert fast allen, die menstruieren. Kaltes Wasser und Seife helfen, und ein gewölbter Bauch vor der Blutung ist kein Makel." },
+        { "section": 2, "text": "Nicht alle Menschen mit Periode sind Frauen, und nicht alle Frauen haben eine Periode. Period Positivity schließt alle Körper und Lebensrealitäten ein." },
+        { "section": 3, "text": "Kleine Gesten bauen Tabus ab: Binden ganz normal in der Tasche zu tragen oder offen von Krämpfen zu sprechen entspannt den Alltag für alle." }
+      ]
+    },
+    "it": {
+      "title": "Body positivity e period positivity",
+      "summary": "Le mestruazioni sono un processo biologico normale e sano, non un segreto da nascondere o di cui scusarsi. Body positivity e period positivity significano trattare il tuo corpo con rispetto e gentilezza in ogni fase.",
+      "sections": [
+        {
+          "heading": "Perché le mestruazioni sono diventate un tabù",
+          "paragraphs": [
+            "Se hai mai nascosto un tampone nella manica andando in bagno, sussurrato la parola mestruazioni o provato profondo imbarazzo per una macchia sui jeans, hai incontrato da vicino lo stigma mestruale. In molte culture vecchi miti hanno dipinto il sangue mestruale come impuro, vergognoso o qualcosa da tenere invisibile.",
+            "Nessuno di questi messaggi viene dalla scienza. Le mestruazioni sono un processo corporeo sano e quotidiano condiviso da miliardi di persone sul pianeta, tra cui donne, persone non binarie e uomini trans. Nasconderle non rende nessuno più educato: rende solo più difficile chiedere prodotti, pause o cure mediche."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Body positivity e body neutrality nella vita di tutti i giorni",
+          "paragraphs": [
+            "La body positivity parte da un'idea semplice: ogni corpo merita dignità e rispetto, indipendentemente da taglia, forma, peso, disabilità, pelle, peli, genere o regolarità del ciclo. Non devi provare entusiasmo per crampi o gonfiore per trattare il tuo corpo con gentilezza.",
+            "Nei giorni in cui amare la propria immagine allo specchio sembra irrealistico, la body neutrality può offrire un appoggio molto più solido. Invece di giudicare l'aspetto della pancia gonfia nella settimana premestruale, puoi semplicemente notare tutto ciò che il corpo fa per te: respira, guarisce e ti accompagna nella giornata. E puoi parlarti come parleresti a una persona cara."
+          ],
+          "bullets": [
+            "Usa parole semplici e precise come mestruazioni, sangue, vulva e crampi quando ti senti a tuo agio: un linguaggio chiaro indebolisce lo stigma.",
+            "Ricorda che le macchie capitano a quasi tutte le persone che hanno le mestruazioni: acqua fredda e sapone risolvono sul tessuto, e nessuno deve vergognarsi.",
+            "Nota come il corpo oscilla naturalmente lungo il mese: gonfiore temporaneo o seno più pieno sono acqua e ormoni, non difetti.",
+            "Indossa abiti che vestano comodamente il tuo corpo oggi, invece di costringerti in capi adatti a un'altra settimana."
+          ]
+        },
+        {
+          "heading": "Fare spazio a ogni persona che ha le mestruazioni",
+          "paragraphs": [
+            "La period positivity è davvero forte quando include tutte le persone. Non chiunque ha le mestruazioni è donna, e non tutte le donne hanno le mestruazioni. Persone con cicli irregolari, flussi abbondanti, condizioni croniche come l'endometriosi o terapie ormonali che sospendono il flusso fanno tutte parte del discorso.",
+            "Bagni accessibili con cestini, pubblicità oneste che mostrano liquido rosso anziché blu, scuole e luoghi di lavoro con prodotti gratuiti e conversazioni aperte tra amici e partner stanno sostituendo lentamente la segretezza con una normale cura quotidiana."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Piccoli gesti quotidiani di gentilezza mestruale",
+          "paragraphs": [
+            "Cambiare una vita di sottile vergogna succede nei piccoli gesti. Tieni assorbenti o tamponi normalmente in borsa o in bagno senza seppellirli in fondo a un cassetto. Di' tranquillamente a un'amica o un amico che hai crampi invece di inventare scuse. Passa un assorbente di riserva a qualcuno senza sussurrare.",
+            "Ogni volta che tratti le mestruazioni come un normale fatto umano anziché un segreto imbarazzante, rendi la vita quotidiana un po' più leggera per te e per chi ti sta intorno."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Meriti rispetto, punto e basta",
+          "paragraphs": [
+            "Il tuo corpo compie un lavoro silenzioso e straordinario ogni singolo giorno, anche nei giorni stanchi, caotici o del tutto ordinari. La vergogna per il corpo e per le mestruazioni è un'abitudine culturale, mai una verità sul tuo valore.",
+            "Che le tue mestruazioni siano leggere, fastidiose, fonte di euforia o disforia di genere, oppure pura routine, meriti informazioni accurate, prodotti comodi, assistenza medica empatica e rispetto incondizionato."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Le mestruazioni sono una funzione corporea normale e sana, mai sporca, vergognosa o da nascondere.",
+        "Body positivity e body neutrality significano trattare il tuo corpo in evoluzione con la stessa gentilezza che offriresti a un'amica o un amico.",
+        "La period positivity include ogni persona che ha le mestruazioni, attraverso tutti i generi, i corpi e le esperienze del ciclo.",
+        "Un linguaggio aperto, vestiti comodi e l'abbandono della segretezza aiutano a smantellare definitivamente la vergogna culturale."
+      ]
+    },
+    "es": {
+      "title": "Positividad corporal y positividad menstrual",
+      "summary": "Los periodos son un proceso biológico común y saludable, no un secreto que esconder ni por el que disculparse. La positividad corporal y menstrual consiste en tratar tu cuerpo con respeto básico y amabilidad en cada fase.",
+      "sections": [
+        {
+          "heading": "Por qué los periodos llegaron a tratarse como tabú",
+          "paragraphs": [
+            "Si alguna vez escondiste un tampón en la manga camino al baño, susurraste la palabra periodo o sentiste muchísima vergüenza por una mancha en los pantalones, has vivido el estigma menstrual de cerca. En muchas culturas, viejos mitos pintaron la menstruación como algo impuro, vergonzoso o que había que mantener invisible.",
+            "Ninguno de esos mensajes vino de la ciencia. La menstruación es un proceso corporal sano y común que comparten miles de millones de personas en todo el planeta, incluidas mujeres, personas no binarias y hombres trans. Ocultarla no hace a nadie más educado; solo dificulta más de lo debido pedir productos, descanso o atención médica."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Positividad corporal y neutralidad corporal en la vida diaria",
+          "paragraphs": [
+            "La positividad corporal parte de una idea sencilla: cada cuerpo merece dignidad y respeto, sin importar su talla, forma, peso, discapacidad, textura de piel, vello, género ni lo regular que sea su ciclo. No necesitas sentir entusiasmo por los cólicos o la hinchazón para tratar a tu cuerpo con cariño.",
+            "En los días en que amar tu reflejo resulta poco realista, la neutralidad corporal puede sentirse mucho más firme. En lugar de juzgar cómo se ve tu cuerpo durante una semana premenstrual con hinchazón, puedes notar simplemente todo lo que hace por ti: respira, sana y te lleva a lo largo del día. También puedes hablarte como le hablarías a una amistad cercana."
+          ],
+          "bullets": [
+            "Usa palabras claras y precisas como periodo, sangre, vulva y cólicos cuando te sientas a gusto; el lenguaje directo debilita el estigma.",
+            "Recuerda que las manchas le pasan a casi todas las personas que menstrúan; agua fría y jabón se encargan de la tela, y nadie le debe vergüenza a nadie.",
+            "Fíjate en cómo tu cuerpo fluctúa de forma natural durante el mes: la hinchazón temporal o los pechos más llenos son agua y hormonas, no fallos.",
+            "Usa ropa que se adapte cómodamente a tu cuerpo hoy en lugar de encajar a la fuerza en prendas pensadas para otra semana."
+          ]
+        },
+        {
+          "heading": "Hacer espacio para cada persona que menstrúa",
+          "paragraphs": [
+            "La positividad menstrual es más fuerte cuando incluye a todas las personas. No todas las personas que tienen periodo son mujeres, y no todas las mujeres tienen periodo. Las personas con ciclos irregulares, sangrado abundante, afecciones crónicas como la endometriosis o terapia hormonal que pausa el sangrado forman todas parte de la conversación.",
+            "Los baños accesibles con papeleras, los anuncios honestos de productos que muestran líquido rojo en lugar de azul, los centros educativos y lugares de trabajo que ofrecen insumos gratuitos, y las conversaciones abiertas entre amistades y parejas están reemplazando poco a poco el secretismo por un cuidado cotidiano normal."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Pequeñas formas de practicar la amabilidad menstrual",
+          "paragraphs": [
+            "Cambiar toda una vida de vergüenza sutil ocurre en pequeños gestos. Guarda toallas menstruales o tampones de repuesto de forma natural en tu bolso o baño sin ocultarlos al fondo de un cajón. Dile abiertamente a una amistad que tienes cólicos en lugar de inventar una excusa. Ofrécele a alguien un producto de repuesto sin susurrar.",
+            "Cada vez que tratas un periodo como un hecho humano común y no como un secreto incómodo, haces el mundo un poco más fácil para ti y para quienes te rodean."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Mereces respeto, punto final",
+          "paragraphs": [
+            "Tu cuerpo realiza un trabajo notable y silencioso cada día, incluso en los días caóticos, cansados o completamente corrientes. La vergüenza menstrual y la vergüenza corporal son hábitos culturales, nunca verdades sobre tu valor.",
+            "Tanto si tu periodo se siente sencillo, molesto, motivo de euforia de género, fuente de disforia de género o simplemente rutina, mereces información precisa, productos cómodos, atención médica compasiva y respeto incondicional."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Los periodos son una función corporal normal y saludable, nunca algo sucio, vergonzoso ni que debas ocultar.",
+        "La positividad y la neutralidad corporal significan tratar a tu cuerpo cambiante con la misma amabilidad que ofrecerías a una amistad.",
+        "La positividad menstrual incluye a todas las personas que menstrúan, de todos los géneros, cuerpos y experiencias de ciclo.",
+        "El lenguaje abierto, la ropa cómoda y dejar atrás el secretismo ayudan a desmontar la vergüenza cultural de una vez."
+      ]
+    },
+    "fr": {
+      "title": "Positivité corporelle et règles sans tabou",
+      "summary": "Les règles sont un processus biologique ordinaire et sain, pas un secret à cacher ni une raison de s’excuser. La positivité corporelle et menstruelle consiste à traiter ton corps avec respect et bienveillance dans chaque phase.",
+      "sections": [
+        {
+          "heading": "Pourquoi les règles ont longtemps été un tabou",
+          "paragraphs": [
+            "Si tu as déjà glissé un tampon dans ta manche en allant aux toilettes, chuchoté le mot règles ou ressenti une énorme gêne après une tache sur ton jean, tu as vécu le tabou menstruel de près. Dans de nombreuses cultures, d’anciens mythes ont dépeint les menstruations comme sales, honteuses ou à garder invisibles.",
+            "Aucun de ces messages ne vient de la science. Avoir ses règles est un phénomène corporel sain et ordinaire partagé par des milliards de personnes sur la planète, dont des femmes, des personnes non binaires et des hommes transgenres. Le cacher ne rend personne plus poli ; cela rend seulement plus difficile de demander une protection, du repos ou des soins médicaux."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Positivité et neutralité corporelle au quotidien",
+          "paragraphs": [
+            "La positivité corporelle part d’une idée simple : chaque corps mérite dignité et respect, quels que soient sa taille, sa forme, son poids, son handicap, sa peau, sa pilosité, son genre ou la régularité de son cycle. Tu n’as pas besoin d’adorer les crampes ou les ballonnements pour traiter ton corps avec douceur.",
+            "Les jours où aimer ton reflet te paraît irréaliste, la neutralité corporelle offre souvent un appui plus solide. Plutôt que de juger l’apparence de ton corps pendant une semaine prémenstruelle où ton ventre est gonflé, tu peux simplement remarquer tout ce qu’il accomplit pour toi : il respire, guérit et te porte toute la journée. Parle-toi aussi comme tu parlerais à un ami proche."
+          ],
+          "bullets": [
+            "Utilise des mots simples et justes comme règles, sang, vulve et crampes quand tu es à l’aise : nommer les choses affaiblit les tabous.",
+            "Rappelle-toi que les fuites arrivent à presque tout le monde ; de l’eau froide et du savon suffisent pour le tissu, et personne n’a à avoir honte.",
+            "Observe les fluctuations naturelles de ton corps dans le mois : un ventre plus rond ou des seins plus tendus viennent de l’eau et des hormones, pas d’un échec.",
+            "Porte des vêtements confortables pour ton corps d’aujourd’hui plutôt que de te serrer dans ceux d’une autre semaine."
+          ]
+        },
+        {
+          "heading": "Faire de la place à toutes les personnes qui ont leurs règles",
+          "paragraphs": [
+            "Parler des règles sans tabou a d’autant plus de force que cela inclut tout le monde. Toutes les personnes qui ont leurs règles ne sont pas des femmes, et toutes les femmes n’ont pas leurs règles. Les personnes aux cycles irréguliers, aux saignements abondants, vivant avec l’endométriose ou sous traitement hormonal qui suspend les saignements font pleinement partie de la conversation.",
+            "Des toilettes accessibles avec poubelles, des publicités honnêtes qui montrent du liquide rouge au lieu de bleu, des écoles et lieux de travail qui proposent des protections gratuites et des discussions ouvertes entre amis ou partenaires remplacent peu à peu le secret par une attention toute naturelle."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "De petits gestes pour plus de bienveillance autour des règles",
+          "paragraphs": [
+            "Changer toute une vie de petite honte intégrée passe par des gestes simples du quotidien. Garde des serviettes ou des tampons naturellement dans ton sac ou ta salle de bain sans les cacher au fond d’un tiroir. Dis simplement à un proche que tu as des crampes au lieu d’inventer une excuse. Dépanne quelqu’un avec une protection sans chuchoter.",
+            "Chaque fois que tu traites les règles comme un fait humain ordinaire plutôt que comme un secret embarrassant, tu rends le quotidien un peu plus léger pour toi et pour ceux qui t’entourent."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Tu mérites le respect, un point c’est tout",
+          "paragraphs": [
+            "Ton corps accomplit chaque jour un travail remarquable et discret, y compris les jours fatigants, désordonnés ou tout à fait banals. La honte des règles et la honte corporelle sont des habitudes culturelles, jamais la mesure de ta valeur.",
+            "Que tes règles te paraissent simples, agaçantes, sources d’euphorie ou de dysphorie de genre, ou simplement routinières, tu mérites une information fiable, des protections confortables, des soins bienveillants et un respect inconditionnel."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Les règles sont une fonction corporelle normale et saine : jamais sales, jamais honteuses, jamais à cacher.",
+        "La positivité et la neutralité corporelle consistent à traiter ton corps changeant avec la même bienveillance qu’un ami proche.",
+        "L’approche positive des règles inclut toutes les personnes concernées, quels que soient leur genre, leur corps ou leur vécu du cycle.",
+        "Un langage clair, des vêtements confortables et moins de secret aident à faire reculer la honte culturelle pour de bon."
+      ]
+    },
+    "tr": {
+      "title": "Beden olumlama ve regl olumlama",
+      "summary": "Regl saklanacak veya özür dilenecek bir sır değil, sıradan ve sağlıklı bir biyolojik süreçtir. Beden olumlama ve regl olumlama, her fazda bedenine temel saygı ve şefkatle yaklaşmak demektir.",
+      "sections": [
+        {
+          "heading": "Regl neden bir tabu gibi görüldü",
+          "paragraphs": [
+            "Tuvalete giderken bir tamponu kolunun içine sakladıysan, regl sözcüğünü fısıldadıysan veya pantolonuna sızıntı oldu diye yerin dibine geçecek gibi hissettiysen regl damgalamasını yakından yaşamışsın demektir. Pek çok kültürde eski mitler menstrüasyonu kirli, utanç verici ya da görünmez tutulması gereken bir şey olarak resmetti.",
+            "Bu mesajların hiçbiri bilimden gelmedi. Menstrüasyon; kadınlar, non-binary kişiler ve trans erkekler dâhil gezegendeki milyarlarca insanın paylaştığı sağlıklı ve sıradan bir bedensel süreçtir. Onu saklamak kimseyi daha kibar yapmaz; yalnızca ürün, dinlenme veya tıbbi bakım istemeyi olması gerekenden çok daha zor hâle getirir."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Günlük hayatta beden olumlama ve beden nötrlüğü",
+          "paragraphs": [
+            "Beden olumlama basit bir fikirden yola çıkar: boyut, biçim, kilo, engellilik, cilt dokusu, kıllar, cinsiyet ya da döngüsünün ne kadar pürüzsüz işlediği fark etmeksizin her beden onuru ve saygıyı hak eder. Bedenine şefkatle davranmak için kramplara veya şişkinliğe bayılman gerekmez.",
+            "Aynadaki yansımanı sevmenin gerçekçi gelmediği günlerde beden nötrlüğü çok daha sağlam hissettirebilir. Şişkin bir regl öncesi haftada bedeninin nasıl göründüğünü yargılamak yerine nefes aldığını, iyileştiğini ve seni gün boyu taşıdığını fark edebilir; kendinle yakın bir arkadaşınla konuşur gibi konuşabilirsin."
+          ],
+          "bullets": [
+            "Kendini rahat hissettiğinde regl, kan, vulva ve kramp gibi sade ve doğru sözcükler kullan; açık dil tabuyu zayıflatır.",
+            "Sızıntının regl olan neredeyse herkesin başına geldiğini unutma; soğuk su ve sabun kumaşı temizler ve kimse kimseye utanç borçlu değildir.",
+            "Bedeninin ay boyunca doğal olarak nasıl dalgalandığını fark et; geçici şişkinlik veya dolgun göğüsler kusur değil, su ve hormonlardır.",
+            "Başka bir haftaya göre olan dar kıyafetlere sığmaya çalışmak yerine bugün bedenine rahat oturan kıyafetler giy."
+          ]
+        },
+        {
+          "heading": "Regl olan her kişiye alan açmak",
+          "paragraphs": [
+            "Regl olumlama herkesi kapsadığında en güçlü hâline ulaşır. Regl olan herkes kadın değildir ve her kadın regl olmaz. Düzensiz döngüleri olanlar, yoğun kanama yaşayanlar, endometriozis gibi kronik rahatsızlıkları bulunanlar ya da kanamayı duraklatan hormon tedavisi alanlar da bu konuşmanın parçasıdır.",
+            "Çöp kutusu bulunan erişilebilir tuvaletler, mavi yerine kırmızı sıvı gösteren dürüst ürün reklamları, ücretsiz ürün sunan iş yerleri ve okullar ile arkadaşlar ve partnerler arasındaki açık sohbetler gizliliği yavaş yavaş normal, günlük özenle değiştiriyor."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Regl şefkatini uygulamanın küçük yolları",
+          "paragraphs": [
+            "Bir ömür boyu süren ince utancı dönüştürmek küçük anlarda gerçekleşir. Yedek ped veya tamponlarını çekmecenin en dibine saklamak yerine çantanda veya banyonda normal biçimde bulundur. Bir arkadaşına bahane uydurmak yerine açıkça krampların olduğunu söyle. Birine yedek ürün verirken fısıldama.",
+            "Regli utandırıcı bir sır yerine sıradan bir insani gerçek olarak ele aldığın her an, dünyayı hem kendin hem çevrendekiler için biraz daha kolaylaştırırsın."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Saygıyı hak ediyorsun, nokta",
+          "paragraphs": [
+            "Bedenin her tek gün sessiz ve olağanüstü bir iş çıkarıyor; dağınık, yorgun veya tamamen sıradan günlerde bile. Regl utancı ve beden utancı kültürel alışkanlıklardır, asla değerinle ilgili gerçekler değildir.",
+            "Reglin ister kolay, ister can sıkıcı, ister cinsiyet öforisi yaratan, ister disforik, ister sadece rutin hissettirsin; doğru bilgiyi, rahat ürünleri, şefkatli sağlık bakımını ve koşulsuz saygıyı hak ediyorsun."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Regl normal ve sağlıklı bir bedensel işlevdir; asla kirli, utanç verici veya saklanması gereken bir şey değildir.",
+        "Beden olumlama ve beden nötrlüğü, değişen bedenine bir arkadaşına göstereceğin aynı şefkatle yaklaşmak demektir.",
+        "Regl olumlama, tüm cinsiyetlerden, beden tiplerinden ve döngü deneyimlerinden regl olan herkesi kapsar.",
+        "Açık bir dil, rahat kıyafetler ve gizliliği bırakmak kültürel utancı kalıcı olarak çözmeye yardımcı olur."
+      ]
+    },
+    "ru": {
+      "title": "Бодипозитив и позитивное отношение к менструации",
+      "summary": "Менструация проходит как обычный, здоровый биологический процесс; это не тайна, которую нужно прятать или за которую стоит извиняться. Бодипозитив и принятие менструации означают базовое уважение и доброту к своему телу в любой фазе.",
+      "sections": [
+        {
+          "heading": "Почему вокруг менструации вообще возникли табу",
+          "paragraphs": [
+            "Если ты когда-либо прятал или прятала тампон в рукав по дороге в туалет, шёпотом произносил или произносила слово «месячные» или сгорал или сгорала со стыда из-за пятна на джинсах, ты сталкивался или сталкивалась со стигмой вокруг менструации вплотную. В самых разных культурах старые мифы изображали месячные как нечто нечистое, постыдное или то, что нужно скрывать от глаз.",
+            "Ни одно из этих представлений не имеет отношения к науке. Менструация устроена как здоровый, обычный телесный процесс, через который проходят миллиарды людей на планете, включая женщин, небинарных людей и трансгендерных мужчин. Скрывать её вовсе не признак вежливости; табу лишь мешают спокойно попросить средство гигиены, отдых или медицинскую помощь."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Бодипозитив и телесная нейтральность в повседневной жизни",
+          "paragraphs": [
+            "Бодипозитив опирается на простую идею: каждое тело заслуживает достоинства и уважения, независимо от размера, формы, веса, особенностей здоровья, текстуры кожи, волос, гендера или того, насколько ровно идёт его цикл. Тебе совсем не обязательно радоваться спазмам или вздутию, чтобы относиться к себе бережно.",
+            "В дни, когда восхищаться своим отражением кажется нереалистичным, телесная нейтральность даёт гораздо более устойчивую опору. Вместо того чтобы оценивать, как выглядит живот в предменструальную неделю, можно просто отметить, как тело дышит, восстанавливается и несёт тебя через день, и говорить с собой так же тепло, как с близким другом."
+          ],
+          "bullets": [
+            "Когда тебе это комфортно, используй простые и точные слова, такие как менструация, кровь, вульва и спазмы: прямой язык ослабляет стигму.",
+            "Помни, что протекания случаются почти со всеми, у кого есть менструация; холодная вода и мыло справляются с тканью, и никто не обязан за это стыдиться.",
+            "Замечай естественные колебания тела в течение месяца: временное вздутие или более полная грудь связаны с водой и гормонами, а не с недостатками.",
+            "Носи одежду, в которой твоему телу удобно сегодня, вместо того чтобы втискиваться в вещи, рассчитанные на другую неделю."
+          ]
+        },
+        {
+          "heading": "Пространство для каждого человека, у которого есть менструация",
+          "paragraphs": [
+            "Позитивное отношение к менструации становится по-настоящему сильным, когда оно включает всех. Менструация бывает не только у женщин, и не у каждой женщины есть менструация. Люди с нерегулярным циклом, обильными кровотечениями, хроническими состояниями вроде эндометриоза или гормональной терапией, приостанавливающей кровотечения, также являются частью этого разговора.",
+            "Удобные туалеты с урнами, честная реклама средств гигиены с красной жидкостью вместо синей, школы и офисы с бесплатными прокладками и тампонами, а также открытые разговоры с друзьями и партнёрами постепенно заменяют скрытность обычной человеческой заботой."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Маленькие шаги к доброму отношению к месячным",
+          "paragraphs": [
+            "Скрытый стыд, копившийся годами, уходит в небольших повседневных моментах. Держи запасные прокладки или тампоны спокойно в сумке или в ванной, не пряча их на дно ящика. Скажи другу прямо, что у тебя спазмы, вместо того чтобы придумывать отговорку. Протяни кому-то запасное средство гигиены обычным голосом, без шёпота.",
+            "Каждый раз, когда ты относишься к менструации как к обычному человеческому факту, а не к неловкому секрету, ты делаешь жизнь немного легче для себя и для людей вокруг."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Ты заслуживаешь уважения без каких-либо условий",
+          "paragraphs": [
+            "Твоё тело каждый день выполняет тихую и удивительную работу, даже в уставшие, суетливые или самые обыкновенные дни. Стыд за менструацию и за своё тело складывается из культурных привычек, но никогда не отражает твою ценность.",
+            "Ощущается ли твоя менструация лёгкой, утомительной, комфортной, дискомфортной с точки зрения гендерного восприятия или просто рутинной, ты в любом случае заслуживаешь достоверной информации, удобных средств гигиены, внимательной медицины и безусловного уважения."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Менструация абсолютно нормальна и здорова для организма; в ней нет ничего грязного, постыдного или требующего скрытности.",
+        "Бодипозитив и телесная нейтральность означают бережное отношение к меняющемуся телу, такое же, как к близкому другу.",
+        "Позитивное отношение к менструации включает всех людей, у которых она есть, независимо от гендера, типа фигуры и особенностей цикла.",
+        "Прямой язык, удобная одежда и отказ от скрытности помогают шаг за шагом разрушить навязанный стыд."
+      ]
+    }
+  }
+}

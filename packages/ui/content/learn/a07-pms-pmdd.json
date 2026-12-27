@@ -1,0 +1,435 @@
+{
+  "id": "a07-pms-pmdd",
+  "section": "menstruation",
+  "icon": "mood",
+  "triggers": [
+    "period_detail",
+    "insights"
+  ],
+  "disclaimer": "health_facts",
+  "sources": [
+    "acog",
+    "nhs",
+    "who"
+  ],
+  "art": "scene-pms-pmdd",
+  "section_art": [
+    "spot-moon",
+    "spot-weather",
+    "spot-chart",
+    "spot-tea",
+    "spot-support"
+  ],
+  "color": "l",
+  "locales": {
+    "en": {
+      "title": "PMS and PMDD: understanding the difference",
+      "summary": "Premenstrual syndrome (PMS) causes common physical and emotional shifts before a period, while PMDD is a much more intense, treatable condition that disrupts daily life.",
+      "sections": [
+        {
+          "heading": "What PMS is and why it shows up",
+          "paragraphs": [
+            "Premenstrual syndrome, or PMS, refers to a group of physical and emotional symptoms that appear during the luteal phase, usually in the one to two weeks before bleeding starts, and ease within a few days after your period arrives. Common signs include tender breasts, bloating, fatigue, food cravings, acne flare-ups, irritability, or feeling more tearful than usual.",
+            "PMS is linked to how your brain responds to normal rises and drops in estrogen and progesterone after ovulation. Those shifts interact with brain chemicals such as serotonin, which helps regulate mood, sleep, and appetite. Experiencing PMS does not mean your hormones are broken; it means your body is sensitive to natural cycle transitions."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "What makes PMDD different",
+          "paragraphs": [
+            "Premenstrual dysphoric disorder, known as PMDD, is a severe, medically recognized form of premenstrual mood disorder. While PMS can feel annoying or draining, PMDD feels overwhelming and clearly interferes with work, school, relationships, or basic daily functioning during the premenstrual window.",
+            "People with PMDD often describe feeling like a switch flips after ovulation, bringing intense sadness, hopelessness, sudden anger, severe anxiety, panic, or feeling completely out of control. Just as notably, symptoms lift dramatically soon after the period begins, leaving symptom-free days in the follicular phase."
+          ],
+          "bullets": [
+            "PMS: noticeable mood or body shifts before bleeding that stay manageable in everyday life.",
+            "PMDD: intense emotional symptoms such as deep depression, rage, severe anxiety, or hopelessness that disrupt relationships or daily routines.",
+            "Both follow a clear cycle pattern, easing once bleeding gets underway.",
+            "PMDD is biological and real, not a character flaw or a sign of weakness."
+          ]
+        },
+        {
+          "heading": "Why symptom tracking is so valuable",
+          "paragraphs": [
+            "Because there is no blood test that diagnoses PMS or PMDD, daily symptom tracking across at least two full cycles is the main tool clinicians use. Recording mood, sleep, physical symptoms, and period dates helps separate cycle-linked patterns from ongoing depression, anxiety, or stress that persists all month long.",
+            "Tracking can also bring huge emotional relief. Seeing on paper that your tough days consistently fall four days before Day 1 reminds you that the feeling is temporary and tied to your cycle, not a permanent verdict on your life."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Supportive habits and medical treatments",
+          "paragraphs": [
+            "For mild to moderate PMS, steady everyday habits can soften the rough edges. Prioritizing regular sleep, gentle aerobic movement, balanced meals with steady protein and complex carbohydrates, and cutting back slightly on excess caffeine, alcohol, and very salty foods before your period often reduces bloating, jitteriness, and mood dips.",
+            "When symptoms are severe or look like PMDD, lifestyle tweaks alone are usually not enough, and effective medical treatments exist. Depending on your needs, a clinician might discuss cognitive behavioral therapy, targeted hormone options that smooth out ovulation shifts, or antidepressant medicines called SSRIs, which can be taken daily or only during the luteal phase."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "When to reach out for help",
+          "paragraphs": [
+            "You do not need to wait until things feel unbearable to ask for support. Talk to a doctor, midwife, or mental health professional if premenstrual symptoms regularly strain your relationships, work, or sense of self, or if low mood lingers even after your period starts.",
+            "If you ever experience thoughts of self-harm or feel unsafe during your premenstrual days, reach out to a healthcare professional or crisis support line right away. Help works, and you deserve steady ground all month long. This is general information, not a personal diagnosis."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "PMS brings common, manageable physical and mood shifts in the week or two before a period.",
+        "PMDD is a much more severe, biologically driven condition that disrupts daily life and relationships before bleeding and eases once flow starts.",
+        "Tracking symptoms for at least two cycles helps reveal the timing pattern and supports a conversation with a clinician.",
+        "Both PMS and PMDD are real and treatable through lifestyle support, therapy, or medical options."
+      ],
+      "daily": [
+        { "section": 0, "text": "Having PMS does not mean your hormones are broken. It means your brain is sensitive to the normal estrogen and progesterone shifts after ovulation." },
+        { "section": 1, "text": "PMDD is much more intense than PMS and disrupts daily life before bleeding, then lifts soon after flow starts. It is biological, real, and treatable." },
+        { "section": 2, "text": "There is no blood test for PMS or PMDD. Logging symptoms daily across at least two full cycles is the main tool clinicians use to spot the pattern." }
+      ]
+    },
+    "de": {
+      "title": "PMS und PMDS: Den Unterschied verstehen",
+      "summary": "Das prämenstruelle Syndrom (PMS) sorgt vor der Periode für häufige körperliche und emotionale Veränderungen, während PMDS eine deutlich schwerere, gut behandelbare Form ist, die den Alltag stark belastet.",
+      "sections": [
+        {
+          "heading": "Was PMS ist und warum es entsteht",
+          "paragraphs": [
+            "Das prämenstruelle Syndrom, kurz PMS, beschreibt eine Gruppe körperlicher und seelischer Beschwerden, die in der Lutealphase auftreten, meist ein bis zwei Wochen vor der Blutung, und wenige Tage nach Beginn der Periode wieder abklingen. Typische Zeichen sind spannende Brüste, Blähungen, Müdigkeit, Heißhunger, unreine Haut, Gereiztheit oder schneller aufsteigende Tränen.",
+            "PMS hängt damit zusammen, wie dein Gehirn auf den normalen Anstieg und Abfall von Östrogen und Progesteron nach dem Eisprung reagiert. Diese Schwankungen beeinflussen Botenstoffe wie Serotonin, das Stimmung, Schlaf und Appetit mitsteuert. PMS bedeutet nicht, dass deine Hormone kaputt sind, sondern dass dein Körper sensibel auf natürliche Zyklusübergänge reagiert."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Was PMDS von PMS unterscheidet",
+          "paragraphs": [
+            "Die prämenstruelle dysphorische Störung, kurz PMDS, ist eine anerkannte, deutlich schwerere Form prämenstrueller Beschwerden. Während PMS lästig oder anstrengend sein kann, fühlt sich PMDS überwältigend an und beeinträchtigt Arbeit, Studium, Beziehungen oder einfache Alltagsaufgaben in den Tagen vor der Periode erheblich.",
+            "Betroffene beschreiben oft das Gefühl, als würde nach dem Eisprung ein Schalter umgelegt: tiefe Traurigkeit, Hoffnungslosigkeit, plötzliche Wut, starke Angst, Panik oder das Gefühl, völlig überfordert zu sein. Genauso typisch ist, dass die Beschwerden kurz nach Beginn der Blutung deutlich nachlassen und es in der Follikelphase beschwerdefreie Tage gibt."
+          ],
+          "bullets": [
+            "PMS: spürbare körperliche oder emotionale Veränderungen vor der Periode, die im Alltag meist handhabbar bleiben.",
+            "PMDS: starke psychische Symptome wie tiefe Niedergeschlagenheit, extreme Wut, Angst oder Verzweiflung, die Alltag und Beziehungen belasten.",
+            "Beides folgt einem klaren Zyklusmuster und bessert sich, sobald die Blutung eingesetzt hat.",
+            "PMDS ist biologisch bedingt und real, keine Schwäche und kein Charakterfehler."
+          ]
+        },
+        {
+          "heading": "Warum das Tracken von Symptomen so hilfreich ist",
+          "paragraphs": [
+            "Da es keinen Bluttest für PMS oder PMDS gibt, ist das tägliche Festhalten von Symptomen über mindestens zwei vollständige Zyklen das wichtigste Hilfsmittel für Ärztinnen und Ärzte. Notizen zu Stimmung, Schlaf, Körpergefühl und Blutungstagen helfen dabei, zyklusabhängige Muster von anhaltenden Depressionen, Angststörungen oder Dauerstress zu unterscheiden.",
+            "Das Beobachten kann auch emotional entlasten. Schwarz auf weiß zu sehen, dass die schweren Tage zuverlässig vier Tage vor Tag 1 liegen, erinnert dich daran, dass dieses Gefühl vorübergeht und zu deinem Zyklus gehört."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Alltagshilfen und medizinische Behandlung",
+          "paragraphs": [
+            "Bei leichtem bis mittlerem PMS können ruhige Alltagsgewohnheiten spürbar helfen. Regelmäßiger Schlaf, sanfte Ausdauerbewegung, ausgewogene Mahlzeiten und etwas weniger Koffein, Alkohol und sehr salziges Essen in der Woche vor der Periode mildern oft Blähungen, innere Unruhe und Stimmungstiefs.",
+            "Bei starken Beschwerden oder Verdacht auf PMDS reichen Alltagsänderungen meist nicht aus, und es gibt wirksame medizinische Behandlungen. Je nach Situation kann eine Ärztin oder ein Arzt über Psychotherapie, bestimmte hormonelle Optionen zur Glättung der Hormonschwankungen oder Medikamente wie SSRI sprechen, die täglich oder nur in der zweiten Zyklushälfte eingenommen werden können."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Wann du dir Unterstützung holen solltest",
+          "paragraphs": [
+            "Du musst nicht warten, bis gar nichts mehr geht, bevor du Hilfe suchst. Sprich mit einer Ärztin, einem Arzt, einer Hebamme oder einer psychotherapeutischen Fachperson, wenn prämenstruelle Beschwerden regelmäßig deine Beziehungen, deine Arbeit oder dein Lebensgefühl belasten oder wenn gedrückte Stimmung auch nach Beginn der Periode anhält.",
+            "Wenn du in den Tagen vor deiner Periode jemals Gedanken an Selbstverletzung hast oder dich nicht sicher fühlst, wende dich bitte sofort an medizinische Hilfe oder eine Krisenhotline. Hilfe wirkt, und du verdienst Stabilität den ganzen Monat über. Diese Texte sind allgemeine Informationen und ersetzen keine Diagnose."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "PMS umfasst verbreitete, meist gut bewältigbare körperliche und emotionale Veränderungen ein bis zwei Wochen vor der Periode.",
+        "PMDS ist eine deutlich schwerere, biologisch bedingte Störung, die Alltag und Beziehungen stark belastet und mit der Blutung abklingt.",
+        "Das Tracken über mindestens zwei Zyklen zeigt das Muster klar auf und hilft beim Gespräch in der Praxis.",
+        "Sowohl PMS als auch PMDS sind real und mit Alltagshilfen, Therapie oder medizinischen Optionen gut behandelbar."
+      ],
+      "daily": [
+        { "section": 0, "text": "PMS bedeutet nicht, dass deine Hormone kaputt sind. Dein Gehirn reagiert einfach sensibel auf die normalen Hormonschwankungen nach dem Eisprung." },
+        { "section": 1, "text": "PMDS ist deutlich schwerer als PMS, belastet deinen Alltag vor der Periode stark und klingt mit der Blutung ab. Sie ist real und gut behandelbar." },
+        { "section": 2, "text": "Für PMS oder PMDS gibt es keinen Bluttest. Tägliche Notizen über mindestens zwei volle Zyklen sind das wichtigste Hilfsmittel in der Praxis." }
+      ]
+    },
+    "it": {
+      "title": "PMS e PMDD: capire la differenza",
+      "summary": "La sindrome premestruale (PMS) provoca comuni cambiamenti fisici ed emotivi prima delle mestruazioni, mentre il disturbo disforico premestruale (PMDD) è una condizione molto più intensa ma curabile che ostacola la vita quotidiana.",
+      "sections": [
+        {
+          "heading": "Cos'è la PMS e perché si presenta",
+          "paragraphs": [
+            "La sindrome premestruale, o PMS, indica un insieme di sintomi fisici ed emotivi che compaiono nella fase luteale, di solito nelle una o due settimane prima dell'inizio del flusso, e si attenuano entro pochi giorni dall'arrivo delle mestruazioni. I segnali più comuni includono tensione al seno, gonfiore, stanchezza, voglie alimentari, sfoghi di acne, irritabilità o maggiore facilità al pianto.",
+            "La PMS è legata al modo in cui il cervello reagisce ai normali aumenti e cali di estrogeni e progesterone dopo l'ovulazione. Questi sbalzi interagiscono con neurotrasmettitori come la serotonina, che regola umore, sonno e appetito. Avere la PMS non significa che i tuoi ormoni siano difettosi, ma che il tuo corpo è sensibile alle naturali transizioni del ciclo."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Cosa rende diverso il PMDD",
+          "paragraphs": [
+            "Il disturbo disforico premestruale, noto come PMDD, è una forma severa e riconosciuta a livello medico di disturbo dell'umore legato alla fase premestruale. Mentre la PMS può risultare fastidiosa o stancante, il PMDD è travolgente e interferisce chiaramente con lavoro, studio, relazioni o semplici attività quotidiane nei giorni che precedono il flusso.",
+            "Chi vive il PMDD descrive spesso la sensazione di un interruttore che scatta dopo l'ovulazione, portando profonda tristezza, senso di vuoto o disperazione, rabbia improvvisa, ansia intensa, panico o la sensazione di perdere del tutto il controllo. Altrettanto caratteristico è che i sintomi calano nettamente poco dopo l'inizio delle mestruazioni, lasciando giorni sereni nella fase follicolare."
+          ],
+          "bullets": [
+            "PMS: cambiamenti fisici o dell'umore evidenti prima del flusso, ma gestibili nella vita quotidiana.",
+            "PMDD: sintomi emotivi molto intensi come profonda depressione, rabbia acuta, forte ansia o disperazione che compromettono relazioni e routine.",
+            "Entrambi seguono un chiaro schema ciclico e si attenuano una volta avviato il flusso.",
+            "Il PMDD ha una base biologica ed è reale, non è un difetto di carattere né un segno di debolezza."
+          ]
+        },
+        {
+          "heading": "Perché registrare i sintomi è così utile",
+          "paragraphs": [
+            "Poiché non esiste un esame del sangue in grado di diagnosticare PMS o PMDD, la registrazione quotidiana dei sintomi per almeno due cicli completi è lo strumento principale usato dai medici. Annotare umore, sonno, sintomi fisici e date del flusso aiuta a distinguere un andamento legato al ciclo da una depressione, un'ansia o uno stress persistenti durante tutto il mese.",
+            "Tracciare i sintomi può offrire anche un grande sollievo emotivo. Vedere nero su bianco che i giorni più difficili cadono puntualmente quattro giorni prima del Giorno 1 ti ricorda che quel malessere è temporaneo e legato al ciclo, non un verdetto definitivo sulla tua vita."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Abitudini di supporto e trattamenti medici",
+          "paragraphs": [
+            "Per una PMS lieve o moderata, abitudini quotidiane costanti possono smussare gli spigoli. Dare priorità a un sonno regolare, movimento aerobico leggero, pasti equilibrati con proteine e carboidrati complessi e ridurre un po' gli eccessi di caffeina, alcol e cibi molto salati prima delle mestruazioni aiuta spesso contro gonfiore, nervosismo e cali d'umore.",
+            "Quando i sintomi sono intensi o ricordano il PMDD, i soli cambiamenti nello stile di vita di solito non bastano ed esistono trattamenti medici efficaci. In base alle tue esigenze, un medico può proporre terapia cognitivo-comportamentale, opzioni ormonali mirate che attenuano gli sbalzi dell'ovulazione oppure farmaci antidepressivi chiamati SSRI, assumibili ogni giorno o solo durante la fase luteale."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Quando chiedere aiuto",
+          "paragraphs": [
+            "Non devi aspettare che la situazione diventi insopportabile per chiedere supporto. Parla con un medico, un'ostetrica o uno specialista della salute mentale se i sintomi premestruali mettono regolarmente alla prova le tue relazioni, il lavoro o il tuo equilibrio, oppure se l'umore basso persiste anche dopo l'inizio delle mestruazioni.",
+            "Se durante i giorni premestruali ti capita di avere pensieri di autolesionismo o di non sentirti al sicuro, contatta subito un professionista sanitario o una linea di supporto per le crisi. L'aiuto funziona, e meriti stabilità per tutto il mese. Queste sono informazioni generali, non una diagnosi personale."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "La PMS porta comuni e gestibili cambiamenti fisici ed emotivi nella settimana o due prima delle mestruazioni.",
+        "Il PMDD è una condizione molto più severa, con base biologica, che compromette quotidianità e relazioni prima del flusso e si attenua appena iniziano le mestruazioni.",
+        "Registrare i sintomi per almeno due cicli mette in luce lo schema temporale e aiuta nel confronto con il medico.",
+        "Sia la PMS sia il PMDD sono reali e curabili con strategie quotidiane, psicoterapia o terapie mediche."
+      ]
+    },
+    "es": {
+      "title": "SPM y TDPM: entender la diferencia",
+      "summary": "El síndrome premenstrual (SPM) provoca cambios físicos y emocionales habituales antes del periodo, mientras que el TDPM es una afección mucho más intensa y tratable que altera la vida diaria.",
+      "sections": [
+        {
+          "heading": "Qué es el SPM y por qué aparece",
+          "paragraphs": [
+            "El síndrome premenstrual, o SPM, se refiere a un conjunto de síntomas físicos y emocionales que aparecen durante la fase lútea, generalmente en la semana o dos semanas previas al inicio del sangrado, y disminuyen pocos días después de que llega el periodo. Entre las señales comunes están la sensibilidad en los pechos, la hinchazón, el cansancio, los antojos, brotes de acné, irritabilidad o sentir más ganas de llorar de lo habitual.",
+            "El SPM está relacionado con la forma en que tu cerebro responde a las subidas y bajadas normales de estrógeno y progesterona después de la ovulación. Esos cambios interactúan con sustancias cerebrales como la serotonina, que ayuda a regular el ánimo, el sueño y el apetito. Tener SPM no significa que tus hormonas estén mal; significa que tu cuerpo es sensible a las transiciones naturales del ciclo."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Qué hace diferente al TDPM",
+          "paragraphs": [
+            "El trastorno disfórico premenstrual, conocido como TDPM, es una forma grave y médicamente reconocida de trastorno del estado de ánimo premenstrual. Mientras que el SPM puede resultar molesto o agotador, el TDPM se siente abrumador e interfiere claramente con el trabajo, los estudios, las relaciones o el funcionamiento básico diario durante la ventana premenstrual.",
+            "Las personas con TDPM suelen describir la sensación de que se acciona un interruptor después de la ovulación, trayendo tristeza profunda, desesperanza, enfado repentino, ansiedad intensa, pánico o la sensación de perder por completo el control. Igual de característico es que los síntomas se alivian de forma marcada poco después de comenzar el periodo, dejando días sin síntomas durante la fase folicular."
+          ],
+          "bullets": [
+            "SPM: cambios notables de ánimo o corporales antes del sangrado que siguen siendo manejables en el día a día.",
+            "TDPM: síntomas emocionales intensos como depresión profunda, rabia, ansiedad severa o desesperanza que afectan a las relaciones o rutinas diarias.",
+            "Ambos siguen un patrón claro ligado al ciclo y mejoran una vez que comienza el sangrado.",
+            "El TDPM es biológico y real, no un defecto de carácter ni una señal de debilidad."
+          ]
+        },
+        {
+          "heading": "Por qué registrar síntomas es tan valioso",
+          "paragraphs": [
+            "Como no existe un análisis de sangre que diagnostique el SPM o el TDPM, el registro diario de síntomas durante al menos dos ciclos completos es la herramienta principal que utilizan los profesionales de la salud. Anotar el estado de ánimo, el sueño, los síntomas físicos y las fechas del periodo ayuda a diferenciar los patrones ligados al ciclo de una depresión, ansiedad o estrés continuos que duran todo el mes.",
+            "Registrar también puede aportar un gran alivio emocional. Ver reflejado que tus días difíciles caen sistemáticamente cuatro días antes del Día 1 te recuerda que esa sensación es temporal y está ligada a tu ciclo, no es un veredicto permanente sobre tu vida."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Hábitos de apoyo y tratamientos médicos",
+          "paragraphs": [
+            "Para un SPM leve a moderado, mantener hábitos diarios estables puede suavizar los días más pesados. Priorizar un sueño regular, el movimiento aeróbico suave, comidas equilibradas con proteínas y carbohidratos complejos, y reducir un poco el exceso de cafeína, alcohol y alimentos muy salados antes del periodo suele disminuir la hinchazón, el nerviosismo y los bajones de ánimo.",
+            "Cuando los síntomas son intensos o se parecen al TDPM, los cambios de estilo de vida por sí solos no suelen bastar, y existen tratamientos médicos eficaces. Según tus necesidades, un profesional puede hablar contigo sobre terapia cognitivo-conductual, opciones hormonales específicas que suavizan las fluctuaciones ovulatorias o medicamentos antidepresivos llamados ISRS, que pueden tomarse a diario o solo durante la fase lútea."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Cuándo pedir ayuda",
+          "paragraphs": [
+            "No tienes que esperar a que todo se vuelva insoportable para pedir apoyo. Habla con un profesional médico, una matrona o un especialista en salud mental si los síntomas premenstruales afectan con regularidad a tus relaciones, tu trabajo o cómo te sientes contigo, o si el ánimo bajo continúa incluso después de que empiece tu periodo.",
+            "Si en algún momento tienes pensamientos de autolesión o sientes que no estás a salvo durante tus días premenstruales, busca ayuda de un profesional de la salud o una línea de apoyo en crisis de inmediato. La ayuda funciona, y mereces sentir estabilidad durante todo el mes. Esta es información general, no un diagnóstico personal."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "El SPM trae cambios físicos y de ánimo habituales y manejables durante la semana o dos semanas anteriores al periodo.",
+        "El TDPM es una afección mucho más intensa de origen biológico que altera la vida diaria y las relaciones antes del sangrado y mejora cuando este empieza.",
+        "Registrar síntomas durante al menos dos ciclos ayuda a revelar el patrón temporal y respalda la conversación con un profesional de la salud.",
+        "Tanto el SPM como el TDPM son reales y tratables mediante apoyo en los hábitos, terapia u opciones médicas."
+      ]
+    },
+    "fr": {
+      "title": "SPM et TDPM : comprendre la différence",
+      "summary": "Le syndrome prémenstruel (SPM) provoque des changements physiques et émotionnels fréquents avant les règles, tandis que le TDPM est un trouble beaucoup plus intense, mais traitable, qui perturbe fortement le quotidien.",
+      "sections": [
+        {
+          "heading": "Qu’est-ce que le SPM et pourquoi apparaît-il",
+          "paragraphs": [
+            "Le syndrome prémenstruel, ou SPM, désigne un ensemble de symptômes physiques et émotionnels qui apparaissent durant la phase lutéale, généralement une à deux semaines avant les saignements, puis s’apaisent dans les quelques jours suivant l’arrivée des règles. Parmi les signes fréquents figurent les seins sensibles, les ballonnements, la fatigue, les fringales, les poussées d’acné, l’irritabilité ou une sensibilité émotionnelle plus forte que d’habitude.",
+            "Le SPM est lié à la façon dont ton cerveau réagit aux hausses et aux baisses normales des œstrogènes et de la progestérone après l’ovulation. Ces variations interagissent avec des messagers cérébraux comme la sérotonine, qui participe à la régulation de l’humeur, du sommeil et de l’appétit. Avoir un SPM ne veut pas dire que tes hormones sont défaillantes ; cela signifie que ton corps est sensible aux transitions naturelles du cycle."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Ce qui distingue le TDPM",
+          "paragraphs": [
+            "Le trouble dysphorique prémenstruel, connu sous le sigle TDPM, est une forme sévère et médicalement reconnue de trouble de l’humeur prémenstruel. Alors que le SPM peut être gênant ou fatigant, le TDPM paraît accablant et perturbe nettement le travail, les études, les relations ou les gestes simples du quotidien durant la période qui précède les règles.",
+            "Les personnes vivant avec un TDPM décrivent souvent la sensation d’un interrupteur qui bascule après l’ovulation, amenant une tristesse profonde, du désespoir, une colère soudaine, une anxiété intense, de la panique ou le sentiment de perdre complètement pied. De façon tout aussi caractéristique, ces symptômes s’estompent nettement peu après le début des règles, laissant des jours sans symptôme en phase folliculaire."
+          ],
+          "bullets": [
+            "SPM : changements physiques ou émotionnels notables avant les saignements, qui restent gérables au quotidien.",
+            "TDPM : symptômes émotionnels intenses comme une profonde dépression, une colère vive, une forte anxiété ou un sentiment de désespoir qui bouleversent les relations ou la routine.",
+            "Les deux suivent un schéma cyclique clair et s’atténuent une fois les règles lancées.",
+            "Le TDPM est biologique et bien réel : ce n’est ni un défaut de caractère ni un signe de faiblesse."
+          ]
+        },
+        {
+          "heading": "Pourquoi le suivi des symptômes est si précieux",
+          "paragraphs": [
+            "Comme aucune prise de sang ne permet de diagnostiquer le SPM ou le TDPM, le suivi quotidien des symptômes sur au moins deux cycles complets est le principal outil utilisé par les professionnels de santé. Noter l’humeur, le sommeil, les symptômes physiques et les dates des règles aide à distinguer un schéma lié au cycle d’une dépression, d’une anxiété ou d’un stress présents tout au long du mois.",
+            "Ce suivi apporte aussi souvent un grand soulagement émotionnel. Constater noir sur blanc que les jours difficiles reviennent régulièrement quatre jours avant le jour 1 rappelle que ce ressenti est temporaire et lié au cycle, et non un jugement définitif sur ta vie."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Habitudes de soutien et traitements médicaux",
+          "paragraphs": [
+            "Pour un SPM léger à modéré, des habitudes simples et régulières peuvent adoucir cette période. Privilégier un sommeil régulier, une activité d’endurance douce, des repas équilibrés riches en protéines et en glucides complexes, et réduire un peu l’excès de caféine, d’alcool et d’aliments très salés avant les règles aide souvent à diminuer les ballonnements, la nervosité et les baisses de moral.",
+            "Quand les symptômes sont sévères ou évoquent un TDPM, les ajustements du mode de vie ne suffisent généralement pas, et des traitements médicaux efficaces existent. Selon tes besoins, un médecin peut évoquer une thérapie cognitivo-comportementale, certaines options hormonales qui lissent les variations liées à l’ovulation, ou des médicaments antidépresseurs appelés ISRS, pouvant être pris tous les jours ou uniquement pendant la phase lutéale."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Quand demander de l’aide",
+          "paragraphs": [
+            "Tu n’as pas à attendre que la situation devienne insupportable pour demander du soutien. Parle à un médecin, une sage-femme ou un professionnel de santé mentale si tes symptômes prémenstruels pèsent régulièrement sur tes relations, ton travail ou ton estime de toi, ou si la baisse de moral persiste même après le début des règles.",
+            "Si tu as des pensées d’automutilation ou que tu ne te sens pas en sécurité pendant les jours qui précèdent tes règles, contacte immédiatement un professionnel de santé ou une ligne d’écoute d’urgence. L’aide fonctionne, et tu mérites de te sentir stable tout au long du mois. Ces informations sont générales et ne remplacent pas un diagnostic personnel."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Le SPM provoque des variations physiques et émotionnelles fréquentes et gérables une à deux semaines avant les règles.",
+        "Le TDPM est un trouble biologique beaucoup plus sévère qui perturbe le quotidien et les relations avant les saignements puis s’apaise dès que le flux commence.",
+        "Noter ses symptômes pendant au moins deux cycles met en évidence leur rythme et facilite l’échange avec un professionnel de santé.",
+        "Le SPM comme le TDPM sont bien réels et peuvent être pris en charge grâce à des habitudes adaptées, une thérapie ou des options médicales."
+      ]
+    },
+    "tr": {
+      "title": "PMS ve PMDB: Farkı anlamak",
+      "summary": "Premenstrüel sendrom (PMS) regl öncesinde yaygın fiziksel ve duygusal değişimlere yol açarken, PMDB günlük yaşamı aksatan çok daha yoğun ancak tedavi edilebilir bir durumdur.",
+      "sections": [
+        {
+          "heading": "PMS nedir ve neden ortaya çıkar",
+          "paragraphs": [
+            "Premenstrüel sendrom, yani PMS, luteal fazda genellikle kanama başlamadan önceki bir ila iki hafta içinde ortaya çıkan ve reglin gelmesinden birkaç gün sonra hafifleyen bir dizi fiziksel ve duygusal belirtiyi ifade eder. Göğüs hassasiyeti, şişkinlik, yorgunluk, aşerme, sivilce artışı, sinirlilik veya her zamankinden daha kolay duygulanma sık görülen işaretlerdir.",
+            "PMS, beyninin yumurtlama sonrasında östrojen ve progesterondaki normal yükseliş ve düşüşlere nasıl yanıt verdiğiyle bağlantılıdır. Bu değişimler ruh hâlini, uykuyu ve iştahı düzenlemeye yardımcı olan serotonin gibi beyin kimyasallarıyla etkileşime girer. PMS yaşamak hormonlarının bozuk olduğu anlamına gelmez; vücudunun doğal döngü geçişlerine duyarlı olduğunu gösterir."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "PMDB'yi farklı kılan nedir",
+          "paragraphs": [
+            "İngilizcede PMDD olarak da bilinen premenstrüel disforik bozukluk (PMDB), regl öncesi duygu durum bozukluğunun tıbben tanınan şiddetli bir biçimidir. PMS can sıkıcı veya yorucu hissettirebilirken, PMDB bunaltıcıdır ve regl öncesi pencerede işi, okulu, ilişkileri ya da temel günlük işleyişi belirgin biçimde bozar.",
+            "PMDB yaşayan kişiler çoğu zaman yumurtlamadan sonra sanki bir düğmeye basılmış gibi hissettiklerini anlatır: yoğun üzüntü, umutsuzluk, ani öfke, şiddetli kaygı, panik ya da kontrolünü tamamen kaybetmişlik hissi. Aynı derecede ayırt edici olarak, belirtiler regl başladıktan kısa süre sonra çarpıcı biçimde hafifler ve foliküler fazda belirtisiz günler bırakır."
+          ],
+          "bullets": [
+            "PMS: kanama öncesinde günlük yaşamda yönetilebilir kalan belirgin ruh hâli veya beden değişimleri.",
+            "PMDB: ilişkileri veya günlük rutini aksatan derin çökkünlük, şiddetli öfke, yoğun kaygı veya umutsuzluk gibi ağır duygusal belirtiler.",
+            "Her ikisi de net bir döngü örüntüsü izler ve kanama başladıktan sonra hafifler.",
+            "PMDB biyolojik ve gerçektir; bir karakter kusuru ya da zayıflık işareti değildir."
+          ]
+        },
+        {
+          "heading": "Belirti takibi neden bu kadar değerlidir",
+          "paragraphs": [
+            "PMS veya PMDB tanısı koyan bir kan testi olmadığı için, en az iki tam döngü boyunca günlük belirti takibi yapmak sağlık uzmanlarının kullandığı temel araçtır. Ruh hâlini, uykuyu, fiziksel belirtileri ve regl tarihlerini kaydetmek, döngüye bağlı örüntüleri tüm ay boyunca süren depresyon, kaygı ya da stresten ayırmaya yardımcı olur.",
+            "Takip yapmak büyük bir duygusal rahatlama da getirebilir. Zor günlerinin düzenli olarak 1. günden dört gün önceye denk geldiğini somut olarak görmek, bu hissin geçici olduğunu ve hayatın hakkında kalıcı bir yargı değil döngüne bağlı bir süreç olduğunu hatırlatır."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Destekleyici alışkanlıklar ve tıbbi tedaviler",
+          "paragraphs": [
+            "Hafif ve orta şiddetteki PMS için düzenli günlük alışkanlıklar sert köşeleri yumuşatabilir. Düzenli uykuya öncelik vermek, hafif aerobik hareketler yapmak, dengeli protein ve kompleks karbonhidrat içeren öğünler yemek ve regl öncesinde aşırı kafein, alkol ve çok tuzlu yiyecekleri biraz azaltmak şişkinliği, gerginliği ve ruh hâli düşüşlerini çoğu zaman hafifletir.",
+            "Belirtiler şiddetliyse veya PMDB'ye benziyorsa yaşam tarzı düzenlemeleri tek başına genellikle yeterli olmaz ve etkili tıbbi tedaviler mevcuttur. İhtiyaçlarına göre bir uzman bilişsel davranışçı terapiyi, yumurtlama dalgalanmalarını yumuşatan hedefli hormonal seçenekleri veya her gün ya da yalnızca luteal fazda alınabilen SSRI grubu antidepresan ilaçları seninle değerlendirebilir."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Ne zaman destek istemelisin",
+          "paragraphs": [
+            "Destek istemek için işlerin dayanılmaz hâle gelmesini beklemek zorunda değilsin. Regl öncesi belirtiler ilişkilerini, işini veya kendilik algını düzenli olarak zorluyorsa ya da düşük ruh hâli reglin başladıktan sonra da geçmiyorsa bir doktor, ebe veya ruh sağlığı uzmanıyla konuş.",
+            "Regl öncesi günlerde kendine zarar verme düşünceleri yaşıyorsan veya kendini güvende hissetmiyorsan hemen bir sağlık uzmanına ya da kriz destek hattına ulaş. Destek gerçekten işe yarar ve ay boyunca sağlam bir zeminde hissetmeyi hak ediyorsun. Bu yazı genel bilgilendirmedir, kişisel bir tanı değildir."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "PMS, reglden önceki bir iki haftada yaygın ve yönetilebilir fiziksel ve ruhsal değişimler getirir.",
+        "PMDB, kanama öncesinde günlük yaşamı ve ilişkileri aksatan, kanama başlayınca hafifleyen, biyolojik temelli çok daha şiddetli bir durumdur.",
+        "En az iki döngü boyunca belirti kaydetmek zamanlama örüntüsünü ortaya çıkarır ve sağlık uzmanıyla görüşmeni kolaylaştırır.",
+        "Hem PMS hem PMDB gerçektir; yaşam tarzı desteği, terapi veya tıbbi seçeneklerle tedavi edilebilir."
+      ]
+    },
+    "ru": {
+      "title": "ПМС и ПМДР: в чём разница",
+      "summary": "Предменструальный синдром (ПМС) вызывает частые физические и эмоциональные перемены перед менструацией, а ПМДР протекает гораздо тяжелее: это поддающееся лечению состояние серьёзно нарушает повседневную жизнь.",
+      "sections": [
+        {
+          "heading": "Что такое ПМС и почему он возникает",
+          "paragraphs": [
+            "Предменструальным синдромом, или ПМС, называют комплекс физических и эмоциональных симптомов, которые появляются в лютеиновой фазе, обычно за одну или две недели до начала кровотечения, и ослабевают через несколько дней после прихода менструации. Чаще всего встречаются чувствительность груди, вздутие, усталость, тяга к определённой еде, высыпания, раздражительность или повышенная плаксивость.",
+            "ПМС связан с тем, как мозг реагирует на естественный подъём и спад эстрогена и прогестерона после овуляции. Эти колебания взаимодействуют с нейромедиаторами, такими как серотонин, который участвует в регуляции настроения, сна и аппетита. Наличие ПМС не означает, что с твоими гормонами что-то сломалось. Это лишь говорит о чувствительности организма к естественным переходам цикла."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Чем отличается ПМДР",
+          "paragraphs": [
+            "Предменструальным дисфорическим расстройством, сокращённо ПМДР, называют тяжёлую, официально признанную медициной форму предменструального расстройства настроения. Если ПМС может раздражать или выматывать, то ПМДР ощущается как нечто захлёстывающее и заметно мешает работе, учёбе, отношениям или простым ежедневным делам в предменструальный период.",
+            "Люди с ПМДР часто описывают это так, будто после овуляции щёлкает переключатель: накрывают глубокая грусть, безнадёжность, внезапная злость, сильная тревога, паника или ощущение полной потери контроля. Не менее характерно то, что симптомы резко ослабевают вскоре после начала менструации, оставляя спокойные дни без симптомов в фолликулярной фазе."
+          ],
+          "bullets": [
+            "ПМС: заметные сдвиги настроения или телесного самочувствия перед месячными, с которыми в целом удаётся справляться в обычной жизни.",
+            "ПМДР: интенсивные эмоциональные симптомы, такие как глубокая подавленность, сильный гнев, выраженная тревога или чувство безнадёжности, которые нарушают отношения и привычный ритм.",
+            "Оба состояния следуют чёткому рисунку цикла и ослабевают с началом кровотечения.",
+            "ПМДР имеет биологическую природу и вполне реально: это не особенность характера и не проявление слабости."
+          ]
+        },
+        {
+          "heading": "Почему так важно отслеживать симптомы",
+          "paragraphs": [
+            "Поскольку не существует анализа крови, способного диагностировать ПМС или ПМДР, ежедневное отслеживание симптомов минимум на протяжении двух полных циклов остаётся главным инструментом для врачей. Записи о настроении, сне, телесных ощущениях и датах менструации помогают отличить циклические проявления от длительной депрессии, тревожности или стресса, которые сохраняются весь месяц.",
+            "Наблюдение за собой приносит и огромное эмоциональное облегчение. Когда ты наглядно видишь, что тяжёлые дни стабильно приходятся за четыре дня до 1-го дня цикла, это напоминает: состояние временно и связано с циклом, а не является приговором для всей твоей жизни."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Полезные привычки и медицинская помощь",
+          "paragraphs": [
+            "При лёгком и умеренном ПМС регулярные повседневные привычки способны заметно сгладить острые углы. Стабильный режим сна, умеренная аэробная активность, сбалансированное питание с достаточным количеством белка и сложных углеводов, а также небольшое сокращение кофеина, алкоголя и очень солёной пищи перед месячными часто уменьшают вздутие, нервозность и спады настроения.",
+            "Когда симптомы выражены сильно или напоминают ПМДР, одних изменений образа жизни обычно недостаточно. В таких случаях существуют эффективные медицинские методы. В зависимости от твоих потребностей врач может обсудить когнитивно-поведенческую терапию, гормональные варианты, сглаживающие колебания вокруг овуляции, или антидепрессанты группы СИОЗС, которые можно принимать ежедневно либо только в лютеиновой фазе."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Когда стоит обратиться за поддержкой",
+          "paragraphs": [
+            "Не нужно ждать, пока состояние станет невыносимым, чтобы попросить о помощи. Поговори с врачом, акушеркой или специалистом по психическому здоровью, если предменструальные симптомы регулярно осложняют отношения, работу или самоощущение, либо если подавленное настроение не проходит даже после начала месячных.",
+            "Если в предменструальные дни у тебя когда-либо появляются мысли о самоповреждении или ощущение небезопасности, немедленно обратись к врачу или на линию кризисной поддержки. Помощь действительно работает, и ты заслуживаешь устойчивой опоры на протяжении всего месяца. Это общая информация, а не индивидуальный диагноз."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "ПМС сопровождается частыми и в целом управляемыми физическими и эмоциональными сдвигами за одну или две недели до менструации.",
+        "ПМДР протекает гораздо тяжелее: это биологически обусловленное состояние нарушает повседневную жизнь и отношения перед кровотечением и ослабевает с его началом.",
+        "Отслеживание симптомов минимум в течение двух циклов помогает увидеть закономерность и подготовиться к разговору с врачом.",
+        "И ПМС, и ПМДР реальны и поддаются коррекции с помощью привычек, психотерапии или медицинских методов."
+      ]
+    }
+  }
+}

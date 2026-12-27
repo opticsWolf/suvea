@@ -1,0 +1,435 @@
+{
+  "id": "d04-sexual-health-stis",
+  "section": "sexual_wellbeing",
+  "icon": "shield-question",
+  "triggers": [
+    "insights"
+  ],
+  "disclaimer": "fertility_or_sexual_health",
+  "sources": [
+    "cdc",
+    "who",
+    "nhs",
+    "ama"
+  ],
+  "art": "scene-sexual-health",
+  "section_art": [
+    "spot-hands",
+    "spot-clipboard",
+    "spot-condom",
+    "spot-talk",
+    "spot-stethoscope"
+  ],
+  "color": "f",
+  "locales": {
+    "en": {
+      "title": "Sexual health and STIs",
+      "summary": "Sexual health is about safe, enjoyable, respectful sexuality, not fear or stigma. Sexually transmitted infections are common, often show no symptoms, and testing is simple, confidential, and routine.",
+      "sections": [
+        {
+          "heading": "What sexual health really means",
+          "paragraphs": [
+            "Good sexual health goes far beyond avoiding infections. It means feeling informed, respected, comfortable in your body, and able to make clear choices about protection, testing, and pleasure without shame.",
+            "Sexually transmitted infections, or STIs, are simply infections passed through vaginal, anal, or oral sex, and sometimes through close skin-to-skin genital contact. Anyone who is sexually active can pick up an STI regardless of gender, orientation, or relationship style. Getting an STI is a health event, never a judgment on your character."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Why testing matters even when you feel fine",
+          "paragraphs": [
+            "One of the most important facts about STIs is that many of the most common ones, including chlamydia, gonorrhea, HPV, and early HIV or syphilis, frequently cause no noticeable symptoms at all. Feeling completely healthy is not a reliable way to know your status.",
+            "Leaving bacterial infections like chlamydia or gonorrhea untreated can eventually lead to pelvic inflammatory disease, chronic pelvic pain, or fertility problems later on. Routine testing catches infections early while they are easy to cure with a short course of antibiotics, and helps treat or manage viral infections such as herpes, HPV, or HIV effectively."
+          ],
+          "bullets": [
+            "Get tested before starting sex without barriers with a new partner, or periodically if you have multiple partners.",
+            "Get tested after unprotected sex, a broken condom, or if a partner tells you they tested positive.",
+            "Testing is quick and usually involves a urine sample, gentle swabs (vaginal, throat, or rectal depending on the sex you have), and a simple blood draw.",
+            "Ask specifically what is included, because a routine Pap smear or standard checkup does not automatically test for all STIs."
+          ]
+        },
+        {
+          "heading": "Practical ways to lower STI risk",
+          "paragraphs": [
+            "External condoms, internal condoms, and dental dams significantly lower the risk of passing fluids and many infections during vaginal, anal, and oral sex. Because infections like herpes, syphilis, and HPV can pass through skin-to-skin contact outside the area a condom covers, barriers reduce risk strongly without eliminating it completely.",
+            "Vaccines are another powerful tool. The HPV vaccine protects against the main strains of human papillomavirus linked to cervical and other cancers as well as genital warts, and the hepatitis B vaccine protects against a blood- and sexually transmitted liver virus. For people at higher risk of HIV, daily or on-demand prevention medicine called PrEP is also highly effective."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Talking openly with partners",
+          "paragraphs": [
+            "Bringing up condoms or STI testing can feel awkward the first time, but it gets much easier with practice. It is a normal part of caring for yourself and the people you sleep with. Bring it up calmly before things heat up, with neutral, everyday language.",
+            "Try something simple like asking when you were both last tested and sharing your own status, or saying that using condoms helps you relax and enjoy sex more. A respectful partner welcomes honesty about health."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "When to get checked right away",
+          "paragraphs": [
+            "Book an appointment at a clinic, doctor's office, or sexual health center if you notice unusual vaginal or penile discharge, burning when urinating, bleeding between periods or after sex, pelvic pain, or any sores, blisters, rashes, or bumps in the genital, anal, or mouth area.",
+            "Also remember that hormonal birth control and cycle tracking do not protect against STIs. Only barrier methods lower STI risk, and calendar methods are not reliable contraception on their own. For reliable pregnancy prevention and STI care, speak with a clinician or local sexual health clinic. This article is general information, not a personal diagnosis."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "STIs are common and often have no symptoms, so routine testing is the only reliable way to know your status.",
+        "Most bacterial STIs are easily cured with antibiotics, and viral STIs can be effectively managed or prevented with vaccines and care.",
+        "Condoms and dental dams strongly reduce STI risk, while hormonal birth control and cycle tracking offer no STI protection.",
+        "Open, shame-free conversations about testing and protection are a normal part of healthy sex."
+      ],
+      "daily": [
+        { "section": 1, "text": "Common STIs like chlamydia often cause no symptoms at all. Feeling fine is no test, and a routine Pap smear does not automatically check for all STIs." },
+        { "section": 2, "text": "Condoms and dental dams strongly reduce STI risk, and vaccines like HPV and hepatitis B add protection against viruses that barriers cannot block completely." },
+        { "section": 3, "text": "Talking about condoms or STI testing is much easier before things heat up. A respectful partner welcomes plain, calm honesty about health." }
+      ]
+    },
+    "de": {
+      "title": "Sexuelle Gesundheit und STIs",
+      "summary": "Sexuelle Gesundheit bedeutet sichere, lustvolle und respektvolle Sexualität statt Angst oder Scham. Sexuell übertragbare Infektionen sind häufig, verlaufen oft ohne Symptome, und Tests sind einfach, vertraulich und normal.",
+      "sections": [
+        {
+          "heading": "Was sexuelle Gesundheit wirklich bedeutet",
+          "paragraphs": [
+            "Gute sexuelle Gesundheit ist viel mehr als die Abwesenheit von Infektionen. Sie bedeutet, informiert zu sein, dich in deinem Körper wohlzufühlen und ohne Scham eigene Entscheidungen über Schutz, Tests und Lust treffen zu können.",
+            "Sexuell übertragbare Infektionen, kurz STIs, sind Infektionen, die bei vaginalem, analem oder oralem Sex sowie manchmal über engen Hautkontakt im Intimbereich weitergegeben werden. Jeder sexuell aktive Mensch kann sich unabhängig von Geschlecht, Orientierung oder Beziehungsform anstecken. Eine STI ist eine medizinische Sache und niemals ein Urteil über deinen Charakter."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Warum Tests wichtig sind, auch wenn du dich gesund fühlst",
+          "paragraphs": [
+            "Eine der wichtigsten Tatsachen über STIs ist, dass viele der häufigsten Infektionen, etwa Chlamydien, Tripper, HPV sowie frühe Phasen von HIV oder Syphilis, oft keinerlei spürbare Symptome verursachen. Sich rundum fit zu fühlen sagt also nichts Sicheres über den eigenen Status aus.",
+            "Bleiben bakterielle Infektionen wie Chlamydien oder Tripper unbehandelt, können sie langfristig zu Beckenentzündungen, chronischen Unterbauchschmerzen oder Fruchtbarkeitsproblemen führen. Regelmäßige Tests entdecken Infektionen früh, wenn sie meist unkompliziert mit Antibiotika heilbar sind, und helfen bei viralen Infektionen wie Herpes, HPV oder HIV, früh gut zu behandeln."
+          ],
+          "bullets": [
+            "Lass dich testen, bevor ihr mit einer neuen Partnerperson auf Kondome verzichtet, oder regelmäßig bei wechselnden Partnerpersonen.",
+            "Lass dich nach ungeschütztem Sex, einem gerissenen Kondom oder nach einem positiven Test einer Partnerperson testen.",
+            "Tests sind unkompliziert und bestehen meist aus Urinprobe, sanften Abstrichen (je nach Sexpraktik vaginal, im Rachen oder rektal) und einer Blutabnahme.",
+            "Frag gezielt nach, worauf getestet wird, denn ein normaler Krebsabstrich prüft nicht automatisch auf alle STIs."
+          ]
+        },
+        {
+          "heading": "Wie du dein STI-Risiko praktisch senkst",
+          "paragraphs": [
+            "Äußere und innere Kondome sowie Lecktücher senken das Risiko einer Übertragung über Körperflüssigkeiten bei vaginalem, analem und oralem Sex erheblich. Da Infektionen wie Herpes, Syphilis oder HPV auch über Hautkontakt außerhalb der bedeckten Fläche übertragen werden können, verringern Barrieren das Risiko deutlich, schließen es aber nicht vollständig aus.",
+            "Auch Impfungen schützen sehr wirksam. Die HPV-Impfung schützt vor wichtigen Virentypen, die Gebärmutterhalskrebs, andere Krebsarten und Feigwarzen verursachen können, und die Hepatitis-B-Impfung schützt die Leber. Bei erhöhtem HIV-Risiko steht zudem mit PrEP eine sehr wirksame medikamentöse Vorsorge zur Verfügung."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Offen mit Partnerpersonen sprechen",
+          "paragraphs": [
+            "Kondome oder STI-Tests anzusprechen fühlt sich beim ersten Mal manchmal ungewohnt an, wird mit etwas Übung aber schnell selbstverständlich und zeigt Verantwortung für dich und andere. Sprich das Thema am besten entspannt an, bevor es im Moment hektisch wird.",
+            "Ein einfacher Satz reicht oft aus: Fragen, wann der letzte Test war, den eigenen Status teilen oder sagen, dass du dich mit Kondomen entspannter fallen lassen kannst. Respektvolle Partnerpersonen begrüßen offene Gespräche über Gesundheit."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Wann du dich rasch untersuchen lassen solltest",
+          "paragraphs": [
+            "Such eine Arztpraxis, ein Gesundheitsamt oder eine Beratungsstelle auf, wenn du ungewöhnlichen Ausfluss, Brennen beim Wasserlassen, Zwischenblutungen oder Blutungen nach dem Sex, Unterbauchschmerzen oder Bläschen, Wunden, Ausschläge oder Knötchen im Genital-, Anal- oder Mundbereich bemerkst.",
+            "Denk auch daran: Hormonelle Verhütung und Zyklustracking schützen niemals vor STIs, und Kalendermethoden sind allein keine sichere Empfängnisverhütung. Für zuverlässigen Schwangerschafts- und STI-Schutz sprich mit medizinischem Fachpersonal oder einer Beratungsstelle. Diese Infos ersetzen keine persönliche Diagnose."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "STIs sind häufig und verlaufen oft ohne Symptome; nur Tests geben echte Klarheit über deinen Status.",
+        "Viele bakterielle STIs sind leicht heilbar, und virale Infektionen lassen sich gut behandeln oder teils per Impfung vorbeugen.",
+        "Kondome und Lecktücher senken das STI-Risiko deutlich; hormonelle Verhütung und Zyklustracking schützen nicht vor STIs.",
+        "Offene, schamfreie Gespräche über Tests und Schutz gehören zu gutem, gesundem Sex dazu."
+      ],
+      "daily": [
+        { "section": 1, "text": "Häufige STIs wie Chlamydien zeigen oft gar keine Symptome. Sich gesund zu fühlen, ersetzt keinen Test, und ein Krebsabstrich deckt nicht alle STIs ab." },
+        { "section": 2, "text": "Kondome und Lecktücher senken das STI-Risiko deutlich, und Impfungen wie gegen HPV und Hepatitis B bieten zusätzlichen Schutz gegen wichtige Viren." },
+        { "section": 3, "text": "Über Kondome oder STI-Tests spricht es sich viel leichter, bevor es im Moment hektisch wird. Respektvolle Partnerpersonen schätzen offene Ehrlichkeit." }
+      ]
+    },
+    "it": {
+      "title": "Salute sessuale e IST",
+      "summary": "La salute sessuale riguarda una sessualità sicura, piacevole e rispettosa, non paura o stigma. Le infezioni sessualmente trasmissibili sono comuni, spesso non danno sintomi, e fare i test è semplice, riservato e di routine.",
+      "sections": [
+        {
+          "heading": "Cosa significa davvero salute sessuale",
+          "paragraphs": [
+            "Una buona salute sessuale va ben oltre l'evitare le infezioni. Significa avere informazioni chiare, sentire rispetto, stare bene nel proprio corpo e poter prendere decisioni consapevoli su protezione, test e piacere senza vergogna.",
+            "Le infezioni sessualmente trasmissibili, o IST, sono semplicemente infezioni che si trasmettono tramite sesso vaginale, anale o orale, e talvolta attraverso il contatto diretto pelle a pelle dell'area genitale. Chiunque sia sessualmente attivo può contrarre una IST, a prescindere da genere, orientamento o tipo di relazione. Prendere una IST è un evento di salute, mai un giudizio sul tuo valore."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Perché i test contano anche quando ti senti benissimo",
+          "paragraphs": [
+            "Uno dei fatti più importanti sulle IST è che molte delle più diffuse, tra cui clamidia, gonorrea, HPV e le fasi iniziali di HIV o sifilide, spesso non causano alcun sintomo evidente. Sentirsi in piena forma non è quindi un modo affidabile per conoscere il proprio stato.",
+            "Trascurare infezioni batteriche come clamidia o gonorrea può portare nel tempo a malattia infiammatoria pelvica, dolore pelvico cronico o problemi di fertilità. I test di routine individuano le infezioni presto, quando si curano facilmente con un breve ciclo di antibiotici, e permettono di trattare o gestire efficacemente infezioni virali come herpes, HPV o HIV."
+          ],
+          "bullets": [
+            "Fai i test prima di iniziare rapporti senza barriere con un nuovo partner, oppure periodicamente se hai più partner.",
+            "Fai un test dopo un rapporto non protetto, un preservativo rotto o se un partner ti comunica un risultato positivo.",
+            "I test sono rapidi e di solito prevedono un campione di urine, tamponi delicati (vaginali, faringei o rettali in base ai rapporti avuti) e un semplice prelievo di sangue.",
+            "Chiedi sempre in modo esplicito cosa è incluso, perché un Pap test di routine o una visita standard non cercano automaticamente tutte le IST."
+          ]
+        },
+        {
+          "heading": "Modi pratici per ridurre il rischio di IST",
+          "paragraphs": [
+            "Preservativi esterni, preservativi interni e dental dam riducono in modo significativo il rischio di scambio di fluidi e di molte infezioni durante il sesso vaginale, anale e orale. Poiché infezioni come herpes, sifilide e HPV possono trasmettersi anche per contatto cutaneo fuori dall'area coperta dal preservativo, le barriere abbattono fortemente il rischio pur senza azzerarlo del tutto.",
+            "Anche i vaccini sono uno strumento potentissimo. Il vaccino anti-HPV protegge dai principali ceppi di papillomavirus umano legati al tumore del collo dell'utero, ad altri tumori e ai condilomi genitali, mentre il vaccino contro l'epatite B protegge da un virus epatico trasmissibile via sangue e rapporti sessuali. Per chi ha un rischio più alto di HIV, esiste inoltre la PrEP, una profilassi farmacologica quotidiana o al bisogno molto efficace."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Parlare apertamente con i partner",
+          "paragraphs": [
+            "Tirare fuori l'argomento preservativi o test IST può mettere un po' di imbarazzo la prima volta, ma con la pratica diventa molto più naturale ed è una normale forma di cura verso te e verso le persone con cui fai sesso. Affrontalo con calma prima del momento caldo, usando parole semplici e quotidiane.",
+            "Basta una frase diretta, come chiedere quando avete fatto l'ultimo test condividendo il tuo risultato, oppure dire che usare il preservativo ti aiuta a rilassarti e a goderti di più il sesso. Un partner rispettoso accoglie con favore la sincerità sulla salute."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Quando fare un controllo subito",
+          "paragraphs": [
+            "Prenota un appuntamento in un ambulatorio, dal medico o in un consultorio se noti perdite vaginali o peniene insolite, bruciore a urinare, sanguinamenti tra le mestruazioni o dopo il sesso, dolore pelvico oppure ulcere, vescicole, arrossamenti o escrescenze nell'area genitale, anale o orale.",
+            "Ricorda inoltre che la contraccezione ormonale e il monitoraggio del ciclo non proteggono dalle IST: solo i metodi di barriera riducono il rischio di IST, e i metodi del calendario da soli non sono contraccettivi affidabili. Per prevenzione sicura della gravidanza e cura delle IST, rivolgiti a un medico o a un consultorio locale. Questo articolo offre informazioni generali, non una diagnosi personale."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Le IST sono comuni e spesso asintomatiche, quindi fare i test di routine è l'unico modo affidabile per conoscere il proprio stato.",
+        "La maggior parte delle IST batteriche si cura facilmente con antibiotici, e quelle virali possono essere gestite o prevenute efficacemente con vaccini e cure.",
+        "Preservativi e dental dam riducono fortemente il rischio di IST, mentre contraccezione ormonale e monitoraggio del ciclo non offrono protezione contro le IST.",
+        "Parlare apertamente e senza vergogna di test e protezioni fa parte di una vita sessuale sana."
+      ]
+    },
+    "es": {
+      "title": "Salud sexual e ITS",
+      "summary": "La salud sexual consiste en vivir una sexualidad segura, placentera y respetuosa, sin miedo ni estigma. Las infecciones de transmisión sexual son comunes, a menudo no dan síntomas, y hacerse pruebas es sencillo, confidencial y rutinario.",
+      "sections": [
+        {
+          "heading": "Qué significa realmente la salud sexual",
+          "paragraphs": [
+            "Una buena salud sexual va mucho más allá de evitar infecciones. Significa contar con información, respeto, comodidad con tu cuerpo y la capacidad de tomar decisiones claras sobre protección, pruebas y placer sin vergüenza.",
+            "Las infecciones de transmisión sexual, o ITS, son simplemente infecciones que se transmiten a través del sexo vaginal, anal u oral, y en ocasiones mediante el contacto estrecho piel con piel en la zona genital. Cualquier persona sexualmente activa puede contraer una ITS sin importar su género, orientación o tipo de relación. Tener una ITS es un asunto de salud, nunca un juicio sobre tu persona."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Por qué hacerse pruebas importa incluso cuando te sientes bien",
+          "paragraphs": [
+            "Uno de los datos más importantes sobre las ITS es que muchas de las más frecuentes, como la clamidia, la gonorrea, el VPH y las fases iniciales del VIH o la sífilis, con frecuencia no causan ningún síntoma visible. Sentirse completamente bien no es una forma fiable de conocer tu estado.",
+            "Dejar sin tratar infecciones bacterianas como la clamidia o la gonorrea puede provocar con el tiempo enfermedad inflamatoria pélvica, dolor pélvico crónico o problemas de fertilidad más adelante. Las pruebas de rutina detectan las infecciones temprano, cuando son fáciles de curar con un ciclo corto de antibióticos, y permiten tratar o controlar eficazmente infecciones virales como el herpes, el VPH o el VIH."
+          ],
+          "bullets": [
+            "Hazte pruebas antes de tener sexo sin barreras con una nueva pareja, o periódicamente si tienes varias parejas.",
+            "Hazte pruebas después de sexo sin protección, si se rompe un preservativo o si una pareja te comenta que dio positivo.",
+            "Las pruebas son rápidas y suelen incluir una muestra de orina, tomas suaves con hisopo (vaginal, faríngea o rectal según tus prácticas sexuales) y un análisis de sangre sencillo.",
+            "Pregunta específicamente qué incluye la prueba, porque una citología de rutina o un chequeo general no analiza automáticamente todas las ITS."
+          ]
+        },
+        {
+          "heading": "Formas prácticas de reducir el riesgo de ITS",
+          "paragraphs": [
+            "Los preservativos externos, los preservativos internos y las barreras bucales de látex reducen significativamente el riesgo de intercambiar fluidos y muchas infecciones durante el sexo vaginal, anal y oral. Como infecciones como el herpes, la sífilis y el VPH pueden transmitirse por contacto piel con piel fuera de la zona que cubre el preservativo, las barreras reducen mucho el riesgo sin eliminarlo por completo.",
+            "Las vacunas son otra herramienta muy eficaz. La vacuna contra el VPH protege frente a las principales cepas del virus del papiloma humano asociadas al cáncer de cuello uterino, otros tipos de cáncer y verrugas genitales, y la vacuna contra la hepatitis B protege frente a un virus hepático de transmisión sanguínea y sexual. Para personas con mayor riesgo de exposición al VIH, la medicación preventiva diaria o a demanda llamada PrEP también es altamente eficaz."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Hablar con naturalidad con tus parejas",
+          "paragraphs": [
+            "Sacar el tema de los preservativos o las pruebas de ITS puede resultar incómodo la primera vez, pero se vuelve mucho más fácil con la práctica y es una parte normal de cuidarte y cuidar a las personas con las que compartes intimidad. Saca el tema con calma antes de entrar en calor, usando un lenguaje neutro y cotidiano.",
+            "Prueba algo sencillo, como preguntar cuándo se hicieron la última prueba y compartir tu propio estado, o decir que usar preservativos te ayuda a relajarte y disfrutar más del sexo. Una pareja respetuosa agradece la honestidad sobre la salud."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Cuándo revisarte de inmediato",
+          "paragraphs": [
+            "Pide cita en una clínica, consulta médica o centro de salud sexual si notas flujo vaginal o peneano inusual, ardor al orinar, sangrado entre periodos o después del sexo, dolor pélvico o cualquier llaga, ampolla, sarpullido o bulto en la zona genital, anal o bucal.",
+            "Recuerda también que la anticoncepción hormonal y el seguimiento del ciclo no protegen frente a las ITS: solo los métodos de barrera reducen el riesgo de ITS, y los métodos de calendario no son anticonceptivos fiables por sí solos. Para una prevención fiable del embarazo y el cuidado de las ITS, habla con un profesional de la salud o tu centro local de salud sexual. Este artículo es información general, no un diagnóstico personal."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Las ITS son frecuentes y a menudo no causan síntomas, por lo que hacerse pruebas de rutina es la única forma fiable de conocer tu estado.",
+        "La mayoría de las ITS bacterianas se curan fácilmente con antibióticos, y las virales pueden manejarse o prevenirse eficazmente con vacunas y atención médica.",
+        "Los preservativos y las barreras bucales reducen mucho el riesgo de ITS, mientras que la anticoncepción hormonal y el seguimiento del ciclo no protegen contra las ITS.",
+        "Las conversaciones abiertas y sin vergüenza sobre pruebas y protección forman parte normal de una sexualidad sana."
+      ]
+    },
+    "fr": {
+      "title": "Santé sexuelle et IST",
+      "summary": "La santé sexuelle repose sur une sexualité sûre, agréable et respectueuse, loin de la peur et des tabous. Les infections sexuellement transmissibles sont fréquentes, passent souvent sans symptôme, et le dépistage est simple, confidentiel et courant.",
+      "sections": [
+        {
+          "heading": "Ce que signifie vraiment la santé sexuelle",
+          "paragraphs": [
+            "Une bonne santé sexuelle va bien au-delà du simple fait d’éviter les infections. Elle signifie se sentir informé, respecté, à l’aise dans son corps et capable de faire des choix clairs sur la protection, le dépistage et le plaisir, sans honte.",
+            "Les infections sexuellement transmissibles, ou IST, sont simplement des infections transmises lors de rapports vaginaux, anaux ou oraux, et parfois par contact peau à peau étroit au niveau génital. Toute personne sexuellement active peut contracter une IST, quels que soient son genre, son orientation ou sa vie relationnelle. Attraper une IST est un événement de santé, jamais un jugement sur ta personne."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Pourquoi le dépistage compte même quand on se sent bien",
+          "paragraphs": [
+            "L’une des réalités les plus importantes à connaître sur les IST est que beaucoup des plus courantes, comme la chlamydia, la gonorrhée, le HPV ou les débuts du VIH et de la syphilis, ne provoquent souvent aucun symptôme visible. Se sentir parfaitement en forme ne permet donc pas de connaître son statut avec fiabilité.",
+            "Laisser des infections bactériennes comme la chlamydia ou la gonorrhée sans traitement peut finir par provoquer une infection pelvienne, des douleurs chroniques ou des troubles de la fertilité. Un dépistage régulier détecte les infections tôt, lorsqu’elles guérissent facilement avec un court traitement antibiotique, et permet de soigner ou de prendre en charge efficacement les infections virales comme l’herpès, le HPV ou le VIH."
+          ],
+          "bullets": [
+            "Fais-toi dépister avant d’avoir des rapports sans protection barrière avec un nouveau partenaire, ou régulièrement en cas de partenaires multiples.",
+            "Fais-toi dépister après un rapport non protégé, un préservatif déchiré ou si un partenaire t’informe d’un test positif.",
+            "Le dépistage est rapide et consiste généralement en un prélèvement urinaire, de doux prélèvements locaux (vaginal, gorge ou rectal selon les pratiques) et une simple prise de sang.",
+            "Demande précisément ce qui est inclus, car un frottis de routine ou un bilan standard ne recherche pas automatiquement toutes les IST."
+          ]
+        },
+        {
+          "heading": "Des moyens concrets de réduire le risque d’IST",
+          "paragraphs": [
+            "Les préservatifs externes, les préservatifs internes et les digues dentaires réduisent fortement le risque d’échange de fluides et de nombreuses infections lors des rapports vaginaux, anaux et oraux. Comme des infections telles que l’herpès, la syphilis et le HPV peuvent se transmettre par contact cutané en dehors de la zone couverte par le préservatif, les barrières réduisent fortement le risque sans l’annuler totalement.",
+            "Les vaccins représentent un autre outil très efficace. Le vaccin contre le HPV protège contre les principales souches de papillomavirus responsables du cancer du col de l’utérus, d’autres cancers et des condylomes, et le vaccin contre l’hépatite B protège contre un virus du foie transmis par le sang et par voie sexuelle. Pour les personnes plus exposées au VIH, un traitement préventif quotidien ou à la demande appelé PrEP est également très efficace."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "En parler ouvertement avec ses partenaires",
+          "paragraphs": [
+            "Aborder les préservatifs ou le dépistage des IST peut sembler délicat la première fois, mais cela devient vite plus simple avec l’habitude, et cela fait pleinement partie du fait de prendre soin de soi et de ses partenaires. Parles-en calmement avant que le moment ne s’emballe, avec des mots simples et neutres.",
+            "Tu peux simplement demander quand vous avez fait votre dernier dépistage en partageant le tien, ou dire que les préservatifs t’aident à te détendre et à mieux profiter du moment. Un partenaire respectueux accueille toujours positivement l’honnêteté sur la santé."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Quand consulter sans attendre",
+          "paragraphs": [
+            "Prends rendez-vous chez un médecin, dans un centre de dépistage ou un centre de santé sexuelle si tu remarques des pertes vaginales ou péniennes inhabituelles, des brûlures en urinant, des saignements entre les règles ou après un rapport, des douleurs pelviennes, ou toute plaie, cloque, éruption ou bouton dans la zone génitale, anale ou buccale.",
+            "Rappelle-toi aussi que la contraception hormonale et le suivi du cycle ne protègent pas contre les IST : seules les méthodes barrières réduisent le risque d’IST, et les méthodes du calendrier ne sont pas une contraception fiable seules. Pour une prévention fiable des grossesses et des IST, adresse-toi à un professionnel de santé ou un centre de santé sexuelle. Cet article est informatif et ne remplace pas un diagnostic personnel."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Les IST sont courantes et souvent asymptomatiques : un dépistage régulier est la seule façon fiable de connaître son statut.",
+        "La plupart des IST bactériennes se guérissent facilement par antibiotiques, et les IST virales se préviennent ou se prennent très bien en charge grâce aux vaccins et au suivi.",
+        "Les préservatifs et digues dentaires réduisent fortement le risque d’IST, alors que la contraception hormonale et le suivi du cycle n’offrent aucune protection contre les IST.",
+        "Des échanges ouverts et sans honte sur le dépistage et la protection font naturellement partie d’une sexualité saine."
+      ]
+    },
+    "tr": {
+      "title": "Cinsel sağlık ve cinsel yolla bulaşan enfeksiyonlar",
+      "summary": "Cinsel sağlık korku veya damgalanmayla değil, güvenli, keyifli ve saygılı cinsellikle ilgilidir. Cinsel yolla bulaşan enfeksiyonlar yaygındır, çoğu zaman belirti vermez ve test yaptırmak basit, gizli ve rutindir.",
+      "sections": [
+        {
+          "heading": "Cinsel sağlık aslında ne anlama gelir",
+          "paragraphs": [
+            "İyi bir cinsel sağlık enfeksiyonlardan kaçınmanın çok ötesine geçer. Bilgili, saygı gören, bedeninde rahat hisseden ve utanmadan korunma, test ve haz konusunda net seçimler yapabilen bir hâlde olmak demektir.",
+            "Cinsel yolla bulaşan enfeksiyonlar (CYBE), kısaca vajinal, anal veya oral seks yoluyla, bazen de yakın genital cilt temasıyla bulaşan enfeksiyonlardır. Cinsiyet, yönelim veya ilişki biçimi fark etmeksizin cinsel olarak aktif herkes bir enfeksiyon kapabilir. Bir enfeksiyon kapmak bir sağlık olayıdır, asla karakterine dair bir yargı değildir."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Kendini iyi hissettiğinde bile test neden önemlidir",
+          "paragraphs": [
+            "Cinsel yolla bulaşan enfeksiyonlar hakkındaki en önemli gerçeklerden biri, klamidya, bel soğukluğu, HPV ve erken dönem HIV veya frengi dâhil en yaygın olanların çoğunun hiç fark edilir belirti vermemesidir. Kendini tamamen sağlıklı hissetmek durumunu bilmenin güvenilir bir yolu değildir.",
+            "Klamidya veya bel soğukluğu gibi bakteriyel enfeksiyonların tedavi edilmemesi zamanla pelvik inflamatuar hastalığa, kronik kasık ağrısına veya ileride doğurganlık sorunlarına yol açabilir. Rutin testler enfeksiyonları kısa bir antibiyotik kürüyle kolayca iyileşebilecekleri erken aşamada yakalar; herpes, HPV veya HIV gibi viral enfeksiyonların da etkili biçimde tedavi edilmesine ya da yönetilmesine yardımcı olur."
+          ],
+          "bullets": [
+            "Yeni bir partnerle bariyersiz sekse başlamadan önce veya birden fazla partnerin varsa düzenli aralıklarla test yaptır.",
+            "Korunmasız seks sonrasında, yırtılan bir prezervatif ardından veya bir partnerin pozitif sonuç aldığını söylediğinde test yaptır.",
+            "Test süreci hızlıdır; genellikle idrar örneği, nazik sürüntüler (yaşadığın sekse göre vajinal, boğaz veya rektal) ve basit bir kan alımını içerir.",
+            "Nelerin dâhil olduğunu özellikle sor, çünkü rutin bir smear testi veya standart kontrol otomatik olarak tüm enfeksiyonlara bakmaz."
+          ]
+        },
+        {
+          "heading": "Enfeksiyon riskini azaltmanın pratik yolları",
+          "paragraphs": [
+            "Dış prezervatifler, iç prezervatifler ve ağız bariyerleri (dental dam) vajinal, anal ve oral sekste sıvı ve birçok enfeksiyon geçiş riskini belirgin biçimde azaltır. Herpes, frengi ve HPV gibi enfeksiyonlar prezervatifin kapladığı alanın dışındaki cilt temasından da geçebildiği için bariyerler riski tamamen sıfırlamasa da güçlü şekilde düşürür.",
+            "Aşılar da bir diğer güçlü araçtır. HPV aşısı rahim ağzı ve diğer kanserlerle ve genital siğillerle bağlantılı başlıca insan papilloma virüsü tiplerine karşı koruma sağlar; hepatit B aşısı ise kan ve cinsel yolla bulaşan bir karaciğer virüsüne karşı korur. HIV riski daha yüksek olan kişiler için günlük veya ihtiyaç anında kullanılan PrEP adlı koruyucu ilaç da oldukça etkilidir."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Partnerlerle açıkça konuşmak",
+          "paragraphs": [
+            "Prezervatif veya test konusunu açmak ilk seferde biraz garip hissettirebilir, ancak pratik yaptıkça çok kolaylaşır ve hem kendine hem birlikte olduğun kişilere özen göstermenin doğal bir parçasıdır. Konuyu ortam ısınmadan önce sakin ve sıradan bir dille aç.",
+            "İkinizin en son ne zaman test yaptırdığını sormak ve kendi durumunu paylaşmak ya da prezervatif kullanmanın gevşeyip seksten daha fazla keyif almana yardımcı olduğunu söylemek gibi basit bir cümle dene. Saygılı bir partner sağlık konusundaki dürüstlüğü memnuniyetle karşılar."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Ne zaman hemen kontrole gitmelisin",
+          "paragraphs": [
+            "Olağandışı vajinal veya penil akıntı, idrar yaparken yanma, regller arasında ya da seks sonrası kanama, kasık ağrısı ya da genital, anal veya ağız bölgesinde herhangi bir yara, kabarcık, döküntü veya şişlik fark edersen bir kliniğe, doktora veya cinsel sağlık merkezine randevu al.",
+            "Ayrıca hormonal doğum kontrolünün ve döngü takibinin cinsel yolla bulaşan enfeksiyonlara karşı koruma sağlamadığını, yalnızca bariyer yöntemlerinin bu riski azalttığını ve takvim yöntemlerinin tek başına güvenilir doğum kontrolü olmadığını unutma. Güvenilir gebelikten korunma ve cinsel sağlık bakımı için bir uzmanla veya yerel bir cinsel sağlık kliniğiyle görüş. Bu yazı genel bilgilendirmedir, kişisel bir tanı değildir."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Cinsel yolla bulaşan enfeksiyonlar yaygındır ve çoğu zaman belirti vermez; durumunu bilmenin tek güvenilir yolu rutin testtir.",
+        "Bakteriyel enfeksiyonların çoğu antibiyotiklerle kolayca iyileşir; viral enfeksiyonlar ise aşılar ve bakımla etkili biçimde önlenebilir veya yönetilebilir.",
+        "Prezervatifler ve ağız bariyerleri enfeksiyon riskini güçlü biçimde azaltır; hormonal doğum kontrolü ve döngü takibi ise enfeksiyon koruması sağlamaz.",
+        "Test ve korunma hakkında açık ve utançsız konuşmalar sağlıklı bir cinselliğin normal parçasıdır."
+      ]
+    },
+    "ru": {
+      "title": "Сексуальное здоровье и ИППП",
+      "summary": "Сексуальное здоровье означает безопасную, приносящую радость и уважительную сексуальность, а не страх или стыд. Инфекции, передающиеся половым путём, встречаются часто, нередко протекают без симптомов, а тестирование проходит просто, конфиденциально и привычно.",
+      "sections": [
+        {
+          "heading": "Что на самом деле означает сексуальное здоровье",
+          "paragraphs": [
+            "Хорошее сексуальное здоровье подразумевает гораздо больше, чем просто отсутствие инфекций. Оно означает быть в курсе фактов, чувствовать уважение и комфорт в собственном теле и свободно принимать решения о защите, анализах и удовольствии без стыда.",
+            "Инфекции, передающиеся половым путём (ИППП), передаются при вагинальном, анальном или оральном сексе, а иногда при тесном контакте кожи с кожей в интимной области. Столкнуться с ИППП может любой сексуально активный человек вне зависимости от пола, ориентации или формата отношений. Заражение ИППП касается только здоровья и никогда не оценивает личность."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Почему важно проверяться, даже если ничего не беспокоит",
+          "paragraphs": [
+            "Один из самых важных фактов об ИППП в том, что многие из самых распространённых инфекций, включая хламидиоз, гонорею, ВПЧ и ранние стадии ВИЧ или сифилиса, часто вообще не вызывают заметных симптомов. Прекрасное самочувствие не позволяет надёжно судить о своём статусе.",
+            "Если не лечить бактериальные инфекции вроде хламидиоза или гонореи, со временем они могут привести к воспалительным заболеваниям органов малого таза, хронической тазовой боли или трудностям с фертильностью. Регулярное тестирование выявляет инфекции на ранней стадии, когда их легко вылечить коротким курсом антибиотиков, и помогает эффективно лечить или контролировать вирусные инфекции, такие как герпес, ВПЧ или ВИЧ."
+          ],
+          "bullets": [
+            "Сдавай анализы перед началом секса без барьерной защиты с новым партнёром или периодически, если у тебя несколько партнёров.",
+            "Проверяйся после незащищённого секса, разрыва презерватива или если партнёр сообщил о положительном результате теста.",
+            "Обследование проходит быстро и обычно включает анализ мочи, аккуратные мазки (вагинальный, из горла или ректальный в зависимости от практик) и простой забор крови.",
+            "Уточняй, какие именно инфекции включены в проверку, потому что обычный мазок на цитологию или стандартный осмотр не проверяют автоматически на все ИППП."
+          ]
+        },
+        {
+          "heading": "Практические способы снизить риск ИППП",
+          "paragraphs": [
+            "Наружные презервативы, внутренние презервативы и латексные салфетки значительно снижают риск обмена жидкостями и передачи многих инфекций при вагинальном, анальном и оральном сексе. Поскольку такие инфекции, как герпес, сифилис и ВПЧ, могут передаваться при контакте кожи вне зоны, которую закрывает презерватив, барьерные средства сильно снижают риск, хотя и не устраняют его полностью.",
+            "Вакцинация даёт ещё один мощный инструмент защиты. Прививка от ВПЧ защищает от основных штаммов вируса папилломы человека, связанных с раком шейки матки, другими видами рака и генитальными бородавками, а вакцина от гепатита B защищает от вируса печени, передающегося через кровь и половым путём. Для людей с повышенным риском ВИЧ также высокоэффективна медикаментозная профилактика ДКП (PrEP), ежедневная или по схеме приёма."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Открытый разговор с партнёрами",
+          "paragraphs": [
+            "Завести разговор о презервативах или анализах на ИППП в первый раз может казаться неловким, но с практикой это становится намного проще. Это обычная часть заботы о себе и о тех, с кем ты делишь близость. Лучше обсуждать это спокойно, до того как страсть возьмёт верх, простыми нейтральными словами.",
+            "Попробуй начать просто: спроси, когда вы оба в последний раз сдавали анализы, и поделись своим статусом, либо скажи, что презервативы помогают тебе расслабиться и получать больше удовольствия от секса. Уважительный партнёр всегда ценит честность в вопросах здоровья."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Когда стоит провериться без отлагательств",
+          "paragraphs": [
+            "Запишись в клинику, к врачу или в центр сексуального здоровья, если заметишь необычные выделения из влагалища или пениса, жжение при мочеиспускании, кровотечения между менструациями или после секса, боль в тазу, либо любые язвочки, пузырьки, сыпь или уплотнения в области гениталий, ануса или рта.",
+            "Помни также, что гормональная контрацепция и отслеживание цикла не защищают от ИППП. Риск инфекций снижают только барьерные средства, а календарные методы сами по себе не являются надёжной контрацепцией. По вопросам надёжной защиты от беременности и профилактики ИППП обратись к врачу или в местную клинику сексуального здоровья. Эта статья даёт общую информацию, а не индивидуальный диагноз."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "ИППП распространены и часто протекают бессимптомно, поэтому только регулярное тестирование позволяет надёжно знать свой статус.",
+        "Большинство бактериальных ИППП легко вылечиваются антибиотиками, а вирусные инфекции можно эффективно контролировать или предотвращать с помощью вакцин и лечения.",
+        "Презервативы и латексные салфетки значительно снижают риск ИППП, тогда как гормональная контрацепция и отслеживание цикла от ИППП не защищают.",
+        "Открытые разговоры об анализах и защите без стыда естественны для здорового секса."
+      ]
+    }
+  }
+}

@@ -1,0 +1,434 @@
+{
+  "id": "c02-conditions-worth-knowing",
+  "section": "health",
+  "icon": "first-aid",
+  "triggers": [
+    "insights"
+  ],
+  "disclaimer": "health_facts",
+  "sources": [
+    "acog",
+    "nhs",
+    "who"
+  ],
+  "art": "scene-conditions",
+  "section_art": [
+    "spot-book",
+    "spot-hormones",
+    "spot-uterus",
+    "spot-magnifier",
+    "spot-talk"
+  ],
+  "color": "l",
+  "locales": {
+    "en": {
+      "title": "Common cycle conditions worth knowing",
+      "summary": "Conditions like PCOS, endometriosis, uterine fibroids, and adenomyosis are common causes of irregular cycles, heavy bleeding, or severe pain. Knowing their signs helps you ask informed questions.",
+      "sections": [
+        {
+          "heading": "Why awareness matters without self-diagnosing",
+          "paragraphs": [
+            "Many people live for years thinking exhausting cramps, unpredictable cycles, or soaking through pads are just bad luck. Learning the names and common patterns of reproductive health conditions does not mean diagnosing yourself online; it simply gives you vocabulary so you can recognize when symptoms deserve a closer look.",
+            "Because several conditions share overlapping signs such as heavy bleeding, pelvic pain, or irregular cycles, only a clinician using your history, exams, blood tests, or imaging can sort out what is actually going on."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Polycystic ovary syndrome (PCOS)",
+          "paragraphs": [
+            "PCOS is a common hormonal and metabolic condition where the ovaries produce slightly higher levels of hormones called androgens, and eggs may not mature or release regularly. Despite the name, many people with PCOS do not have true ovarian cysts; instead, ultrasound may show many tiny resting follicles.",
+            "Typical signs include infrequent, irregular, or absent periods, persistent acne, increased facial or body hair, scalp hair thinning, or difficulty conceiving. PCOS is also linked to how the body uses insulin. Management is tailored to your goals and can include cycle regulation, skin or metabolic support, lifestyle measures, and fertility care if desired."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Endometriosis and adenomyosis",
+          "paragraphs": [
+            "Endometriosis happens when tissue similar to the uterine lining grows outside the uterus, such as on the ovaries, fallopian tubes, or pelvic lining. Because this tissue responds to hormones and causes inflammation, it can lead to severe period cramps, chronic pelvic pain, painful sex, pain with bowel movements or urination during periods, fatigue, or fertility challenges.",
+            "Adenomyosis is a related condition where lining-like tissue grows into the muscular wall of the uterus itself, often causing heavy, prolonged bleeding, severe cramping, and a heavy or tender feeling in the lower belly. Both conditions are real medical issues, not exaggerated period pain, and treatments range from pain management and hormone therapies to pelvic floor therapy or specialized surgery."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Uterine fibroids and thyroid conditions",
+          "paragraphs": [
+            "Uterine fibroids are very common non-cancerous growths made of muscle tissue inside or on the wall of the uterus. Many fibroids cause no symptoms at all, while others cause heavy or long periods, clotting, pelvic pressure, frequent urination, or low iron. Options range from watchful waiting and medicines that lighten bleeding to targeted procedures.",
+            "Conditions outside the pelvis can affect your cycle too. An underactive or overactive thyroid gland, high stress hormone levels, or bleeding disorders can all trigger irregular, very light, or very heavy bleeding, which is why simple blood tests are often part of an evaluation."
+          ],
+          "bullets": [
+            "PCOS: irregular or skipped periods, acne, extra hair growth, or metabolic shifts.",
+            "Endometriosis: severe period or pelvic pain, painful sex, bowel or bladder pain during bleeding.",
+            "Fibroids and adenomyosis: heavy, prolonged bleeding, clots, cramping, or pelvic pressure.",
+            "Thyroid or iron issues: cycle shifts alongside fatigue, temperature sensitivity, or weight changes."
+          ]
+        },
+        {
+          "heading": "How to start the conversation with a clinician",
+          "paragraphs": [
+            "None of these conditions are your fault, and none of them define your worth. If several descriptions here sound familiar, bring your tracked symptoms and cycle dates to a doctor or midwife and ask directly what evaluations make sense for you.",
+            "Helpful questions include asking whether blood work, an ultrasound, or a referral to a gynecologist or specialist would clarify things. This overview is general information, not a personal diagnosis."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "PCOS, endometriosis, adenomyosis, fibroids, and thyroid shifts are common, real causes of disruptive cycle symptoms.",
+        "Symptoms frequently overlap, so only a qualified clinician can make a diagnosis.",
+        "None of these conditions are your fault, and a wide range of treatments can reduce symptoms and improve quality of life.",
+        "Tracking pain, flow, and cycle dates gives you concrete evidence to share at a medical visit."
+      ],
+      "daily": [
+        { "section": 1, "text": "Despite the name polycystic ovary syndrome, many people with PCOS do not have true ovarian cysts. Ultrasound often shows many tiny resting follicles instead." },
+        { "section": 2, "text": "Endometriosis happens when lining-like tissue grows outside the uterus, while adenomyosis grows into the uterine wall. Both are real and treatable." },
+        { "section": 3, "text": "Cycle changes do not always start in the pelvis: an underactive or overactive thyroid, stress hormones, or bleeding disorders can shift flow too." }
+      ]
+    },
+    "de": {
+      "title": "Häufige Zykluserkrankungen im Überblick",
+      "summary": "Erkrankungen wie PCOS, Endometriose, Myome und Adenomyose sind häufige Ursachen für unregelmäßige Zyklen, starke Blutungen oder heftige Schmerzen. Ihre typischen Zeichen zu kennen hilft dir, gezielt nachzufragen.",
+      "sections": [
+        {
+          "heading": "Warum Wissen hilft, ohne sich selbst zu diagnostizieren",
+          "paragraphs": [
+            "Viele Menschen glauben jahrelang, dass erschöpfende Krämpfe, unberechenbare Zyklen oder extrem starke Blutungen einfach Pech seien. Häufige gynäkologische und hormonelle Erkrankungen zu kennen bedeutet nicht, sich selbst online eine Diagnose zu stellen. Es gibt dir vielmehr Worte an die Hand, um zu erkennen, wann Beschwerden eine genauere Abklärung verdienen.",
+            "Weil sich viele Krankheitsbilder bei Symptomen wie starken Blutungen, Unterbauchschmerzen oder Zyklusschwankungen überschneiden, kann nur eine Ärztin oder ein Arzt mit Gespräch, Untersuchung, Blutwerten oder Ultraschall herausfinden, was wirklich dahintersteckt."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Polyzystisches Ovarialsyndrom (PCOS)",
+          "paragraphs": [
+            "PCOS ist eine verbreitete hormonelle und stoffwechselbedingte Veränderung, bei der die Eierstöcke etwas mehr männliche Hormone, sogenannte Androgene, bilden und Eizellen nicht regelmäßig heranreifen oder springen. Trotz des Namens haben viele Betroffene keine echten Zysten, sondern im Ultraschall viele kleine ruhende Eibläschen.",
+            "Typische Zeichen sind seltene, unregelmäßige oder ausbleibende Perioden, anhaltende Akne, verstärkter Haarwuchs im Gesicht oder am Körper, dünner werdendes Kopfhaar oder ein unerfüllter Kinderwunsch. Häufig spielt auch der Zuckerstoffwechsel eine Rolle. Die Behandlung richtet sich ganz nach deinen Zielen und umfasst je nach Bedarf Zyklusregulation, Haut- oder Stoffwechseltherapie, Lebensstilmaßnahmen und Kinderwunschbegleitung."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Endometriose und Adenomyose",
+          "paragraphs": [
+            "Bei Endometriose wächst gewebeähnliche Schleimhaut außerhalb der Gebärmutter, etwa an den Eierstöcken, Eileitern oder am Bauchfell. Da dieses Gewebe auf Zyklushormone reagiert und Entzündungen auslöst, kann es starke Periodenschmerzen, chronische Unterbauchschmerzen, Schmerzen beim Sex, Beschwerden beim Stuhlgang oder Wasserlassen während der Periode, Erschöpfung oder Fruchtbarkeitsprobleme verursachen.",
+            "Adenomyose ist eine verwandte Erkrankung, bei der sich gebärmutterschleimhautähnliches Gewebe in die Muskelschicht der Gebärmutter einlagert. Das führt oft zu sehr starken, langen Blutungen, heftigen Krämpfen und einem Druckgefühl im Unterbauch. Beide Erkrankungen sind real und kein übertriebener Regelschmerz; Behandlungen reichen von Schmerz- und Hormontherapien bis zu Beckenbodentherapie oder spezialisierten Eingriffen."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Myome und Schilddrüsenveränderungen",
+          "paragraphs": [
+            "Myome sind sehr häufige, gutartige Muskelknoten in oder an der Gebärmutterwand. Viele bleiben völlig unbemerkt, andere sorgen für starke oder lange Blutungen, Blutklümpchen, Druckgefühl im Becken, häufigen Harndrang oder Eisenmangel. Je nach Beschwerden kommen Beobachten, blutungshemmende Medikamente oder gezielte Verfahren infrage.",
+            "Auch Ursachen außerhalb des Beckens beeinflussen den Zyklus. Eine Unter- oder Überfunktion der Schilddrüse, hohe Stresshormone oder Gerinnungsstörungen können unregelmäßige, sehr schwache oder sehr starke Blutungen auslösen, weshalb einfache Blutuntersuchungen oft Teil der Abklärung sind."
+          ],
+          "bullets": [
+            "PCOS: unregelmäßige oder ausbleibende Perioden, Akne, verstärkter Haarwuchs oder Stoffwechselveränderungen.",
+            "Endometriose: starke Perioden- oder Unterbauchschmerzen, Schmerzen beim Sex, Darm- oder Blasenbeschwerden während der Blutung.",
+            "Myome und Adenomyose: sehr starke, lange Blutungen, Klümpchen, Krämpfe oder Druckgefühl im Becken.",
+            "Schilddrüse oder Eisen: Zyklusveränderungen zusammen mit Müdigkeit, Kälte- oder Wärmeempfindlichkeit."
+          ]
+        },
+        {
+          "heading": "Wie du das Gespräch in der Praxis eröffnest",
+          "paragraphs": [
+            "Keine dieser Erkrankungen ist deine Schuld, und keine sagt etwas über deinen Wert aus. Wenn dir mehrere Beschreibungen vertraut vorkommen, nimm deine getrackten Symptome und Zyklusdaten mit zu einer Ärztin, einem Arzt oder einer Hebamme und frag offen, welche Untersuchungen sinnvoll sind.",
+            "Hilfreiche Fragen sind, ob Blutwerte, ein Ultraschall oder eine Überweisung in eine spezialisierte Praxis Klarheit bringen können. Dieser Überblick ist allgemeine Information und ersetzt keine Diagnose."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "PCOS, Endometriose, Adenomyose, Myome und Schilddrüsenstörungen sind häufige, reale Ursachen belastender Zyklusbeschwerden.",
+        "Weil sich Symptome stark überschneiden, kann nur medizinisches Fachpersonal eine sichere Diagnose stellen.",
+        "Keine dieser Erkrankungen ist deine Schuld, und es gibt vielfältige Behandlungen für mehr Lebensqualität.",
+        "Notizen zu Schmerzen, Blutungsstärke und Zyklusdaten helfen enorm beim Arztgespräch."
+      ],
+      "daily": [
+        { "section": 1, "text": "Trotz des Namens haben viele Menschen mit PCOS keine echten Eierstockzysten. Im Ultraschall zeigen sich oft nur viele kleine ruhende Eibläschen." },
+        { "section": 2, "text": "Bei Endometriose wächst schleimhautähnliches Gewebe außerhalb der Gebärmutter, bei Adenomyose in ihrer Muskelschicht. Beides ist real und behandelbar." },
+        { "section": 3, "text": "Zyklusveränderungen kommen nicht immer aus dem Becken: Auch die Schilddrüse, Stresshormone oder Gerinnungsstörungen können deine Blutung verändern." }
+      ]
+    },
+    "it": {
+      "title": "Condizioni comuni del ciclo da conoscere",
+      "summary": "Condizioni come PCOS, endometriosi, fibromi uterini e adenomiosi sono cause frequenti di cicli irregolari, flusso abbondante o dolore intenso. Conoscerne i segnali ti aiuta a fare domande più mirate.",
+      "sections": [
+        {
+          "heading": "Perché informarsi aiuta senza fare autodiagnosi",
+          "paragraphs": [
+            "Molte persone convivono per anni con crampi estenuanti, cicli imprevedibili o perdite che riempiono gli assorbenti in un attimo, pensando che sia solo sfortuna. Conoscere i nomi e gli schemi tipici delle condizioni di salute riproduttiva non significa diagnosticarsi da soli online: ti dà semplicemente il vocabolario per capire quando certi sintomi meritano un approfondimento.",
+            "Poiché diverse condizioni condividono segnali simili come flusso abbondante, dolore pelvico o cicli irregolari, solo un medico può capire davvero cosa sta accadendo attraverso anamnesi, visite, esami del sangue o ecografie."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Sindrome dell'ovaio policistico (PCOS)",
+          "paragraphs": [
+            "La PCOS è una condizione ormonale e metabolica comune in cui le ovaie producono livelli leggermente più alti di ormoni chiamati androgeni, e gli ovuli possono non maturare o non essere rilasciati regolarmente. Nonostante il nome, molte persone con PCOS non hanno vere cisti ovariche: all'ecografia compaiono piuttosto tanti piccoli follicoli a riposo.",
+            "I segnali tipici includono mestruazioni rare, irregolari o assenti, acne persistente, aumento di peli su viso o corpo, diradamento dei capelli o difficoltà a concepire. La PCOS è legata anche al modo in cui l'organismo gestisce l'insulina. Il trattamento si costruisce intorno ai tuoi obiettivi e può comprendere regolazione del ciclo, cure per pelle o metabolismo, accorgimenti sullo stile di vita e supporto per la fertilità se desiderato."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Endometriosi e adenomiosi",
+          "paragraphs": [
+            "L'endometriosi si verifica quando un tessuto simile al rivestimento interno dell'utero cresce al di fuori dell'utero, ad esempio su ovaie, tube o peritoneo pelvico. Poiché questo tessuto risponde agli ormoni e genera infiammazione, può provocare forti crampi mestruali, dolore pelvico cronico, dolore durante il sesso, dolore durante l'evacuazione o la minzione nei giorni delle mestruazioni, stanchezza o difficoltà riproduttive.",
+            "L'adenomiosi è una condizione correlata in cui tessuto simile all'endometrio cresce all'interno della parete muscolare dell'utero stesso, provocando spesso sanguinamenti abbondanti e prolungati, crampi intensi e un senso di peso o indolenzimento al basso ventre. Entrambe sono condizioni mediche reali, non dolori mestruali esagerati, e le terapie spaziano dalla gestione del dolore e terapie ormonali fino alla riabilitazione del pavimento pelvico o a interventi chirurgici mirati."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Fibromi uterini e disturbi della tiroide",
+          "paragraphs": [
+            "I fibromi uterini sono formazioni benigne molto comuni di tessuto muscolare dentro o sulla parete dell'utero. Molti non causano alcun sintomo, mentre altri provocano mestruazioni abbondanti o lunghe, coaguli, pressione pelvica, bisogno frequente di urinare o carenza di ferro. Le opzioni vanno dal semplice monitoraggio ai farmaci per ridurre il flusso fino a procedure mirate.",
+            "Anche condizioni esterne alla pelvi influenzano il ciclo. Una tiroide poco attiva o troppo attiva, livelli elevati di ormoni dello stress o disturbi della coagulazione possono causare cicli irregolari, flussi molto scarsi o molto abbondanti: per questo semplici esami del sangue fanno spesso parte della valutazione."
+          ],
+          "bullets": [
+            "PCOS: mestruazioni irregolari o saltate, acne, crescita extra di peli o alterazioni metaboliche.",
+            "Endometriosi: forte dolore mestruale o pelvico, dolore durante il sesso, dolore intestinale o vescicale durante il flusso.",
+            "Fibromi e adenomiosi: sanguinamento abbondante e prolungato, coaguli, crampi o senso di pressione pelvica.",
+            "Tiroide o ferro: cambiamenti del ciclo accompagnati da stanchezza, sensibilità al freddo o al caldo o variazioni di peso."
+          ]
+        },
+        {
+          "heading": "Come avviare la conversazione con il medico",
+          "paragraphs": [
+            "Nessuna di queste condizioni è colpa tua, e nessuna definisce il tuo valore. Se diverse descrizioni ti suonano familiari, porta i sintomi registrati e le date del ciclo a un medico o a un'ostetrica e chiedi apertamente quali approfondimenti abbiano senso nel tuo caso.",
+            "Domande utili includono chiedere se esami del sangue, un'ecografia o una visita ginecologica specialistica possano chiarire la situazione. Questa panoramica offre informazioni generali, non una diagnosi personale."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "PCOS, endometriosi, adenomiosi, fibromi e disturbi della tiroide sono cause comuni e reali di sintomi ciclici che pesano sulla quotidianità.",
+        "I sintomi spesso si sovrappongono, quindi solo un professionista qualificato può formulare una diagnosi.",
+        "Nessuna di queste condizioni è colpa tua, ed esistono molte opzioni di cura per ridurre i sintomi e migliorare la qualità di vita.",
+        "Registrare dolore, flusso e date del ciclo ti offre elementi concreti da condividere durante la visita medica."
+      ]
+    },
+    "es": {
+      "title": "Afecciones comunes del ciclo que conviene conocer",
+      "summary": "Afecciones como el SOP, la endometriosis, los miomas uterinos y la adenomiosis son causas frecuentes de ciclos irregulares, sangrado abundante o dolor intenso. Conocer sus señales te ayuda a hacer preguntas informadas.",
+      "sections": [
+        {
+          "heading": "Por qué informarse ayuda sin autodiagnosticarse",
+          "paragraphs": [
+            "Muchas personas pasan años pensando que los cólicos agotadores, los ciclos impredecibles o empapar toallas menstruales son simplemente mala suerte. Conocer los nombres y los patrones habituales de las afecciones de salud reproductiva no significa autodiagnosticarte por internet; simplemente te da vocabulario para reconocer cuándo los síntomas merecen una mirada más detenida.",
+            "Varias afecciones comparten señales parecidas, como sangrado abundante, dolor pélvico o ciclos irregulares. Por eso solo un profesional de la salud puede aclarar qué está pasando realmente mediante tu historial, exploraciones, análisis de sangre o estudios de imagen."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Síndrome de ovario poliquístico (SOP)",
+          "paragraphs": [
+            "El SOP es una afección hormonal y metabólica frecuente en la que los ovarios producen niveles algo más elevados de unas hormonas llamadas andrógenos, y los óvulos pueden no madurar ni liberarse con regularidad. A pesar del nombre, muchas personas con SOP no tienen quistes ováricos verdaderos; en su lugar, una ecografía puede mostrar muchos pequeños folículos en reposo.",
+            "Entre las señales típicas están los periodos poco frecuentes, irregulares o ausentes, acné persistente, aumento de vello facial o corporal, afinamiento del cabello o dificultad para concebir. El SOP también se relaciona con la forma en que el cuerpo utiliza la insulina. El manejo se adapta a tus objetivos y puede incluir regulación del ciclo, apoyo dermatológico o metabólico, medidas de estilo de vida y atención de fertilidad si se desea."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Endometriosis y adenomiosis",
+          "paragraphs": [
+            "La endometriosis ocurre cuando un tejido similar al revestimiento del útero crece fuera de este, por ejemplo en los ovarios, las trompas de Falopio o el revestimiento pélvico. Como este tejido responde a las hormonas y provoca inflamación, puede causar cólicos menstruales intensos, dolor pélvico crónico, dolor durante el sexo, dolor al defecar u orinar durante el periodo, cansancio o dificultades de fertilidad.",
+            "La adenomiosis es una afección relacionada en la que tejido similar al endometrio crece dentro de la pared muscular del propio útero, provocando a menudo sangrados abundantes y prolongados, cólicos intensos y una sensación de pesadez o sensibilidad en el bajo vientre. Ambas son afecciones médicas reales, no dolor menstrual exagerado, y los tratamientos abarcan desde el manejo del dolor y terapias hormonales hasta fisioterapia del suelo pélvico o cirugía especializada."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Miomas uterinos y alteraciones de la tiroides",
+          "paragraphs": [
+            "Los miomas uterinos son crecimientos benignos muy comunes formados por tejido muscular dentro o sobre la pared del útero. Muchos miomas no causan ningún síntoma, mientras que otros provocan periodos abundantes o largos, coágulos, presión pélvica, necesidad frecuente de orinar o niveles bajos de hierro. Las opciones van desde observación periódica y medicamentos que reducen el sangrado hasta procedimientos específicos.",
+            "También hay afecciones fuera de la pelvis que influyen en tu ciclo. Una glándula tiroides hipoactiva o hiperactiva, niveles altos de hormonas del estrés o trastornos de la coagulación pueden provocar sangrados irregulares, muy ligeros o muy abundantes, motivo por el cual unos análisis de sangre sencillos suelen formar parte de la evaluación."
+          ],
+          "bullets": [
+            "SOP: periodos irregulares o ausentes, acné, mayor crecimiento de vello o cambios metabólicos.",
+            "Endometriosis: dolor menstrual o pélvico intenso, dolor durante el sexo, dolor intestinal o vesical durante el sangrado.",
+            "Miomas y adenomiosis: sangrado abundante y prolongado, coágulos, cólicos o presión pélvica.",
+            "Alteraciones de tiroides o hierro: cambios del ciclo junto con cansancio, sensibilidad a la temperatura o cambios de peso."
+          ]
+        },
+        {
+          "heading": "Cómo iniciar la conversación con un profesional de la salud",
+          "paragraphs": [
+            "Ninguna de estas afecciones es culpa tuya, y ninguna define tu valor. Si varias descripciones de aquí te resultan familiares, lleva tus síntomas registrados y tus fechas del ciclo a un profesional médico o una matrona y pregunta directamente qué evaluaciones tienen sentido para ti.",
+            "Algunas preguntas útiles son consultar si unos análisis de sangre, una ecografía o una derivación a ginecología o a un especialista ayudarían a aclarar el panorama. Este resumen es información general, no un diagnóstico personal."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "El SOP, la endometriosis, la adenomiosis, los miomas y las alteraciones tiroideas son causas comunes y reales de síntomas del ciclo que afectan el día a día.",
+        "Los síntomas suelen superponerse, por lo que solo un profesional de la salud cualificado puede hacer un diagnóstico.",
+        "Ninguna de estas afecciones es culpa tuya, y existe una amplia variedad de tratamientos para reducir síntomas y mejorar la calidad de vida.",
+        "Registrar el dolor, el flujo y las fechas del ciclo te da pruebas concretas para compartir en una visita médica."
+      ]
+    },
+    "fr": {
+      "title": "Troubles courants du cycle à connaître",
+      "summary": "Des troubles comme le SOPK, l’endométriose, les fibromes utérins et l’adénomyose sont des causes fréquentes de cycles irréguliers, de saignements abondants ou de douleurs intenses. Connaître leurs signes aide à poser les bonnes questions.",
+      "sections": [
+        {
+          "heading": "Pourquoi s’informer sans s’autodiagnostiquer",
+          "paragraphs": [
+            "Beaucoup de personnes vivent des années en pensant que des crampes épuisantes, des cycles imprévisibles ou des règles qui débordent sont simplement de la malchance. Connaître le nom et les schémas courants des troubles gynécologiques ne signifie pas poser son propre diagnostic en ligne ; cela te donne simplement les mots pour repérer quand des symptômes méritent un examen approfondi.",
+            "Parce que plusieurs troubles partagent des signes similaires comme des saignements abondants, des douleurs pelviennes ou des cycles irréguliers, seul un professionnel de santé, en croisant ton histoire, un examen, des analyses sanguines ou une imagerie, peut déterminer ce qui se passe vraiment."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Le syndrome des ovaires polykystiques (SOPK)",
+          "paragraphs": [
+            "Le SOPK est un trouble hormonal et métabolique fréquent dans lequel les ovaires produisent un taux un peu plus élevé d’hormones appelées androgènes, et les ovules peuvent ne pas mûrir ou être libérés régulièrement. Malgré son nom, beaucoup de personnes ayant un SOPK n’ont pas de véritables kystes ovariens ; l’échographie montre plutôt de nombreux petits follicules au repos.",
+            "Les signes typiques comprennent des règles rares, irrégulières ou absentes, une acné persistante, une pilosité plus marquée sur le visage ou le corps, un affinement des cheveux ou des difficultés à concevoir. Le SOPK est aussi lié à la manière dont le corps utilise l’insuline. La prise en charge s’adapte à tes objectifs et peut inclure la régulation du cycle, un suivi de la peau ou du métabolisme, des habitudes de vie adaptées et un accompagnement en fertilité si souhaité."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Endométriose et adénomyose",
+          "paragraphs": [
+            "L’endométriose survient lorsqu’un tissu semblable à la muqueuse utérine se développe en dehors de l’utérus, par exemple sur les ovaires, les trompes de Fallope ou la paroi du bassin. Comme ce tissu réagit aux hormones et provoque de l’inflammation, il peut entraîner des crampes menstruelles très fortes, des douleurs pelviennes chroniques, des douleurs pendant les rapports, des douleurs à la selle ou à la miction pendant les règles, de la fatigue ou des difficultés de fertilité.",
+            "L’adénomyose est un trouble proche où un tissu semblable à la muqueuse s’infiltre dans la paroi musculaire de l’utérus elle-même, causant souvent des saignements abondants et prolongés, de fortes crampes et une sensation de pesanteur ou de sensibilité dans le bas-ventre. Ce sont deux véritables affections médicales, pas des douleurs de règles exagérées, et les traitements vont de la prise en charge de la douleur et des thérapies hormonales à la rééducation périnéale ou à une chirurgie spécialisée."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Fibromes utérins et troubles de la thyroïde",
+          "paragraphs": [
+            "Les fibromes utérins sont des tumeurs bénignes très courantes, constituées de tissu musculaire dans ou sur la paroi de l’utérus. Beaucoup ne provoquent aucun symptôme, tandis que d’autres causent des règles abondantes ou longues, des caillots, une pression pelvienne, des envies fréquentes d’uriner ou une carence en fer. Les options vont de la simple surveillance et des médicaments réduisant le saignement jusqu’à des interventions ciblées.",
+            "Des troubles situés hors du bassin peuvent aussi influencer ton cycle. Une thyroïde trop lente ou trop active, un taux élevé d’hormones du stress ou un trouble de la coagulation peuvent provoquer des règles irrégulières, très légères ou très abondantes, ce qui explique pourquoi une simple prise de sang fait souvent partie du bilan."
+          ],
+          "bullets": [
+            "SOPK : règles irrégulières ou espacées, acné, pilosité accrue ou changements métaboliques.",
+            "Endométriose : douleurs menstruelles ou pelviennes sévères, rapports douloureux, douleurs digestives ou urinaires pendant les règles.",
+            "Fibromes et adénomyose : saignements abondants et prolongés, caillots, crampes ou sensation de pression pelvienne.",
+            "Thyroïde ou fer : variations du cycle accompagnées de fatigue, sensibilité au froid ou à la chaleur, ou variations de poids."
+          ]
+        },
+        {
+          "heading": "Comment lancer la discussion en consultation",
+          "paragraphs": [
+            "Aucun de ces troubles n’est de ta faute, et aucun ne définit ta valeur. Si plusieurs descriptions te parlent, apporte tes symptômes notés et tes dates de cycle à un médecin ou une sage-femme et demande directement quels examens auraient du sens pour toi.",
+            "Tu peux par exemple demander si un bilan sanguin, une échographie ou l’orientation vers un gynécologue ou un spécialiste permettrait d’y voir plus clair. Ce tour d’horizon propose des informations générales et ne constitue pas un diagnostic personnel."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Le SOPK, l’endométriose, l’adénomyose, les fibromes et les troubles thyroïdiens sont des causes courantes et bien réelles de symptômes perturbants.",
+        "Les symptômes se chevauchent souvent : seul un professionnel de santé qualifié peut poser un diagnostic.",
+        "Aucun de ces troubles n’est de ta faute, et un large éventail de traitements permet de réduire les symptômes et d’améliorer ta qualité de vie.",
+        "Noter la douleur, le flux et les dates de cycle t’apporte des repères concrets à partager lors d’une consultation."
+      ]
+    },
+    "tr": {
+      "title": "Bilinmeye değer yaygın döngü rahatsızlıkları",
+      "summary": "PKOS, endometriozis, rahim miyomları ve adenomiyozis; düzensiz döngülerin, yoğun kanamanın veya şiddetli ağrının yaygın nedenleridir. İşaretlerini tanımak bilinçli sorular sormana yardımcı olur.",
+      "sections": [
+        {
+          "heading": "Kendi kendine tanı koymadan farkındalığın önemi",
+          "paragraphs": [
+            "Birçok kişi yıllarca yorucu krampların, öngörülemez döngülerin ya da pedleri aşan kanamaların sadece şanssızlık olduğunu düşünerek yaşar. Üreme sağlığı rahatsızlıklarının adlarını ve yaygın örüntülerini öğrenmek internetten kendine tanı koymak demek değildir; yalnızca belirtilerin daha yakından incelenmeyi hak ettiğini fark etmeni sağlayan bir dil kazandırır.",
+            "Birçok rahatsızlık yoğun kanama, kasık ağrısı veya düzensiz döngü gibi ortak işaretleri paylaştığı için gerçekte neler olup bittiğini yalnızca öykünü, muayeneni, kan testlerini ya da görüntülemeyi değerlendiren bir sağlık uzmanı netleştirebilir."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Polikistik over sendromu (PKOS)",
+          "paragraphs": [
+            "PKOS, yumurtalıkların androjen adı verilen hormonları biraz daha yüksek düzeyde ürettiği ve yumurtaların düzenli olarak olgunlaşıp bırakılamayabildiği yaygın bir hormonal ve metabolik durumdur. Adına rağmen PKOS yaşayan birçok kişide gerçek yumurtalık kisti bulunmaz; bunun yerine ultrasonda çok sayıda küçük dinlenme hâlindeki folikül görülebilir.",
+            "Tipik işaretler arasında seyrek, düzensiz veya hiç olmayan regller, geçmeyen sivilceler, yüz veya vücutta artan kıllanma, saçlarda incelme ya da gebe kalmada zorluk yer alır. PKOS vücudun insülini kullanma biçimiyle de bağlantılıdır. Yönetim hedeflerine göre şekillenir; döngü düzenleme, cilt veya metabolizma desteği, yaşam tarzı adımları ve istenirse doğurganlık bakımını içerebilir."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Endometriozis ve adenomiyozis",
+          "paragraphs": [
+            "Endometriozis, rahim iç tabakasına benzeyen dokunun yumurtalıklar, fallop tüpleri veya pelvik zar gibi rahim dışındaki bölgelerde büyümesiyle oluşur. Bu doku hormonlara tepki verip iltihaplanmaya yol açtığı için şiddetli regl kramplarına, kronik kasık ağrısına, ağrılı sekse, regl sırasında dışkılama veya idrar yaparken ağrıya, yorgunluğa ya da doğurganlık zorluklarına neden olabilir.",
+            "Adenomiyozis ise rahim iç tabakası benzeri dokunun doğrudan rahmin kas duvarının içine doğru büyümesiyle oluşan ilişkili bir durumdur; genellikle yoğun ve uzun kanamalara, şiddetli kramplara ve alt karında ağırlık veya hassasiyet hissine yol açar. Her ikisi de abartılmış regl ağrısı değil gerçek tıbbi rahatsızlıklardır; tedaviler ağrı yönetimi ve hormon terapilerinden pelvik taban fizyoterapisine ya da uzmanlaşmış cerrahiye kadar uzanır."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Rahim miyomları ve tiroit rahatsızlıkları",
+          "paragraphs": [
+            "Rahim miyomları, rahim duvarının içinde veya yüzeyinde oluşan kas dokusundan yapılmış çok yaygın iyi huylu oluşumlardır. Birçok miyom hiç belirti vermezken bazıları yoğun veya uzun regllere, pıhtılara, kasıkta baskı hissine, sık idrara çıkmaya ya da demir düşüklüğüne neden olabilir. Seçenekler düzenli izlemden kanamayı hafifleten ilaçlara ve hedefli işlemlere kadar değişir.",
+            "Pelvis dışındaki durumlar da döngünü etkileyebilir. Az çalışan veya aşırı çalışan bir tiroit bezi, yüksek stres hormonu düzeyleri ya da pıhtılaşma bozuklukları düzensiz, çok hafif veya çok yoğun kanamaları tetikleyebilir; bu yüzden basit kan testleri çoğu zaman değerlendirmenin bir parçasıdır."
+          ],
+          "bullets": [
+            "PKOS: düzensiz veya atlanan regller, sivilce, kıllanma artışı veya metabolik değişimler.",
+            "Endometriozis: şiddetli regl veya kasık ağrısı, ağrılı seks, kanama sırasında bağırsak veya mesane ağrısı.",
+            "Miyomlar ve adenomiyozis: yoğun ve uzun süren kanama, pıhtılar, kramplar veya kasıkta baskı hissi.",
+            "Tiroit veya demir sorunları: yorgunluk, ısı hassasiyeti veya kilo değişimleriyle birlikte görülen döngü kaymaları."
+          ]
+        },
+        {
+          "heading": "Bir sağlık uzmanıyla konuşmaya nasıl başlayabilirsin",
+          "paragraphs": [
+            "Bu rahatsızlıkların hiçbiri senin suçun değildir ve hiçbiri değerini tanımlamaz. Buradaki tanımlardan birkaçı tanıdık geliyorsa kaydettiğin belirtileri ve döngü tarihlerini bir doktor veya ebeye götür ve senin için hangi değerlendirmelerin anlamlı olacağını açıkça sor.",
+            "Kan tahlili, ultrason veya bir jinekoloğa ya da uzmana yönlendirmenin durumu netleştirip netleştirmeyeceğini sormak çok yardımcı olur. Bu genel bakış kişisel bir tanı değil, genel bilgilendirmedir."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "PKOS, endometriozis, adenomiyozis, miyomlar ve tiroit değişimleri zorlayıcı döngü belirtilerinin yaygın ve gerçek nedenleridir.",
+        "Belirtiler sık sık örtüştüğü için kesin tanıyı yalnızca yetkin bir sağlık uzmanı koyabilir.",
+        "Bu durumların hiçbiri senin suçun değildir; belirtileri azaltıp yaşam kalitesini artırabilecek çok çeşitli tedaviler vardır.",
+        "Ağrıyı, kanama yoğunluğunu ve döngü tarihlerini kaydetmek doktor görüşmesinde paylaşabileceğin somut veriler sunar."
+      ]
+    },
+    "ru": {
+      "title": "Частые состояния цикла, о которых полезно знать",
+      "summary": "Такие состояния, как СПКЯ, эндометриоз, миома матки и аденомиоз, часто вызывают нерегулярные циклы, обильные кровотечения или сильную боль. Знание их признаков помогает задавать врачу точные вопросы.",
+      "sections": [
+        {
+          "heading": "Зачем знать об этом без самодиагностики",
+          "paragraphs": [
+            "Многие годами живут с мыслью, что изнуряющие спазмы, непредсказуемые циклы или постоянные протекания объясняются просто невезением. Знать названия и типичные проявления состояний репродуктивного здоровья не значит ставить себе диагноз в интернете; это просто даёт нужные слова, чтобы понять, когда симптомы заслуживают внимательного обследования.",
+            "У разных состояний много общих признаков, таких как обильные кровотечения, боль в тазу или нерегулярный цикл. Поэтому разобраться, что происходит на самом деле, может только врач с помощью беседы, осмотра, анализов крови или УЗИ."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Синдром поликистозных яичников (СПКЯ)",
+          "paragraphs": [
+            "СПКЯ затрагивает гормоны и обмен веществ: при этом распространённом состоянии яичники вырабатывают чуть больше гормонов андрогенов, а яйцеклетки могут созревать и выходить нерегулярно. Несмотря на название, у многих людей с СПКЯ нет настоящих кист яичников; вместо этого на УЗИ часто видны многочисленные крошечные фолликулы в состоянии покоя.",
+            "Типичные проявления включают редкие, нерегулярные или отсутствующие менструации, стойкие высыпания, усиленный рост волос на лице или теле, истончение волос на голове или сложности с зачатием. СПКЯ также связан с тем, как организм использует инсулин. Подход к ведению подбирается под твои цели и может включать регуляцию цикла, заботу о коже и обмене веществ, корректировку образа жизни и помощь в планировании беременности при желании."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Эндометриоз и аденомиоз",
+          "paragraphs": [
+            "Эндометриоз возникает, когда ткань, похожая на внутреннюю оболочку матки, разрастается за её пределами, например на яичниках, фаллопиевых трубах или стенках малого таза. Поскольку эта ткань реагирует на гормоны и вызывает воспаление, она может приводить к сильным менструальным спазмам, хронической тазовой боли, болезненному сексу, боли при дефекации или мочеиспускании во время месячных, усталости или трудностям с зачатием.",
+            "При родственном состоянии, аденомиозе, похожая на эндометрий ткань врастает в мышечную стенку самой матки, что часто вызывает обильные, затяжные кровотечения, сильные спазмы и ощущение тяжести или болезненности внизу живота. В обоих случаях речь идёт о реальных медицинских проблемах, а не о преувеличенной боли при месячных; лечение варьируется от обезболивания и гормональной терапии до физиотерапии тазового дна или специализированных операций."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Миомы матки и нарушения работы щитовидной железы",
+          "paragraphs": [
+            "Миомы матки вырастают внутри или на стенке матки; это очень распространённые доброкачественные образования из мышечной ткани. Многие миомы никак себя не проявляют, а другие вызывают обильные или долгие менструации, сгустки, давление в тазу, частое мочеиспускание или снижение железа. Варианты ведения включают спокойное наблюдение, препараты для уменьшения кровопотери и прицельные процедуры.",
+            "Состояния вне малого таза тоже влияют на цикл. Сниженная или повышенная функция щитовидной железы, высокий уровень гормонов стресса или нарушения свёртываемости крови способны вызывать нерегулярные, очень скудные или очень обильные выделения, поэтому простые анализы крови часто входят в обследование."
+          ],
+          "bullets": [
+            "СПКЯ: нерегулярные или пропущенные месячные, акне, усиленный рост волос или обменные изменения.",
+            "Эндометриоз: сильная менструальная или тазовая боль, болезненный секс, боль в кишечнике или мочевом пузыре во время кровотечения.",
+            "Миомы и аденомиоз: обильные, длительные кровотечения, сгустки, спазмы или ощущение давления в тазу.",
+            "Щитовидная железа или железо: сдвиги цикла в сочетании с усталостью, чувствительностью к температуре или изменениями веса."
+          ]
+        },
+        {
+          "heading": "Как начать разговор с врачом",
+          "paragraphs": [
+            "Ни одно из этих состояний не является твоей виной и никак не определяет твою ценность. Если несколько описаний кажутся тебе знакомыми, принеси свои записи симптомов и дат цикла врачу или акушерке и прямо спроси, какие обследования имеют смысл в твоём случае.",
+            "Полезно уточнить, помогут ли прояснить ситуацию анализы крови, УЗИ или направление к гинекологу или профильному специалисту. Этот обзор даёт общую информацию и не является индивидуальным диагнозом."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "СПКЯ, эндометриоз, аденомиоз, миомы и изменения в работе щитовидной железы часто и вполне реально вызывают тяжёлые симптомы цикла.",
+        "Симптомы часто пересекаются, поэтому поставить точный диагноз может только квалифицированный специалист.",
+        "Ни одно из этих состояний не является твоей виной, и существует широкий выбор методов лечения, снижающих симптомы и повышающих качество жизни.",
+        "Записи о боли, обильности выделений и датах цикла дают конкретные факты для визита к врачу."
+      ]
+    }
+  }
+}

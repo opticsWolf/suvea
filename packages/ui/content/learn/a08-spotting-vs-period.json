@@ -1,0 +1,433 @@
+{
+  "id": "a08-spotting-vs-period",
+  "section": "menstruation",
+  "icon": "dot",
+  "triggers": [
+    "period_detail"
+  ],
+  "disclaimer": "health_facts",
+  "sources": [
+    "acog",
+    "nhs"
+  ],
+  "art": "scene-spotting",
+  "section_art": [
+    "spot-drop",
+    "spot-calendar",
+    "spot-test",
+    "spot-magnifier",
+    "spot-stethoscope"
+  ],
+  "color": "p",
+  "locales": {
+    "en": {
+      "title": "Spotting versus your period",
+      "summary": "Spotting is very light pink, red, or brown bleeding outside a full period. It is common and often harmless, though repeated spotting or bleeding after sex is worth checking.",
+      "sections": [
+        {
+          "heading": "How to tell spotting from a full period",
+          "paragraphs": [
+            "Spotting is light bleeding that appears between periods, usually as a few drops on toilet paper or a light streak on underwear or a pantyliner. Unlike a full period, spotting does not steadily build into a flow that requires pads, tampons, or a cup, and it often stops after a few hours to a couple of days.",
+            "Knowing the difference matters for cycle tracking. Full bleeding marks Day 1 of a new cycle, whereas light spotting a day or two beforehand is still the tail end of the previous cycle. Logging spotting separately keeps your cycle length estimates accurate."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Common and harmless causes of spotting",
+          "paragraphs": [
+            "Occasional spotting happens to most people who menstruate at some point and often has a simple explanation. Small dips or shifts in hormone levels can cause tiny patches of uterine lining to shed early or midway through the cycle.",
+            "Starting, stopping, or switching hormonal contraception is one of the most frequent reasons for light spotting, especially during the first three to six months as your body adjusts. Missing a pill or taking one late can also trigger brief breakthrough bleeding."
+          ],
+          "bullets": [
+            "Ovulation spotting: a tiny amount of pink or brownish discharge mid-cycle when estrogen briefly dips around egg release.",
+            "Pre-period or post-period spotting: small traces of older brown blood right before full flow starts or as it finishes.",
+            "Hormonal contraception adjustments, including pills, implants, injections, or hormonal IUDs.",
+            "Everyday stressors such as poor sleep, illness, travel, or sudden routine changes."
+          ]
+        },
+        {
+          "heading": "Spotting and possible pregnancy",
+          "paragraphs": [
+            "Light spotting can sometimes happen in early pregnancy, around the time a period would normally be expected, or in the first trimester. However, spotting alone cannot tell you whether you are pregnant, because early pregnancy spotting looks identical to ordinary pre-period spotting.",
+            "If you have had sex that could lead to pregnancy and your bleeding is lighter, shorter, or earlier than usual, taking an over-the-counter pregnancy test is a quick, reliable first step. If a test is positive and you have bleeding alongside one-sided belly pain, shoulder pain, or dizziness, seek urgent medical care right away."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Other causes a clinician can check",
+          "paragraphs": [
+            "Sometimes spotting comes from irritation or sensitivity on the cervix or vaginal walls rather than from inside the uterus. Sex without enough lubrication, a recent pelvic exam, or friction can cause brief light pink spotting. Infections such as chlamydia or cervical inflammation can also make the cervix bleed more easily.",
+            "Non-cancerous growths like uterine polyps or fibroids, thyroid conditions, or perimenopause transitions can likewise cause unscheduled bleeding. Most causes are straightforward to treat once identified."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "When to check in with a doctor or midwife",
+          "paragraphs": [
+            "A single episode of light spotting that resolves quickly is rarely an emergency. Still, paying attention to patterns helps you take good care of yourself. Note the date, color, and any triggers such as sex, stress, or missed pills in your cycle log.",
+            "Book an appointment with a doctor or midwife if spotting happens repeatedly across several cycles, shows up consistently after sex, arrives after missed periods or after menopause, or comes with pain, fever, unusual discharge, or heavy bleeding. This is general information, not a personal diagnosis."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Spotting is very light bleeding that does not require full period protection and does not count as Day 1 of a new cycle.",
+        "Occasional spotting is common and often linked to ovulation, hormone shifts, stress, or starting or changing contraception.",
+        "If pregnancy is possible and bleeding seems unusually light or off-schedule, taking a pregnancy test is a helpful first step.",
+        "See a clinician if spotting happens often, occurs after sex, comes with pain or unusual discharge, or appears after menopause."
+      ],
+      "daily": [
+        { "section": 0, "text": "Light spotting a day or two before full flow is still the end of your previous cycle. Logging it separately keeps your cycle length estimates cleaner." },
+        { "section": 1, "text": "Starting, stopping, or switching hormonal contraception is one of the most common reasons for light spotting, especially in the first three to six months." },
+        { "section": 2, "text": "Early pregnancy spotting can look just like ordinary pre-period spotting. If pregnancy is possible and bleeding seems off, a pregnancy test brings clarity." }
+      ]
+    },
+    "de": {
+      "title": "Schmierblutung oder Periode?",
+      "summary": "Schmierblutungen sind sehr leichte rosa, rote oder braune Blutungen außerhalb einer vollen Periode. Gelegentlich sind sie oft harmlos, wiederkehrende Blutungen oder Blutungen nach Sex solltest du abklären lassen.",
+      "sections": [
+        {
+          "heading": "Woran du Schmierblutung und Periode unterscheidest",
+          "paragraphs": [
+            "Eine Schmierblutung, auch Spotting genannt, ist eine sehr leichte Blutung zwischen zwei Perioden. Meist zeigt sie sich nur als wenige Tropfen am Toilettenpapier oder als leichte Spur in der Unterwäsche oder Slipeinlage. Anders als eine volle Periode steigert sie sich nicht zu einem richtigen Fluss, der Binden, Tampons oder eine Tasse erfordert, und hört oft nach wenigen Stunden bis ein oder zwei Tagen wieder auf.",
+            "Der Unterschied ist wichtig für dein Zyklustracking. Erst volle Blutung markiert Tag 1 eines neuen Zyklus, während leichte Schmierblutung ein bis zwei Tage vorher noch zum Ende des alten Zyklus gehört. Wenn du Schmierblutungen separat einträgst, bleiben deine Zyklusprognosen genauer."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Häufige und meist harmlose Ursachen",
+          "paragraphs": [
+            "Gelegentliche Schmierblutungen erleben die meisten Menschen, die menstruieren, irgendwann einmal, und oft gibt es eine einfache Erklärung. Kleine Hormonschwankungen können dazu führen, dass sich winzige Teile der Gebärmutterschleimhaut etwas früher oder mitten im Zyklus lösen.",
+            "Das Beginnen, Absetzen oder Wechseln hormoneller Verhütung gehört zu den häufigsten Gründen für leichte Zwischenblutungen, besonders in den ersten drei bis sechs Monaten der Eingewöhnung. Auch eine vergessene oder verspätet eingenommene Pille kann kurzzeitige Schmierblutungen auslösen."
+          ],
+          "bullets": [
+            "Eisprungblutung: etwas rosa oder bräunlicher Ausfluss in der Zyklusmitte durch einen kurzen Östrogenabfall.",
+            "Vor- oder Nachblutung: kleine Reste älteren braunen Bluts kurz vor Beginn oder am Ende der Periode.",
+            "Eingewöhnung an hormonelle Verhütung wie Pille, Implantat, Spritze oder Hormonspirale.",
+            "Alltagsbelastungen wie starker Stress, Schlafmangel, Krankheit oder Reisen."
+          ]
+        },
+        {
+          "heading": "Schmierblutung und eine mögliche Schwangerschaft",
+          "paragraphs": [
+            "Leichte Schmierblutungen können manchmal in einer frühen Schwangerschaft auftreten, etwa rund um den erwarteten Periodentermin oder im ersten Trimester. An der Blutung allein lässt sich aber nie ablesen, ob du schwanger bist, weil sie genauso aussehen kann wie gewöhnliche Schmierblutung vor der Periode.",
+            "Wenn Sex stattgefunden hat, durch den eine Schwangerschaft entstehen könnte, und deine Blutung leichter, kürzer oder früher als gewohnt ist, bringt ein Schwangerschaftstest schnell Klarheit. Bei positivem Test zusammen mit einseitigen Unterbauchschmerzen, Schulterschmerzen oder Schwindel solltest du sofort ärztliche Hilfe suchen."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Weitere Ursachen, die sich ärztlich prüfen lassen",
+          "paragraphs": [
+            "Manchmal stammt leichtes Blut nicht aus der Gebärmutter, sondern von einer empfindlichen Stelle am Muttermund oder in der Vagina. Sex mit zu wenig Feuchtigkeit, Reibung oder eine kürzliche Untersuchung können kurz rosa Schmierblutungen verursachen. Auch Infektionen wie Chlamydien oder eine Reizung des Gebärmutterhalses lassen das Gewebe leichter bluten.",
+            "Gutartige Veränderungen wie Polypen oder Myome, Schilddrüsenstörungen oder hormonelle Übergänge in den Wechseljahren können ebenfalls unregelmäßige Blutungen auslösen. Die meisten Ursachen lassen sich gut behandeln, sobald sie erkannt sind."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Wann ein Arztbesuch sinnvoll ist",
+          "paragraphs": [
+            "Eine einzelne leichte Schmierblutung, die rasch wieder aufhört, ist selten ein Notfall. Trotzdem lohnt es sich, Muster im Blick zu behalten. Notiere Datum, Farbe und mögliche Auslöser wie Sex, Stress oder vergessene Pillen in deinem Zykluskalender.",
+            "Lass es von einer Ärztin, einem Arzt oder einer Hebamme abklären, wenn Schmierblutungen über mehrere Zyklen hinweg auftreten, regelmäßig nach Sex erscheinen, nach ausgebliebenen Perioden oder nach den Wechseljahren vorkommen oder von Schmerzen, Fieber, ungewöhnlichem Ausfluss oder starker Blutung begleitet werden. Diese Infos ersetzen keine Diagnose."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Schmierblutungen sind sehr leichte Blutungen ohne vollen Periodenfluss und zählen nicht als Tag 1 eines neuen Zyklus.",
+        "Gelegentliche Schmierblutungen sind verbreitet und hängen oft mit Eisprung, Stress, Hormonschwankungen oder Verhütungswechseln zusammen.",
+        "Bei möglicher Schwangerschaft und ungewöhnlich leichter Blutung ist ein Schwangerschaftstest ein sinnvoller erster Schritt.",
+        "Such ärztlichen Rat, wenn Schmierblutungen häufig wiederkehren, nach Sex auftreten, schmerzen oder nach den Wechseljahren erscheinen."
+      ],
+      "daily": [
+        { "section": 0, "text": "Leichte Schmierblutung ein bis zwei Tage vor vollem Fluss gehört noch zum alten Zyklus. Wenn du sie extra einträgst, bleiben deine Prognosen genauer." },
+        { "section": 1, "text": "Ein Start, Wechsel oder das Absetzen hormoneller Verhütung gehört zu den häufigsten Gründen für leichte Schmierblutungen in den ersten drei bis sechs Monaten." },
+        { "section": 2, "text": "Frühe Schwangerschaftsblutungen sehen oft aus wie normale Schmierblutungen. Ist eine Schwangerschaft möglich und die Blutung anders, hilft ein Test." }
+      ]
+    },
+    "it": {
+      "title": "Spotting o mestruazioni?",
+      "summary": "Lo spotting è un sanguinamento molto leggero di colore rosa, rosso o marrone fuori dalle mestruazioni vere e proprie. È frequente e spesso innocuo, ma se si ripete o compare dopo il sesso merita un controllo.",
+      "sections": [
+        {
+          "heading": "Come distinguere lo spotting dal flusso mestruale",
+          "paragraphs": [
+            "Lo spotting è una perdita di sangue molto scarsa che compare tra una mestruazione e l'altra, di solito sotto forma di poche gocce sulla carta igienica o una leggera traccia sugli slip o sul salvaslip. A differenza delle mestruazioni vere e proprie, non cresce fino a diventare un flusso che richiede assorbenti, tamponi o coppetta, e spesso si ferma nel giro di poche ore o di un paio di giorni.",
+            "Riconoscere la differenza è importante per seguire bene il ciclo. Solo il flusso vero e proprio segna il Giorno 1 di un nuovo ciclo, mentre un leggero spotting uno o due giorni prima fa ancora parte della coda del ciclo precedente. Registrare lo spotting separatamente mantiene più accurate le stime sulla durata del ciclo."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Cause comuni e innocue dello spotting",
+          "paragraphs": [
+            "Uno spotting occasionale capita prima o poi alla maggior parte delle persone che hanno le mestruazioni e ha spesso una spiegazione semplice. Piccoli cali o oscillazioni ormonali possono far sfaldare minuscole porzioni di endometrio in anticipo o a metà ciclo.",
+            "Iniziare, interrompere o cambiare un metodo contraccettivo ormonale è uno dei motivi più frequenti di perdite leggere, soprattutto nei primi tre-sei mesi mentre il corpo si adatta. Anche dimenticare una pillola o prenderla in ritardo può provocare un breve sanguinamento intermestruale."
+          ],
+          "bullets": [
+            "Spotting da ovulazione: una piccolissima perdita rosata o brunastra a metà ciclo quando gli estrogeni calano brevemente intorno al rilascio dell'ovulo.",
+            "Spotting pre o post-mestruale: piccole tracce di sangue marrone meno recente subito prima che inizi il flusso vero o mentre si conclude.",
+            "Adattamento alla contraccezione ormonale, incluse pillole, impianti, iniezioni o spirali ormonali.",
+            "Fattori di stress quotidiani come sonno scarso, malattie, viaggi o cambi improvvisi di routine."
+          ]
+        },
+        {
+          "heading": "Spotting e possibile gravidanza",
+          "paragraphs": [
+            "Un leggero spotting può comparire a volte nelle prime fasi di una gravidanza, intorno ai giorni in cui sarebbero attese le mestruazioni oppure nel primo trimestre. Tuttavia, lo spotting da solo non può dirti se c'è una gravidanza, perché ha esattamente lo stesso aspetto del comune spotting premestruale.",
+            "Se hai avuto rapporti che potrebbero portare a una gravidanza e il sanguinamento è più leggero, breve o precoce del solito, fare un test di gravidanza da farmacia è un primo passo rapido e affidabile. Se il test è positivo e hai perdite accompagnate da dolore su un lato del basso ventre, dolore alla spalla o capogiri, rivolgiti subito a un servizio medico d'urgenza."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Altre cause che un medico può verificare",
+          "paragraphs": [
+            "A volte lo spotting non arriva dall'interno dell'utero, ma da irritazione o sensibilità del collo dell'utero o delle pareti vaginali. Rapporti con scarsa lubrificazione, una visita ginecologica recente o attrito possono causare brevi tracce rosa. Anche infezioni come la clamidia o un'infiammazione cervicale rendono la cervice più incline a sanguinare facilmente.",
+            "Formazioni benigne come polipi uterini o fibromi, disturbi della tiroide o le transizioni della perimenopausa possono a loro volta provocare perdite fuori programma. Una volta individuata la causa, la maggior parte di queste situazioni si gestisce in modo semplice."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Quando confrontarti con un medico o un'ostetrica",
+          "paragraphs": [
+            "Un singolo episodio di spotting leggero che si risolve in fretta è raramente un'emergenza. Prestare attenzione ai ricorrenti schemi resta comunque un ottimo modo per prenderti cura di te. Annota data, colore ed eventuali fattori come sesso, stress o pillole dimenticate nel tuo diario del ciclo.",
+            "Prenota un appuntamento con un medico o un'ostetrica se lo spotting si ripete per più cicli, compare regolarmente dopo il sesso, si presenta dopo mestruazioni saltate o dopo la menopausa, oppure è accompagnato da dolore, febbre, secrezioni insolite o sanguinamento abbondante. Queste sono informazioni generali, non una diagnosi personale."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Lo spotting è una perdita molto leggera che non richiede protezioni da flusso pieno e non conta come Giorno 1 di un nuovo ciclo.",
+        "Lo spotting occasionale è comune e spesso legato a ovulazione, variazioni ormonali, stress o inizio e cambio di contraccezione.",
+        "Se una gravidanza è possibile e il sanguinamento appare insolitamente scarso o fuori programma, fare un test di gravidanza è un primo passo utile.",
+        "Consulta un medico se lo spotting si ripete spesso, compare dopo il sesso, si accompagna a dolore o secrezioni insolite, o si verifica dopo la menopausa."
+      ]
+    },
+    "es": {
+      "title": "Manchado frente a tu periodo",
+      "summary": "El manchado es un sangrado muy ligero de color rosa, rojo o marrón fuera de un periodo completo. Es frecuente y suele ser inofensivo, aunque el manchado repetido o el sangrado tras el sexo conviene revisarlos.",
+      "sections": [
+        {
+          "heading": "Cómo diferenciar el manchado de un periodo completo",
+          "paragraphs": [
+            "El manchado es un sangrado ligero que aparece entre periodos, normalmente como unas pocas gotas en el papel higiénico o una mancha leve en la ropa interior o en un protector diario. A diferencia de un periodo completo, el manchado no aumenta de forma constante hasta convertirse en un flujo que requiera toallas menstruales, tampones o copa, y suele detenerse tras unas horas o un par de días.",
+            "Conocer la diferencia importa para el seguimiento del ciclo. El sangrado completo marca el Día 1 de un nuevo ciclo, mientras que un manchado ligero uno o dos días antes sigue siendo el final del ciclo anterior. Registrar el manchado por separado mantiene precisas las estimaciones de duración de tu ciclo."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Causas comunes e inofensivas del manchado",
+          "paragraphs": [
+            "La mayoría de las personas que menstrúan experimentan manchado ocasional en algún momento y suele tener una explicación sencilla. Pequeñas bajadas o variaciones hormonales pueden hacer que diminutas zonas del revestimiento uterino se desprendan antes de tiempo o a mitad del ciclo.",
+            "Empezar, dejar o cambiar un método anticonceptivo hormonal es una de las razones más frecuentes de manchado ligero, sobre todo durante los primeros tres a seis meses mientras el cuerpo se adapta. Olvidar una píldora o tomarla tarde también puede provocar un breve sangrado intermenstrual."
+          ],
+          "bullets": [
+            "Manchado de ovulación: una pequeña cantidad de flujo rosado o amarronado a mitad de ciclo cuando el estrógeno baja brevemente al liberarse el óvulo.",
+            "Manchado premenstrual o posmenstrual: pequeños restos de sangre marrón más antigua justo antes de que empiece el flujo completo o al terminar.",
+            "Ajustes a la anticoncepción hormonal, incluidas píldoras, implantes, inyecciones o DIU hormonales.",
+            "Factores cotidianos de estrés como dormir mal, enfermedades, viajes o cambios repentinos de rutina."
+          ]
+        },
+        {
+          "heading": "El manchado y un posible embarazo",
+          "paragraphs": [
+            "A veces puede aparecer un manchado ligero al principio del embarazo, alrededor de la fecha en que normalmente esperarías tu periodo o durante el primer trimestre. Sin embargo, el manchado por sí solo no puede decirte si hay embarazo, porque el manchado temprano del embarazo se ve idéntico al manchado premenstrual habitual.",
+            "Si has tenido relaciones sexuales que podrían llevar a un embarazo y tu sangrado es más ligero, más corto o llega antes de lo habitual, hacerte una prueba de embarazo de farmacia es un primer paso rápido y fiable. Si la prueba da positivo y tienes sangrado junto con dolor en un lado del vientre, dolor en el hombro o mareos, busca atención médica urgente de inmediato."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Otras causas que un profesional de la salud puede revisar",
+          "paragraphs": [
+            "A veces el manchado procede de irritación o sensibilidad en el cuello uterino o las paredes vaginales en lugar del interior del útero. El sexo sin suficiente lubricación, un examen pélvico reciente o la fricción pueden provocar un breve manchado rosado ligero. Infecciones como la clamidia o la inflamación cervical también pueden hacer que el cuello uterino sangre con más facilidad.",
+            "Crecimientos benignos como pólipos o miomas uterinos, alteraciones tiroideas o las transiciones de la perimenopausia también pueden causar sangrados fuera de fecha. La mayoría de las causas tienen un tratamiento sencillo una vez que se identifican."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Cuándo consultar con un profesional médico o una matrona",
+          "paragraphs": [
+            "Un episodio aislado de manchado ligero que desaparece rápido rara vez es una urgencia. Aun así, prestar atención a los patrones te ayuda a cuidarte bien. Anota la fecha, el color y cualquier posible desencadenante como sexo, estrés o píldoras olvidadas en tu registro del ciclo.",
+            "Pide cita con un profesional médico o una matrona si el manchado ocurre repetidamente durante varios ciclos, aparece de forma habitual después del sexo, llega tras periodos ausentes o después de la menopausia, o viene acompañado de dolor, fiebre, flujo inusual o sangrado abundante. Esta es información general, no un diagnóstico personal."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "El manchado es un sangrado muy ligero que no requiere protección menstrual completa y no cuenta como Día 1 de un nuevo ciclo.",
+        "El manchado ocasional es frecuente y suele relacionarse con la ovulación, cambios hormonales, estrés o el inicio o cambio de anticonceptivos.",
+        "Si el embarazo es posible y el sangrado parece inusualmente ligero o fuera de fecha, hacerse una prueba de embarazo es un primer paso útil.",
+        "Consulta con un profesional de la salud si el manchado se repite a menudo, ocurre tras el sexo, viene con dolor o flujo inusual, o aparece tras la menopausia."
+      ]
+    },
+    "fr": {
+      "title": "Spotting ou vraies règles ?",
+      "summary": "Le spotting est un saignement très léger, rose, rouge ou brun, en dehors des règles. Il est fréquent et souvent bénin, même si des spottings répétés ou des saignements après un rapport sexuel méritent un avis médical.",
+      "sections": [
+        {
+          "heading": "Comment distinguer le spotting des règles",
+          "paragraphs": [
+            "Le spotting désigne un saignement léger qui survient entre deux périodes de règles, le plus souvent sous forme de quelques gouttes sur le papier toilette ou d’une fine trace sur les sous-vêtements ou un protège-slip. Contrairement aux vraies règles, le spotting ne se transforme pas progressivement en un flux nécessitant des serviettes, des tampons ou une coupe, et il s’arrête souvent au bout de quelques heures à un ou deux jours.",
+            "Faire la différence compte pour le suivi de ton cycle. Un véritable saignement marque le jour 1 d’un nouveau cycle, alors qu’un léger spotting un ou deux jours plus tôt appartient encore à la fin du cycle précédent. Noter le spotting séparément garde tes estimations de durée de cycle plus précises."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Les causes courantes et bénignes du spotting",
+          "paragraphs": [
+            "La plupart des personnes qui ont leurs règles connaissent un spotting occasionnel à un moment ou un autre, souvent pour une raison simple. De petites baisses ou fluctuations hormonales peuvent provoquer le détachement d’une minuscule partie de la muqueuse utérine plus tôt que prévu ou en milieu de cycle.",
+            "Commencer, arrêter ou changer de contraception hormonale fait partie des causes les plus fréquentes de saignements légers, surtout durant les trois à six premiers mois pendant que le corps s’adapte. Oublier une pilule ou la prendre en retard peut également déclencher un bref saignement intermenstruel."
+          ],
+          "bullets": [
+            "Spotting d’ovulation : une petite trace rosée ou brunâtre en milieu de cycle, quand les œstrogènes baissent brièvement autour de la libération de l’ovule.",
+            "Spotting avant ou après les règles : de légers résidus de sang brun plus ancien juste avant le début du flux ou à la toute fin.",
+            "Adaptation à une contraception hormonale, comme la pilule, l’implant, les injections ou le stérilet hormonal.",
+            "Facteurs du quotidien comme le manque de sommeil, une maladie, un voyage ou un changement brusque de rythme."
+          ]
+        },
+        {
+          "heading": "Spotting et possibilité de grossesse",
+          "paragraphs": [
+            "Un léger spotting peut parfois survenir en début de grossesse, autour de la date attendue des règles ou au cours du premier trimestre. Toutefois, le spotting seul ne permet jamais de savoir s’il y a grossesse, car un saignement de début de grossesse ressemble trait pour trait à un spotting ordinaire d’avant-règles.",
+            "Si tu as eu un rapport pouvant mener à une grossesse et que tes saignements sont plus légers, plus courts ou plus précoces que d’habitude, faire un test de grossesse vendu en pharmacie est un premier geste simple et fiable. Si le test est positif et que les saignements s’accompagnent d’une douleur d’un seul côté du ventre, d’une douleur à l’épaule ou de vertiges, consulte en urgence sans attendre."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Autres causes qu’un professionnel peut vérifier",
+          "paragraphs": [
+            "Parfois, le spotting provient d’une irritation ou d’une sensibilité du col de l’utérus ou des parois vaginales plutôt que de l’intérieur de l’utérus. Un rapport sexuel avec peu de lubrification, un examen gynécologique récent ou des frottements peuvent causer un léger saignement rosé passager. Des infections comme la chlamydia ou une inflammation du col peuvent aussi le faire saigner plus facilement.",
+            "Des lésions bénignes comme des polypes ou des fibromes utérins, des troubles de la thyroïde ou la transition de la périménopause peuvent également provoquer des saignements imprévus. La plupart de ces causes se soignent simplement une fois identifiées."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Quand consulter un médecin ou une sage-femme",
+          "paragraphs": [
+            "Un épisode isolé de spotting léger qui disparaît vite est rarement une urgence. Malgré tout, observer les répétitions t’aide à bien prendre soin de toi. Note dans ton journal de cycle la date, la couleur et tout facteur éventuel comme un rapport sexuel, du stress ou un oubli de pilule.",
+            "Prends rendez-vous avec un médecin ou une sage-femme si le spotting se répète sur plusieurs cycles, apparaît systématiquement après un rapport sexuel, survient après des règles absentes ou après la ménopause, ou s’accompagne de douleurs, de fièvre, de pertes inhabituelles ou d’un saignement abondant. Ces informations sont générales et ne remplacent pas un diagnostic personnel."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Le spotting est un saignement très léger qui ne nécessite pas de protection menstruelle classique et ne compte pas comme jour 1 d’un nouveau cycle.",
+        "Un spotting occasionnel est courant et souvent lié à l’ovulation, aux variations hormonales, au stress ou au début ou changement d’une contraception.",
+        "Si une grossesse est possible et que le saignement paraît inhabituellement léger ou décalé, faire un test de grossesse est une première étape utile.",
+        "Consulte un professionnel de santé si le spotting est fréquent, survient après un rapport sexuel, s’accompagne de douleur ou de pertes inhabituelles, ou apparaît après la ménopause."
+      ]
+    },
+    "tr": {
+      "title": "Lekelenme ile regl arasındaki fark",
+      "summary": "Lekelenme, tam bir regl dışında görülen çok hafif pembe, kırmızı veya kahverengi kanamadır. Sık görülür ve çoğu zaman zararsızdır; ancak tekrarlayan lekelenmeler veya seks sonrası kanamalar kontrol edilmeye değer.",
+      "sections": [
+        {
+          "heading": "Lekelenmeyi tam reglden nasıl ayırırsın",
+          "paragraphs": [
+            "Lekelenme, regller arasında ortaya çıkan hafif kanamadır; genellikle tuvalet kâğıdında birkaç damla ya da iç çamaşırında veya günlük pedde hafif bir iz olarak görülür. Tam bir reglin aksine, ped, tampon ya da regl kabı gerektiren bir akışa dönüşmez ve çoğu zaman birkaç saat ila bir iki gün içinde kendiliğinden durur.",
+            "Bu farkı bilmek döngü takibi için önemlidir. Yeni bir döngünün 1. gününü tam kanama başlatır; bir iki gün önce gelen hafif lekelenme ise hâlâ önceki döngünün sonudur. Lekelenmeyi ayrı kaydetmek döngü süresi tahminlerinin doğruluğunu korur."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Lekelenmenin yaygın ve zararsız nedenleri",
+          "paragraphs": [
+            "Regl olan kişilerin çoğu hayatlarının bir döneminde ara sıra lekelenme yaşar ve bunun genellikle basit bir açıklaması vardır. Hormon seviyelerindeki küçük düşüşler veya dalgalanmalar, rahim iç tabakasının küçük parçalarının erken ya da döngü ortasında dökülmesine yol açabilir.",
+            "Hormonal korunma yöntemine başlamak, bırakmak veya yöntem değiştirmek hafif lekelenmenin en sık nedenlerinden biridir; özellikle vücudun uyum sağladığı ilk üç ila altı ayda çok yaygındır. Bir hapı unutmak veya geç almak da kısa süreli ara kanamayı tetikleyebilir."
+          ],
+          "bullets": [
+            "Yumurtlama lekelenmesi: döngü ortasında yumurta salınımı civarında östrojen kısa süreli düştüğünde görülen çok az miktarda pembe veya kahverengimsi akıntı.",
+            "Regl öncesi veya sonrası lekelenme: tam akış başlamadan hemen önce ya da biterken görülen küçük miktarda daha eski kahverengi kan izleri.",
+            "Hap, implant, iğne veya hormonlu spiral gibi hormonal korunma yöntemlerine uyum süreçleri.",
+            "Kötü uyku, hastalık, seyahat veya ani rutin değişiklikleri gibi günlük stres etkenleri."
+          ]
+        },
+        {
+          "heading": "Lekelenme ve olası gebelik",
+          "paragraphs": [
+            "Hafif lekelenme bazen erken gebelikte, normalde reglin beklendiği zaman civarında ya da ilk üç ayda görülebilir. Ancak tek başına lekelenme hamile olup olmadığını söyleyemez, çünkü erken gebelik lekelenmesi sıradan regl öncesi lekelenmeyle birebir aynı görünür.",
+            "Gebeliğe yol açabilecek bir cinsel ilişki yaşadıysan ve kanaman her zamankinden daha hafif, kısa veya erken geldiyse eczaneden alınabilen bir gebelik testi yapmak hızlı ve güvenilir bir ilk adımdır. Test pozitif çıkarsa ve kanamaya tek taraflı karın ağrısı, omuz ağrısı ya da baş dönmesi eşlik ediyorsa hemen acil tıbbi yardım al."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Bir sağlık uzmanının kontrol edebileceği diğer nedenler",
+          "paragraphs": [
+            "Bazen lekelenme rahim içinden değil, rahim ağzındaki veya vajina duvarlarındaki hassasiyet ya da tahrişten kaynaklanır. Yeterli kayganlık olmadan yapılan seks, yakın zamanda geçirilen bir jinekolojik muayene veya sürtünme kısa süreli açık pembe lekelenmeye neden olabilir. Klamidya gibi enfeksiyonlar ya da rahim ağzı iltihabı da rahim ağzının daha kolay kanamasına yol açabilir.",
+            "Rahim polipleri veya miyomlar gibi iyi huylu oluşumlar, tiroit rahatsızlıkları ya da perimenopoz geçişi de plan dışı kanamalara neden olabilir. Neden belirlendikten sonra çoğu durum kolayca tedavi edilebilir."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Ne zaman bir doktor veya ebeye danışmalısın",
+          "paragraphs": [
+            "Çabucak geçen tek seferlik hafif bir lekelenme nadiren acil bir durumdur. Yine de örüntüleri izlemek kendine iyi bakmana yardımcı olur. Döngü günlüğüne tarihi, rengi ve seks, stres ya da unutulan hap gibi olası tetikleyicileri not et.",
+            "Lekelenme birkaç döngü boyunca tekrarlıyorsa, seks sonrasında düzenli olarak ortaya çıkıyorsa, geciken regllerden sonra veya menopoz sonrasında görülüyorsa ya da ağrı, ateş, olağandışı akıntı veya yoğun kanama eşlik ediyorsa bir doktor ya da ebeden randevu al. Bu yazı genel bilgilendirmedir, kişisel bir tanı değildir."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Lekelenme, tam regl koruması gerektirmeyen çok hafif kanamadır ve yeni bir döngünün 1. günü sayılmaz.",
+        "Ara sıra lekelenme yaygındır ve çoğunlukla yumurtlama, hormon dalgalanmaları, stres veya korunma yöntemi değişiklikleriyle bağlantılıdır.",
+        "Gebelik ihtimali varsa ve kanama alışılmadık derecede hafif ya da zaman dışı görünüyorsa gebelik testi yapmak faydalı bir ilk adımdır.",
+        "Lekelenme sık tekrarlıyor, seks sonrası oluyor, ağrı veya olağandışı akıntıyla birlikte geliyor ya da menopoz sonrası görülüyorsa bir sağlık uzmanına görün."
+      ]
+    },
+    "ru": {
+      "title": "Мажущие выделения или менструация?",
+      "summary": "Мажущими выделениями называют очень скудные розовые, красные или коричневые выделения вне полноценной менструации. Они встречаются часто и нередко безвредны, но повторяющиеся выделения или кровь после секса стоит проверить у врача.",
+      "sections": [
+        {
+          "heading": "Как отличить мажущие выделения от полноценных месячных",
+          "paragraphs": [
+            "Мажущие выделения выглядят как лёгкое кровотечение между менструациями: обычно это пара капель на туалетной бумаге или небольшой след на белье или ежедневной прокладке. В отличие от полноценной менструации, они не перерастают в устойчивое кровотечение, для которого нужны обычные прокладки, тампоны или чаша, и часто прекращаются через несколько часов или пару дней.",
+            "Понимать разницу важно для точного отслеживания цикла. Полноценное кровотечение обозначает 1-й день нового цикла, тогда как лёгкие мажущие выделения за день или два до него всё ещё относятся к завершению предыдущего цикла. Если отмечать мажущие выделения отдельно, расчёты длины цикла останутся точнее."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Частые и безобидные причины мажущих выделений",
+          "paragraphs": [
+            "Эпизодические мажущие выделения хотя бы раз случаются у большинства людей, у которых есть менструация, и часто имеют простое объяснение. Небольшие спады или колебания уровня гормонов могут привести к тому, что крошечные участки эндометрия отслоятся чуть раньше или в середине цикла.",
+            "Начало, прекращение или смена гормональной контрацепции входят в число самых частых причин лёгких мажущих выделений, особенно пока организм адаптируется в первые месяцы, обычно от трёх до шести. Пропущенная или принятая с опозданием таблетка также может вызвать кратковременное кровотечение прорыва."
+          ],
+          "bullets": [
+            "Овуляторные мажущие выделения: совсем немного розовых или коричневатых выделений в середине цикла при кратковременном снижении эстрогена вокруг выхода яйцеклетки.",
+            "Выделения до или после менструации: небольшие остатки более старой коричневой крови прямо перед началом полноценного потока или в его завершении.",
+            "Адаптация к гормональной контрацепции: таблеткам, имплантам, инъекциям или гормональной спирали.",
+            "Повседневные факторы стресса: недосып, болезнь, поездки или резкие перемены в привычном режиме."
+          ]
+        },
+        {
+          "heading": "Мажущие выделения и возможная беременность",
+          "paragraphs": [
+            "Лёгкие мажущие выделения иногда бывают на ранних сроках беременности: примерно тогда, когда обычно ожидаются месячные, или в первом триместре. Однако по самим выделениям невозможно определить, наступила ли беременность, потому что на раннем сроке они выглядят точно так же, как обычные предменструальные мажущие выделения.",
+            "Если у тебя был секс, при котором возможна беременность, а выделения оказались заметно скуднее, короче или пришли раньше обычного, домашний тест на беременность станет быстрым и надёжным первым шагом. Если тест положительный, а выделения сопровождаются болью с одной стороны живота, болью в плече или головокружением, немедленно обратись за срочной медицинской помощью."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Другие причины, которые может проверить врач",
+          "paragraphs": [
+            "Иногда мажущие выделения связаны не с полостью матки, а с раздражением или чувствительностью шейки матки либо стенок влагалища. Секс без достаточного количества смазки, недавний гинекологический осмотр или трение способны вызвать короткие светло-розовые выделения. Инфекции, такие как хламидиоз, или воспаление шейки матки тоже делают её ткани более ранимыми.",
+            "Доброкачественные образования, например полипы или миомы матки, нарушения работы щитовидной железы или гормональные перестройки в перименопаузе также могут вызывать незапланированные кровотечения. Большинство этих причин успешно лечится после точной диагностики."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Когда обратиться к врачу или акушерке",
+          "paragraphs": [
+            "Единичный эпизод лёгких мажущих выделений, который быстро проходит, редко бывает поводом для тревоги. Тем не менее наблюдение за закономерностями помогает бережно заботиться о себе. Отмечай в дневнике цикла дату, цвет и возможные провоцирующие факторы, такие как секс, стресс или пропущенная таблетка.",
+            "Запишись к врачу или акушерке, если мажущие выделения повторяются на протяжении нескольких циклов, регулярно возникают после секса, появляются после длительного отсутствия менструаций или после менопаузы, либо сопровождаются болью, температурой, необычными выделениями или обильным кровотечением. Это общая информация, а не индивидуальный диагноз."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Мажущие выделения выглядят как очень скудное кровотечение: они не требуют полноценной защиты при месячных и не считаются 1-м днём нового цикла.",
+        "Эпизодические мажущие выделения встречаются часто и нередко связаны с овуляцией, гормональными колебаниями, стрессом или началом и сменой контрацепции.",
+        "Если возможна беременность, а выделения необычно скудные или не по графику, тест на беременность станет полезным первым шагом.",
+        "Обратись к врачу, если мажущие выделения повторяются часто, возникают после секса, сопровождаются болью или необычными выделениями либо появляются после менопаузы."
+      ]
+    }
+  }
+}

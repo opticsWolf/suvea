@@ -1,0 +1,433 @@
+{
+  "id": "e02-self-care",
+  "section": "wellbeing",
+  "icon": "gift",
+  "triggers": [
+    "insights"
+  ],
+  "disclaimer": "general_info",
+  "sources": [
+    "nhs",
+    "who"
+  ],
+  "art": "scene-self-care-days",
+  "section_art": [
+    "spot-signpost",
+    "spot-heat",
+    "spot-energy",
+    "spot-sleep",
+    "spot-journal"
+  ],
+  "color": "l",
+  "locales": {
+    "en": {
+      "title": "Self-care across your cycle",
+      "summary": "What your body and mind need often shifts across the month. Listening to your energy instead of forcing one rigid routine makes everyday self-care gentler, simpler, and far more sustainable.",
+      "sections": [
+        {
+          "heading": "Why one-size-fits-all routines can backfire",
+          "paragraphs": [
+            "Modern productivity advice often treats human bodies like machines that should output the exact same energy every single day of the month. For many people who menstruate, energy, focus, appetite, sleep quality, and social battery naturally ebb and flow across the cycle.",
+            "Self-care does not require expensive spa days or strict wellness checklists. At its core, it simply means noticing what you actually need today, whether that is challenging yourself when energy feels bright or giving yourself permission to slow down when your body feels heavy."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Gentle support during your menstrual days",
+          "paragraphs": [
+            "During the first days of bleeding, your body is actively shedding the uterine lining and managing prostaglandins and cramps. It is completely reasonable to feel slower, quieter, or hungrier for warm, comforting food.",
+            "Simple physical kindness goes a long way: a heating pad, comfortable clothes that do not press on a bloated belly, staying hydrated, eating iron-rich foods such as lentils, leafy greens, nuts, or meats if you eat them, and choosing light stretching or an unhurried walk over grueling workouts whenever rest feels better."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Riding higher-energy days without burning out",
+          "paragraphs": [
+            "As bleeding ends and estrogen rises through the follicular phase and around ovulation, many people notice steadier sleep, clearer concentration, and more physical stamina. That can be a comfortable window for tackling bigger tasks, trying harder movement if you enjoy it, or saying yes to social plans.",
+            "Even on bright days, pacing matters. Avoiding the trap of overcommitting during high-energy weeks leaves you less drained when your luteal phase arrives."
+          ],
+          "bullets": [
+            "Menstrual days: prioritize warmth, hydration, soft clothing, iron-rich foods, and guilt-free rest.",
+            "Follicular and ovulation days: enjoy natural momentum for projects, movement, and connection without overbooking.",
+            "Luteal days: protect sleep, eat steady snacks to prevent energy crashes, and trim unnecessary obligations.",
+            "Every day: check in with how you actually feel rather than what a chart says you should feel."
+          ]
+        },
+        {
+          "heading": "Softening the premenstrual stretch",
+          "paragraphs": [
+            "In the week before your period, progesterone and shifting body temperature can make sleep lighter, workouts feel slightly harder, and appetite noticeably stronger. That extra hunger is real because your body often uses a little more energy during the luteal phase, so feeding yourself steadily instead of restricting helps prevent irritability and crashes.",
+            "Small acts of preparation pay off here: prepping an easy meal ahead of time, laying out cozy clothes, keeping your favorite period products stocked, and protecting quiet evenings when your social battery runs low."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "You define what care looks like",
+          "paragraphs": [
+            "Rest is productive, and pacing yourself is a skill, not laziness. You might notice dramatic shifts across your cycle, subtle ones, or almost none at all, especially if you use hormonal contraception that keeps hormone levels steady.",
+            "Let your real-life body lead. If a day calls for a brisk run during your period, go for it; if a mid-cycle afternoon calls for a nap, take it. Self-care works best when it feels flexible, compassionate, and genuinely yours."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Energy, sleep, appetite, and social battery often shift across the cycle; adapting to them is smart, not lazy.",
+        "Small basics like hydration, steady meals, warmth, gentle movement, and sleep add up more than perfection.",
+        "Extra hunger and tiredness before a period are real bodily cues worth honoring with nourishment and downtime.",
+        "Let how you actually feel today guide your self-care rather than forcing a rigid routine."
+      ],
+      "daily": [
+        { "section": 1, "text": "During period days, iron-rich foods like lentils, leafy greens, or nuts alongside warmth and water help care for your body gently." },
+        { "section": 2, "text": "Even during higher-energy weeks after bleeding, pacing yourself and avoiding overcommitting leaves you less drained when your luteal phase arrives." },
+        { "section": 3, "text": "Extra hunger in the week before your period is real because your body often uses a bit more energy in the luteal phase, so steady meals help avoid crashes." }
+      ]
+    },
+    "de": {
+      "title": "Selbstfürsorge durch den Zyklus",
+      "summary": "Was Körper und Kopf brauchen, verändert sich im Laufe des Monats oft spürbar. Auf deine tatsächliche Energie zu hören, statt eine starre Routine zu erzwingen, macht Selbstfürsorge entspannter und alltagstauglicher.",
+      "sections": [
+        {
+          "heading": "Warum starre Routinen oft nicht passen",
+          "paragraphs": [
+            "Viele Alltagstipps behandeln Körper wie Maschinen, die jeden einzelnen Tag im Monat dieselbe Leistung abrufen sollen. Bei vielen Menschen, die menstruieren, schwanken Energie, Konzentration, Appetit, Schlaf und Lust auf Kontakte jedoch ganz natürlich im Laufe des Zyklus.",
+            "Selbstfürsorge braucht keine teuren Wellnessprogramme und keine strengen Checklisten. Im Kern bedeutet sie einfach, ehrlich hinzuspüren, was dir heute guttut: Schwung nutzen, wenn du dich wach und kräftig fühlst, und ohne schlechtes Gewissen einen Gang herunterschalten, wenn dein Körper Ruhe braucht."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Sanfte Unterstützung an den Periodentagen",
+          "paragraphs": [
+            "In den ersten Tagen der Blutung arbeitet dein Körper aktiv, löst die Gebärmutterschleimhaut und geht mit Prostaglandinen und Krämpfen um. Es ist völlig nachvollziehbar, wenn du dich ruhiger fühlst, mehr Schlaf brauchst oder Lust auf warmes, einfaches Essen hast.",
+            "Kleine körperliche Entlastungen wirken oft Wunder: eine Wärmflasche, bequeme Kleidung ohne engen Bund am Bauch, ausreichend trinken, eisenreiche Lebensmittel wie Linsen, grünes Blattgemüse, Nüsse oder Fleisch, falls du welches isst, und sanftes Dehnen oder ein langsamer Spaziergang statt hartem Training, wenn dir nach Pause ist."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Tage mit mehr Energie nutzen, ohne dich zu überfordern",
+          "paragraphs": [
+            "Wenn die Blutung abklingt und Östrogen in der Follikelphase und rund um den Eisprung steigt, erleben viele Menschen tieferen Schlaf, klareren Fokus und mehr körperliche Ausdauer. Das kann eine angenehme Zeit für größere Aufgaben, intensivere Bewegung oder Verabredungen sein.",
+            "Auch an starken Tagen lohnt sich gutes Haushalten mit den eigenen Kräften. Wenn du deinen Kalender in energiereichen Wochen nicht komplett überlädst, startest du deutlich entspannter in die zweite Zyklushälfte."
+          ],
+          "bullets": [
+            "Periodentage: Wärme, Flüssigkeit, weiche Kleidung, eisenreiche Kost und Ruhe ohne Schuldgefühle.",
+            "Follikel- und Eisprungphase: natürlichen Schwung für Projekte, Bewegung und Treffen nutzen, ohne dich zu überplanen.",
+            "Lutealphase: Schlaf schützen, regelmäßig essen gegen Energietiefs und unnötige Pflichten streichen.",
+            "An jedem Tag: danach handeln, wie es dir wirklich geht, nicht nach einer theoretischen Tabelle."
+          ]
+        },
+        {
+          "heading": "Die Tage vor der Periode freundlicher gestalten",
+          "paragraphs": [
+            "In der Woche vor der Periode können Progesteron und eine leicht erhöhte Körpertemperatur den Schlaf flacher machen, Sport etwas anstrengender wirken lassen und den Appetit spürbar steigern. Dieser größere Hunger ist real, denn der Körper verbraucht in der Lutealphase oft etwas mehr Energie. Regelmäßige, sättigende Mahlzeiten beugen Gereiztheit und Leistungstiefs vor.",
+            "Kleine Vorbereitungen helfen enorm: ein einfaches Gericht vorkochen, bequeme Kleidung bereitlegen, Periodenprodukte aufstocken und ruhige Abende freihalten, wenn dein sozialer Akku schneller leer ist."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Du bestimmst, wie Fürsorge für dich aussieht",
+          "paragraphs": [
+            "Ruhe ist produktiv, und dir deine Kräfte einzuteilen ist klug, nicht faul. Manche Menschen spüren deutliche Unterschiede zwischen den Zyklusphasen, andere nur feine oder fast gar keine, besonders bei hormoneller Verhütung mit gleichmäßigem Hormonspiegel.",
+            "Lass dein echtes Körpergefühl entscheiden. Wenn du während der Periode Lust auf eine Laufrunde hast, mach sie ruhig; wenn du in der Zyklusmitte ein Mittagsschläfchen brauchst, nimm es dir. Selbstfürsorge wirkt am besten, wenn sie flexibel, freundlich und wirklich deine eigene bleibt."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Energie, Schlaf, Appetit und soziale Belastbarkeit schwanken oft über den Zyklus; darauf einzugehen ist klug und nicht faul.",
+        "Kleine Grundlagen wie Flüssigkeit, regelmäßige Mahlzeiten, Wärme, sanfte Bewegung und Schlaf bewirken mehr als Perfektion.",
+        "Mehr Hunger und Müdigkeit vor der Periode sind echte Körpersignale, die gute Versorgung und Pausen verdienen.",
+        "Orientiere dich daran, wie du dich heute wirklich fühlst, statt eine starre Routine durchzuziehen."
+      ],
+      "daily": [
+        { "section": 1, "text": "An Periodentagen tun eisenreiche Lebensmittel wie Linsen, grünes Blattgemüse oder Nüsse zusammen mit Wärme und ausreichend Flüssigkeit gut." },
+        { "section": 2, "text": "Auch in energiereichen Wochen lohnt sich gutes Haushalten: Wer den Kalender nicht überlädt, startet deutlich entspannter in die zweite Zyklushälfte." },
+        { "section": 3, "text": "Mehr Hunger in der Woche vor der Periode ist real: Dein Körper verbraucht in der Lutealphase oft etwas mehr Energie, sodass regelmäßiges Essen guttut." }
+      ]
+    },
+    "it": {
+      "title": "Prendersi cura di sé lungo il ciclo",
+      "summary": "Ciò di cui corpo e mente hanno bisogno cambia spesso nel corso del mese. Ascoltare la tua energia reale invece di forzare una routine rigida rende la cura quotidiana più dolce, semplice e davvero sostenibile.",
+      "sections": [
+        {
+          "heading": "Perché le routine identiche ogni giorno possono ritorcersi contro",
+          "paragraphs": [
+            "I consigli moderni sulla produttività trattano spesso il corpo umano come una macchina che dovrebbe erogare la stessa energia ogni singolo giorno del mese. Per molte persone che hanno le mestruazioni, invece, energia, concentrazione, appetito, qualità del sonno e voglia di socialità salgono e scendono naturalmente lungo il ciclo.",
+            "Prendersi cura di sé non richiede giornate costose alla spa né liste rigide di benessere. Alla base significa semplicemente accorgerti di ciò che ti serve davvero oggi: cogliere la spinta quando l'energia è alta oppure concederti di rallentare quando il corpo chiede tregua."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Sostegno delicato nei giorni delle mestruazioni",
+          "paragraphs": [
+            "Nei primi giorni di flusso il corpo sta attivamente eliminando il rivestimento uterino e gestendo prostaglandine e crampi. È del tutto comprensibile sentire ritmi più lenti, voglia di calma o maggiore desiderio di cibi caldi e confortanti.",
+            "Piccole attenzioni fisiche fanno molta strada: una borsa dell'acqua calda, vestiti morbidi che non stringano una pancia gonfia, idratazione costante, cibi ricchi di ferro come lenticchie, verdure a foglia verde, frutta secca o carne se la mangi, e stretching leggero o una passeggiata tranquilla invece di allenamenti estenuanti quando senti bisogno di riposo."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Sfruttare i giorni più energici senza esaurirsi",
+          "paragraphs": [
+            "Quando il sanguinamento finisce e gli estrogeni salgono nella fase follicolare e attorno all'ovulazione, molte persone notano sonno più stabile, mente più lucida e maggiore resistenza fisica. Può essere una buona finestra per affrontare compiti impegnativi, provare allenamenti più intensi se ti piacciono o dire sì a nuovi piani sociali.",
+            "Anche nei giorni luminosi conta dosare le forze. Evitare la trappola di riempire troppo l'agenda nelle settimane di alta energia ti fa arrivare con più riserve all'inizio della fase luteale."
+          ],
+          "bullets": [
+            "Giorni mestruali: dai priorità a calore, idratazione, vestiti comodi, alimenti ricchi di ferro e riposo senza sensi di colpa.",
+            "Fase follicolare e ovulazione: goditi lo slancio naturale per progetti, movimento e incontri senza sovraccaricarti.",
+            "Fase luteale: proteggi il sonno, fai spuntini regolari per evitare cali di energia e taglia gli impegni superflui.",
+            "Ogni giorno: ascolta come ti senti davvero, invece di seguire ciò che una tabella dice che dovresti provare."
+          ]
+        },
+        {
+          "heading": "Rendere più morbida la fase premestruale",
+          "paragraphs": [
+            "Nella settimana prima delle mestruazioni, progesterone e temperatura corporea leggermente più alta possono rendere il sonno più leggero, gli allenamenti un po' più faticosi e l'appetito decisamente più forte. Quella fame extra è reale perché nella fase luteale il corpo consuma spesso leggermente più energia, quindi nutrirti con regolarità invece di limitarti aiuta a prevenire irritabilità e crolli.",
+            "Qui ripagano piccoli gesti di preparazione: cucinare un pasto semplice in anticipo, tenere pronti abiti comodi, rifornire i tuoi prodotti mestruali preferiti e difendere serate tranquille quando la batteria sociale scende."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Sei tu a definire la tua cura",
+          "paragraphs": [
+            "Riposare è produttivo e dosare le energie è una competenza, non pigrizia. Potresti notare differenze nette tra le fasi del ciclo, sfumature leggere oppure quasi nessun cambiamento, soprattutto se usi contraccezione ormonale che mantiene i livelli ormonali stabili.",
+            "Lascia guidare il tuo corpo reale. Se in un giorno di mestruazioni hai voglia di una bella corsa, falla pure; se in un pomeriggio di metà ciclo senti bisogno di un pisolino, conceditelo. La cura di sé funziona al meglio quando resta flessibile, gentile e davvero tua."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Energia, sonno, appetito e voglia di socialità variano spesso nel corso del ciclo; adattarsi è intelligente, non pigro.",
+        "Piccole basi quotidiane come idratazione, pasti regolari, calore, movimento dolce e sonno valgono molto più della perfezione.",
+        "Maggiore fame e stanchezza prima delle mestruazioni sono segnali reali del corpo che meritano nutrimento e pause.",
+        "Lascia che sia come ti senti davvero oggi a guidare la tua cura, senza forzare una routine rigida."
+      ]
+    },
+    "es": {
+      "title": "Autocuidado a lo largo de tu ciclo",
+      "summary": "Lo que tu cuerpo y tu mente necesitan suele cambiar durante el mes. Escuchar tu energía en lugar de forzar una rutina rígida hace que el autocuidado cotidiano sea más amable, sencillo y sostenible.",
+      "sections": [
+        {
+          "heading": "Por qué las rutinas iguales para todos los días pueden jugar en contra",
+          "paragraphs": [
+            "Los consejos modernos de productividad suelen tratar los cuerpos humanos como máquinas que deberían rendir exactamente con la misma energía cada día del mes. Para muchas personas que menstrúan, la energía, la concentración, el apetito, la calidad del sueño y la batería social suben y bajan de forma natural a lo largo del ciclo.",
+            "El autocuidado no requiere spas caros ni listas estrictas de bienestar. En el fondo, consiste simplemente en notar qué necesitas hoy de verdad: exigirte un poco más cuando la energía brilla o darte permiso para bajar el ritmo cuando el cuerpo pesa."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Apoyo suave durante tus días menstruales",
+          "paragraphs": [
+            "Durante los primeros días de sangrado, tu cuerpo está desprendiendo activamente el revestimiento uterino y lidiando con prostaglandinas y cólicos. Es totalmente comprensible sentir un ritmo más lento, mayor necesidad de calma o ganas de comida tibia y reconfortante.",
+            "La amabilidad física sencilla llega muy lejos: una bolsa de agua caliente, ropa cómoda que no apriete un vientre hinchado, buena hidratación, alimentos ricos en hierro como lentejas, verduras de hoja verde, frutos secos o carne si la consumes, y elegir estiramientos suaves o un paseo tranquilo en lugar de entrenamientos agotadores cuando el descanso sienta mejor."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Aprovechar los días de más energía sin agotarte",
+          "paragraphs": [
+            "Cuando termina el sangrado y sube el estrógeno durante la fase folicular y cerca de la ovulación, muchas personas notan un sueño más estable, mayor claridad mental y más resistencia física. Puede ser un momento cómodo para abordar tareas grandes, probar ejercicio más intenso si te gusta o decir que sí a planes sociales.",
+            "Incluso en los días luminosos, regular el ritmo importa. Evitar la trampa de sobrecargar tu agenda durante las semanas de alta energía hace que llegues con menos agotamiento cuando empiece tu fase lútea."
+          ],
+          "bullets": [
+            "Días menstruales: prioriza el calor, la hidratación, la ropa suave, alimentos ricos en hierro y el descanso sin culpa.",
+            "Días foliculares y de ovulación: disfruta del impulso natural para proyectos, movimiento y vida social sin saturar la agenda.",
+            "Días lúteos: protege el sueño, come tentempiés equilibrados para evitar bajones de energía y recorta obligaciones innecesarias.",
+            "Cada día: fíjate en cómo te sientes de verdad en lugar de en lo que un gráfico dice que deberías sentir."
+          ]
+        },
+        {
+          "heading": "Suavizar el tramo premenstrual",
+          "paragraphs": [
+            "En la semana previa a tu periodo, la progesterona y la ligera subida de temperatura corporal pueden hacer que el sueño sea más ligero, que entrenar cueste un poco más y que el apetito sea notablemente mayor. Esa hambre extra es real porque tu cuerpo suele gastar algo más de energía durante la fase lútea, así que alimentarte de forma constante en lugar de restringirte ayuda a evitar irritabilidad y bajones.",
+            "Aquí los pequeños gestos de preparación compensan mucho: dejar una comida fácil lista con antelación, sacar ropa cómoda, tener a mano tus productos menstruales preferidos y proteger tardes tranquilas cuando tu batería social se agote pronto."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Tú defines cómo se ve el cuidado",
+          "paragraphs": [
+            "Descansar es productivo, y dosificar tus fuerzas es una habilidad, no pereza. Puede que notes cambios marcados a lo largo del ciclo, cambios sutiles o casi ninguno, sobre todo si usas anticoncepción hormonal que mantiene estables los niveles hormonales.",
+            "Deja que mande tu cuerpo en la vida real. Si un día te apetece salir a correr a buen ritmo durante tu periodo, adelante; si una tarde de mitad de ciclo te pide una siesta, tómala. El autocuidado funciona mejor cuando es flexible, compasivo y auténticamente tuyo."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "La energía, el sueño, el apetito y la batería social suelen variar a lo largo del ciclo; adaptarse a ello es inteligente, no perezoso.",
+        "Los cuidados básicos como la hidratación, las comidas constantes, el calor, el movimiento suave y el sueño suman mucho más que la perfección.",
+        "El apetito extra y el cansancio antes del periodo son señales reales del cuerpo que merecen buena alimentación y pausas.",
+        "Deja que cómo te sientes hoy de verdad guíe tu autocuidado en lugar de forzar una rutina rígida."
+      ]
+    },
+    "fr": {
+      "title": "Prendre soin de soi au fil du cycle",
+      "summary": "Ce dont ton corps et ton esprit ont besoin varie souvent au fil du mois. Écouter ton niveau d’énergie plutôt que d’imposer une routine rigide rend le soin de soi plus doux, plus simple et bien plus durable.",
+      "sections": [
+        {
+          "heading": "Pourquoi une routine unique peut se retourner contre toi",
+          "paragraphs": [
+            "Les conseils modernes de productivité traitent souvent les corps humains comme des machines censées fournir exactement la même énergie chaque jour du mois. Pour beaucoup de personnes qui ont leurs règles, l’énergie, la concentration, l’appétit, la qualité du sommeil et l’envie de voir du monde fluctuent naturellement tout au long du cycle.",
+            "Prendre soin de soi ne demande ni journées spa coûteuses ni listes de bien-être strictes. Au fond, il s’agit simplement de repérer ce dont tu as vraiment besoin aujourd’hui : te lancer un défi quand ton énergie est vive, ou t’autoriser à ralentir quand ton corps se sent lourd."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Un soutien doux pendant les jours de règles",
+          "paragraphs": [
+            "Pendant les premiers jours de saignement, ton corps travaille activement à évacuer la muqueuse utérine tout en gérant les prostaglandines et les crampes. Il est tout à fait naturel de te sentir plus lent, plus calme ou attiré par des plats chauds et réconfortants.",
+            "De simples gestes de douceur font une vraie différence : une bouillotte, des vêtements confortables qui ne serrent pas un ventre ballonné, une bonne hydratation, des aliments riches en fer comme les lentilles, les légumes verts à feuilles, les noix ou la viande si tu en manges, et des étirements doux ou une promenade tranquille plutôt qu’un entraînement épuisant quand le repos fait plus de bien."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Profiter des jours plus énergiques sans s’épuiser",
+          "paragraphs": [
+            "Quand les saignements s’arrêtent et que les œstrogènes montent pendant la phase folliculaire et autour de l’ovulation, beaucoup de personnes remarquent un sommeil plus profond, une concentration plus nette et davantage d’endurance physique. Cela peut être une bonne période pour avancer sur de gros projets, tenter un sport plus soutenu si tu aimes ça ou accepter des sorties.",
+            "Même les jours en pleine forme, doser tes efforts reste utile. Éviter de trop charger ton agenda pendant les semaines d’énergie haute te laisse moins à plat lorsque la phase lutéale arrive."
+          ],
+          "bullets": [
+            "Jours de règles : mise sur la chaleur, l’hydratation, les vêtements doux, les aliments riches en fer et le repos sans culpabilité.",
+            "Phase folliculaire et ovulation : profite de l’élan naturel pour tes projets, le mouvement et les rencontres sans surcharger ton emploi du temps.",
+            "Phase lutéale : protège ton sommeil, prévois des collations régulières contre les coups de fatigue et allège les obligations superflues.",
+            "Chaque jour : fie-toi à ce que tu ressens vraiment plutôt qu’à ce qu’un tableau prétend que tu devrais ressentir."
+          ]
+        },
+        {
+          "heading": "Adoucir la période prémenstruelle",
+          "paragraphs": [
+            "Durant la semaine qui précède tes règles, la progestérone et la légère hausse de température corporelle peuvent rendre le sommeil plus léger, les séances de sport un peu plus exigeantes et l’appétit nettement plus grand. Cette faim supplémentaire est bien réelle : ton corps dépense souvent un peu plus d’énergie en phase lutéale, et manger régulièrement plutôt que de te restreindre aide à éviter l’irritabilité et les coups de pompe.",
+            "De petites préparations portent vite leurs fruits : cuisiner un plat simple à l’avance, sortir des vêtements douillets, vérifier ton stock de protections préférées et préserver des soirées calmes quand ta batterie sociale se vide plus vite."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "C’est toi qui définis ce qui te fait du bien",
+          "paragraphs": [
+            "Le repos est productif, et gérer ton rythme est une compétence, pas de la paresse. Tu remarqueras peut-être de grands écarts au fil de ton cycle, de petites nuances ou presque aucun changement, surtout si tu utilises une contraception hormonale qui stabilise les taux d’hormones.",
+            "Laisse ton ressenti réel décider. Si une journée de règles te donne envie d’aller courir, fonce ; si un après-midi en milieu de cycle appelle une sieste, accorde-la-toi. Prendre soin de soi fonctionne mieux quand cela reste souple, bienveillant et vraiment adapté à toi."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "L’énergie, le sommeil, l’appétit et la batterie sociale varient souvent au fil du cycle ; s’y adapter est malin, pas paresseux.",
+        "Des bases simples comme l’hydratation, des repas réguliers, la chaleur, un mouvement doux et le sommeil comptent bien plus que la perfection.",
+        "Une faim et une fatigue plus présentes avant les règles sont de vrais signaux corporels qui méritent d’être nourris et respectés.",
+        "Laisse ton ressenti du jour guider ta façon de prendre soin de toi plutôt que d’imposer une routine rigide."
+      ]
+    },
+    "tr": {
+      "title": "Döngün boyunca öz bakım",
+      "summary": "Bedeninin ve zihninin ihtiyaçları ay boyunca sık sık değişir. Tek bir katı rutini zorlamak yerine kendi enerjini dinlemek günlük öz bakımı daha yumuşak, sade ve çok daha sürdürülebilir kılar.",
+      "sections": [
+        {
+          "heading": "Tek tip rutinler neden ters tepebilir",
+          "paragraphs": [
+            "Modern üretkenlik tavsiyeleri çoğu zaman insan bedenine ayın her tek günü aynı enerjiyi üretmesi gereken bir makine gibi davranır. Oysa regl olan birçok kişi için enerji, odaklanma, iştah, uyku kalitesi ve sosyal pil döngü boyunca doğal olarak yükselip alçalır.",
+            "Öz bakım pahalı spa günleri ya da katı iyi yaşam listeleri gerektirmez. Özünde sadece bugün gerçekten neye ihtiyacın olduğunu fark etmek demektir; ister enerjin yüksekken kendine meydan okumak olsun, ister bedenin ağırlaştığında yavaşlamak için kendine izin vermek."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Regl günlerinde nazik destek",
+          "paragraphs": [
+            "Kanamanın ilk günlerinde vücudun aktif olarak rahim iç tabakasını döküyor, prostaglandinler ve kramplarla ilgileniyordur. Daha yavaş, daha sakin hissetmen ya da sıcak ve doyurucu yiyeceklere daha çok istek duyman son derece doğaldır.",
+            "Basit fiziksel özen çok şey değiştirir: sıcak su torbası, şişkin bir karına baskı yapmayan rahat kıyafetler, bol su içmek, mercimek, koyu yeşil yapraklı sebzeler, kuruyemişler veya yiyorsan et gibi demir açısından zengin besinler tüketmek ve dinlenme daha iyi hissettirdiğinde zorlayıcı antrenmanlar yerine hafif esneme ya da acele etmeyen bir yürüyüş seçmek."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Tükenmeden yüksek enerjili günlerden yararlanmak",
+          "paragraphs": [
+            "Kanama bitip foliküler fazda ve yumurtlama civarında östrojen yükseldikçe birçok kişi daha düzenli uyku, daha berrak odaklanma ve daha yüksek fiziksel dayanıklılık fark eder. Bu dönem daha büyük işlere girişmek, hoşlanıyorsan biraz daha tempolu hareketler denemek veya sosyal planlara evet demek için rahat bir aralık olabilir.",
+            "Canlı günlerde bile hızını ayarlamak önemlidir. Yüksek enerjili haftalarda takvimini gereğinden fazla doldurma tuzağından kaçınmak, luteal faz geldiğinde kendini daha az tükenmiş hissetmeni sağlar."
+          ],
+          "bullets": [
+            "Regl günleri: sıcaklık, su tüketimi, yumuşak kıyafetler, demirden zengin besinler ve suçluluk duymadan dinlenmeye öncelik ver.",
+            "Foliküler faz ve yumurtlama günleri: kendini aşırı yormadan projeler, hareket ve sosyalleşme için doğal ivmenin tadını çıkar.",
+            "Luteal günler: uykunu koru, enerji düşüşlerini önlemek için düzenli atıştırmalıklar ye ve gereksiz yükümlülükleri azalt.",
+            "Her gün: bir grafiğin ne hissetmen gerektiğini söylediğine değil, gerçekten nasıl hissettiğine kulak ver."
+          ]
+        },
+        {
+          "heading": "Regl öncesi dönemi yumuşatmak",
+          "paragraphs": [
+            "Reglinden önceki hafta progesteron ve değişen vücut sıcaklığı uykuyu daha hafif hâle getirebilir, antrenmanları biraz daha zor hissettirebilir ve iştahı belirgin biçimde artırabilir. Bu fazladan açlık gerçektir çünkü vücudun luteal fazda çoğu zaman biraz daha fazla enerji harcar. Bu yüzden kendini kısıtlamak yerine düzenli beslenmek sinirliliği ve enerji çöküşlerini önlemeye yardımcı olur.",
+            "Burada küçük hazırlıklar büyük karşılık verir: önceden kolay bir yemek hazırlamak, rahat kıyafetleri elinin altına koymak, sevdiğin regl ürünlerinin stokunu kontrol etmek ve sosyal pilin düştüğünde sakin akşamları korumak gibi."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Bakımın nasıl görüneceğini sen belirlersin",
+          "paragraphs": [
+            "Dinlenmek verimlidir ve temponu ayarlamak tembellik değil bir beceridir. Döngün boyunca belirgin değişimler, çok ince farklar ya da özellikle hormon düzeylerini sabit tutan hormonal korunma kullanıyorsan neredeyse hiç değişim fark etmeyebilirsin.",
+            "Gerçek yaşamındaki bedeninin liderlik etmesine izin ver. Regl sırasında bir gün tempolu bir koşu canın istiyorsa çık koş; döngü ortasında bir öğleden sonra şekerleme istiyorsan uyu. Öz bakım esnek, şefkatli ve gerçekten sana ait hissettirdiğinde en iyi sonucu verir."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Enerji, uyku, iştah ve sosyal pil döngü boyunca sık sık değişir; buna uyum sağlamak tembellik değil akıllıcadır.",
+        "Su içmek, düzenli öğünler, sıcaklık, hafif hareket ve uyku gibi küçük temeller mükemmeliyetçilikten çok daha fazla işe yarar.",
+        "Regl öncesindeki ekstra açlık ve yorgunluk, beslenme ve dinlenmeyle karşılanmayı hak eden gerçek beden işaretleridir.",
+        "Katı bir rutini zorlamak yerine öz bakımını bugün gerçekten nasıl hissettiğin yönlendirsin."
+      ]
+    },
+    "ru": {
+      "title": "Забота о себе в течение цикла",
+      "summary": "Потребности твоего тела и психики часто меняются на протяжении месяца. Прислушиваясь к своему реальному уровню энергии вместо жёсткого расписания, ты делаешь повседневную заботу о себе мягче, проще и устойчивее.",
+      "sections": [
+        {
+          "heading": "Почему единый жёсткий режим часто не работает",
+          "paragraphs": [
+            "Современные советы по продуктивности нередко относятся к человеческому телу как к машине, которая должна выдавать одинаковый уровень энергии каждый день месяца. У многих людей, у которых есть менструация, энергия, концентрация, аппетит, качество сна и запас сил на общение естественно меняются на протяжении цикла.",
+            "Забота о себе не требует дорогих спа-процедур или строгих списков правил. По сути, она означает замечать, что тебе действительно нужно сегодня: бросить себе вызов, когда сил много, или позволить себе замедлиться, когда тело просит передышки."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Бережная поддержка в дни менструации",
+          "paragraphs": [
+            "В первые дни кровотечения организм активно выводит эндометрий и справляется с действием простагландинов и спазмами. Вполне естественно чувствовать себя медленнее, тише или испытывать тягу к тёплой, простой и уютной еде.",
+            "Простая физическая забота даёт большой эффект: тёплая грелка, удобная одежда без тугого пояса на животе, достаточное количество воды, а также лёгкая растяжка или неспешная прогулка вместо изнурительных тренировок, когда больше хочется покоя. Хорошо помогают и богатые железом продукты: чечевица, листовая зелень, орехи или мясо, если ты его ешь."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Как использовать дни с высоким уровнем энергии без выгорания",
+          "paragraphs": [
+            "Когда кровотечение заканчивается и в фолликулярной фазе и около овуляции растёт эстроген, многие замечают более крепкий сон, ясную концентрацию и большую физическую выносливость. Это удобное время для более крупных задач, активных тренировок в удовольствие или встреч с людьми.",
+            "Даже в самые бодрые дни важно беречь темп. Если не перегружать календарь в энергичные недели, к наступлению лютеиновой фазы у тебя останется больше сил и спокойствия."
+          ],
+          "bullets": [
+            "Менструальные дни: отдай приоритет теплу, питью, мягкой одежде, продуктам с железом и отдыху без чувства вины.",
+            "Фолликулярная фаза и овуляция: используй естественный подъём для дел, движения и общения, не перегружая график.",
+            "Лютеиновая фаза: береги сон, ешь регулярно для защиты от спадов энергии и сокращай необязательные обязательства.",
+            "Каждый день: сверяйся со своим реальным самочувствием, а не с тем, что обещает общая схема."
+          ]
+        },
+        {
+          "heading": "Как смягчить предменструальный период",
+          "paragraphs": [
+            "За неделю до менструации прогестерон и небольшое повышение температуры тела могут делать сон более чутким, а также немного утяжелять тренировки и заметно усиливать аппетит. Этот повышенный голод вполне реален: в лютеиновой фазе организм часто тратит чуть больше энергии, поэтому регулярное и сытное питание вместо ограничений помогает избежать раздражительности и резкой усталости.",
+            "Небольшая подготовка здесь особенно выручает: приготовить заранее простое блюдо, достать уютную одежду, проверить запас любимых средств гигиены и освободить тихие вечера, когда социальная батарейка быстро садится."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Ты сама или сам решаешь, какой будет забота о себе",
+          "paragraphs": [
+            "Отдых продуктивен, а умение распределять силы говорит о навыке, а не о лени. Ты можешь замечать яркие перепады между фазами цикла, едва уловимые сдвиги или почти никаких изменений, особенно при использовании гормональной контрацепции, поддерживающей ровный гормональный фон.",
+            "Позволь своему реальному самочувствию быть главным ориентиром. Если в день менструации хочется бодрой пробежки, смело выходи на неё; если в середине цикла хочется вздремнуть днём, позволь себе отдохнуть. Забота о себе работает лучше всего, когда она гибкая, добрая и по-настоящему твоя."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Энергия, сон, аппетит и запас сил на общение часто меняются в течение цикла; подстраиваться под них разумно, а не лениво.",
+        "Такие простые основы, как вода, регулярное питание, тепло, мягкое движение и сон, работают куда лучше стремления к идеалу.",
+        "Повышенный аппетит и усталость перед менструацией действительно сигнализируют о потребностях тела и заслуживают питания и отдыха.",
+        "Опирайся на то, как ты чувствуешь себя сегодня, вместо того чтобы навязывать себе жёсткий режим."
+      ]
+    }
+  }
+}

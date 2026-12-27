@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path fill="var(--il-bg-1)" d="M22 86C16 44 56 12 104 14C154 16 188 48 184 90C180 130 144 150 98 148C52 146 26 126 22 86Z"/>
+  <circle cx="100" cy="52" r="32" fill="var(--il-sun)"/>
+  <g transform="translate(31 142) rotate(-18) scale(0.7)"><path fill="var(--il-c)" d="M0 0C-30-18-34-62-6-100C22-78 28-30 0 0Z"/><path fill="var(--il-c-s)" d="M0 0C-2-34-10-70-6-100C22-78 28-30 0 0Z"/></g><g transform="translate(171 140) rotate(24) scale(0.6)"><path fill="var(--il-b)" d="M0 0C-30-18-34-62-6-100C22-78 28-30 0 0Z"/><path fill="var(--il-b-s)" d="M0 0C-2-34-10-70-6-100C22-78 28-30 0 0Z"/></g>
+  <path fill="var(--il-red-l)" d="M100 22C102 36 114 42 114 56C114 66 108 72 100 72S86 66 86 56C86 48 98 40 100 22Z"/>
+  <path fill="var(--il-d-s)" d="M100 46C101 53 107 56 107 62C107 68 104 71 100 71S93 68 93 62C93 57 99 54 100 46Z"/>
+  <path stroke="var(--il-ink)" stroke-width="3.6" d="M100 70V80"/>
+  <path fill="var(--il-a)" d="M78 80H122V130H78Z"/>
+  <path fill="var(--il-a-s)" d="M110 80H122V130H102C110 116 112 98 110 80Z"/>
+  <path fill="var(--il-a)" d="M84 80C82 92 90 94 90 84Z"/>
+  <ellipse cx="100" cy="134" rx="42" ry="9" fill="var(--il-d-s)"/>
+  <ellipse cx="100" cy="130" rx="42" ry="9" fill="var(--il-d)"/>
+  <path fill="var(--il-a)" d="M78 122H122V128C112 134 88 134 78 128Z"/>
+  <path fill="var(--il-a-s)" d="M107 122H122V128C116 131 110 132 102 132C105 129 106 126 107 122Z"/>
+</svg>

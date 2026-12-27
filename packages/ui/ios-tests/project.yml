@@ -1,0 +1,24 @@
+# XcodeGen project for the test that uses the finished app in a simulator.
+# See .github/workflows/ios.yml.
+name: SuveaUITests
+options:
+  bundleIdPrefix: dev.suvea
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  SuveaUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [Tests]
+    settings:
+      GENERATE_INFOPLIST_FILE: YES
+      PRODUCT_BUNDLE_IDENTIFIER: dev.suvea.uitests
+      SWIFT_VERSION: "5.0"
+      TARGETED_DEVICE_FAMILY: "1,2"
+schemes:
+  SuveaUITests:
+    build:
+      targets:
+        SuveaUITests: [test]
+    test:
+      targets: [SuveaUITests]

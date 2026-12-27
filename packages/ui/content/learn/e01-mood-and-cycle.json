@@ -1,0 +1,435 @@
+{
+  "id": "e01-mood-and-cycle",
+  "section": "wellbeing",
+  "icon": "mood",
+  "triggers": [
+    "period_detail",
+    "insights"
+  ],
+  "disclaimer": "health_facts",
+  "sources": [
+    "acog",
+    "nhs",
+    "who"
+  ],
+  "art": "scene-mood",
+  "section_art": [
+    "spot-hormones",
+    "spot-weather",
+    "spot-chart",
+    "spot-movement",
+    "spot-support"
+  ],
+  "color": "l",
+  "locales": {
+    "en": {
+      "title": "Mood and your cycle",
+      "summary": "Feeling more social mid-cycle or shorter on patience before a period is common: emotional shifts across your cycle are tied to hormones and brain chemistry. Tracking helps you spot patterns and get support when mood feels heavy.",
+      "sections": [
+        {
+          "heading": "Why your cycle can nudge your mood",
+          "paragraphs": [
+            "Estrogen and progesterone do not only talk to your uterus and ovaries; they also interact with receptors throughout your brain. In particular, they influence neurotransmitters, the chemical messengers like serotonin and GABA that help steady your mood, sleep quality, stress tolerance, and sense of calm.",
+            "When estrogen rises during the follicular phase, many people feel slightly brighter, more social, or better able to handle stress. After ovulation, progesterone rises and then both hormones drop sharply right before bleeding starts. That drop can briefly lower stress buffering, making small annoyances feel bigger or bringing tearfulness, irritability, or low energy."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Why feelings are still real, even when hormones amplify them",
+          "paragraphs": [
+            "Being told you are just hormonal is one of the most frustrating dismissals people who menstruate hear. Hormone shifts can turn up the volume on your emotions, making exhaustion, unmet needs, or real stress harder to ignore. They do not invent feelings out of thin air.",
+            "At the same time, noticing that you are in your late luteal phase gives you helpful context. You might decide to take your feelings seriously while holding off on sending a fiery text or making a huge life decision until you have slept and had a calmer day."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "How mood tracking brings clarity",
+          "paragraphs": [
+            "Logging a quick mood word or energy score each day for two or three cycles often reveals surprisingly clear patterns. Some people discover a consistent two-day dip right before Day 1; others realize their anxious days actually line up with poor sleep or work deadlines rather than their cycle.",
+            "If you live with ongoing anxiety, depression, ADHD, or another mental health condition, tracking can also show whether symptoms temporarily worsen right before your period. Clinicians call this pattern premenstrual exacerbation, or PME."
+          ],
+          "bullets": [
+            "Protect your sleep during the week before your period; fatigue magnifies emotional dips.",
+            "Move your body gently: walking, stretching, or dancing boosts mood-steadying endorphins.",
+            "Eat regular, balanced meals to avoid blood-sugar crashes that mimic anxiety or irritability.",
+            "Let trusted friends or partners know when your emotional battery feels lower so they can support you."
+          ]
+        },
+        {
+          "heading": "Practical ways to steady tough days",
+          "paragraphs": [
+            "When premenstrual emotions roll in, fighting yourself rarely helps. Lowering the bar for a few days gives your nervous system breathing room, whether that means saying no to extra social plans, spending time outdoors, journaling, or reducing caffeine and alcohol.",
+            "Gentle self-talk helps too. Reminding yourself that a heavy mood is a wave that usually crests and eases once bleeding gets underway can stop a tough afternoon from spiraling into despair."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "When low mood needs professional care",
+          "paragraphs": [
+            "Mild mood dips that ease once your period starts are common. However, if sadness, anxiety, rage, or hopelessness feels intense before every period (possible PMDD), or if heavy low mood sticks around throughout the whole month, you deserve real professional support.",
+            "Reaching out to a doctor, midwife, or therapist is never a sign of weakness. Effective therapies and medical treatments exist, and if you ever feel unsafe or have thoughts of self-harm, contact a healthcare professional or crisis service right away. This is general information, not a personal diagnosis."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Estrogen and progesterone interact with brain messengers like serotonin, which can gently shift mood and stress tolerance across the cycle.",
+        "Hormones may turn up the volume on emotions, but your feelings are still real and worth treating with respect.",
+        "Tracking mood alongside sleep and period dates reveals whether tough days follow your cycle or last all month.",
+        "Severe premenstrual mood crashes or persistent low mood are treatable and worth bringing to a doctor or therapist."
+      ],
+      "daily": [
+        { "section": 0, "text": "Estrogen and progesterone interact with brain messengers like serotonin and GABA, so their drop right before bleeding can briefly lower stress buffering." },
+        { "section": 1, "text": "Hormone shifts do not invent feelings out of thin air. They can turn up the volume on real stress, fatigue, or unmet needs you have been carrying." },
+        { "section": 2, "text": "Logging mood across two or three cycles can reveal whether anxious days follow your cycle, or actually line up with poor sleep and busy deadlines." }
+      ]
+    },
+    "de": {
+      "title": "Stimmung und dein Zyklus",
+      "summary": "Emotionale Schwankungen im Zyklus, etwa mehr Leichtigkeit in der Zyklusmitte oder dünnere Nerven vor der Periode, sind häufig und hängen mit Hormonen und Hirnbotenstoffen zusammen. Tracken hilft, Muster zu erkennen und rechtzeitig Unterstützung zu holen.",
+      "sections": [
+        {
+          "heading": "Warum dein Zyklus deine Stimmung mitprägt",
+          "paragraphs": [
+            "Östrogen und Progesteron wirken nicht nur auf Gebärmutter und Eierstöcke, sondern auch auf Rezeptoren im Gehirn. Sie beeinflussen wichtige Botenstoffe wie Serotonin und GABA, die Stimmung, Schlafqualität, Stressverarbeitung und innere Ruhe mitsteuern.",
+            "Wenn Östrogen in der Follikelphase ansteigt, fühlen sich viele Menschen etwas offener, wacher oder belastbarer. Nach dem Eisprung steigt Progesteron an, und kurz vor Beginn der Periode fallen beide Hormone rasch ab. Dieser Abfall kann den Stresspuffer vorübergehend kleiner machen, sodass Kleinigkeiten schneller nerven oder Tränen, Gereiztheit und Erschöpfung näher liegen."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Warum deine Gefühle trotzdem echt sind",
+          "paragraphs": [
+            "Zu hören, man sei ja nur hormonell, gehört zu den frustrierendsten Abwertungen für Menschen, die menstruieren. Hormonschwankungen drehen manchmal die Lautstärke für Gefühle etwas höher, sodass Überlastung, Müdigkeit oder echte Konflikte deutlicher spürbar werden; sie erfinden Gefühle aber nicht aus dem Nichts.",
+            "Gleichzeitig gibt dir das Wissen um deine späte Lutealphase hilfreichen Kontext. Du kannst deine Gefühle ernst nehmen und dich trotzdem entscheiden, eine wütende Nachricht erst nach einer ruhigen Nacht abzuschicken oder große Entscheidungen noch kurz ruhen zu lassen."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Wie Stimmungstracking Klarheit schafft",
+          "paragraphs": [
+            "Ein kurzes tägliches Stichwort zu Stimmung oder Energie über zwei bis drei Zyklen macht oft erstaunlich deutliche Muster sichtbar. Manche entdecken ein zuverlässiges zweitägiges Tief kurz vor Tag 1; andere merken, dass unruhige Tage eher mit Schlafmangel oder Stress im Job zusammenhängen als mit dem Zyklus.",
+            "Wenn du bereits mit Angst, Depression, ADHS oder einer anderen psychischen Belastung lebst, zeigt dein Verlauf außerdem, ob sich bestehende Symptome kurz vor der Periode vorübergehend verstärken, ein bekanntes Muster namens prämenstruelle Exazerbation."
+          ],
+          "bullets": [
+            "Schütze deinen Schlaf in der Woche vor der Periode, denn Müdigkeit verstärkt Stimmungstiefs deutlich.",
+            "Sanfte Bewegung wie Spazierengehen, Dehnen oder Tanzen fördert stimmungsaufhellende Endorphine.",
+            "Regelmäßige, ausgewogene Mahlzeiten verhindern Blutzuckertiefs, die innere Unruhe oder Gereiztheit verstärken.",
+            "Sag vertrauten Menschen ruhig Bescheid, wenn deine emotionale Batterie gerade kleiner ist."
+          ]
+        },
+        {
+          "heading": "Praktische Wege durch schwerere Tage",
+          "paragraphs": [
+            "Wenn prämenstruelle Gefühle aufkommen, hilft es selten, gegen sich selbst anzukämpfen. Die Messlatte für ein paar Tage etwas tiefer zu hängen, Zusatztermine abzusagen, frische Luft zu schnappen, Gedanken aufzuschreiben oder Koffein und Alkohol zu reduzieren gibt deinem Nervensystem spürbar Entlastung.",
+            "Auch freundlicher innerer Umgang macht viel aus. Dich daran zu erinnern, dass ein schwerer Tag wie eine Welle oft mit Beginn der Blutung wieder abflaut, verhindert, dass ein anstrengender Nachmittag sich hoffnungslos anfühlt."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Wann professionelle Hilfe wichtig ist",
+          "paragraphs": [
+            "Leichte Stimmungstiefs, die mit der Periode wieder abklingen, sind verbreitet. Wenn jedoch Traurigkeit, Angst, Wut oder Hoffnungslosigkeit vor jeder Periode sehr stark werden, was auf PMDS hindeuten kann, oder wenn gedrückte Stimmung den ganzen Monat über anhält, verdienst du professionelle Unterstützung.",
+            "Hilfe bei einer Ärztin, einem Arzt, einer Hebamme oder in der Psychotherapie zu suchen ist niemals ein Zeichen von Schwäche. Es gibt wirksame Therapien und medizinische Behandlungen. Bei akuter Verzweiflung oder Gedanken an Selbstverletzung wende dich bitte sofort an medizinische Hilfe oder eine Krisenhotline. Diese Infos ersetzen keine Diagnose."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Östrogen und Progesteron wirken auf Hirnbotenstoffe wie Serotonin und können Stimmung und Stressgrenze im Zyklus beeinflussen.",
+        "Hormone verstärken Emotionen manchmal, machen deine Gefühle aber nicht weniger echt oder berechtigt.",
+        "Stimmung neben Schlaf und Zyklustagen zu tracken zeigt, ob Tiefs zyklusabhängig sind oder dauerhaft bestehen.",
+        "Schwere prämenstruelle Einbrüche oder anhaltende Niedergeschlagenheit sind behandelbar und verdienen professionelle Hilfe."
+      ],
+      "daily": [
+        { "section": 0, "text": "Östrogen und Progesteron wirken auf Botenstoffe wie Serotonin und GABA. Ihr Abfall kurz vor der Periode macht deinen Stresspuffer manchmal kleiner." },
+        { "section": 1, "text": "Hormone erfinden Gefühle nicht aus dem Nichts: Sie drehen manchmal nur die Lautstärke für echte Erschöpfung, Stress oder offene Konflikte etwas höher." },
+        { "section": 2, "text": "Notizen über zwei bis drei Zyklen zeigen oft klar, ob schwere Tage mit deinem Zyklus zusammenhängen oder eher mit Schlafmangel und Alltagsstress." }
+      ]
+    },
+    "it": {
+      "title": "Umore e ciclo mestruale",
+      "summary": "Sentirsi più socievoli a metà ciclo o avere meno pazienza prima delle mestruazioni è comune: i cambiamenti emotivi lungo il ciclo sono legati a ormoni e chimica cerebrale. Registrarli aiuta a cogliere i tuoi schemi e a chiedere supporto quando l'umore pesa.",
+      "sections": [
+        {
+          "heading": "Perché il ciclo può influenzare l'umore",
+          "paragraphs": [
+            "Estrogeni e progesterone non dialogano solo con utero e ovaie, ma interagiscono anche con recettori presenti in tutto il cervello. In particolare influenzano i neurotrasmettitori, messaggeri chimici come serotonina e GABA che aiutano a regolare umore, qualità del sonno, tolleranza allo stress e senso di calma.",
+            "Quando gli estrogeni salgono durante la fase follicolare, molte persone si sentono un po' più leggere, socievoli o pronte ad affrontare lo stress. Dopo l'ovulazione sale il progesterone e poi entrambi gli ormoni calano rapidamente subito prima del flusso. Quel calo può ridurre brevemente il cuscinetto contro lo stress, facendo sembrare più grandi piccoli fastidi o portando commozione, irritabilità o poca energia."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Perché le tue emozioni restano vere anche se amplificate dagli ormoni",
+          "paragraphs": [
+            "Sentirsi dire che è solo colpa degli ormoni è una delle frasi liquidatorie più frustranti per chi ha le mestruazioni. Le variazioni ormonali possono alzare il volume delle emozioni, rendendo stanchezza, bisogni inascoltati o stress reale più difficili da ignorare, ma non inventano sentimenti dal nulla.",
+            "Allo stesso tempo, accorgerti di trovarti nella tarda fase luteale ti offre un contesto prezioso. Puoi prendere sul serio ciò che provi e scegliere comunque di rimandare un messaggio acceso o una grande decisione a dopo una buona dormita e una giornata più calma."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Come registrare l'umore porta chiarezza",
+          "paragraphs": [
+            "Annotare una parola sull'umore o un livello di energia ogni giorno per due o tre cicli rivela spesso schemi sorprendentemente netti. Alcune persone scoprono un calo regolare di due giorni subito prima del Giorno 1; altre si accorgono che i giorni ansiosi coincidono piuttosto con notti insonni o scadenze lavorative.",
+            "Se convivi già con ansia, depressione, ADHD o un'altra condizione di salute mentale, tenere traccia può mostrare anche se i sintomi peggiorano temporaneamente subito prima delle mestruazioni, un fenomeno chiamato in medicina esacerbazione premestruale (PME)."
+          ],
+          "bullets": [
+            "Proteggi il sonno nella settimana prima delle mestruazioni: la stanchezza amplifica i cali emotivi.",
+            "Muovi il corpo con dolcezza: camminare, fare stretching o ballare stimola endorfine che stabilizzano l'umore.",
+            "Fai pasti regolari ed equilibrati per evitare cali glicemici che imitano ansia o irritabilità.",
+            "Avvisa amici o partner di fiducia quando la tua batteria emotiva è più scarica, così da poter ricevere sostegno."
+          ]
+        },
+        {
+          "heading": "Modi pratici per attraversare i giorni difficili",
+          "paragraphs": [
+            "Quando arrivano le emozioni premestruali, combattere contro di sé aiuta raramente. Abbassare un po' l'asticella per qualche giorno regala respiro al sistema nervoso: dire no a impegni sociali extra, passare tempo all'aperto, scrivere i propri pensieri o ridurre caffeina e alcol.",
+            "Aiuta molto anche il dialogo interiore gentile. Ricordarti che un umore pesante è un'onda che di solito raggiunge il picco e si placa appena inizia il flusso può impedire a un pomeriggio difficile di trasformarsi in sconforto."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Quando l'umore basso richiede supporto professionale",
+          "paragraphs": [
+            "Lievi cali d'umore che si attenuano con l'arrivo delle mestruazioni sono comuni. Se però tristezza, ansia, rabbia o senso di disperazione diventano intensi prima di ogni mestruazione (possibile PMDD), oppure se l'umore pesante rimane per tutto il mese, meriti un supporto professionale concreto.",
+            "Rivolgersi a un medico, un'ostetrica o uno psicoterapeuta non è mai un segno di debolezza. Esistono psicoterapie e trattamenti medici efficaci e, se dovessi mai non sentirti al sicuro o avere pensieri di autolesionismo, contatta subito un professionista sanitario o un servizio di supporto per le emergenze. Queste sono informazioni generali, non una diagnosi personale."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Estrogeni e progesterone interagiscono con messaggeri cerebrali come la serotonina e possono modulare leggermente umore e tolleranza allo stress lungo il ciclo.",
+        "Gli ormoni possono alzare il volume delle emozioni, ma ciò che provi resta reale e merita rispetto.",
+        "Registrare l'umore insieme a sonno e date del flusso rivela se i giorni difficili seguono il ciclo o durano tutto il mese.",
+        "Cali premestruali severi o umore basso persistente sono curabili e meritano un confronto con un medico o uno psicoterapeuta."
+      ]
+    },
+    "es": {
+      "title": "El estado de ánimo y tu ciclo",
+      "summary": "Sentirte más sociable a mitad de ciclo o con menos paciencia antes del periodo es frecuente: los cambios emocionales a lo largo del ciclo están ligados a las hormonas y la química cerebral. Registrar te ayuda a detectar patrones y buscar apoyo cuando el ánimo pesa.",
+      "sections": [
+        {
+          "heading": "Por qué tu ciclo puede influir en tu estado de ánimo",
+          "paragraphs": [
+            "El estrógeno y la progesterona no solo se comunican con el útero y los ovarios; también interactúan con receptores repartidos por todo el cerebro. En particular, influyen en los neurotransmisores, mensajeros químicos como la serotonina y el GABA que ayudan a estabilizar el ánimo, la calidad del sueño, la tolerancia al estrés y la sensación de calma.",
+            "Cuando el estrógeno sube durante la fase folicular, muchas personas sienten algo más de claridad, sociabilidad o capacidad para manejar el estrés. Tras la ovulación, sube la progesterona y luego ambas hormonas caen bruscamente justo antes de que empiece el sangrado. Esa bajada puede reducir brevemente tu amortiguador frente al estrés, haciendo que pequeñas molestias parezcan mayores o trayendo sensibilidad al llanto, irritabilidad o poca energía."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Por qué tus sentimientos siguen siendo reales aunque las hormonas los amplifiquen",
+          "paragraphs": [
+            "Que te digan que solo estás hormonal es una de las descalificaciones más frustrantes que escuchan las personas que menstrúan. Los cambios hormonales pueden subir el volumen de tus emociones, haciendo más difícil ignorar el agotamiento, necesidades no atendidas o un estrés real; no inventan sentimientos de la nada.",
+            "Al mismo tiempo, notar que estás en tu fase lútea tardía te da un contexto útil. Puedes decidir tomar tus emociones en serio y, al mismo tiempo, esperar a dormir y tener un día más sereno antes de enviar un mensaje impulsivo o tomar una gran decisión vital."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Cómo el registro del ánimo aporta claridad",
+          "paragraphs": [
+            "Anotar cada día una palabra rápida sobre tu ánimo o nivel de energía durante dos o tres ciclos suele revelar patrones sorprendentemente claros. Algunas personas descubren un bajón constante de dos días justo antes del Día 1; otras se dan cuenta de que sus días de ansiedad coinciden en realidad con dormir mal o entregas laborales más que con su ciclo.",
+            "Si convives con ansiedad, depresión, TDAH u otra condición de salud mental, el seguimiento también puede mostrar si los síntomas empeoran temporalmente justo antes de tu periodo, un patrón que los profesionales llaman exacerbación premenstrual."
+          ],
+          "bullets": [
+            "Protege tu sueño durante la semana previa a tu periodo; el cansancio amplifica los bajones emocionales.",
+            "Mueve tu cuerpo con suavidad: caminar, estirarte o bailar impulsa endorfinas que estabilizan el ánimo.",
+            "Haz comidas regulares y equilibradas para evitar bajones de azúcar que imitan la ansiedad o la irritabilidad.",
+            "Avisa a tus amistades de confianza o a tu pareja cuando tu batería emocional esté más baja para que puedan acompañarte."
+          ]
+        },
+        {
+          "heading": "Formas prácticas de sostener los días difíciles",
+          "paragraphs": [
+            "Cuando llegan las emociones premenstruales, pelear contigo rara vez ayuda. Bajar el listón unos días le da respiro a tu sistema nervioso: decir que no a planes sociales extra, pasar tiempo al aire libre, escribir lo que sientes o reducir cafeína y alcohol.",
+            "Hablarte con amabilidad también ayuda mucho. Recordarte que un ánimo pesado es una ola que suele alcanzar su cresta y aflojar una vez que empieza el sangrado puede evitar que una tarde difícil se convierta en desesperanza."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Cuándo el ánimo bajo necesita atención profesional",
+          "paragraphs": [
+            "Los bajones leves de ánimo que se alivian en cuanto empieza tu periodo son comunes. Sin embargo, si la tristeza, la ansiedad, la rabia o la desesperanza se sienten intensas antes de cada periodo (posible TDPM), o si el ánimo bajo y pesado permanece durante todo el mes, mereces apoyo profesional real.",
+            "Acudir a un profesional médico, una matrona o un terapeuta nunca es señal de debilidad. Existen terapias y tratamientos médicos eficaces, y si alguna vez sientes que no estás a salvo o tienes pensamientos de autolesión, contacta de inmediato con un profesional de la salud o un servicio de ayuda en crisis. Esta es información general, no un diagnóstico personal."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "El estrógeno y la progesterona interactúan con mensajeros cerebrales como la serotonina, lo que puede variar suavemente el ánimo y la tolerancia al estrés durante el ciclo.",
+        "Las hormonas pueden subir el volumen de las emociones, pero tus sentimientos siguen siendo reales y merecen respeto.",
+        "Registrar el estado de ánimo junto con el sueño y las fechas del periodo revela si los días duros siguen tu ciclo o duran todo el mes.",
+        "Los desplomes premenstruales intensos del ánimo o la tristeza persistente tienen tratamiento y merecen comentarse con un profesional médico o terapeuta."
+      ]
+    },
+    "fr": {
+      "title": "Humeur et cycle menstruel",
+      "summary": "Les variations émotionnelles au fil du cycle, comme se sentir plus sociable en milieu de cycle ou avoir moins de patience avant les règles, sont courantes et liées aux hormones et à la chimie du cerveau. Le suivi aide à repérer tes tendances et à demander de l’aide quand le moral pèse lourd.",
+      "sections": [
+        {
+          "heading": "Pourquoi ton cycle peut influencer ton humeur",
+          "paragraphs": [
+            "Les œstrogènes et la progestérone ne dialoguent pas uniquement avec ton utérus et tes ovaires ; ils interagissent aussi avec des récepteurs dans tout le cerveau. En particulier, ils influencent des neurotransmetteurs, des messagers chimiques comme la sérotonine et le GABA, qui contribuent à stabiliser ton humeur, la qualité du sommeil, la tolérance au stress et le sentiment de calme.",
+            "Lorsque les œstrogènes grimpent durant la phase folliculaire, beaucoup de personnes se sentent un peu plus légères, plus sociables ou mieux armées face au stress. Après l’ovulation, la progestérone monte puis les deux hormones chutent brusquement juste avant le début des saignements. Cette chute peut réduire brièvement ta marge face au stress, rendant les petits tracas plus pesants ou apportant larmes faciles, irritabilité ou baisse d’énergie."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Pourquoi tes émotions restent vraies, même amplifiées par les hormones",
+          "paragraphs": [
+            "S’entendre dire que ce sont juste les hormones est l’une des remarques les plus frustrantes pour les personnes qui ont leurs règles. Les variations hormonales peuvent monter le volume de tes émotions, rendant la fatigue, des besoins non entendus ou un stress réel plus difficiles à ignorer : elles n’inventent pas des sentiments à partir de rien.",
+            "En même temps, remarquer que tu es en fin de phase lutéale t’offre un contexte précieux. Tu peux choisir de prendre ton ressenti au sérieux tout en reportant l’envoi d’un message à chaud ou une grande décision de vie après une bonne nuit de sommeil et une journée plus calme."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Comment le suivi de l’humeur apporte de la clarté",
+          "paragraphs": [
+            "Noter chaque jour un mot sur ton humeur ou ton niveau d’énergie pendant deux ou trois cycles fait souvent ressortir des schémas étonnamment clairs. Certaines personnes découvrent un creux régulier de deux jours juste avant le jour 1 ; d’autres réalisent que leurs journées anxieuses coïncident plutôt avec un manque de sommeil ou des échéances au travail qu’avec leur cycle.",
+            "Si tu vis avec une anxiété, une dépression, un TDAH ou un autre trouble de santé mentale, le suivi peut aussi montrer si les symptômes s’accentuent temporairement juste avant les règles, un phénomène que les soignants appellent exacerbation prémenstruelle."
+          ],
+          "bullets": [
+            "Protège ton sommeil pendant la semaine avant tes règles : la fatigue amplifie nettement les baisses de moral.",
+            "Bouge en douceur : marcher, t’étirer ou danser libère des endorphines qui stabilisent l’humeur.",
+            "Prends des repas réguliers et équilibrés pour éviter les chutes de glycémie qui miment l’anxiété ou l’irritabilité.",
+            "Préviens tes proches ou ton partenaire quand ta batterie émotionnelle est plus basse afin qu’ils puissent te soutenir."
+          ]
+        },
+        {
+          "heading": "Des moyens concrets d’apaiser les journées difficiles",
+          "paragraphs": [
+            "Quand les émotions prémenstruelles montent, lutter contre toi-même aide rarement. Baisser un peu tes exigences pendant quelques jours, décliner des sorties superflues, prendre l’air, écrire ce que tu ressens ou réduire la caféine et l’alcool offre une vraie bouffée d’air à ton système nerveux.",
+            "Un discours intérieur bienveillant compte aussi beaucoup. Te rappeler qu’une humeur lourde est une vague qui atteint son pic puis retombe souvent dès que les règles commencent empêche un après-midi pénible de glisser vers le découragement."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Quand une baisse de moral nécessite un accompagnement professionnel",
+          "paragraphs": [
+            "De légers coups de mou qui s’apaisent à l’arrivée des règles sont fréquents. En revanche, si la tristesse, l’anxiété, la colère ou le désespoir deviennent intenses avant chaque cycle (ce qui peut évoquer un TDPM), ou si une humeur sombre persiste tout au long du mois, tu mérites un vrai soutien professionnel.",
+            "Consulter un médecin, une sage-femme ou un thérapeute n’est jamais un signe de faiblesse. Des thérapies et des traitements efficaces existent, et si tu ne te sens pas en sécurité ou si tu as des pensées d’automutilation, contacte immédiatement un professionnel de santé ou un service d’écoute d’urgence. Ces informations sont générales et ne remplacent pas un diagnostic personnel."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Les œstrogènes et la progestérone interagissent avec des messagers cérébraux comme la sérotonine, ce qui peut faire varier l’humeur et la tolérance au stress au fil du cycle.",
+        "Les hormones peuvent amplifier les émotions, mais ce que tu ressens reste réel et mérite d’être respecté.",
+        "Noter ton humeur avec ton sommeil et tes dates de règles montre si les jours difficiles suivent ton cycle ou durent tout le mois.",
+        "Des chutes de moral prémenstruelles sévères ou une déprime persistante se soignent et méritent d’en parler à un médecin ou un thérapeute."
+      ]
+    },
+    "tr": {
+      "title": "Ruh hâli ve döngün",
+      "summary": "Döngü ortasında daha sosyal hissetmek veya reglden önce sabrın azalması gibi duygusal değişimler döngü boyunca yaygındır ve hormonlar ile beyin kimyasına bağlıdır. Takip etmek örüntüleri görmene ve ruh hâlin ağırlaştığında destek almana yardımcı olur.",
+      "sections": [
+        {
+          "heading": "Döngün ruh hâlini neden etkileyebilir",
+          "paragraphs": [
+            "Östrojen ve progesteron yalnızca rahmin ve yumurtalıklarınla konuşmaz; beyninin her yerindeki alıcılarla da etkileşime girer. Özellikle ruh hâlini, uyku kaliteni, stres toleransını ve dinginlik hissini dengelemeye yardımcı olan serotonin ve GABA gibi nörotransmitterleri, yani kimyasal habercileri etkilerler.",
+            "Foliküler fazda östrojen yükselirken birçok kişi kendini biraz daha canlı, daha sosyal veya stresle başa çıkmaya daha hazır hisseder. Yumurtlamadan sonra progesteron yükselir, ardından kanama başlamadan hemen önce her iki hormon da keskin biçimde düşer. Bu düşüş stres tamponunu kısa süreli azaltarak küçük aksiliklerin daha büyük görünmesine ya da kolay duygulanmaya, sinirliliğe veya düşük enerjiye yol açabilir."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Hormonlar büyütse bile duyguların neden hâlâ gerçektir",
+          "paragraphs": [
+            "Sadece hormonların yüzünden böyle hissediyorsun denmesi, regl olan kişilerin duyduğu en sinir bozucu geçiştirmelerden biridir. Hormon değişimleri duygularının sesini biraz açarak yorgunluğu, karşılanmamış ihtiyaçları veya gerçek stresi görmezden gelmeyi zorlaştırabilir; yoktan duygu uydurmazlar.",
+            "Aynı zamanda geç luteal fazda olduğunu fark etmek sana yararlı bir bağlam sunar. Duygularını ciddiye alırken, uyuyup daha sakin bir güne uyanana kadar sert bir mesaj atmayı veya büyük bir hayat kararı vermeyi ertelemeyi seçebilirsin."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Ruh hâli takibi nasıl netlik getirir",
+          "paragraphs": [
+            "İki üç döngü boyunca her gün kısaca bir ruh hâli sözcüğü veya enerji puanı kaydetmek çoğu zaman şaşırtıcı derecede net örüntüler ortaya çıkarır. Bazı kişiler 1. günden hemen önce düzenli bir iki günlük düşüş keşfederken, bazıları kaygılı günlerinin aslında döngülerinden çok kötü uyku veya iş teslim tarihleriyle çakıştığını fark eder.",
+            "Süregelen kaygı, depresyon, DEHB veya başka bir ruh sağlığı durumuyla yaşıyorsan takip yapmak belirtilerin reglden hemen önce geçici olarak ağırlaşıp ağırlaşmadığını da gösterebilir; uzmanlar bu örüntüye premenstrüel alevlenme (PME) adını verir."
+          ],
+          "bullets": [
+            "Reglinden önceki hafta uykunu koru; yorgunluk duygusal düşüşleri büyütür.",
+            "Bedenini nazikçe hareket ettir; yürümek, esnemek veya dans etmek ruh hâlini dengeleyen endorfinleri artırır.",
+            "Kaygıyı veya sinirliliği taklit eden kan şekeri düşüşlerinden kaçınmak için düzenli ve dengeli öğünler ye.",
+            "Duygusal pilin azaldığında sana destek olabilmeleri için güvendiğin arkadaşlarına veya partnerine haber ver."
+          ]
+        },
+        {
+          "heading": "Zor günleri dengelemenin pratik yolları",
+          "paragraphs": [
+            "Regl öncesi duygular yükseldiğinde kendinle savaşmak nadiren işe yarar. Fazladan sosyal planlara hayır demek, açık havada zaman geçirmek, günlük tutmak ya da kafein ve alkolü azaltmak gibi yollarla birkaç günlüğüne çıtayı biraz indirmek sinir sistemine nefes alacak alan açar.",
+            "Yumuşak bir iç konuşma da çok yardımcı olur. Ağır bir ruh hâlinin genellikle kanama başladığında zirveden inip hafifleyen bir dalga olduğunu kendine hatırlatmak, zor bir öğleden sonranın umutsuzluğa dönüşmesini önleyebilir."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Düşük ruh hâli ne zaman profesyonel bakım gerektirir",
+          "paragraphs": [
+            "Reglin başladığında hafifleyen ılımlı ruh hâli düşüşleri yaygındır. Ancak üzüntü, kaygı, öfke veya umutsuzluk her reglden önce yoğun hissediliyorsa (olası PMDB) ya da ağır bir düşük ruh hâli tüm ay boyunca sürüyorsa gerçek bir profesyonel desteği hak ediyorsun.",
+            "Bir doktora, ebeye veya terapiste ulaşmak asla bir zayıflık göstergesi değildir. Etkili terapiler ve tıbbi tedaviler vardır; kendini güvende hissetmiyorsan veya kendine zarar verme düşüncelerin varsa hemen bir sağlık uzmanına ya da kriz hattına ulaş. Bu yazı genel bilgilendirmedir, kişisel bir tanı değildir."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Östrojen ve progesteron, serotonin gibi beyin habercileriyle etkileşime girerek döngü boyunca ruh hâlini ve stres toleransını hafifçe etkileyebilir.",
+        "Hormonlar duyguların sesini açabilir, ancak hissettiklerin hâlâ gerçektir ve saygıyla ele alınmayı hak eder.",
+        "Ruh hâlini uyku ve regl tarihleriyle birlikte kaydetmek zor günlerin döngünü mü izlediğini yoksa tüm ay mı sürdüğünü gösterir.",
+        "Şiddetli regl öncesi ruh hâli düşüşleri veya süregelen çökkünlük tedavi edilebilir ve bir doktor ya da terapistle konuşulmaya değer."
+      ]
+    },
+    "ru": {
+      "title": "Настроение и твой цикл",
+      "summary": "Больше общительности в середине цикла или меньше терпения перед менструацией встречаются часто: эмоциональные колебания в течение цикла связаны с гормонами и химией мозга. Отслеживание помогает увидеть закономерности и вовремя обратиться за поддержкой.",
+      "sections": [
+        {
+          "heading": "Почему цикл может влиять на настроение",
+          "paragraphs": [
+            "Эстроген и прогестерон взаимодействуют не только с маткой и яичниками, но и с рецепторами по всему мозгу. В частности, они воздействуют на нейромедиаторы, химические посредники вроде серотонина и ГАМК, которые помогают поддерживать ровное настроение, качество сна, устойчивость к стрессу и ощущение спокойствия.",
+            "Когда в фолликулярной фазе растёт уровень эстрогена, многие чувствуют себя чуть бодрее, общительнее или спокойнее справляются со стрессом. После овуляции повышается прогестерон, а прямо перед началом кровотечения оба гормона резко падают. Этот спад способен ненадолго снизить запас стрессоустойчивости, из-за чего мелкие неприятности кажутся острее, а рядом оказываются слёзы, раздражительность или упадок сил."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Почему твои чувства остаются настоящими, даже если гормоны их усиливают",
+          "paragraphs": [
+            "Фраза «это просто гормоны» звучит как одно из самых обидных обесцениваний, с которым сталкиваются люди, у которых есть менструация. Гормональные сдвиги действительно могут сделать эмоции громче, не позволяя дальше игнорировать усталость, незакрытые потребности или реальный стресс, но они не придумывают чувства на пустом месте.",
+            "В то же время понимание того, что сейчас идёт поздняя лютеиновая фаза, даёт полезный контекст. Ты можешь отнестись к своим чувствам со всем уважением, но при этом отложить отправку резкого сообщения или принятие крупного решения до того, как выспишься и наступит более спокойный день."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Как отслеживание настроения вносит ясность",
+          "paragraphs": [
+            "Если на протяжении двух или трёх циклов ежедневно отмечать короткое слово о настроении или уровень энергии, нередко открываются удивительно ясные закономерности. Одни замечают стабильный двухдневный спад прямо перед 1-м днём цикла, а другие обнаруживают, что тревожные дни на самом деле совпадают с недосыпом или рабочими дедлайнами, а вовсе не с циклом.",
+            "Если ты живёшь с постоянной тревожностью, депрессией, СДВГ или другим психическим состоянием, записи также покажут, усиливаются ли симптомы временно перед самой менструацией. Врачи называют такое явление предменструальным обострением."
+          ],
+          "bullets": [
+            "Береги сон в неделю перед менструацией: усталость заметно усиливает эмоциональные спады.",
+            "Двигайся мягко: прогулка, растяжка или танцы стимулируют выработку эндорфинов, выравнивающих настроение.",
+            "Ешь регулярно и сбалансированно, чтобы избегать резких скачков сахара в крови, похожих на тревогу или раздражительность.",
+            "Предупреди близких друзей или партнёра, когда твоя эмоциональная батарейка на нуле, чтобы они могли поддержать тебя."
+          ]
+        },
+        {
+          "heading": "Простые способы пройти через трудные дни",
+          "paragraphs": [
+            "Когда накатывают предменструальные эмоции, борьба с собой почти никогда не помогает. Если на пару дней снизить планку, нервная система получит передышку: можно отказаться от лишних встреч, побыть на свежем воздухе, выписать мысли в дневник или сократить кофеин и алкоголь.",
+            "Добрый внутренний диалог тоже много значит. Напоминание себе, что тяжёлое настроение похоже на волну, которая обычно достигает пика и спадает с началом кровотечения, помогает не дать сложному дню перерасти в отчаяние."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Когда сниженному настроению нужна профессиональная помощь",
+          "paragraphs": [
+            "Лёгкие спады настроения, которые проходят после начала месячных, встречаются часто. Однако если перед каждой менструацией тебя накрывают интенсивная грусть, тревога, гнев или безнадёжность (возможный ПМДР), либо если тяжёлое подавленное состояние держится весь месяц, ты заслуживаешь настоящей профессиональной поддержки.",
+            "Обратиться к врачу, акушерке или психотерапевту никогда не бывает признаком слабости. Существуют эффективные виды терапии и медикаментозной поддержки, а если ты когда-либо почувствуешь себя в опасности или появятся мысли о самоповреждении, немедленно обратись к врачу или на кризисную линию помощи. Это общая информация, а не индивидуальный диагноз."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Эстроген и прогестерон взаимодействуют с нейромедиаторами мозга вроде серотонина и могут плавно менять настроение и устойчивость к стрессу в течение цикла.",
+        "Гормоны способны усиливать громкость эмоций, но твои чувства всё равно реальны и заслуживают уважения.",
+        "Отслеживание настроения вместе со сном и датами цикла показывает, связаны ли тяжёлые дни с циклом или длятся весь месяц.",
+        "Сильные предменструальные спады или стойкое подавленное настроение поддаются помощи, поэтому их стоит обсудить с врачом или психотерапевтом."
+      ]
+    }
+  }
+}

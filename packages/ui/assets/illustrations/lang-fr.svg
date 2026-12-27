@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path fill="var(--il-bg-2)" d="M3 25C1 11 12 2 25 2C38 2 47 12 46 25C45 38 36 46 24 46C12 46 4 38 3 25Z"/>
+  <path stroke="var(--il-c)" stroke-width="3" d="M24 44C18 43 13 40 11 35M24 44C30 43 35 40 37 35"/>
+  <g transform="translate(14 21) rotate(-15) scale(0.9)"><path stroke="var(--il-c-s)" stroke-width="2" d="M0 24V0"/><path stroke="var(--il-e-s)" stroke-width="4.4" d="M-2.4 4L-3.2 2M2.4 4L3.2 2M-2.2-2L-3-4M2.2-2L3-4M-1.8-8L-2.4-10M1.8-8L2.4-10"/><path stroke="var(--il-l)" stroke-width="4.4" d="M0 2V0M0-4V-6M0-10V-13"/></g>
+  <g transform="translate(34 21) rotate(15) scale(0.9)"><path stroke="var(--il-c-s)" stroke-width="2" d="M0 24V0"/><path stroke="var(--il-e-s)" stroke-width="4.4" d="M-2.4 4L-3.2 2M2.4 4L3.2 2M-2.2-2L-3-4M2.2-2L3-4M-1.8-8L-2.4-10M1.8-8L2.4-10"/><path stroke="var(--il-l)" stroke-width="4.4" d="M0 2V0M0-4V-6M0-10V-13"/></g>
+  <g transform="translate(24 20) scale(1)"><path stroke="var(--il-c-s)" stroke-width="2" d="M0 24V0"/><path stroke="var(--il-e-s)" stroke-width="4.4" d="M-2.4 4L-3.2 2M2.4 4L3.2 2M-2.2-2L-3-4M2.2-2L3-4M-1.8-8L-2.4-10M1.8-8L2.4-10"/><path stroke="var(--il-l)" stroke-width="4.4" d="M0 2V0M0-4V-6M0-10V-13"/></g>
+</svg>

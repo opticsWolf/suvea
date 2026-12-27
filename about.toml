@@ -1,0 +1,33 @@
+# Which licenses the libraries in Süvea may have, for `cargo about`. A new one
+# makes the command fail, so that somebody looks at it first. See
+# THIRD-PARTY-LICENSES.md for how to renew the list.
+accepted = [
+    "MIT",
+    "MIT-0",
+    "Apache-2.0",
+    "Apache-2.0 WITH LLVM-exception",
+    "BSD-1-Clause",
+    "BSD-2-Clause",
+    "BSD-3-Clause",
+    "ISC",
+    "Zlib",
+    "0BSD",
+    "BSL-1.0",
+    "CC0-1.0",
+    "CDLA-Permissive-2.0",
+    "MPL-2.0",
+    "NCSA",
+    "Unicode-3.0",
+    "Unlicense",
+]
+targets = [
+    "aarch64-linux-android",
+    "aarch64-apple-ios",
+    "x86_64-pc-windows-msvc",
+    "aarch64-apple-darwin",
+    "x86_64-unknown-linux-gnu",
+]
+ignore-build-dependencies = true
+ignore-dev-dependencies = true
+# Our own packages stand under LICENSE.md.
+private = { ignore = true }

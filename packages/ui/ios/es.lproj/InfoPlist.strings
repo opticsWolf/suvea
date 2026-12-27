@@ -1,0 +1,2 @@
+NSCameraUsageDescription = "Süvea usa la cámara solo para escanear el código QR al conectar dos de tus dispositivos y nunca guarda ni envía fotos.";
+NSFaceIDUsageDescription = "Süvea usa Face ID solo para desbloquear la app y nunca recibe datos faciales. Tu frase clave siempre funciona.";

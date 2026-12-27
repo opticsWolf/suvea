@@ -1,0 +1,432 @@
+{
+  "id": "f01-your-data-privacy",
+  "section": "privacy",
+  "icon": "lock",
+  "triggers": [
+    "settings"
+  ],
+  "disclaimer": "general_info",
+  "sources": [
+    "who"
+  ],
+  "art": "scene-about-suvea",
+  "section_art": [
+    "spot-journal",
+    "spot-phone",
+    "spot-lock",
+    "spot-key",
+    "spot-archive"
+  ],
+  "color": "l",
+  "locales": {
+    "en": {
+      "title": "Your data, your privacy",
+      "summary": "Your reproductive and cycle logs are deeply personal health records. This app is designed local-first so your data stays on your device under your control, never sold or used for advertising.",
+      "sections": [
+        {
+          "heading": "Why cycle data deserves extra care",
+          "paragraphs": [
+            "Information about your periods, symptoms, fertility signs, sexual activity, contraception, and mood is some of the most intimate data a person can record. Many mainstream tracking apps collect this information on remote company servers, link it to personal accounts, and share pieces of it with data brokers, advertisers, or analytics platforms.",
+            "Privacy around menstrual and reproductive health is not about having something to hide. It is a basic right to bodily autonomy, personal safety, and control over who gets to see your health story."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "What local-first design means for you",
+          "paragraphs": [
+            "This app is built local-first. By default, everything you log is stored directly on your own device rather than uploaded to a company cloud. You do not need to create an account, hand over your email address, or sign in to start tracking.",
+            "Because there is no advertising business model behind your health logs, your cycle history is never sold, rented, profiled for targeted ads, or quietly mined for third-party marketing. Your device holds your records, not a corporate database."
+          ],
+          "bullets": [
+            "Local storage by default: your entries live on your own device. Süvea has no cloud account or cloud storage.",
+            "No ads and no data sales: your health logs are never shared with advertisers or data brokers.",
+            "Automatic encryption on phones, and an optional passphrase to encrypt entries on computers and lock the app on any device.",
+            "Full data ownership: export, review, or permanently delete your records in Settings anytime."
+          ]
+        },
+        {
+          "heading": "Encryption, app locks, and optional sync",
+          "paragraphs": [
+            "How your entries are encrypted on your device depends on what you use. On phones (Android and iPhone), your entries are always encrypted automatically using the phone's built-in secure key storage, with no passphrase needed. On computers (Windows, macOS, and Linux), entries are stored unencrypted unless you set a passphrase, which turns on encryption. Setting a passphrase is optional on every device and also locks the app so someone holding your unlocked phone or computer cannot simply open your logs. Once a passphrase is set, phones can additionally unlock with Face ID or fingerprint; computers use the passphrase only. Keep in mind that a forgotten passphrase cannot be reset.",
+            "If you choose to enable sync across your own devices, syncing is designed for sharing solely between devices you control, using end-to-end protection so intermediate relays cannot read your entries. Keeping sync off keeps everything strictly on one device."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Practical privacy habits you can use right now",
+          "paragraphs": [
+            "Good software protects you from the inside out, and a few simple habits on your device strengthen that shield even further. Use a strong device passcode, keep your operating system updated, and check whether lock-screen notifications could reveal sensitive reminders if others see your screen.",
+            "If you use backups, whether local encrypted backups or cloud phone backups, take a minute to understand where your phone sends backup copies and whether they are end-to-end encrypted. Knowing where copies live keeps you genuinely in charge."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Reviewing, exporting, and deleting your records",
+          "paragraphs": [
+            "Your data should always remain portable and erasable. Whenever you want to share a cycle summary with a doctor or midwife, you can choose exactly what to show or export rather than handing over raw access to an external service.",
+            "And if you ever want a fresh start or decide to stop tracking, Settings lets you clear or permanently delete your stored data anytime. Your body, your rhythm, and your records belong solely to you."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Your cycle data stays on your device by default with local-first storage. Süvea has no cloud account or cloud storage.",
+        "Your personal health logs are never sold, rented, or used for advertising.",
+        "Entries are always encrypted on phones, encrypted on computers once you set a passphrase, and protected by an optional passphrase lock on any device.",
+        "You control optional syncing between your own devices and can review, export, or delete your data anytime in Settings."
+      ],
+      "daily": [
+        { "section": 1, "text": "Süvea works local-first with no cloud account and no cloud storage: your entries live on your device by default and are never used for ads or sold." },
+        { "section": 2, "text": "On phones your entries are always encrypted automatically; on computers encryption starts once you set a passphrase. Forgotten passphrases cannot be reset." },
+        { "section": 3, "text": "If you use phone backups, check where your device sends copies and whether they are end-to-end encrypted. Knowing where copies live keeps you in charge." }
+      ]
+    },
+    "de": {
+      "title": "Deine Daten, deine Privatsphäre",
+      "summary": "Deine Zyklus- und Gesundheitsnotizen gehören zu den persönlichsten Daten überhaupt. Diese App funktioniert nach dem Local-first-Prinzip, damit deine Daten auf deinem Gerät unter deiner Kontrolle bleiben und niemals verkauft oder für Werbung genutzt werden.",
+      "sections": [
+        {
+          "heading": "Warum Zyklusdaten besonderen Schutz verdienen",
+          "paragraphs": [
+            "Angaben zu Periode, Symptomen, Fruchtbarkeitszeichen, Sexualität, Verhütung und Stimmung gehören zu den sensibelsten Informationen, die ein Mensch festhalten kann. Viele verbreitete Tracking-Apps speichern diese Daten auf Firmenservern, verknüpfen sie mit persönlichen Konten und geben Teile davon an Werbenetzwerke, Analysefirmen oder Datenhändler weiter.",
+            "Privatsphäre bei Zyklus- und Gesundheitsdaten hat nichts damit zu tun, etwas verbergen zu müssen. Sie ist ein grundlegendes Recht auf körperliche Selbstbestimmung, persönliche Sicherheit und die freie Kontrolle darüber, wer deine Gesundheitsgeschichte sehen darf."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Was Local-first konkret für dich bedeutet",
+          "paragraphs": [
+            "Diese App ist konsequent nach dem Local-first-Prinzip aufgebaut. Standardmäßig bleibt alles, was du einträgst, direkt auf deinem eigenen Gerät statt auf einer fremden Cloud zu landen. Du musst kein Benutzerkonto anlegen, keine E-Mail-Adresse angeben und dich nirgends anmelden, um deinen Zyklus zu verfolgen.",
+            "Weil hinter deinen Gesundheitsdaten kein Werbemodell steckt, wird dein Zyklusverlauf niemals verkauft, vermietet, für personalisierte Werbung ausgewertet oder an Dritte weitergegeben. Deine Einträge gehören auf dein Gerät und nicht in eine Firmendatenbank."
+          ],
+          "bullets": [
+            "Standardmäßig lokal gespeichert: Deine Daten bleiben auf deinem Gerät. Süvea hat weder ein Cloud-Konto noch einen Cloud-Speicher.",
+            "Keine Werbung und kein Datenverkauf: Deine Gesundheitsnotizen gehen niemals an Werbepartner oder Datenhändler.",
+            "Automatische Verschlüsselung auf dem Smartphone sowie eine optionale Passphrase, die Einträge auf dem Computer verschlüsselt und die App auf jedem Gerät sperrt.",
+            "Volle Datenhoheit: Du kannst deine Einträge in den Einstellungen jederzeit prüfen, exportieren oder dauerhaft löschen."
+          ]
+        },
+        {
+          "heading": "Verschlüsselung, App-Sperre und optionale Synchronisierung",
+          "paragraphs": [
+            "Wie deine Einträge auf dem Gerät verschlüsselt werden, hängt davon ab, welches Gerät du nutzt. Auf Smartphones (Android und iPhone) sind deine Einträge immer automatisch verschlüsselt, ohne dass du etwas einrichten musst; der Schlüssel wird im geschützten Schlüsselspeicher des Geräts abgelegt, eine Passphrase ist dafür nicht nötig. Auf Computern (Windows, macOS und Linux) werden Einträge ohne Passphrase unverschlüsselt gespeichert und erst verschlüsselt, sobald du eine Passphrase festlegst. Eine Passphrase ist auf jedem Gerät freiwillig und sperrt zugleich die App, damit jemand mit deinem entsperrten Smartphone oder Computer deine Notizen nicht einfach öffnen kann. Sobald eine Passphrase festgelegt ist, kannst du die App auf Smartphones zusätzlich mit Face ID oder Fingerabdruck entsperren; auf Computern funktioniert das Entsperren nur mit der Passphrase. Bitte beachte, dass eine vergessene Passphrase nicht zurückgesetzt werden kann.",
+            "Falls du die Synchronisierung zwischen deinen eigenen Geräten aktivierst, ist sie ausschließlich für den Austausch zwischen deinen eigenen Geräten gedacht und so geschützt, dass Zwischenserver deine Einträge nicht mitlesen können. Bleibt die Synchronisierung aus, verlassen deine Daten dein Gerät überhaupt nicht."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Praktische Datenschutz-Tipps für den Alltag",
+          "paragraphs": [
+            "Gute Software schützt dich von innen heraus, und ein paar einfache Gewohnheiten machen diesen Schutz noch stärker. Nutze einen sicheren Gerätecode, halte dein Betriebssystem aktuell und prüfe, ob Benachrichtigungen auf dem Sperrbildschirm sensible Hinweise anzeigen könnten.",
+            "Falls du Geräte-Backups verwendest, sei es lokal verschlüsselt oder über Cloud-Sicherungen deines Smartphones, schau kurz in deinen Systemeinstellungen nach, wohin Sicherungskopien gespeichert werden und ob sie Ende-zu-Ende-verschlüsselt sind. Wer genau weiß, wo Kopien liegen und wer darauf zugreifen kann, behält langfristig wirklich die Kontrolle über die eigenen Gesundheitsdaten."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Daten prüfen, teilen und jederzeit löschen",
+          "paragraphs": [
+            "Deine Aufzeichnungen sollen dir gehören, tragbar sein und sich sauber entfernen lassen. Wenn du einer Ärztin, einem Arzt oder einer Hebamme eine Zyklusübersicht zeigen möchtest, bestimmst du selbst genau, was du zeigst oder exportierst.",
+            "Und wenn du irgendwann neu beginnen oder das Tracken beenden möchtest, kannst du deine gespeicherten Daten in den Einstellungen jederzeit vollständig löschen. Dein Körper, dein Rhythmus und deine Daten gehören allein dir."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Deine Zyklusdaten bleiben dank Local-first-Speicherung standardmäßig auf deinem Gerät. Süvea hat kein Cloud-Konto und keinen Cloud-Speicher.",
+        "Deine Gesundheitsnotizen werden niemals verkauft, vermietet oder für Werbung genutzt.",
+        "Auf Smartphones sind deine Einträge immer verschlüsselt, auf Computern erst mit einer Passphrase, und eine optionale Passphrase sperrt die App auf jedem Gerät.",
+        "Du bestimmst über eine optionale Synchronisierung eigener Geräte und kannst deine Daten in den Einstellungen jederzeit prüfen oder löschen."
+      ],
+      "daily": [
+        { "section": 1, "text": "Süvea funktioniert nach dem Local-first-Prinzip ohne Cloud-Konto und Cloud-Speicher: Deine Einträge bleiben standardmäßig lokal und ohne Werbung." },
+        { "section": 2, "text": "Auf Smartphones sind Einträge automatisch verschlüsselt, auf Computern erst mit Passphrase. Eine vergessene Passphrase kann man nicht zurücksetzen." },
+        { "section": 3, "text": "Wenn du Geräte-Backups nutzt, prüfe in den Einstellungen, wohin Kopien gehen und ob sie Ende-zu-Ende-verschlüsselt sind. So behältst du die Kontrolle." }
+      ]
+    },
+    "it": {
+      "title": "I tuoi dati, la tua privacy",
+      "summary": "Le note sul tuo ciclo e sulla tua salute riproduttiva sono dati profondamente personali. Questa app è progettata secondo un approccio local-first affinché i tuoi dati restino sul tuo dispositivo sotto il tuo controllo, mai venduti né usati per pubblicità.",
+      "sections": [
+        {
+          "heading": "Perché i dati sul ciclo meritano cura extra",
+          "paragraphs": [
+            "Le informazioni su mestruazioni, sintomi, segnali di fertilità, attività sessuale, contraccezione e umore sono tra i dati più intimi che una persona possa registrare. Molte app di monitoraggio diffuse raccolgono queste informazioni su server aziendali remoti, le collegano ad account personali e ne condividono parti con broker di dati, inserzionisti o piattaforme di analisi.",
+            "La privacy attorno alla salute mestruale e riproduttiva non ha nulla a che vedere con l'avere qualcosa da nascondere. È un diritto fondamentale all'autonomia corporea, alla sicurezza personale e al controllo su chi può vedere la tua storia sanitaria."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Cosa significa per te un design local-first",
+          "paragraphs": [
+            "Questa app è progettata secondo il principio local-first. Per impostazione predefinita, tutto ciò che registri viene salvato direttamente sul tuo dispositivo invece di essere caricato sul cloud di un'azienda. Non devi creare un account, fornire il tuo indirizzo email né effettuare l'accesso per iniziare a registrare il ciclo.",
+            "Poiché non esiste un modello di business pubblicitario dietro alle tue note sulla salute, la cronologia del tuo ciclo non viene mai venduta, ceduta, profilata per annunci mirati né analizzata di nascosto per il marketing di terze parti. I tuoi dati vivono sul tuo dispositivo, non nel database di un'azienda."
+          ],
+          "bullets": [
+            "Archiviazione locale predefinita: le tue voci restano sul tuo dispositivo. Süvea non ha account cloud né archiviazione cloud.",
+            "Nessuna pubblicità e nessuna vendita di dati: le tue note sanitarie non vengono mai condivise con inserzionisti o broker di dati.",
+            "Crittografia automatica sui telefoni e una passphrase facoltativa per crittografare le voci sui computer e bloccare l'app su qualsiasi dispositivo.",
+            "Piena proprietà dei dati: puoi consultare, esportare o eliminare definitivamente le tue voci in qualsiasi momento nelle Impostazioni."
+          ]
+        },
+        {
+          "heading": "Crittografia, blocco dell'app e sincronizzazione facoltativa",
+          "paragraphs": [
+            "Il modo in cui le tue voci vengono crittografate sul dispositivo dipende dal dispositivo che usi. Sui telefoni (Android e iPhone) le tue voci sono sempre crittografate automaticamente tramite l'archivio chiavi sicuro integrato nel telefono, senza bisogno di una passphrase. Sui computer (Windows, macOS e Linux) le voci vengono salvate senza crittografia a meno che tu non imposti una passphrase, che attiva la crittografia. Impostare una passphrase è facoltativo su ogni dispositivo e blocca anche l'app, così chi ha in mano il tuo telefono o computer sbloccato non può semplicemente aprire il tuo diario. Una volta impostata una passphrase, sui telefoni puoi sbloccare l'app anche con Face ID o impronta digitale; sui computer si usa solo la passphrase. Tieni presente che una passphrase dimenticata non può essere recuperata né reimpostata.",
+            "Se scegli di attivare la sincronizzazione tra i tuoi dispositivi, è progettata esclusivamente per condividere dati tra dispositivi sotto il tuo controllo, con protezione end-to-end affinché eventuali nodi intermedi non possano leggere le tue voci. Tenendo disattivata la sincronizzazione, tutto resta rigorosamente su un solo dispositivo."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Abitudini pratiche di privacy che puoi usare subito",
+          "paragraphs": [
+            "Un buon software ti protegge dall'interno, e poche semplici abitudini sul dispositivo rafforzano ancora di più questo scudo. Usa un codice di sblocco robusto per il dispositivo, mantieni aggiornato il sistema operativo e verifica se le notifiche nella schermata di blocco potrebbero mostrare promemoria sensibili a chi guarda il tuo schermo.",
+            "Se utilizzi backup, che siano backup locali crittografati o backup cloud del telefono, prenditi un minuto per verificare dove il telefono invia le copie di backup e se sono crittografate end-to-end. Sapere dove risiedono le copie ti permette di mantenere davvero il controllo."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Consultare, esportare ed eliminare i tuoi dati",
+          "paragraphs": [
+            "I tuoi dati devono restare sempre portatili ed eliminabili. Ogni volta che vuoi condividere un riepilogo del ciclo con un medico o un'ostetrica, puoi decidere esattamente cosa mostrare o esportare invece di cedere l'accesso completo a un servizio esterno.",
+            "E se un giorno desideri ricominciare da capo o smettere di registrare, dalle Impostazioni puoi cancellare o eliminare definitivamente i dati salvati in qualsiasi momento. Il tuo corpo, il tuo ritmo e i tuoi dati appartengono soltanto a te."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "I dati del tuo ciclo restano sul tuo dispositivo per impostazione predefinita grazie all'archiviazione local-first. Süvea non ha account cloud né archiviazione cloud.",
+        "Le tue note personali sulla salute non vengono mai vendute, cedute né usate per scopi pubblicitari.",
+        "Le voci sono sempre crittografate sui telefoni, crittografate sui computer una volta impostata una passphrase, e protette da un blocco facoltativo con passphrase su ogni dispositivo.",
+        "Sei tu a controllare l'eventuale sincronizzazione tra i tuoi dispositivi e puoi consultare, esportare o eliminare i tuoi dati in qualsiasi momento nelle Impostazioni."
+      ]
+    },
+    "es": {
+      "title": "Tus datos, tu privacidad",
+      "summary": "Tus registros reproductivos y del ciclo son datos de salud profundamente personales. Esta app está diseñada con enfoque local-first para que tus datos permanezcan en tu dispositivo bajo tu control, y nunca se vendan ni se usen para publicidad.",
+      "sections": [
+        {
+          "heading": "Por qué los datos del ciclo merecen un cuidado especial",
+          "paragraphs": [
+            "La información sobre tus periodos, síntomas, señales de fertilidad, actividad sexual, anticoncepción y estado de ánimo es parte de los datos más íntimos que una persona puede registrar. Muchas aplicaciones populares de seguimiento recopilan esta información en servidores remotos de empresas, la vinculan a cuentas personales y comparten fragmentos con intermediarios de datos, anunciantes o plataformas de analítica.",
+            "La privacidad en torno a la salud menstrual y reproductiva no tiene que ver con ocultar nada. Es un derecho básico a la autonomía corporal, la seguridad personal y el control sobre quién puede ver tu historial de salud."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Qué significa para ti el diseño local-first",
+          "paragraphs": [
+            "Esta app está construida con enfoque local-first. De forma predeterminada, todo lo que registras se guarda directamente en tu propio dispositivo en lugar de subirse a la nube de una empresa. No necesitas crear una cuenta, entregar tu correo electrónico ni iniciar sesión para empezar a llevar tu registro.",
+            "Como no existe un modelo de negocio publicitario detrás de tus registros de salud, tu historial del ciclo nunca se vende, alquila, perfila para anuncios dirigidos ni se analiza en silencio para marketing de terceros. Tu dispositivo guarda tus registros, no una base de datos corporativa."
+          ],
+          "bullets": [
+            "Almacenamiento local por defecto: tus registros viven en tu propio dispositivo. Süvea no tiene cuentas en la nube ni almacenamiento en la nube.",
+            "Sin anuncios y sin venta de datos: tus registros de salud nunca se comparten con anunciantes ni intermediarios de datos.",
+            "Cifrado automático en teléfonos, y una frase clave opcional para cifrar registros en computadoras y bloquear la app en cualquier dispositivo.",
+            "Propiedad total de tus datos: exporta, revisa o elimina permanentemente tus registros en Ajustes en cualquier momento."
+          ]
+        },
+        {
+          "heading": "Cifrado, bloqueo de la app y sincronización opcional",
+          "paragraphs": [
+            "La forma en que se cifran tus registros en tu dispositivo depende del equipo que uses. En teléfonos (Android y iPhone), tus registros siempre se cifran automáticamente mediante el almacenamiento seguro de claves integrado en el teléfono, sin necesidad de frase clave. En computadoras (Windows, macOS y Linux), los registros se guardan sin cifrar a menos que configures una frase clave, lo cual activa el cifrado. Configurar una frase clave es opcional en todos los dispositivos y además bloquea la app para que alguien con tu teléfono o computadora desbloqueados no pueda abrir simplemente tus registros. Una vez configurada una frase clave, en los teléfonos también puedes desbloquear con Face ID o huella dactilar; en las computadoras solo se usa la frase clave. Ten presente que una frase clave olvidada no se puede restablecer.",
+            "Si decides activar la sincronización entre tus propios dispositivos, está pensada para compartir únicamente entre dispositivos que tú controlas, con protección de extremo a extremo para que los servidores intermedios no puedan leer tus registros. Mantener la sincronización desactivada deja todo estrictamente en un solo dispositivo."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Hábitos prácticos de privacidad que puedes usar ahora mismo",
+          "paragraphs": [
+            "Un buen software te protege desde adentro, y unos pocos hábitos sencillos en tu dispositivo refuerzan todavía más ese escudo. Usa un código de acceso seguro en tu dispositivo, mantén actualizado tu sistema operativo y revisa si las notificaciones en la pantalla de bloqueo podrían mostrar recordatorios sensibles si otras personas ven tu pantalla.",
+            "Si utilizas copias de seguridad, ya sean copias locales cifradas o copias en la nube del teléfono, tómate un minuto para comprobar adónde envía tu teléfono esas copias y si están cifradas de extremo a extremo. Saber dónde existen copias te mantiene realmente al mando."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Revisar, exportar y eliminar tus registros",
+          "paragraphs": [
+            "Tus datos deben seguir siendo siempre portables y borrables. Cuando quieras compartir un resumen del ciclo con un profesional médico o una matrona, puedes elegir exactamente qué mostrar o exportar en lugar de dar acceso directo a un servicio externo.",
+            "Y si alguna vez quieres empezar de cero o decides dejar de registrar, Ajustes te permite borrar o eliminar permanentemente tus datos guardados en cualquier momento. Tu cuerpo, tu ritmo y tus registros te pertenecen solo a ti."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Tus datos del ciclo permanecen en tu dispositivo de forma predeterminada gracias al almacenamiento local-first. Süvea no tiene cuentas en la nube ni almacenamiento en la nube.",
+        "Tus registros personales de salud nunca se venden, alquilan ni utilizan para publicidad.",
+        "Los registros siempre están cifrados en teléfonos, se cifran en computadoras al configurar una frase clave y quedan protegidos por un bloqueo opcional con frase clave en cualquier dispositivo.",
+        "Tú controlas la sincronización opcional entre tus propios dispositivos y puedes revisar, exportar o eliminar tus datos en cualquier momento en Ajustes."
+      ]
+    },
+    "fr": {
+      "title": "Tes données, ta vie privée",
+      "summary": "Tes notes de cycle et de santé reproductive sont des données profondément personnelles. Cette application est conçue en priorité en local pour que tes données restent sur ton appareil sous ton contrôle, sans jamais être vendues ni utilisées pour la publicité.",
+      "sections": [
+        {
+          "heading": "Pourquoi les données de cycle méritent un soin particulier",
+          "paragraphs": [
+            "Les informations sur tes règles, tes symptômes, tes signes de fertilité, ta vie sexuelle, ta contraception et ton humeur font partie des données les plus intimes que l’on puisse enregistrer. De nombreuses applications grand public collectent ces informations sur des serveurs distants, les relient à des comptes personnels et en partagent des fragments avec des courtiers en données, des annonceurs ou des plateformes d’analyse.",
+            "Protéger la confidentialité de sa santé menstruelle et reproductive ne veut pas dire qu’on a quelque chose à cacher. C’est un droit fondamental à l’autonomie corporelle, à la sécurité personnelle et au contrôle de qui peut accéder à ton histoire de santé."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Ce que la conception locale change pour toi",
+          "paragraphs": [
+            "Cette application est pensée en priorité pour un fonctionnement local. Par défaut, tout ce que tu notes est enregistré directement sur ton propre appareil plutôt qu’envoyé sur le cloud d’une entreprise. Tu n’as besoin ni de créer de compte, ni de donner ton adresse e-mail, ni de te connecter pour commencer ton suivi.",
+            "Parce qu’aucun modèle publicitaire ne repose sur ton journal de santé, ton historique de cycle n’est jamais vendu, loué, profilé pour des publicités ciblées ni exploité discrètement pour le marketing de tiers. C’est ton appareil qui conserve tes entrées, pas une base de données commerciale."
+          ],
+          "bullets": [
+            "Stockage local par défaut : tes entrées vivent sur ton propre appareil. Süvea n’a ni compte cloud ni stockage cloud.",
+            "Aucune pub et aucune vente de données : tes notes de santé ne sont jamais partagées avec des annonceurs ou des courtiers en données.",
+            "Chiffrement automatique sur les téléphones, et phrase secrète facultative pour chiffrer les entrées sur ordinateur et verrouiller l’application sur tout appareil.",
+            "Maîtrise totale de tes données : consulte, exporte ou supprime définitivement tes enregistrements à tout moment dans les Paramètres."
+          ]
+        },
+        {
+          "heading": "Chiffrement, verrouillage de l’application et synchro facultative",
+          "paragraphs": [
+            "La façon dont tes entrées sont chiffrées sur ton appareil dépend de ce que tu utilises. Sur téléphone (Android et iPhone), tes entrées sont toujours chiffrées automatiquement grâce au stockage sécurisé de clés intégré au téléphone, sans avoir besoin de phrase secrète. Sur ordinateur (Windows, macOS et Linux), les entrées sont stockées sans chiffrement tant que tu ne définis pas de phrase secrète, qui active alors le chiffrement. Définir une phrase secrète est facultatif sur tous les appareils et verrouille aussi l’application afin qu’une personne tenant ton téléphone ou ton ordinateur déverrouillé ne puisse pas simplement ouvrir ton journal. Une fois la phrase secrète définie, tu peux aussi déverrouiller l’application avec Face ID ou ton empreinte digitale sur téléphone ; sur ordinateur, seule la phrase secrète est utilisée. Garde bien en tête qu’une phrase secrète oubliée ne peut pas être réinitialisée.",
+            "Si tu choisis d’activer la synchronisation entre tes propres appareils, elle est conçue uniquement pour partager entre des appareils que tu contrôles, avec une protection de bout en bout empêchant tout relais intermédiaire de lire tes entrées. Laisser la synchronisation désactivée garde tout strictement sur un seul appareil."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Des réflexes simples de confidentialité à adopter dès maintenant",
+          "paragraphs": [
+            "Un bon logiciel te protège de l’intérieur, et quelques habitudes simples sur ton appareil renforcent encore cette protection. Utilise un code de verrouillage solide, garde ton système d’exploitation à jour et vérifie si les notifications sur l’écran verrouillé risquent d’afficher des rappels sensibles lorsque d’autres personnes voient ton écran.",
+            "Si tu utilises des sauvegardes, qu’il s’agisse de sauvegardes locales chiffrées ou de sauvegardes cloud du téléphone, prends une minute pour vérifier où ton téléphone envoie ses copies de sauvegarde et si elles sont chiffrées de bout en bout. Savoir où se trouvent tes copies te permet de garder vraiment le contrôle."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Consulter, exporter et supprimer tes données",
+          "paragraphs": [
+            "Tes données doivent toujours rester transportables et effaçables. Dès que tu souhaites partager un résumé de cycle avec un médecin ou une sage-femme, tu peux choisir exactement ce que tu montres ou exportes plutôt que de donner un accès brut à un service externe.",
+            "Et si tu veux repartir à zéro ou arrêter le suivi, les Paramètres te permettent d’effacer ou de supprimer définitivement tes données enregistrées à tout moment. Ton corps, ton rythme et tes notes n’appartiennent qu’à toi."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Tes données de cycle restent sur ton appareil par défaut grâce au stockage local. Süvea n’a ni compte cloud ni stockage cloud.",
+        "Tes notes de santé personnelles ne sont jamais vendues, louées ni utilisées pour de la publicité.",
+        "Les entrées sont toujours chiffrées sur téléphone, chiffrées sur ordinateur dès que tu définis une phrase secrète, et protégées par un verrouillage facultatif par phrase secrète sur tout appareil.",
+        "Tu contrôles la synchronisation facultative entre tes propres appareils et peux consulter, exporter ou supprimer tes données à tout moment dans les Paramètres."
+      ]
+    },
+    "tr": {
+      "title": "Verilerin, gizliliğin",
+      "summary": "Üreme ve döngü kayıtların son derece kişisel sağlık kayıtlarıdır. Bu uygulama yerel öncelikli tasarlanmıştır; verilerin kendi cihazında senin kontrolünde kalır, asla satılmaz veya reklam için kullanılmaz.",
+      "sections": [
+        {
+          "heading": "Döngü verileri neden ekstra özeni hak eder",
+          "paragraphs": [
+            "Regllerin, belirtilerin, doğurganlık işaretlerin, cinsel yaşamın, korunma yöntemlerin ve ruh hâlinle ilgili bilgiler bir kişinin kaydedebileceği en mahrem veriler arasındadır. Ana akım takip uygulamalarının çoğu bu bilgileri uzak şirket sunucularında toplar, kişisel hesaplarla ilişkilendirir ve bir kısmını veri aracıları, reklamverenler veya analiz platformlarıyla paylaşır.",
+            "Regl ve üreme sağlığında gizlilik, saklayacak bir şeyin olmasıyla ilgili değildir. Bedensel özerklik, kişisel güvenlik ve sağlık öykünü kimin görebileceği üzerinde kontrol sahibi olma konusundaki temel bir haktır."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Yerel öncelikli tasarım senin için ne anlama gelir",
+          "paragraphs": [
+            "Bu uygulama yerel öncelikli olarak geliştirilmiştir. Varsayılan olarak kaydettiğin her şey bir şirket bulutuna yüklenmek yerine doğrudan kendi cihazında saklanır. Takibe başlamak için hesap açman, e-posta adresini vermen veya oturum açman gerekmez.",
+            "Sağlık kayıtlarının arkasında bir reklam iş modeli olmadığı için döngü geçmişin asla satılmaz, kiralanmaz, hedefli reklamlar için profillenmez veya üçüncü taraf pazarlama için sessizce işlenmez. Kayıtlarını bir şirket veritabanı değil, kendi cihazın tutar."
+          ],
+          "bullets": [
+            "Varsayılan olarak yerel depolama: kayıtların kendi cihazında kalır; Süvea'nın bulut hesabı veya bulut depolaması yoktur.",
+            "Reklam yok, veri satışı yok: sağlık kayıtların asla reklamverenlerle veya veri aracılarıyla paylaşılmaz.",
+            "Telefonlarda otomatik şifreleme; bilgisayarlarda kayıtları şifrelemek ve herhangi bir cihazda uygulamayı kilitlemek için isteğe bağlı parola.",
+            "Tam veri sahipliği: Ayarlar'dan kayıtlarını istediğin zaman incele, dışa aktar veya kalıcı olarak sil."
+          ]
+        },
+        {
+          "heading": "Şifreleme, uygulama kilidi ve isteğe bağlı senkronizasyon",
+          "paragraphs": [
+            "Kayıtlarının cihazında nasıl şifrelendiği hangi cihazı kullandığına bağlıdır. Telefonlarda (Android ve iPhone), parola gerekmeden telefonun yerleşik güvenli anahtar deposu kullanılarak kayıtların her zaman otomatik olarak şifrelenir. Bilgisayarlarda (Windows, macOS ve Linux) ise bir parola belirlemediğin sürece kayıtlar şifresiz saklanır; parola belirlemek şifrelemeyi açar. Parola belirlemek her cihazda isteğe bağlıdır ve ayrıca uygulamayı kilitleyerek kilidi açık telefonunu ya da bilgisayarını elinde tutan birinin kayıtlarını kolayca açmasını önler. Parola belirlendikten sonra telefonlarda kilidi Face ID ya da parmak iziyle de açabilirsin; bilgisayarlarda yalnızca parola kullanılır. Unutulan bir parolanın sıfırlanamayacağını aklında tut.",
+            "Kendi cihazların arasında senkronizasyonu açmayı seçersen senkronizasyon yalnızca senin kontrolündeki cihazlar arasında paylaşım yapacak şekilde tasarlanmıştır ve aradaki aktarıcıların kayıtlarını okuyamaması için uçtan uca koruma kullanır. Senkronizasyonu kapalı tutmak her şeyi yalnızca tek bir cihazda bırakır."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Hemen uygulayabileceğin pratik gizlilik alışkanlıkları",
+          "paragraphs": [
+            "İyi bir yazılım seni içeriden dışarıya doğru korur ve cihazındaki birkaç basit alışkanlık bu kalkanı daha da güçlendirir. Güçlü bir cihaz kilidi şifresi kullan, işletim sistemini güncel tut ve başkaları ekranını görebilecekse kilit ekranı bildirimlerinin hassas hatırlatıcıları gösterip göstermediğini kontrol et.",
+            "İster yerel şifreli yedekler ister bulut telefon yedekleri kullanıyor ol, telefonunun yedek kopyaları nereye gönderdiğini ve bunların uçtan uca şifreli olup olmadığını anlamak için bir dakikanı ayır. Kopyaların nerede durduğunu bilmek kontrolün gerçekten sende kalmasını sağlar."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Kayıtlarını incelemek, dışa aktarmak ve silmek",
+          "paragraphs": [
+            "Verilerin her zaman taşınabilir ve silinebilir olmalıdır. Bir doktorla veya ebeyle döngü özeti paylaşmak istediğinde harici bir hizmete ham erişim vermek yerine tam olarak neyi göstereceğini veya dışa aktaracağını kendin seçebilirsin.",
+            "Yeni bir başlangıç yapmak ya da takibi bırakmaya karar vermek istersen Ayarlar üzerinden saklanan verilerini istediğin zaman temizleyebilir veya kalıcı olarak silebilirsin. Bedenin, ritmin ve kayıtların yalnızca sana aittir."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Döngü verilerin yerel öncelikli depolama sayesinde varsayılan olarak kendi cihazında kalır; Süvea'nın bulut hesabı veya bulut depolaması yoktur.",
+        "Kişisel sağlık kayıtların asla satılmaz, kiralanmaz veya reklam için kullanılmaz.",
+        "Kayıtlar telefonlarda her zaman şifrelidir, bilgisayarlarda parola belirlediğinde şifrelenir ve her cihazda isteğe bağlı parola kilidiyle korunur.",
+        "Kendi cihazların arasındaki isteğe bağlı senkronizasyonu sen yönetirsin ve Ayarlar'dan verilerini istediğin zaman inceleyebilir, dışa aktarabilir veya silebilirsin."
+      ]
+    },
+    "ru": {
+      "title": "Твои данные, твоя приватность",
+      "summary": "Записи о цикле и репродуктивном здоровье содержат глубоко личную информацию. Это приложение создано по принципу локального хранения, чтобы данные оставались на твоём устройстве под твоим контролем и никогда не продавались и не использовались для рекламы.",
+      "sections": [
+        {
+          "heading": "Почему данные о цикле заслуживают особой защиты",
+          "paragraphs": [
+            "Сведения о менструациях, симптомах, признаках фертильности, сексуальной жизни, контрацепции и настроении относятся к самым личным данным, которые человек может записывать. Многие популярные трекеры собирают эту информацию на удалённых серверах компаний, связывают её с личными аккаунтами и передают часть данных брокерам данных, рекламодателям или аналитическим платформам.",
+            "Приватность в вопросах менструального и репродуктивного здоровья вовсе не означает желание что-то скрывать. Это базовое право на телесную автономию, личную безопасность и контроль над тем, кто может видеть историю твоего здоровья."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Что локальный подход означает для тебя",
+          "paragraphs": [
+            "Это приложение построено по принципу локального хранения (local-first). По умолчанию всё, что ты отмечаешь, хранится прямо на твоём устройстве, а не загружается в облако компании. Тебе не нужно создавать аккаунт, указывать электронную почту или входить в систему, чтобы начать вести дневник.",
+            "Поскольку за твоими записями о здоровье не стоит рекламная бизнес-модель, история твоего цикла никогда не продаётся, не передаётся в аренду, не используется для профилирования под таргетированную рекламу и не собирается тайком для стороннего маркетинга. Твои записи хранятся на твоём устройстве, а не в корпоративной базе данных."
+          ],
+          "bullets": [
+            "Локальное хранение по умолчанию: твои записи находятся на твоём устройстве. У Süvea вообще нет облачного аккаунта и облачного хранилища.",
+            "Без рекламы и продажи данных: твои записи о здоровье никогда не передаются рекламодателям или брокерам данных.",
+            "Автоматическое шифрование на телефонах и необязательная парольная фраза, которая шифрует записи на компьютерах и блокирует приложение на любом устройстве.",
+            "Полное владение данными: просматривай, экспортируй или безвозвратно удаляй свои записи в Настройках в любой момент."
+          ]
+        },
+        {
+          "heading": "Шифрование, блокировка приложения и синхронизация по желанию",
+          "paragraphs": [
+            "Способ шифрования записей на устройстве зависит от того, чем ты пользуешься. На телефонах (Android и iPhone) записи всегда шифруются автоматически с помощью встроенного защищённого хранилища ключей телефона. Парольная фраза для этого не требуется. На компьютерах (Windows, macOS и Linux) записи хранятся без шифрования, пока ты не задашь парольную фразу, которая включает шифрование. Установка парольной фразы необязательна на любом устройстве, и она также блокирует приложение, чтобы человек с твоим разблокированным телефоном или компьютером не смог просто открыть твои записи. Когда парольная фраза задана, на телефоне приложение можно также разблокировать с помощью Face ID или отпечатка пальца; на компьютере используется только парольная фраза. Помни, что забытую парольную фразу невозможно сбросить.",
+            "Если ты решишь включить синхронизацию между своими устройствами, она создана исключительно для обмена между устройствами под твоим контролем со сквозной защитой, чтобы промежуточные узлы не могли прочитать твои записи. Если синхронизация выключена, всё остаётся строго на одном устройстве."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Простые привычки приватности, которые можно применить прямо сейчас",
+          "paragraphs": [
+            "Надёжная программа защищает тебя изнутри, а несколько простых привычек на устройстве делают эту защиту ещё крепче. Используй надёжный код блокировки экрана, своевременно обновляй операционную систему и проверь, не показывают ли уведомления на экране блокировки чувствительные напоминания, если экран могут увидеть посторонние.",
+            "Если ты пользуешься локальным зашифрованным резервным копированием или облачными резервными копиями телефона, удели минуту тому, чтобы разобраться, куда телефон отправляет копии и защищены ли они сквозным шифрованием. Знание того, где хранятся копии, даёт тебе настоящий контроль."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Просмотр, экспорт и удаление твоих записей",
+          "paragraphs": [
+            "Твои данные всегда должны оставаться переносимыми и удаляемыми. Когда ты захочешь поделиться сводкой цикла с врачом или акушеркой, ты можешь самостоятельно выбрать, что именно показать или экспортировать, вместо того чтобы отдавать прямой доступ стороннему сервису.",
+            "А если когда-нибудь захочется начать с чистого листа или перестать вести записи, в Настройках можно в любой момент очистить или безвозвратно удалить сохранённые данные. Твоё тело, твой ритм и твои записи принадлежат только тебе."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Твои данные о цикле по умолчанию остаются на твоём устройстве благодаря локальному хранению. У Süvea нет облачного аккаунта и облачного хранилища.",
+        "Твои личные записи о здоровье никогда не продаются, не сдаются в аренду и не используются для рекламы.",
+        "На телефонах записи всегда зашифрованы, на компьютерах шифруются после установки парольной фразы, а необязательная блокировка парольной фразой защищает вход в приложение на любом устройстве.",
+        "Ты управляешь синхронизацией между своими устройствами по желанию и можешь просматривать, экспортировать или удалять данные в любой момент в Настройках."
+      ]
+    }
+  }
+}

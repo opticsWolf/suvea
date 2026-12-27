@@ -1,0 +1,2 @@
+NSCameraUsageDescription = "Süvea kamerayı yalnızca iki cihazını bağlarken QR kodu taramak için kullanır ve hiçbir fotoğrafı kaydetmez ya da göndermez.";
+NSFaceIDUsageDescription = "Süvea, Face ID'yi yalnızca uygulamanın kilidini açmak için kullanır ve hiçbir yüz verisi almaz. Parolan her zaman çalışır.";

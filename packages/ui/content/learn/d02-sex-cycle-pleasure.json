@@ -1,0 +1,436 @@
+{
+  "id": "d02-sex-cycle-pleasure",
+  "section": "sexual_wellbeing",
+  "icon": "heart",
+  "triggers": [
+    "period_detail",
+    "insights"
+  ],
+  "disclaimer": "fertility_or_sexual_health",
+  "sources": [
+    "who",
+    "nhs",
+    "ama",
+    "cdc"
+  ],
+  "art": "scene-sex-pleasure",
+  "section_art": [
+    "spot-moon",
+    "spot-products",
+    "spot-condom",
+    "spot-candle",
+    "spot-support"
+  ],
+  "color": "o",
+  "locales": {
+    "en": {
+      "title": "Sex, your cycle and pleasure",
+      "summary": "Sex and solo pleasure are safe and normal at any point in your cycle, including during your period. Comfort, consent, reliable protection, and taking pain seriously are what matter most.",
+      "sections": [
+        {
+          "heading": "Sex at any phase, including your period",
+          "paragraphs": [
+            "There is no medically forbidden phase of your menstrual cycle for sex or masturbation. If you and your partner feel comfortable and enthusiastic, sex during a period is completely safe and can even bring welcome perks. Natural menstrual fluid adds extra lubrication, and orgasms release endorphins and oxytocin that ease period cramps and tension for many people.",
+            "At the same time, it is just as valid to skip sex when you feel bloated, crampy, tired, or simply not in the mood. Your preference is the only rule that counts."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Practical comfort tips for period sex",
+          "paragraphs": [
+            "If you want to have sex while bleeding and would rather not think about stains, a few simple tweaks keep things relaxed. Laying down a dark towel, trying shower sex, or keeping tissues and water nearby takes the awkwardness away. Remember to remove a tampon before vaginal penetration so it cannot get pushed deep into the vagina.",
+            "Some people also like using a disposable or reusable menstrual disc during penetrative sex because it sits high behind the pubic bone and collects blood cleanly, though it does not prevent pregnancy or STIs. Water-based or silicone lubricant is always a great friend during any phase, especially on drier luteal days or if you use condoms."
+          ],
+          "bullets": [
+            "Always remove tampons and menstrual cups before penetrative sex; menstrual discs are designed to sit higher if you prefer less mess.",
+            "Keep a dark towel handy or try a warm shower if you want easy cleanup.",
+            "Use plenty of lubricant whenever natural wetness feels lower, such as right after a period or before bleeding.",
+            "Check in with your body: cervical position shifts across the cycle, so deep angles that feel great one week may feel tender another."
+          ]
+        },
+        {
+          "heading": "Pregnancy and STI protection still matter during a period",
+          "paragraphs": [
+            "A common myth claims you cannot get pregnant from sex during your period. While the chance is lower during heavy early bleeding, pregnancy is still possible, especially if your cycles are short, your period lasts a week, or what looks like a period is actually mid-cycle spotting. Because sperm can survive up to 5 days, sex near the end of bleeding can overlap with early ovulation.",
+            "Period blood can also make certain sexually transmitted infections easier to pass between partners, and the cervix is slightly more open during bleeding. Using condoms protects against STIs and helps prevent pregnancy, while remembering that calendar or cycle timing alone is not reliable contraception. For reliable pregnancy prevention, use an effective contraceptive method or talk with a clinician."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Centering pleasure and knowing your body",
+          "paragraphs": [
+            "Pleasure is a healthy, meaningful part of human wellbeing, not a luxury or an afterthought. Most people with a clitoris need direct or indirect clitoral stimulation to orgasm, not just vaginal penetration, and arousal changes across the cycle as blood flow and sensitivity shift.",
+            "Whether you explore alone or with a partner, taking time to learn what feels good makes communication much easier. Notice how your sensitivity changes across your cycle so you can ask for gentler touch, slower warm-up, or different positions whenever you want."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Pain during sex is never something to just push through",
+          "paragraphs": [
+            "Sex should feel good, not painful. Occasional mild discomfort from dryness or rushing often improves with more foreplay, slower pacing, and generous lubricant. However, sharp, deep, burning, or repeated pain during or after sex, medically called dyspareunia, deserves real care.",
+            "Possible causes include pelvic floor muscle tension, vaginal infections, dryness from hormonal shifts, endometriosis, ovarian cysts, or fibroids, and all of them can be helped. Mention painful sex to a doctor, midwife, or pelvic floor physical therapist without embarrassment. This is general information, not personal medical advice."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Sex and solo pleasure are safe at any point in your cycle, including during a period, whenever you want them.",
+        "Pregnancy and STIs are still possible during period sex; use condoms for STI protection and a reliable method to prevent pregnancy.",
+        "Cervical height, natural lubrication, and sensitivity shift across the cycle, so adjusting positions and using lubricant helps.",
+        "Repeated pain during sex is not normal to endure; a doctor, midwife, or pelvic floor therapist can help find relief."
+      ],
+      "daily": [
+        { "section": 0, "text": "Sex during your period is completely safe if you want it, and orgasms release endorphins and oxytocin that ease period cramps for many people." },
+        { "section": 2, "text": "Pregnancy is still possible from sex during a period, especially with short cycles or long bleeds, because sperm can survive up to 5 days for early ovulation." },
+        { "section": 3, "text": "Most people with a clitoris need direct or indirect clitoral stimulation to orgasm, not just penetration. Sensitivity also often shifts across the cycle." }
+      ]
+    },
+    "de": {
+      "title": "Sex, dein Zyklus und Lust",
+      "summary": "Sex und Selbstbefriedigung sind in jeder Zyklusphase sicher und normal, auch während deiner Periode. Wichtig sind dein Wohlbefinden, Konsens, verlässlicher Schutz und dass du Schmerzen immer ernst nimmst.",
+      "sections": [
+        {
+          "heading": "Sex in jeder Phase, auch während der Periode",
+          "paragraphs": [
+            "Es gibt keine medizinisch verbotene Phase im Menstruationszyklus für Sex oder Selbstbefriedigung. Wenn du und deine Partnerperson Lust habt und euch wohlfühlt, ist Sex während der Periode vollkommen sicher und hat für manche sogar angenehme Nebeneffekte. Menstruationsflüssigkeit sorgt für zusätzliche Gleitfähigkeit, und Orgasmen schütten Endorphine und Oxytocin aus, die Periodenkrämpfe oft spürbar lindern.",
+            "Genauso in Ordnung ist es natürlich, während der Blutung keine Lust auf Sex zu haben, wenn du dich müde, aufgebläht oder empfindlich fühlst. Dein eigenes Wohlgefühl ist die einzige Regel."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Praktische Tipps für entspannten Sex während der Periode",
+          "paragraphs": [
+            "Wenn du während der Periode Sex haben möchtest und dir keine Gedanken über Flecken machen willst, helfen kleine Tricks. Ein dunkles Handtuch als Unterlage, Sex unter der Dusche oder griffbereite Tücher nehmen den Druck raus. Denk unbedingt daran, vor vaginaler Penetration einen Tampon zu entfernen, damit er nicht tief nach hinten geschoben wird.",
+            "Manche nutzen bei penetrativem Sex gern eine Menstruationsscheibe, die hoch hinter dem Schambein sitzt und das Blut sauber auffängt; sie schützt allerdings weder vor Schwangerschaft noch vor STIs. Gleitgel auf Wasser- oder Silikonbasis ist in jeder Zyklusphase eine großartige Unterstützung, besonders an trockeneren Tagen oder mit Kondomen."
+          ],
+          "bullets": [
+            "Entferne Tampons und Menstruationstassen immer vor vaginaler Penetration; nur Menstruationsscheiben sitzen dafür hoch genug.",
+            "Ein dunkles Handtuch oder eine warme Dusche machen das Aufräumen unkompliziert.",
+            "Nutze reichlich Gleitgel, wenn die natürliche Feuchtigkeit geringer ist, etwa kurz nach oder vor der Periode.",
+            "Achte auf dein Körpergefühl: Die Höhe des Muttermunds ändert sich im Zyklus, sodass tiefe Stellungen mal angenehm und mal empfindlich sein können."
+          ]
+        },
+        {
+          "heading": "Schutz vor Schwangerschaft und STIs gilt auch bei Periodensex",
+          "paragraphs": [
+            "Ein verbreiteter Mythos besagt, während der Periode könne man nicht schwanger werden. Zwar ist die Chance an den ersten starken Tagen geringer, doch eine Schwangerschaft bleibt möglich, besonders bei kurzen Zyklen, langen Blutungen oder wenn eine vermeintliche Periode eigentlich eine Zwischenblutung war. Da Spermien bis zu 5 Tage überleben, kann Sex gegen Ende der Blutung mit einem frühen Eisprung zusammenfallen.",
+            "Außerdem können manche sexuell übertragbaren Infektionen über Blut leichter übertragen werden, und der Muttermund ist während der Periode leicht geöffnet. Kondome schützen vor STIs und helfen gegen ungewollte Schwangerschaft. Denk daran, dass reine Kalender- oder Zyklustage keine sichere Verhütung sind; nutze zur sicheren Schwangerschaftsverhütung eine verlässliche Methode oder ärztliche Beratung."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Lust in den Mittelpunkt stellen",
+          "paragraphs": [
+            "Lust und Vergnügen sind ein gesunder, wichtiger Teil menschlichen Wohlbefindens und kein Luxus. Die meisten Menschen mit Klitoris brauchen direkte oder indirekte klitorale Stimulation für einen Orgasmus, nicht allein Penetration, und Empfindlichkeit sowie Durchblutung verändern sich im Laufe des Zyklus.",
+            "Dir Zeit zu nehmen, um herauszufinden, was sich gut anfühlt, allein oder zu zweit, macht offene Kommunikation viel leichter. Beobachte, wie sich dein Körpergefühl im Monat verändert, damit du dir ohne Scheu mehr Zeit, sanftere Berührung oder andere Positionen wünschen kannst."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Schmerzen beim Sex musst du niemals einfach aushalten",
+          "paragraphs": [
+            "Sex soll sich gut anfühlen und nicht wehtun. Gelegentliches leichtes Ziehen durch Trockenheit oder Eile bessert sich oft mit mehr Zeit für Erregung und reichlich Gleitgel. Wiederkehrende, stechende, tiefe oder brennende Schmerzen beim oder nach dem Sex verdienen jedoch echte medizinische Aufmerksamkeit.",
+            "Mögliche Ursachen sind ein verspannter Beckenboden, Infektionen, hormonelle Trockenheit, Endometriose, Eierstockzysten oder Myome, und für all das gibt es wirksame Hilfe. Sprich Schmerzen beim Sex offen bei einer Ärztin, einem Arzt, einer Hebamme oder in der Beckenbodentherapie an. Diese Informationen ersetzen keine persönliche ärztliche Beratung."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Sex und Selbstbefriedigung sind in jeder Zyklusphase sicher und normal, auch während der Periode.",
+        "Auch bei Periodensex sind Schwangerschaft und STIs möglich; nutze Kondome für STI-Schutz und eine verlässliche Methode zur Verhütung.",
+        "Muttermundhöhe, Feuchtigkeit und Empfindlichkeit schwanken im Zyklus; Gleitgel und angepasste Positionen erhöhen den Komfort.",
+        "Wiederkehrende Schmerzen beim Sex gehören abgeklärt und sind kein Zustand, den du hinnehmen musst."
+      ],
+      "daily": [
+        { "section": 0, "text": "Sex während der Periode ist völlig sicher, wenn du Lust hast. Orgasmen schütten Endorphine und Oxytocin aus, die Krämpfe oft spürbar lindern." },
+        { "section": 2, "text": "Auch bei Sex während der Periode ist eine Schwangerschaft möglich, besonders bei kurzen Zyklen, da Spermien bis zu 5 Tage bis zum Eisprung überleben." },
+        { "section": 3, "text": "Die meisten Menschen mit Klitoris brauchen direkte oder indirekte klitorale Stimulation für einen Orgasmus, nicht allein Penetration." }
+      ]
+    },
+    "it": {
+      "title": "Sesso, ciclo e piacere",
+      "summary": "Il sesso e il piacere in autonomia sono sicuri e normali in ogni momento del ciclo, anche durante le mestruazioni. Ciò che conta davvero sono comfort, consenso, protezioni affidabili e prendere sempre sul serio il dolore.",
+      "sections": [
+        {
+          "heading": "Sesso in qualsiasi fase, incluse le mestruazioni",
+          "paragraphs": [
+            "Non esiste alcuna fase del ciclo mestruale vietata dal punto di vista medico per il sesso o la masturbazione. Se tu e il partner vi sentite a vostro agio ed entusiasti, fare sesso durante le mestruazioni è del tutto sicuro e può portare persino benefici graditi. Il fluido mestruale aggiunge lubrificazione naturale, e gli orgasmi rilasciano endorfine e ossitocina che per molte persone attenuano crampi e tensioni.",
+            "Allo stesso tempo, è altrettanto valido saltare il sesso quando avverti gonfiore, crampi, stanchezza o semplicemente non ne hai voglia. La tua preferenza è l'unica regola che conta."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Consigli pratici per vivere bene il sesso con le mestruazioni",
+          "paragraphs": [
+            "Se hai voglia di fare sesso durante il flusso ma preferisci non pensare alle macchie, pochi accorgimenti mantengono tutto rilassato. Stendere un asciugamano scuro, provare sotto la doccia o tenere fazzoletti e acqua a portata di mano elimina l'imbarazzo. Ricorda di togliere sempre il tampone prima della penetrazione vaginale per evitare che venga spinto in profondità.",
+            "Alcune persone scelgono anche un disco mestruale monouso o riutilizzabile durante il sesso penetrativo, perché si posiziona in alto dietro l'osso pubico e raccoglie il sangue in modo pulito, pur non prevenendo gravidanze né IST. Un lubrificante a base d'acqua o silicone è sempre un ottimo alleato in qualsiasi fase, specialmente nei giorni luteali più asciutti o insieme ai preservativi."
+          ],
+          "bullets": [
+            "Rimuovi sempre tamponi e coppette mestruali prima del sesso penetrativo; i dischi mestruali sono progettati per posizionarsi più in alto se desideri meno macchie.",
+            "Tieni a portata di mano un asciugamano scuro o prova una doccia calda per una pulizia semplice.",
+            "Usa abbondante lubrificante quando la lubrificazione naturale è minore, come subito dopo o prima del flusso.",
+            "Ascolta il tuo corpo: l'altezza della cervice varia lungo il ciclo, quindi angolazioni profonde piacevoli in una settimana possono risultare sensibili in un'altra."
+          ]
+        },
+        {
+          "heading": "Protezione da gravidanza e IST conta anche durante le mestruazioni",
+          "paragraphs": [
+            "Un mito diffuso sostiene che non si possa iniziare una gravidanza facendo sesso durante le mestruazioni. Anche se la probabilità è più bassa nei primi giorni di flusso intenso, una gravidanza resta possibile, specialmente se hai cicli brevi, mestruazioni di una settimana o se quello che sembra flusso è in realtà spotting di metà ciclo. Poiché gli spermatozoi sopravvivono fino a 5 giorni, un rapporto verso fine flusso può coincidere con un'ovulazione precoce.",
+            "Inoltre il sangue mestruale può rendere più facile il passaggio di alcune infezioni sessualmente trasmissibili tra partner, e durante il flusso la cervice è leggermente più aperta. I preservativi proteggono dalle IST e aiutano a evitare gravidanze, ricordando che il solo calendario o momento del ciclo non è una contraccezione affidabile. Per una prevenzione sicura usa un metodo contraccettivo efficace o confrontati con un medico."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Mettere al centro il piacere e conoscere il tuo corpo",
+          "paragraphs": [
+            "Il piacere è una parte sana e importante del benessere umano, non un lusso né un dettaglio secondario. La maggior parte delle persone con clitoride ha bisogno di stimolazione clitoridea diretta o indiretta per raggiungere l'orgasmo, non solo della penetrazione vaginale, e l'eccitazione varia lungo il ciclo insieme ad afflusso sanguigno e sensibilità.",
+            "Prenderti tempo per scoprire cosa ti dà piacere, per conto tuo o con un partner, rende molto più facile comunicarlo. Nota come cambia la tua sensibilità lungo il ciclo, così da poter chiedere tocchi più delicati, preliminari più lenti o posizioni diverse ogni volta che vuoi."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Il dolore durante il sesso non va mai sopportato",
+          "paragraphs": [
+            "Il sesso dovrebbe dare piacere, non fare male. Un fastidio occasionale e leggero dovuto a secchezza o fretta migliora spesso con più preliminari, ritmi più lenti e generoso lubrificante. Un dolore acuto, profondo, bruciante o ripetuto durante o dopo il sesso, chiamato in medicina dispareunia, merita invece attenzione concreta.",
+            "Le cause possibili comprendono tensione del pavimento pelvico, infezioni vaginali, secchezza da variazioni ormonali, endometriosi, cisti ovariche o fibromi, e tutte possono essere affrontate. Parla del dolore durante il sesso con un medico, un'ostetrica o un fisioterapista del pavimento pelvico senza imbarazzo. Queste sono informazioni generali, non un parere medico personale."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Il sesso e il piacere in autonomia sono sicuri in qualsiasi fase del ciclo, incluse le mestruazioni, ogni volta che ne hai voglia.",
+        "Gravidanza e IST restano possibili anche durante il sesso con le mestruazioni: usa preservativi contro le IST e un metodo affidabile per evitare gravidanze.",
+        "Altezza della cervice, lubrificazione naturale e sensibilità cambiano durante il ciclo, quindi adattare le posizioni e usare lubrificante aiuta molto.",
+        "Il dolore ripetuto durante il sesso non è normale da sopportare: un medico, un'ostetrica o un fisioterapista del pavimento pelvico possono aiutarti a trovare sollievo."
+      ]
+    },
+    "es": {
+      "title": "Sexo, tu ciclo y el placer",
+      "summary": "El sexo y el placer a solas son seguros y normales en cualquier momento del ciclo, incluido durante el periodo. Lo que más importa son tu comodidad, el consentimiento, la protección fiable y tomar el dolor en serio.",
+      "sections": [
+        {
+          "heading": "Sexo en cualquier fase, incluido tu periodo",
+          "paragraphs": [
+            "No existe ninguna fase médicamente prohibida del ciclo menstrual para tener sexo o masturbarte. Si tú y tu pareja se sienten a gusto y con ganas, el sexo durante el periodo es completamente seguro e incluso puede traer ventajas agradables. El fluido menstrual natural añade lubricación extra, y los orgasmos liberan endorfinas y oxitocina que alivian los cólicos y la tensión para muchas personas.",
+            "Al mismo tiempo, es igual de válido pasar del sexo cuando sientes hinchazón, cólicos, cansancio o simplemente no te apetece. Tu preferencia es la única regla que cuenta."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Consejos prácticos de comodidad para el sexo durante el periodo",
+          "paragraphs": [
+            "Si quieres tener sexo mientras sangras y prefieres no pensar en manchas, unos pocos ajustes sencillos mantienen el ambiente relajado. Poner una toalla oscura debajo, probar el sexo en la ducha o tener pañuelos y agua cerca quita cualquier incomodidad. Recuerda retirar un tampón antes de la penetración vaginal para que no se empuje hacia el fondo de la vagina.",
+            "Algunas personas también disfrutan usando un disco menstrual desechable o reutilizable durante el sexo con penetración porque se ubica arriba, detrás del hueso púbico, y recoge la sangre de forma limpia, aunque no previene embarazos ni ITS. El lubricante a base de agua o silicona es siempre un gran aliado en cualquier fase, sobre todo en días lúteos más secos o si usas preservativos."
+          ],
+          "bullets": [
+            "Retira siempre los tampones y copas menstruales antes del sexo con penetración; los discos menstruales están diseñados para quedar más arriba si prefieres menos manchas.",
+            "Ten a mano una toalla oscura o prueba una ducha tibia si quieres limpiar fácilmente.",
+            "Usa abundante lubricante siempre que la humedad natural se note más baja, como justo después o antes del periodo.",
+            "Escucha tu cuerpo: la altura del cuello uterino cambia durante el ciclo, así que ángulos profundos que se sienten genial una semana pueden resultar sensibles en otra."
+          ]
+        },
+        {
+          "heading": "La protección contra embarazo e ITS sigue importando durante el periodo",
+          "paragraphs": [
+            "Un mito muy extendido afirma que no se puede producir un embarazo por sexo durante el periodo. Aunque la probabilidad es menor durante los primeros días de sangrado abundante, el embarazo sigue siendo posible, sobre todo si tus ciclos son cortos, tu periodo dura una semana o lo que parece un periodo es en realidad manchado de mitad de ciclo. Como los espermatozoides pueden sobrevivir hasta 5 días, el sexo cerca del final del sangrado puede coincidir con una ovulación temprana.",
+            "La sangre menstrual también puede facilitar la transmisión de ciertas infecciones de transmisión sexual entre parejas, y el cuello uterino está ligeramente más abierto durante el sangrado. Usar preservativos protege frente a las ITS y ayuda a prevenir embarazos, recordando siempre que el calendario o el momento del ciclo por sí solos no son anticoncepción fiable. Para prevenir un embarazo de forma fiable, utiliza un método anticonceptivo eficaz o habla con un profesional de la salud."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Poner el placer en el centro y conocer tu cuerpo",
+          "paragraphs": [
+            "El placer es una parte sana y valiosa del bienestar humano, no un lujo ni algo secundario. La mayoría de las personas con clítoris necesitan estimulación clitoriana directa o indirecta para llegar al orgasmo, no solo penetración vaginal, y la excitación cambia a lo largo del ciclo conforme varían el flujo sanguíneo y la sensibilidad.",
+            "Tanto si exploras a solas como en pareja, tomarte tiempo para descubrir qué se siente bien hace la comunicación mucho más fácil. Fíjate en cómo cambia tu sensibilidad durante el ciclo para pedir caricias más suaves, un calentamiento más lento o distintas posturas cuando lo desees."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "El dolor durante el sexo nunca es algo que debas aguantar",
+          "paragraphs": [
+            "El sexo debe sentirse bien, no doler. Una molestia leve y puntual por sequedad o prisas suele mejorar con más juegos previos, un ritmo más pausado y abundante lubricante. Sin embargo, el dolor agudo, profundo, punzante, con ardor o repetido durante o después del sexo, llamado médicamente dispareunia, merece atención real.",
+            "Entre las posibles causas están la tensión muscular del suelo pélvico, infecciones vaginales, sequedad por cambios hormonales, endometriosis, quistes ováricos o miomas, y todas tienen ayuda eficaz. Comenta el dolor durante el sexo con un profesional médico, una matrona o un fisioterapeuta de suelo pélvico sin vergüenza. Esta es información general, no consejo médico personal."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "El sexo y el placer a solas son seguros en cualquier momento del ciclo, incluido el periodo, siempre que te apetezca.",
+        "El embarazo y las ITS siguen siendo posibles durante el sexo menstrual; usa preservativos para protegerte de ITS y un método fiable para evitar un embarazo.",
+        "La altura del cuello uterino, la lubricación natural y la sensibilidad cambian durante el ciclo, así que adaptar las posturas y usar lubricante ayuda.",
+        "El dolor repetido durante el sexo no es normal ni hay que aguantarlo; un profesional médico, una matrona o un fisioterapeuta de suelo pélvico puede ayudarte a encontrar alivio."
+      ]
+    },
+    "fr": {
+      "title": "Sexualité, cycle et plaisir",
+      "summary": "Les rapports sexuels et le plaisir en solo sont sûrs et normaux à tout moment du cycle, y compris pendant les règles. Le confort, le consentement, une protection fiable et la prise au sérieux de la douleur sont ce qui compte le plus.",
+      "sections": [
+        {
+          "heading": "Avoir des rapports à n’importe quelle phase, y compris pendant les règles",
+          "paragraphs": [
+            "Aucune phase du cycle menstruel n’est médicalement interdite au sexe ou à la masturbation. Si toi et ton partenaire êtes à l’aise et enthousiastes, les rapports pendant les règles sont tout à fait sûrs et offrent même parfois des avantages bienvenus. Le flux menstruel ajoute une lubrification naturelle, et les orgasmes libèrent des endorphines et de l’ocytocine qui soulagent souvent les crampes et les tensions.",
+            "À l’inverse, il est tout aussi légitime de ne pas en avoir envie quand tu te sens ballonné, fatigué, sensible ou simplement pas d’humeur. Ton ressenti est la seule règle qui compte."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Conseils pratiques pour le confort pendant les règles",
+          "paragraphs": [
+            "Si tu as envie de rapports pendant tes règles sans vouloir t’inquiéter des taches, quelques gestes simples gardent le moment détendu. Poser une serviette foncée, essayer sous la douche ou garder des mouchoirs et de l’eau à portée de main enlève toute gêne. Pense toujours à retirer un tampon avant une pénétration vaginale pour éviter qu’il ne soit poussé au fond du vagin.",
+            "Certaines personnes apprécient aussi un disque menstruel jetable ou réutilisable pendant la pénétration, car il se loge haut derrière l’os pubien et recueille le flux proprement, même s’il ne protège ni contre la grossesse ni contre les IST. Un lubrifiant à base d’eau ou de silicone reste un excellent allié à toute phase, notamment les jours plus secs de la phase lutéale ou avec des préservatifs."
+          ],
+          "bullets": [
+            "Retire toujours les tampons et les coupes menstruelles avant une pénétration vaginale ; seuls les disques menstruels se placent assez haut si tu préfères limiter le flux.",
+            "Garde une serviette foncée à portée de main ou tente une douche chaude pour un nettoyage facile.",
+            "Utilise généreusement du lubrifiant quand la lubrification naturelle est plus faible, par exemple juste après ou avant les règles.",
+            "Écoute ton corps : la hauteur du col de l’utérus varie au fil du cycle, si bien que des positions profondes très agréables une semaine peuvent être sensibles une autre."
+          ]
+        },
+        {
+          "heading": "La protection contre la grossesse et les IST reste importante pendant les règles",
+          "paragraphs": [
+            "Une idée reçue courante prétend qu’il est impossible de démarrer une grossesse pendant les règles. Même si le risque est plus faible durant les premiers jours de flux abondant, une grossesse reste possible, en particulier si tes cycles sont courts, si tes règles durent une semaine ou si ce qui ressemble à des règles est en fait un spotting de milieu de cycle. Comme les spermatozoïdes peuvent survivre jusqu’à 5 jours, un rapport en fin de règles peut coïncider avec une ovulation précoce.",
+            "Le sang menstruel peut également faciliter la transmission de certaines infections sexuellement transmissibles entre partenaires, et le col de l’utérus est légèrement plus ouvert pendant les saignements. Utiliser des préservatifs protège contre les IST et aide à éviter une grossesse, tout en gardant à l’esprit que le calendrier ou le moment du cycle seuls ne sont pas une contraception fiable. Pour éviter une grossesse de façon sûre, utilise une méthode contraceptive efficace ou parle-en à un professionnel de santé."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Mettre le plaisir au centre et connaître son corps",
+          "paragraphs": [
+            "Le plaisir fait partie intégrante du bien-être humain ; ce n’est ni un luxe ni un détail secondaire. La plupart des personnes ayant un clitoris ont besoin d’une stimulation clitoridienne directe ou indirecte pour atteindre l’orgasme, pas uniquement d’une pénétration vaginale, et l’excitation évolue au fil du cycle avec l’afflux sanguin et la sensibilité.",
+            "Prendre le temps d’explorer ce qui te fait du bien, seul ou avec un partenaire, rend la communication beaucoup plus simple. Remarque comment ta sensibilité change durant le mois afin de pouvoir demander des gestes plus doux, un rythme plus lent ou d’autres positions dès que tu en as envie."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "La douleur pendant le sexe ne doit jamais être subie",
+          "paragraphs": [
+            "Le sexe doit procurer du plaisir, pas de la douleur. Un léger inconfort ponctuel dû à un manque de lubrification ou à la précipitation s’améliore souvent avec davantage de préliminaires, un rythme plus doux et beaucoup de lubrifiant. En revanche, une douleur vive, profonde, brûlante ou répétée pendant ou après les rapports, appelée dyspareunie en médecine, mérite une vraie prise en charge.",
+            "Les causes possibles incluent des tensions des muscles du périnée, des infections vaginales, une sécheresse hormonale, l’endométriose, des kystes ovariens ou des fibromes, et toutes peuvent être soulagées. Parle de rapports douloureux à un médecin, une sage-femme ou un kinésithérapeute spécialisé en rééducation périnéale sans aucune gêne. Ces informations sont générales et ne remplacent pas un avis médical personnel."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Le sexe et le plaisir en solo sont sûrs à tout moment du cycle, y compris pendant les règles, dès lors que tu en as envie.",
+        "Une grossesse et des IST restent possibles pendant les règles : utilise des préservatifs contre les IST et une contraception fiable pour éviter une grossesse.",
+        "La hauteur du col, la lubrification naturelle et la sensibilité changent au fil du cycle ; adapter les positions et utiliser du lubrifiant améliore le confort.",
+        "Des douleurs répétées pendant les rapports ne sont jamais normales à subir : un médecin, une sage-femme ou un spécialiste du périnée peut t’aider à trouver un soulagement."
+      ]
+    },
+    "tr": {
+      "title": "Cinsellik, döngün ve haz",
+      "summary": "Seks ve tek başına haz almak, regl dönemini de kapsayacak şekilde döngünün her anında güvenli ve normaldir. En önemli olanlar konfor, rıza, güvenilir korunma ve ağrıyı ciddiye almaktır.",
+      "sections": [
+        {
+          "heading": "Regl dönemi dâhil her fazda seks",
+          "paragraphs": [
+            "Adet döngünün seks veya mastürbasyon için tıbben yasak olan hiçbir fazı yoktur. Sen ve partnerin rahat ve istekli hissediyorsanız regl sırasında seks yapmak tamamen güvenlidir, hatta hoş artıları bile olabilir. Doğal regl sıvısı ekstra kayganlık sağlar ve orgazmlar birçok kişide regl kramplarını ve gerginliği hafifleten endorfin ile oksitosin salgılar.",
+            "Aynı zamanda kendini şişkin, kramplı, yorgun veya sadece havanda değil hissediyorsan seksi pas geçmek de bir o kadar geçerlidir. Geçerli olan tek kural senin tercihindir."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Regl sırasında seks için pratik konfor ipuçları",
+          "paragraphs": [
+            "Kanarken seks yapmak istiyor ama lekeleri düşünmek istemiyorsan birkaç basit dokunuş ortamı rahat tutar. Altına koyu renkli bir havlu sermek, duşta seksi denemek veya yakınında peçete ve su bulundurmak çekingenliği ortadan kaldırır. Vajinal penetrasyon öncesinde tamponu çıkarmayı unutma; aksi hâlde vajinanın derinliklerine itilebilir.",
+            "Bazı kişiler penetratif seks sırasında kasık kemiğinin arkasına yüksekçe yerleşip kanı temizce topladığı için tek kullanımlık veya yeniden kullanılabilir regl diski kullanmayı da sever; ancak diskin gebeliği veya cinsel yolla bulaşan enfeksiyonları önlemediğini unutma. Su bazlı veya silikon kayganlaştırıcı ise özellikle daha kuru luteal günlerde ya da prezervatif kullanırken her fazda harika bir yardımcıdır."
+          ],
+          "bullets": [
+            "Penetratif seks öncesinde tamponları ve regl kaplarını her zaman çıkar; daha az bulaşma istersen regl diskleri daha yukarıda duracak şekilde tasarlanmıştır.",
+            "Kolay temizlik istersen elinin altında koyu renkli bir havlu bulundur veya sıcak bir duş dene.",
+            "Reglden hemen sonra veya kanama öncesi gibi doğal ıslaklığın azaldığı zamanlarda bolca kayganlaştırıcı kullan.",
+            "Bedenini dinle: rahim ağzının konumu döngü boyunca değişir, bu yüzden bir hafta harika hissettiren derin açılar başka bir hafta hassas gelebilir."
+          ]
+        },
+        {
+          "heading": "Regl sırasında gebelik ve enfeksiyon koruması yine önemlidir",
+          "paragraphs": [
+            "Yaygın bir mit regl sırasında seks yaparak hamile kalınamayacağını söyler. İlk yoğun kanama günlerinde olasılık daha düşük olsa da gebelik hâlâ mümkündür; özellikle döngülerin kısaysa, reglin bir hafta sürüyorsa veya regl sandığın şey aslında döngü ortası lekelenmesiyse. Spermler 5 güne kadar yaşayabildiği için kanamanın sonlarına doğru yapılan seks erken bir yumurtlamayla çakışabilir.",
+            "Regl kanı bazı cinsel yolla bulaşan enfeksiyonların partnerler arasında geçişini de kolaylaştırabilir ve kanama sırasında rahim ağzı biraz daha açıktır. Prezervatif kullanmak enfeksiyonlara karşı koruma sağlar ve gebeliği önlemeye yardımcı olur; takvim veya döngü zamanlamasının tek başına güvenilir bir korunma olmadığını da aklında tut. Güvenilir gebelikten korunma için etkili bir korunma yöntemi kullan veya bir sağlık uzmanıyla konuş."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Hazzı merkeze almak ve bedenini tanımak",
+          "paragraphs": [
+            "Haz, bir lüks ya da sonradan düşünülecek bir detay değil, insan iyi oluşunun sağlıklı ve anlamlı bir parçasıdır. Klitorisi olan kişilerin çoğu orgazm olmak için yalnızca vajinal penetrasyona değil, doğrudan veya dolaylı klitoral uyarılmaya ihtiyaç duyar; kan akışı ve duyarlılık değiştikçe uyarılma da döngü boyunca farklılaşır.",
+            "Tek başına ya da bir partnerle neyin iyi hissettirdiğini keşfetmeye zaman ayırmak iletişimi çok kolaylaştırır. Hassasiyetinin döngü boyunca nasıl değiştiğini fark et ki istediğin zaman daha yumuşak dokunuş, daha yavaş bir ısınma veya farklı pozisyonlar isteyebilesin."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Seks sırasındaki ağrı asla katlanılması gereken bir şey değildir",
+          "paragraphs": [
+            "Seks acı verici değil, iyi hissettirici olmalıdır. Kuruluktan veya acele etmekten kaynaklanan ara sıra hafif rahatsızlıklar genellikle daha uzun ön sevişme, daha yavaş tempo ve bol kayganlaştırıcıyla düzelir. Ancak seks sırasında veya sonrasında yaşanan ve tıpta disparoni olarak adlandırılan keskin, derin, yakıcı veya tekrarlayan ağrı gerçek bir bakımı hak eder.",
+            "Olası nedenler arasında pelvik taban kas gerginliği, vajinal enfeksiyonlar, hormonal değişimlere bağlı kuruluk, endometriozis, yumurtalık kistleri veya miyomlar yer alır ve hepsi için yardım mümkündür. Ağrılı seksi çekinmeden bir doktora, ebeye veya pelvik taban fizyoterapistine anlat. Bu yazı genel bilgilendirmedir, kişisel tıbbi tavsiye değildir."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Seks ve tek başına haz almak, sen istediğin sürece regl dönemi dâhil döngünün her anında güvenlidir.",
+        "Regl sırasındaki sekste de gebelik ve cinsel yolla bulaşan enfeksiyonlar mümkündür; enfeksiyon koruması için prezervatif, gebelikten korunmak için güvenilir bir yöntem kullan.",
+        "Rahim ağzı yüksekliği, doğal kayganlık ve hassasiyet döngü boyunca değişir; pozisyonları uyarlamak ve kayganlaştırıcı kullanmak rahatlık sağlar.",
+        "Seks sırasında tekrarlayan ağrı katlanman gereken normal bir durum değildir; bir doktor, ebe veya pelvik taban terapisti rahatlama bulmana yardımcı olabilir."
+      ]
+    },
+    "ru": {
+      "title": "Секс, твой цикл и удовольствие",
+      "summary": "Секс и самоудовлетворение безопасны и естественны в любой день цикла, включая менструацию. Прежде всего важны твой комфорт, согласие, надёжная защита и внимательное отношение к любой боли.",
+      "sections": [
+        {
+          "heading": "Секс в любую фазу, включая менструацию",
+          "paragraphs": [
+            "С медицинской точки зрения в менструальном цикле нет запретных дней для секса или мастурбации. Если тебе и твоему партнёру комфортно и хочется близости, секс во время месячных полностью безопасен и даже может приносить приятные плюсы. Естественные выделения добавляют смазки, а оргазмы стимулируют выброс эндорфинов и окситоцина, которые многим помогают облегчить спазмы и напряжение.",
+            "В то же время совершенно нормально отказаться от секса, если ты чувствуешь вздутие, спазмы, усталость или просто не в настроении. Значение имеют только твоё желание и комфорт."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Практические советы для комфортного секса во время месячных",
+          "paragraphs": [
+            "Если хочется секса во время кровотечения, но не хочется переживать из-за пятен, пара простых мелочей поможет расслабиться. Тёмное полотенце, секс в душе или салфетки и вода под рукой сразу убирают неловкость. Обязательно вынь тампон перед вагинальным проникновением, чтобы он не протолкнулся глубоко внутрь влагалища.",
+            "Некоторым людям также нравится использовать одноразовый или многоразовый менструальный диск во время проникающего секса, потому что он располагается высоко за лобковой костью и аккуратно собирает кровь, хотя не защищает от беременности и ИППП. Смазка на водной или силиконовой основе отлично помогает в любой фазе, особенно в более сухие лютеиновые дни или при использовании презервативов."
+          ],
+          "bullets": [
+            "Всегда удаляй тампоны и менструальные чаши перед проникающим сексом; только менструальные диски рассчитаны на более высокое положение, если хочется меньше следов.",
+            "Держи под рукой тёмное полотенце или попробуй тёплый душ для простоты и спокойствия.",
+            "Используй достаточно лубриканта всегда, когда естественной смазки меньше, например сразу после менструации или перед её началом.",
+            "Прислушивайся к ощущениям тела: высота шейки матки меняется в течение цикла, поэтому глубокие позы, приятные на одной неделе, могут казаться чувствительными на другой."
+          ]
+        },
+        {
+          "heading": "Защита от беременности и ИППП важна и во время месячных",
+          "paragraphs": [
+            "Распространённый миф утверждает, что во время менструации невозможно забеременеть. Хотя в первые обильные дни вероятность ниже, беременность всё равно возможна, особенно если у тебя короткий цикл, месячные идут целую неделю или то, что кажется менструацией, на деле является кровотечением в середине цикла. Поскольку сперматозоиды способны жить до 5 дней, секс ближе к концу кровотечения может совпасть с ранней овуляцией.",
+            "Кроме того, менструальная кровь может облегчать передачу некоторых инфекций, передающихся половым путём, а шейка матки во время кровотечения слегка приоткрыта. Презервативы защищают от ИППП и помогают предотвратить беременность, при этом стоит помнить, что календарный расчёт и фазы цикла сами по себе не являются надёжной контрацепцией. Для надёжного предотвращения беременности используй проверенный метод контрацепции или проконсультируйся со специалистом."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Удовольствие в центре внимания и знание своего тела",
+          "paragraphs": [
+            "Удовольствие естественно и важно для благополучия человека; это не роскошь и не второстепенная деталь. Большинству людей с клитором для оргазма нужна прямая или непрямая стимуляция клитора, а не одно лишь вагинальное проникновение, причём возбудимость меняется в течение цикла вместе с кровотоком и чувствительностью.",
+            "Когда ты наедине с собой или вместе с партнёром изучаешь, что приятно твоему телу, говорить о желаниях становится гораздо проще. Замечай, как меняется чувствительность в разные недели цикла, чтобы спокойно просить более мягких прикосновений, более медленного темпа или других поз."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Боль во время секса никогда не нужно просто терпеть",
+          "paragraphs": [
+            "Секс должен приносить удовольствие, а не боль. Случайный лёгкий дискомфорт из-за сухости или спешки часто исчезает при более долгой прелюдии, спокойном темпе и достаточном количестве смазки. Однако резкая, глубокая, жгучая или повторяющаяся боль во время или после секса, которую в медицине называют диспареунией, требует внимательной помощи.",
+            "К возможным причинам относятся напряжение мышц тазового дна, вагинальные инфекции, сухость из-за гормональных колебаний, эндометриоз, кисты яичников или миомы, и со всем этим можно помочь. Без стеснения расскажи о боли при сексе врачу, акушерке или физиотерапевту по тазовому дну. Это общая информация, а не индивидуальный медицинский совет."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Секс и самоудовлетворение безопасны в любой день цикла, включая менструацию, когда тебе этого хочется.",
+        "Беременность и ИППП всё равно возможны во время секса при месячных; используй презервативы для защиты от ИППП и надёжный метод контрацепции от беременности.",
+        "Высота шейки матки, естественная смазка и чувствительность меняются в течение цикла, поэтому выбор поз и лубрикант повышают комфорт.",
+        "Повторяющуюся боль во время секса не нужно терпеть как норму; врач, акушерка или специалист по тазовому дну помогут найти решение."
+      ]
+    }
+  }
+}

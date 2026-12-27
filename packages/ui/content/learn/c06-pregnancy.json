@@ -1,0 +1,502 @@
+{
+  "id": "c06-pregnancy",
+  "section": "health",
+  "icon": "heart",
+  "triggers": [
+    "insights"
+  ],
+  "disclaimer": "health_facts",
+  "quiet": true,
+  "sources": [
+    "nhs",
+    "acog"
+  ],
+  "art": "scene-pregnancy",
+  "section_art": [
+    "spot-calendar",
+    "spot-petals",
+    "spot-care",
+    "spot-call",
+    "spot-recovery",
+    "spot-lock"
+  ],
+  "color": "l",
+  "locales": {
+    "en": {
+      "title": "Pregnancy: weeks, care, and your cycle",
+      "summary": "Clear, calm facts on how pregnancy weeks and due dates are counted, common changes, warning signs to get checked, and how your cycle returns once a pregnancy ends.",
+      "sections": [
+        {
+          "heading": "How weeks and due dates work",
+          "paragraphs": [
+            "Because the exact day of fertilization is rarely known, pregnancy is counted from the first day of the last menstrual period. By this count, an average pregnancy lasts 280 days, or 40 weeks, which includes roughly two weeks before conception actually happened. Clinics write this as completed weeks plus days: “14 + 2” means 14 completed weeks and 2 days.",
+            "An early ultrasound scan in the first trimester gives a more accurate estimate of gestational age and can refine the due date. Only about 1 in 20 births happen on the exact estimated due date; a typical pregnancy lasts between 37 and 42 weeks, and most births take place within two weeks before or after the date. Once a pregnancy goes past 40 weeks, a doctor or midwife schedules closer check-ups and discusses next steps around 41 to 42 weeks."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Common changes across pregnancy",
+          "paragraphs": [
+            "During pregnancy, periods stop while the uterine lining stays in place. Early physical signs often begin around weeks 4 to 6 and can include pronounced tiredness, sore or tender breasts, needing to pee more often, and nausea. Every pregnancy feels different, though, and having few or mild symptoms is also common.",
+            "Later on, mild stretching aches in the lower belly or pelvis are frequent as the uterus grows and usually settle with rest. Fetal movements are typically first felt between 16 and 24 weeks (sometimes after 20 weeks in a first pregnancy), starting as gentle fluttering before becoming clearer kicks. Emotions vary just as widely as physical signs: excitement, worry, ambivalence, or feeling calm are all normal."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Medical care and folic acid",
+          "paragraphs": [
+            "Connecting early with a doctor or midwife gives you access to routine check-ups, such as blood pressure and urine checks, blood tests, and ultrasound scans, as well as a safe space to review regular medicines, vaccinations, or any questions. If you are unsure whether you want to continue a pregnancy, a doctor, midwife, or neutral counseling service can talk through all options without pressure; you can also read “Abortion: clear, factual information”.",
+            "Taking 400 micrograms of folic acid every day, ideally starting before pregnancy and continuing through the first 12 weeks, helps protect early brain and spine development. Some people need a higher prescribed dose, so ask a doctor or midwife what fits your health history, and check with them before starting other supplements such as vitamin D or iron."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "When to get medical help",
+          "paragraphs": [
+            "Many aches and changes in pregnancy are harmless, and getting checked early helps keep small problems from becoming serious. For the right-away signs below, call your emergency number, hospital, or maternity unit immediately. Do not wait until the next day and do not drive yourself. For the other signs, contact a doctor or midwife promptly:"
+          ],
+          "bullets": [
+            "Right away: vaginal bleeding as heavy as a period or heavier, or any bleeding with strong belly or shoulder pain, dizziness, or fainting.",
+            "Right away: strong or persistent belly pain that does not ease with rest, or sudden breathlessness or chest pain.",
+            "Right away: a severe headache that does not go away, sudden vision problems (blurring or flashing lights), or sudden swelling of the face, hands, legs, or feet.",
+            "Right away: fluid leaking or a sudden gush of liquid from the vagina (use a sanitary pad rather than a tampon so a clinician can check it).",
+            "Right away: fetal movements that are less than usual, stop, or change from their usual pattern. Contact your midwife or maternity unit immediately.",
+            "Promptly: any lighter vaginal bleeding or spotting during pregnancy. Even if painless, always have it checked by a doctor or midwife.",
+            "Promptly: a high temperature (38 °C / 100.4 °F or above) or chills, or if you have not felt any fetal movements by 24 weeks."
+          ]
+        },
+        {
+          "heading": "After a pregnancy ends",
+          "paragraphs": [
+            "However a pregnancy ends, whether by birth, miscarriage, or abortion, bleeding afterwards is part of healing, not a regular menstrual period. After birth, discharge called lochia lasts several weeks (typically around 2 to 6 weeks); after a miscarriage, bleeding or spotting can last up to 2 weeks; after an abortion, bleeding can last from several days to a few weeks. Use pads rather than tampons while healing, and get urgent medical care right away for very heavy bleeding (soaking two or more large pads an hour for two hours in a row), large clots, dizziness, fainting, fever, foul-smelling discharge, or strong pain.",
+            "When menstrual periods return varies widely: after birth, as soon as 4 to 6 weeks (and usually within 3 months) if not breastfeeding, or much later with exclusive breastfeeding; after miscarriage, up to 8 weeks; after abortion, usually 4 to 6 weeks. You can get pregnant again before your first period returns: as early as 3 weeks after birth (even while breastfeeding), 2 weeks after an early miscarriage, or in rare cases around 10 days after an abortion. See “Your cycle across life stages” and “Abortion: clear, factual information” for more detail."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Tracking in Süvea and your privacy",
+          "paragraphs": [
+            "When you choose “I am pregnant”, Süvea shows completed weeks and days plus your estimated due date, calculated from your last period or replaced by the date from your doctor or midwife. Cycle forecasts and cycle reminders are paused, pregnancy never counts as a long cycle in Insights, and notifications never mention pregnancy.",
+            "If you mark in Settings that a pregnancy has ended, Süvea never asks why, keeps your entries, and does not count bleeding afterwards as a period until you say your period is back. What you log is always up to you; how your entries are protected is explained in “Your data, your privacy”. This article is general information, not personal medical advice."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Pregnancy is counted from the first day of the last period (40 weeks / 280 days), refined by early ultrasound; most births happen within two weeks before or after the estimated due date.",
+        "Daily folic acid (400 micrograms through week 12) and routine check-ups with a doctor or midwife support health in early and later pregnancy.",
+        "Always have any bleeding in pregnancy checked, and get immediate care for heavy bleeding, strong belly or shoulder pain, leaking fluid, fewer or changed fetal movements, severe headache, vision changes, sudden swelling, or chest pain.",
+        "After a pregnancy ends (by birth, miscarriage, or abortion), healing bleeding is not a period, very heavy bleeding or fever needs urgent care, and pregnancy is possible again before the first period returns."
+      ],
+      "daily": []
+    },
+    "de": {
+      "title": "Schwangerschaft: Wochen, Vorsorge und dein Zyklus",
+      "summary": "Ruhige, sachliche Informationen darüber, wie Schwangerschaftswochen und Geburtstermin gezählt werden, welche Veränderungen häufig sind, welche Warnzeichen wichtig sind und wie der Zyklus danach zurückkehrt.",
+      "sections": [
+        {
+          "heading": "Wie Wochen und Geburtstermin gezählt werden",
+          "paragraphs": [
+            "Weil der genaue Tag der Befruchtung selten bekannt ist, wird eine Schwangerschaft ab dem ersten Tag der letzten Periode gezählt. Nach dieser Zählweise dauert sie im Schnitt 280 Tage oder 40 Wochen. Darin sind rund zwei Wochen vor der eigentlichen Befruchtung enthalten. Im Mutterpass stehen vollendete Wochen plus Tage: „14 + 2“ bedeutet 14 vollendete Wochen und 2 Tage (also die laufende 15. Schwangerschaftswoche).",
+            "Eine frühe Ultraschalluntersuchung im ersten Drittel grenzt die Woche und den errechneten Termin genauer ein; bei Bedarf wird das Datum im Mutterpass angepasst. Nur wenige Geburten beginnen genau am errechneten Tag. Eine normale Schwangerschaft dauert etwa 37 bis 42 Wochen, und die meisten Geburten liegen innerhalb von zwei Wochen davor oder danach. Ist der Termin überschritten, planen Praxis oder Hebamme engere Kontrollen und besprechen ab der 42. Woche das weitere Vorgehen."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Häufige Veränderungen im Körper",
+          "paragraphs": [
+            "Während einer Schwangerschaft bleibt die Periode aus, weil die Gebärmutterschleimhaut bestehen bleibt. Frühe körperliche Zeichen beginnen oft rund um die 4. bis 6. Woche, etwa starke Müdigkeit, empfindliche Brüste, häufigerer Harndrang oder Übelkeit. Jede Schwangerschaft fühlt sich anders an, und auch wenige oder leichte Anzeichen sind ganz üblich.",
+            "Später treten häufig leichte, ziehende Schmerzen im Unterbauch oder Becken auf, die in Ruhe meist nachlassen. Erste Kindsbewegungen sind oft zwischen der 16. und 24. Woche spürbar (bei einer ersten Schwangerschaft manchmal erst nach der 20. Woche), anfangs als leichtes Flattern und später deutlicher. Genauso unterschiedlich sind die Gefühle: Vorfreude, Sorge, Unsicherheit oder Ruhe sind alle normal."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Vorsorge, Begleitung und Folsäure",
+          "paragraphs": [
+            "Eine frühe Begleitung durch eine ärztliche Praxis oder eine Hebamme bietet regelmäßige Untersuchungen wie Blutdruck- und Urinkontrollen, Bluttests und Ultraschall sowie Raum, um Medikamente, Impfungen und offene Fragen zu besprechen. Wenn du unsicher bist, ob du eine Schwangerschaft fortsetzen möchtest, beraten Praxen, Hebammen oder neutrale Beratungsstellen ergebnisoffen und ohne Druck; mehr dazu findest du im Artikel „Schwangerschaftsabbruch: sachliche Informationen“.",
+            "Empfohlen sind 400 Mikrogramm Folsäure pro Tag, am besten schon vor der Schwangerschaft und bis zum Ende der 12. Woche, um die frühe Entwicklung von Gehirn und Rückenmark zu unterstützen. Manche Menschen brauchen eine höhere ärztlich verordnete Dosis; kläre das und weitere Nährstoffe wie Vitamin D oder Eisen in deiner Praxis oder mit deiner Hebamme."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Wann du ärztliche Hilfe holen solltest",
+          "paragraphs": [
+            "Viele Beschwerden in der Schwangerschaft sind harmlos, und eine frühe Abklärung hilft, Risiken rechtzeitig zu erkennen. Bei den sofortigen Warnzeichen unten rufe ohne Warten den Notruf, eine Klinik oder deinen Kreißsaal an. Warte nicht bis zum nächsten Tag und fahre nicht selbst. Bei den weiteren Zeichen wende dich rasch an Praxis oder Hebamme:"
+          ],
+          "bullets": [
+            "Sofort: vaginale Blutung so stark wie eine Periode oder stärker, oder jede Blutung zusammen mit starken Bauch- oder Schulterschmerzen, Schwindel oder Ohnmacht.",
+            "Sofort: starke oder anhaltende Bauchschmerzen, die in Ruhe nicht nachlassen, sowie plötzliche Atemnot oder Brustschmerzen.",
+            "Sofort: starke, anhaltende Kopfschmerzen, plötzliche Sehstörungen (Verschwommensehen oder Lichtblitze) oder rasche Schwellungen an Gesicht, Händen, Beinen oder Füßen.",
+            "Sofort: Flüssigkeit, die aus der Vagina austritt oder plötzlich schwallartig abgeht (nutze eine Binde statt eines Tampons, damit sie beurteilt werden kann).",
+            "Sofort: Kindsbewegungen, die weniger sind als gewohnt, ausbleiben oder sich in ihrem gewohnten Muster ändern. Melde dich sofort bei deiner Hebamme oder in einer Klinik.",
+            "Rasch: jede leichtere vaginale Blutung oder Schmierblutung in der Schwangerschaft. Auch ohne Schmerzen immer in einer Praxis oder von einer Hebamme abklären lassen.",
+            "Rasch: Fieber ab 38 °C oder Schüttelfrost, oder wenn bis zur 24. Woche noch keine Kindsbewegungen spürbar waren."
+          ]
+        },
+        {
+          "heading": "Wenn eine Schwangerschaft endet",
+          "paragraphs": [
+            "Ganz gleich, wie eine Schwangerschaft endet, ob durch Geburt, Fehlgeburt oder Schwangerschaftsabbruch: Blutungen danach gehören zur Heilung und sind noch keine reguläre Periode. Nach einer Geburt dauert der Wochenfluss meist einige Wochen (im Schnitt rund sechs Wochen), nach einer Fehlgeburt halten Blutungen oft bis zu zwei Wochen an, nach einem Abbruch einige Tage bis wenige Wochen. Nutze während der Heilung Binden statt Tampons und hol sofort ärztliche Hilfe bei sehr starker Blutung (zwei oder mehr große Binden pro Stunde über zwei Stunden), großen Klümpchen, Schwindel, Ohnmacht, Fieber, unangenehm riechendem Ausfluss oder starken Schmerzen.",
+            "Wann die Periode zurückkehrt, ist sehr unterschiedlich: Ohne Stillen oft schon nach vier bis sechs Wochen und meist innerhalb von drei Monaten, bei vollem Stillen häufig erst deutlich später; nach einer Fehlgeburt kann es bis zu acht Wochen dauern, nach einem Abbruch meist vier bis sechs Wochen. Eine neue Schwangerschaft ist schon vor der ersten Periode möglich: bereits drei Wochen nach einer Geburt (auch beim Stillen), zwei Wochen nach einer frühen Fehlgeburt oder vereinzelt ab etwa zehn Tagen nach einem Abbruch. Mehr dazu steht in „Dein Zyklus in verschiedenen Lebensphasen“ und „Schwangerschaftsabbruch: sachliche Informationen“."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Einträge in Süvea und deine Privatsphäre",
+          "paragraphs": [
+            "Wenn du „Ich bin schwanger“ auswählst, zeigt Süvea die vollendeten Wochen und Tage sowie den errechneten Termin, ab der letzten Periode berechnet oder ersetzt durch das Datum von Praxis oder Hebamme. Zyklus-Vorhersagen und Erinnerungen sind pausiert, die Schwangerschaft zählt in den Einblicken nie als langer Zyklus, und Mitteilungen erwähnen keine Schwangerschaft.",
+            "Wenn du in den Einstellungen angibst, dass die Schwangerschaft beendet ist, fragt Süvea nie nach dem Grund, behält alle Einträge und zählt Blutungen danach nicht als Periode, bis du angibst, dass deine Periode wieder da ist. Was du einträgst, bestimmst allein du; wie deine Daten geschützt sind, steht in „Deine Daten, deine Privatsphäre“. Dieser Artikel bietet allgemeine Informationen und ersetzt keinen ärztlichen Rat."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Eine Schwangerschaft wird ab dem ersten Tag der letzten Periode gezählt (40 Wochen / 280 Tage) und früh per Ultraschall präzisiert; die meisten Geburten liegen innerhalb von zwei Wochen rund um den Termin.",
+        "Tägliche Folsäure (400 Mikrogramm bis zur 12. Woche) und regelmäßige Vorsorge in Praxis oder mit Hebamme begleiten die Gesundheit durch die Schwangerschaft.",
+        "Lass jede Blutung in der Schwangerschaft abklären und hol sofort ärztliche Hilfe bei starker Blutung, starken Bauch- oder Schulterschmerzen, Flüssigkeitsabgang, weniger oder veränderten Kindsbewegungen, starken Kopfschmerzen, Sehstörungen, raschen Schwellungen oder Brustschmerzen.",
+        "Nach dem Ende einer Schwangerschaft (Geburt, Fehlgeburt oder Abbruch) sind Heilungsblutungen keine Periode, sehr starke Blutungen oder Fieber erfordern sofortige Hilfe, und eine neue Schwangerschaft ist schon vor der ersten Periode möglich."
+      ],
+      "daily": []
+    },
+    "it": {
+      "title": "Gravidanza: settimane, controlli e il tuo ciclo",
+      "summary": "Informazioni chiare e pacate su come si contano le settimane e la data presunta, sui cambiamenti più comuni, sui segnali da far controllare e su come torna il ciclo quando una gravidanza si conclude.",
+      "sections": [
+        {
+          "heading": "Come si contano le settimane e la data presunta",
+          "paragraphs": [
+            "Poiché il giorno esatto del concepimento è raramente noto, la gravidanza si conta dal primo giorno delle ultime mestruazioni. Con questo calcolo dura in media 280 giorni, cioè 40 settimane, includendo circa due settimane prima del concepimento effettivo. In ambito clinico si indicano le settimane compiute più i giorni: “14 + 2” significa 14 settimane compiute e 2 giorni.",
+            "Un'ecografia precoce nel primo trimestre permette di stimare con maggiore precisione l'epoca gestazionale e di aggiornare la data presunta del parto. Solo circa 1 nascita su 20 avviene esattamente nella data presunta; una gravidanza tipica dura tra le 37 e le 42 settimane e la maggior parte delle nascite avviene nelle due settimane precedenti o successive. Superate le 40 settimane, un medico o un'ostetrica programma controlli più ravvicinati e discute i passi successivi intorno alla 41ª e 42ª settimana."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Cambiamenti comuni durante la gravidanza",
+          "paragraphs": [
+            "Durante la gravidanza le mestruazioni si interrompono mentre il rivestimento dell'utero resta in sede. I primi segnali fisici compaiono spesso tra la 4ª e la 6ª settimana e possono includere stanchezza marcata, seno sensibile o dolente, bisogno di urinare più spesso e nausea. Ogni gravidanza è però diversa e anche avere pochi sintomi o sintomi lievi è del tutto comune.",
+            "Più avanti sono frequenti lievi dolori di stiramento al basso ventre o al bacino man mano che l'utero cresce, che di solito passano con il riposo. I movimenti fetali si avvertono in genere tra le 16 e le 24 settimane (a volte dopo le 20 nella prima gravidanza), dapprima come un lieve frullio e poi come calci più chiari. Anche le emozioni variano moltissimo: entusiasmo, preoccupazione, incertezza o calma sono tutte reazioni normali."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Controlli medici e acido folico",
+          "paragraphs": [
+            "Rivolgersi presto a un medico o a un'ostetrica offre accesso ai controlli di routine, come misurazione della pressione, esami delle urine e del sangue ed ecografie, oltre a uno spazio sereno per rivedere farmaci abituali, vaccinazioni e domande. Se non sai se continuare la gravidanza, un medico, un'ostetrica o un consultorio può illustrarti tutte le opzioni senza pressioni; puoi anche leggere “Aborto e interruzione di gravidanza: informazioni chiare”.",
+            "Assumere 400 microgrammi di acido folico ogni giorno, idealmente già prima della gravidanza e per le prime 12 settimane, aiuta a proteggere lo sviluppo precoce del cervello e della colonna vertebrale. Alcune persone hanno bisogno di una dose più alta su prescrizione: chiedi a un medico o a un'ostetrica cosa è adatto alla tua storia clinica, e confrontati prima di iniziare altri integratori come vitamina D o ferro."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Quando chiedere aiuto medico",
+          "paragraphs": [
+            "Molti fastidi e cambiamenti in gravidanza sono innocui, e farsi controllare presto aiuta a evitare che piccoli problemi diventino seri. Per i segnali immediati qui sotto, chiama subito il numero di emergenza, l'ospedale o il reparto di ostetricia. Non aspettare il giorno successivo e non guidare tu. Per gli altri segnali, contatta tempestivamente un medico o un'ostetrica:"
+          ],
+          "bullets": [
+            "Subito: sanguinamento vaginale abbondante almeno quanto una mestruazione, o qualsiasi sanguinamento accompagnato da forti dolori alla pancia o alla spalla, capogiri o svenimento.",
+            "Subito: dolore forte o persistente alla pancia che non passa con il riposo, oppure mancanza di respiro improvvisa o dolore al petto.",
+            "Subito: forte mal di testa che non passa, problemi improvvisi alla vista (vista offuscata o lampi di luce) o gonfiore improvviso di viso, mani, gambe o piedi.",
+            "Subito: perdita di liquido o fuoriuscita improvvisa di liquido dalla vagina (usa un assorbente esterno e non un tampone, così il personale medico potrà valutarlo).",
+            "Subito: movimenti fetali inferiori al solito, assenti o diversi dal consueto schema. Contatta subito la tua ostetrica o il reparto di ostetricia.",
+            "Tempestivamente: qualsiasi sanguinamento vaginale più leggero o spotting in gravidanza. Anche senza dolore, fallo sempre controllare da un medico o un'ostetrica.",
+            "Tempestivamente: febbre (38 °C o superiore) o brividi, oppure se entro le 24 settimane non hai ancora sentito movimenti fetali."
+          ]
+        },
+        {
+          "heading": "Quando una gravidanza si conclude",
+          "paragraphs": [
+            "In qualunque modo una gravidanza si concluda, per parto, aborto spontaneo o interruzione di gravidanza, il sanguinamento successivo fa parte della guarigione e non è una normale mestruazione. Dopo il parto le perdite chiamate lochiazioni durano alcune settimane (in genere da 2 a 6 settimane); dopo un aborto spontaneo il sanguinamento o lo spotting può durare fino a 2 settimane; dopo un'interruzione di gravidanza, da alcuni giorni a qualche settimana. Usa assorbenti esterni anziché tamponi durante la guarigione e chiedi cure urgenti subito in caso di sanguinamento molto abbondante (due o più assorbenti grandi all'ora per due ore consecutive), grossi coaguli, capogiri, svenimento, febbre, perdite maleodoranti o forti dolori.",
+            "Il ritorno delle mestruazioni varia molto: senza allattamento al seno già da 4 a 6 settimane dopo il parto (e di solito entro 3 mesi), oppure molto più tardi con l'allattamento esclusivo; dopo un aborto spontaneo fino a 8 settimane; dopo un'interruzione di gravidanza di solito da 4 a 6 settimane. È possibile iniziare una nuova gravidanza già prima del ritorno delle prime mestruazioni: a partire da 3 settimane dopo il parto (anche durante l'allattamento), 2 settimane dopo un aborto spontaneo precoce o in rari casi intorno ai 10 giorni dopo un'interruzione di gravidanza. Per approfondire, leggi “Il tuo ciclo nelle diverse fasi della vita” e “Aborto e interruzione di gravidanza: informazioni chiare”."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Registrazioni in Süvea e la tua privacy",
+          "paragraphs": [
+            "Quando scegli “Sono incinta”, Süvea mostra le settimane compiute e i giorni insieme alla data presunta, calcolata dalle ultime mestruazioni o sostituita dalla data indicata da un medico o un'ostetrica. Le previsioni e i promemoria del ciclo sono in pausa, la gravidanza non viene mai contata come ciclo lungo in Analisi e le notifiche non citano mai la gravidanza.",
+            "Se nelle Impostazioni indichi “La gravidanza si è conclusa”, Süvea non chiede mai perché, conserva tutti i tuoi dati e non conta i sanguinamenti successivi come mestruazioni finché non segnali “Sono tornate le mestruazioni”. Ciò che registri dipende sempre da te; come vengono protetti i tuoi dati è spiegato in “I tuoi dati, la tua privacy”. Questo articolo offre informazioni generali e non sostituisce un parere medico personale."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "La gravidanza si conta dal primo giorno delle ultime mestruazioni (40 settimane / 280 giorni) e viene precisata con la prima ecografia; la maggior parte delle nascite avviene nelle due settimane attorno alla data presunta.",
+        "L'acido folico quotidiano (400 microgrammi fino alla 12ª settimana) e i controlli regolari con un medico o un'ostetrica sostengono la salute durante tutta la gravidanza.",
+        "Fai sempre controllare ogni sanguinamento in gravidanza e chiedi cure immediate in caso di sanguinamento abbondante, forti dolori alla pancia o alla spalla, perdita di liquido, movimenti fetali ridotti o cambiati, forte mal di testa, disturbi visivi, gonfiore improvviso o dolore al petto.",
+        "Dopo la conclusione di una gravidanza (parto, aborto spontaneo o interruzione), il sanguinamento di guarigione non è una mestruazione, perdite molto abbondanti o febbre richiedono cure urgenti ed è possibile una nuova gravidanza già prima delle prime mestruazioni."
+      ],
+      "daily": []
+    },
+    "es": {
+      "title": "Embarazo: semanas, cuidados y tu ciclo",
+      "summary": "Información clara y serena sobre cómo se cuentan las semanas y la fecha probable, los cambios más frecuentes, las señales de alerta que conviene revisar y cómo vuelve tu ciclo cuando termina un embarazo.",
+      "sections": [
+        {
+          "heading": "Cómo se cuentan las semanas y la fecha probable",
+          "paragraphs": [
+            "Como rara vez se conoce el día exacto de la fecundación, el embarazo se cuenta desde el primer día del último periodo menstrual. Con esta cuenta dura en promedio 280 días, o 40 semanas, lo que incluye unas dos semanas antes de que ocurriera realmente la concepción. En consulta se expresa en semanas cumplidas más días: “14 + 2” significa 14 semanas cumplidas y 2 días.",
+            "Una ecografía temprana en el primer trimestre ofrece una estimación más precisa de la edad gestacional y puede ajustar la fecha probable de parto. Solo alrededor de 1 de cada 20 nacimientos ocurre exactamente en la fecha probable; un embarazo habitual dura entre 37 y 42 semanas, y la mayoría de los nacimientos se producen en las dos semanas anteriores o posteriores. Pasadas las 40 semanas, un profesional de la salud o una matrona programa controles más seguidos y comenta los siguientes pasos entre las semanas 41 y 42."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Cambios frecuentes durante el embarazo",
+          "paragraphs": [
+            "Durante el embarazo el periodo se detiene mientras el revestimiento del útero permanece en su lugar. Las primeras señales físicas suelen empezar entre las semanas 4 y 6 y pueden incluir cansancio intenso, sensibilidad o dolor en los pechos, ganas de orinar con más frecuencia y náuseas. Aun así, cada embarazo se siente distinto y tener pocos síntomas o síntomas leves también es frecuente.",
+            "Más adelante son comunes las molestias leves por estiramiento en la parte baja del abdomen o la pelvis a medida que crece el útero, que suelen aliviarse con descanso. Los movimientos fetales suelen notarse por primera vez entre las semanas 16 y 24 (a veces después de la semana 20 en un primer embarazo), al principio como un aleteo suave y luego como patadas más claras. Las emociones varían tanto como las señales físicas: ilusión, preocupación, dudas o calma son todas normales."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Atención médica y ácido fólico",
+          "paragraphs": [
+            "Acudir pronto a un profesional de la salud o a una matrona da acceso a controles habituales, como revisiones de presión arterial y orina, análisis de sangre y ecografías, además de un espacio seguro para revisar medicamentos habituales, vacunas o cualquier duda. Si no tienes claro si continuar con el embarazo, un profesional de la salud, una matrona o un servicio de orientación neutral puede hablar de todas las opciones sin presión; también puedes leer “Aborto e interrupción del embarazo: información clara”.",
+            "Tomar 400 microgramos de ácido fólico cada día, idealmente desde antes del embarazo y durante las primeras 12 semanas, ayuda a proteger el desarrollo temprano del cerebro y la columna vertebral. Algunas personas necesitan una dosis más alta con receta; pregunta a un profesional de la salud o a una matrona qué conviene a tu historial, y consulta antes de iniciar otros suplementos como vitamina D o hierro."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Cuándo buscar ayuda médica",
+          "paragraphs": [
+            "Muchas molestias y cambios en el embarazo son inofensivos, y consultar pronto ayuda a evitar que un problema pequeño se complique. Ante las señales inmediatas de abajo, llama al número de emergencias o acude de inmediato a urgencias o a la maternidad. No esperes al día siguiente y no conduzcas tú. Ante las demás señales, contacta pronto con un profesional de la salud o una matrona:"
+          ],
+          "bullets": [
+            "De inmediato: sangrado vaginal al menos tan abundante como un periodo, o cualquier sangrado acompañado de dolor fuerte en el abdomen o el hombro, mareos o desmayo.",
+            "De inmediato: dolor fuerte o persistente en el abdomen que no mejora con descanso, o falta de aire repentina o dolor en el pecho.",
+            "De inmediato: dolor de cabeza intenso que no cede, alteraciones repentinas de la vista (visión borrosa o destellos de luz) o hinchazón repentina en cara, manos, piernas o pies.",
+            "De inmediato: pérdida de líquido o salida repentina de líquido por la vagina (usa una compresa externa en lugar de un tampón para que puedan revisarlo).",
+            "De inmediato: movimientos fetales menores de lo habitual, ausentes o distintos de su patrón acostumbrado. Contacta de inmediato con tu matrona o con la maternidad.",
+            "Pronto: cualquier sangrado vaginal más ligero o manchado durante el embarazo. Aunque no duela, consúltalo siempre con un profesional de la salud o una matrona.",
+            "Pronto: fiebre (38 °C o más) o escalofríos, o si a las 24 semanas todavía no has notado movimientos fetales."
+          ]
+        },
+        {
+          "heading": "Cuando termina un embarazo",
+          "paragraphs": [
+            "Sea cual sea la forma en que termina un embarazo, por parto, aborto espontáneo o interrupción del embarazo, el sangrado posterior forma parte de la recuperación y no es un periodo regular. Tras un parto, el flujo llamado loquios dura varias semanas (en general, entre 2 y 6 semanas); tras un aborto espontáneo, el sangrado o manchado puede durar hasta 2 semanas; tras una interrupción del embarazo, desde varios días hasta algunas semanas. Usa compresas externas en vez de tampones mientras te recuperas y busca atención médica urgente de inmediato si hay sangrado muy abundante (que empape dos o más compresas grandes por hora durante dos horas seguidas), coágulos grandes, mareos, desmayo, fiebre, flujo con mal olor o dolor fuerte.",
+            "Cuándo vuelve el periodo varía mucho: tras un parto, ya entre 4 y 6 semanas después (y normalmente en los primeros 3 meses) si no hay lactancia materna, o mucho más tarde con lactancia exclusiva; tras un aborto espontáneo, hasta 8 semanas; tras una interrupción, normalmente entre 4 y 6 semanas. Es posible un nuevo embarazo antes de que vuelva el primer periodo: desde 3 semanas después de un parto (incluso durante la lactancia), 2 semanas después de un aborto espontáneo temprano o, en casos poco frecuentes, alrededor de 10 días después de una interrupción. Consulta “Tu ciclo en las distintas etapas de la vida” y “Aborto e interrupción del embarazo: información clara” para más detalles."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Registros en Süvea y tu privacidad",
+          "paragraphs": [
+            "Cuando eliges “Estoy embarazada”, Süvea muestra las semanas cumplidas y los días junto con tu fecha probable, calculada desde tu último periodo o sustituida por la fecha que te dio un profesional de la salud o una matrona. Las predicciones y recordatorios del ciclo quedan en pausa, el embarazo nunca cuenta como un ciclo largo en Resumen y las notificaciones nunca mencionan el embarazo.",
+            "Si marcas en Ajustes “El embarazo ha terminado”, Süvea nunca pregunta el motivo, conserva tus registros y no cuenta el sangrado posterior como periodo hasta que indiques “Ha vuelto mi periodo”. Lo que anotas siempre depende de ti; cómo se protegen tus registros se explica en “Tus datos, tu privacidad”. Este artículo ofrece información general y no sustituye el consejo médico personal."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "El embarazo se cuenta desde el primer día del último periodo (40 semanas / 280 días) y se afina con la ecografía temprana; la mayoría de los nacimientos ocurre en las dos semanas antes o después de la fecha probable.",
+        "El ácido fólico diario (400 microgramos hasta la semana 12) y los controles periódicos con un profesional de la salud o una matrona cuidan tu salud durante el embarazo.",
+        "Consulta siempre cualquier sangrado en el embarazo y busca atención inmediata ante sangrado abundante, dolor fuerte de abdomen u hombro, pérdida de líquido, movimientos fetales reducidos o cambiados, dolor de cabeza intenso, cambios en la vista, hinchazón repentina o dolor en el pecho.",
+        "Cuando termina un embarazo (por parto, aborto espontáneo o interrupción), el sangrado de recuperación no es un periodo, un sangrado muy abundante o fiebre requiere atención urgente, y es posible un nuevo embarazo antes de que vuelva el primer periodo."
+      ],
+      "daily": []
+    },
+    "fr": {
+      "title": "Grossesse : semaines, suivi et ton cycle",
+      "summary": "Des faits clairs et apaisés sur le calcul des semaines et du terme, les changements courants, les signes à faire vérifier et le retour du cycle lorsqu’une grossesse prend fin.",
+      "sections": [
+        {
+          "heading": "Comment se comptent les semaines et le terme",
+          "paragraphs": [
+            "Comme le jour exact de la fécondation est rarement connu, la grossesse se compte à partir du premier jour des dernières règles, en semaines d’aménorrhée (SA). Selon ce calcul, elle dure en moyenne 280 jours, soit 40 SA, ce qui inclut environ deux semaines avant la conception réelle. Les équipes médicales notent les semaines révolues plus les jours : « 14 SA + 2 » signifie 14 semaines d’aménorrhée révolues et 2 jours.",
+            "Une échographie précoce au premier trimestre estime plus précisément l’âge de la grossesse et permet d’ajuster la date du terme. Seule environ 1 naissance sur 20 survient exactement à la date estimée ; une grossesse habituelle dure entre 37 et 42 SA, et la plupart des naissances ont lieu dans les deux semaines avant ou après le terme. Au-delà de 40 SA, un médecin ou une sage-femme prévoit des contrôles plus rapprochés et discute de la suite entre 41 et 42 SA."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Changements courants pendant la grossesse",
+          "paragraphs": [
+            "Pendant la grossesse, les règles s’arrêtent tandis que la muqueuse utérine reste en place. Les premiers signes physiques apparaissent souvent entre 4 et 6 SA et peuvent inclure une fatigue marquée, des seins sensibles ou douloureux, une envie plus fréquente d’uriner et des nausées. Chaque grossesse se vit toutefois différemment, et avoir peu de symptômes ou des signes légers est aussi fréquent.",
+            "Plus tard, de légers tiraillements dans le bas-ventre ou le bassin sont courants lorsque l’utérus grandit et s’apaisent généralement au repos. Les mouvements fœtaux se perçoivent en général entre 16 et 24 SA (parfois après 20 SA lors d’une première grossesse), d’abord comme de légers frôlements puis comme des coups plus nets. Les émotions varient tout autant : joie, inquiétude, doute ou calme sont toutes des réactions normales."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Suivi médical et acide folique",
+          "paragraphs": [
+            "Consulter tôt un médecin ou une sage-femme donne accès aux examens de suivi, comme la tension artérielle, les analyses d’urine et de sang et les échographies, ainsi qu’à un cadre bienveillant pour faire le point sur tes traitements habituels, tes vaccins et tes questions. Si tu hésites à poursuivre la grossesse, un médecin, une sage-femme ou un centre de conseil neutre peut aborder toutes les options sans pression ; tu peux aussi lire « Interruption de grossesse (IVG) : des informations claires ».",
+            "Prendre 400 microgrammes d’acide folique par jour, idéalement avant la grossesse et jusqu’à la fin de la 12e semaine, contribue à protéger le développement précoce du cerveau et de la colonne vertébrale. Certaines personnes ont besoin d’une dose plus élevée sur ordonnance ; demande à un médecin ou à une sage-femme ce qui convient à ta situation, et vérifie avec eux avant de prendre d’autres compléments comme la vitamine D ou le fer."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Quand demander de l’aide médicale",
+          "paragraphs": [
+            "De nombreux maux et changements pendant la grossesse sont bénins, et consulter tôt évite que des soucis mineurs ne s’aggravent. Pour les signes immédiats ci-dessous, appelle le numéro d’urgence, les urgences ou la maternité sans attendre. N’attends pas le lendemain et ne conduis pas toi-même. Pour les autres signes, contacte rapidement un médecin ou une sage-femme :"
+          ],
+          "bullets": [
+            "Immédiatement : un saignement vaginal au moins aussi abondant que des règles, ou tout saignement accompagné d’une forte douleur au ventre ou à l’épaule, de vertiges ou d’un évanouissement.",
+            "Immédiatement : une douleur forte ou persistante au ventre qui ne passe pas au repos, ou un essoufflement soudain ou une douleur à la poitrine.",
+            "Immédiatement : un fort mal de tête qui ne passe pas, des troubles soudains de la vue (vision floue ou éclairs lumineux) ou un gonflement brutal du visage, des mains, des jambes ou des pieds.",
+            "Immédiatement : une fuite de liquide ou un écoulement soudain de liquide par le vagin (utilise une serviette hygiénique plutôt qu’un tampon pour qu’un soignant puisse l’examiner).",
+            "Immédiatement : des mouvements fœtaux moins nombreux que d’habitude, qui s’arrêtent ou dont le rythme habituel change. Contacte immédiatement ta sage-femme ou la maternité.",
+            "Rapidement : tout saignement vaginal plus léger ou spotting pendant la grossesse. Même sans douleur, fais-le toujours vérifier par un médecin ou une sage-femme.",
+            "Rapidement : une fièvre (38 °C ou plus) ou des frissons, ou si tu n’as encore ressenti aucun mouvement fœtal à 24 SA."
+          ]
+        },
+        {
+          "heading": "Lorsqu’une grossesse prend fin",
+          "paragraphs": [
+            "Quelle que soit la manière dont une grossesse prend fin, par un accouchement, une fausse couche ou une interruption de grossesse, les saignements qui suivent font partie de la cicatrisation et ne sont pas des règles habituelles. Après un accouchement, les pertes appelées lochies durent plusieurs semaines (en général de 2 à 6 semaines) ; après une fausse couche, saignements ou spotting peuvent durer jusqu’à 2 semaines ; après une IVG, de quelques jours à quelques semaines. Utilise des serviettes plutôt que des tampons pendant la cicatrisation, et consulte en urgence sans attendre en cas de saignement très abondant (qui traverse deux grandes serviettes ou plus par heure pendant deux heures d’affilée), gros caillots, vertiges, évanouissement, fièvre, pertes malodorantes ou forte douleur.",
+            "Le retour des règles varie beaucoup : après un accouchement, dès 4 à 6 semaines (et le plus souvent dans les 3 mois) en l’absence d’allaitement, ou bien plus tard en cas d’allaitement exclusif ; après une fausse couche, jusqu’à 8 semaines ; après une IVG, en général de 4 à 6 semaines. Une nouvelle grossesse est possible avant même le retour des premières règles : dès 3 semaines après un accouchement (même pendant l’allaitement), 2 semaines après une fausse couche précoce ou, dans de rares cas, autour de 10 jours après une IVG. Consulte « Ton cycle au fil des étapes de la vie » et « Interruption de grossesse (IVG) : des informations claires » pour en savoir plus."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Suivi dans Süvea et vie privée",
+          "paragraphs": [
+            "Lorsque tu choisis « Je suis enceinte », Süvea affiche les semaines révolues et les jours ainsi que le terme estimé, calculé depuis tes dernières règles ou remplacé par la date donnée par un médecin ou une sage-femme. Les prévisions et les rappels du cycle sont en pause, la grossesse ne compte jamais comme un cycle long dans Tendances et les notifications ne mentionnent jamais la grossesse.",
+            "Si tu indiques dans les Paramètres « La grossesse est terminée », Süvea ne demande jamais pourquoi, conserve tes notes et ne compte pas les saignements suivants comme des règles tant que tu n’indiques pas « Mes règles sont revenues ». Ce que tu notes dépend toujours de toi ; la protection de tes données est expliquée dans « Tes données, ta vie privée ». Cet article fournit des informations générales et ne remplace pas un avis médical personnel."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "La grossesse se compte à partir du premier jour des dernières règles (40 SA / 280 jours), affinée par une échographie précoce ; la plupart des naissances ont lieu dans les deux semaines avant ou après le terme estimé.",
+        "L’acide folique quotidien (400 microgrammes jusqu’à la 12e semaine) et des visites régulières chez un médecin ou une sage-femme soutiennent la santé tout au long de la grossesse.",
+        "Fais toujours vérifier tout saignement pendant la grossesse et consulte immédiatement en cas de saignement abondant, forte douleur au ventre ou à l’épaule, fuite de liquide, mouvements fœtaux réduits ou modifiés, fort mal de tête, troubles visuels, gonflement brutal ou douleur à la poitrine.",
+        "Après la fin d’une grossesse (accouchement, fausse couche ou IVG), les saignements de cicatrisation ne sont pas des règles, des saignements très abondants ou de la fièvre exigent une aide urgente, et une nouvelle grossesse est possible avant le retour des premières règles."
+      ],
+      "daily": []
+    },
+    "tr": {
+      "title": "Gebelik: haftalar, bakım ve döngün",
+      "summary": "Gebelik haftalarının ve tahmini doğum tarihinin nasıl hesaplandığı, yaygın bedensel değişiklikler, kontrol gerektiren uyarı işaretleri ve gebelik sona erdikten sonra döngünün nasıl döndüğü hakkında sakin ve net bilgiler.",
+      "sections": [
+        {
+          "heading": "Haftalar ve tahmini doğum tarihi nasıl hesaplanır",
+          "paragraphs": [
+            "Döllenmenin tam günü nadiren bilindiği için gebelik son reglin ilk gününden itibaren sayılır. Bu hesaba göre ortalama bir gebelik 280 gün, yani 40 hafta sürer; buna döllenmeden önceki yaklaşık iki hafta da dahildir. Klinikler bunu tamamlanmış hafta artı gün olarak yazar: “14 + 2”, 14 tamamlanmış hafta ve 2 gün anlamına gelir.",
+            "İlk üç ayda yapılan erken ultrason gebelik haftasını daha doğru belirler ve tahmini doğum tarihini netleştirebilir. Doğumların yalnızca yaklaşık 20’de 1’i tam tahmini günde gerçekleşir; tipik bir gebelik 37 ile 42 hafta arasında sürer ve doğumların çoğu tahmini tarihten önceki ya da sonraki iki hafta içinde olur. Gebelik 40 haftayı geçtiğinde bir doktor veya ebe kontrolleri sıklaştırır ve 41 ile 42. haftalar civarında sonraki adımları görüşür."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Gebelikte yaygın bedensel değişiklikler",
+          "paragraphs": [
+            "Gebelik sırasında rahim iç tabakası yerinde kalırken regller durur. Erken bedensel belirtiler genellikle 4 ile 6. haftalar civarında başlar ve belirgin yorgunluk, göğüslerde hassasiyet veya ağrı, daha sık idrara çıkma ve bulantıyı içerebilir. Yine de her gebelik farklı hissedilir; az ya da hafif belirti yaşamak da oldukça yaygındır.",
+            "İlerleyen haftalarda rahim büyüdükçe alt karında veya pelviste hafif gerilme ağrıları sık görülür ve genellikle dinlenmeyle geçer. Bebek hareketleri çoğunlukla 16 ile 24. haftalar arasında (ilk gebelikte bazen 20. haftadan sonra) önce hafif bir pırpır, sonra daha belirgin tekmeler şeklinde hissedilir. Duygular da fiziksel belirtiler kadar çeşitlidir: heyecan, endişe, kararsızlık veya sakinlik hepsi normaldir."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Tıbbi takip ve folik asit",
+          "paragraphs": [
+            "Bir doktor veya ebe ile erken dönemde iletişime geçmek tansiyon ve idrar kontrolleri, kan testleri ve ultrason gibi rutin takiplere erişim sağlar; düzenli kullanılan ilaçları, aşıları ve aklındaki soruları gözden geçirmek için de güvenli bir alan sunar. Gebeliği sürdürüp sürdürmemek konusunda kararsızsan bir doktor, ebe veya tarafsız bir danışmanlık merkezi tüm seçenekleri baskı olmadan konuşabilir; ayrıca “Gebeliğin sonlandırılması: açık ve güvenilir bilgiler” makalesini de okuyabilirsin.",
+            "Günde 400 mikrogram folik asit almak, ideal olarak gebelikten önce başlayıp ilk 12 hafta boyunca sürdürmek, erken beyin ve omurga gelişimini korumaya yardımcı olur. Bazı kişilerin reçeteyle daha yüksek bir doza ihtiyacı olur; sağlık geçmişine neyin uygun olduğunu doktoruna veya ebene sor ve D vitamini ya da demir gibi diğer takviyelere başlamadan önce danış."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Ne zaman tıbbi yardım almalısın",
+          "paragraphs": [
+            "Gebelikteki pek çok ağrı ve değişiklik zararsızdır; erken kontrol küçük sorunların büyümesini önlemeye yardımcı olur. Aşağıdaki acil işaretlerde hiç beklemeden acil yardım numarasını ara ya da acil servise veya doğum kliniğine git. Ertesi güne bırakma ve aracı kendin kullanma. Diğer işaretlerde gecikmeden bir doktor veya ebeyle iletişime geç:"
+          ],
+          "bullets": [
+            "Hemen: en az regl kadar yoğun vajinal kanama ya da şiddetli karın veya omuz ağrısı, baş dönmesi veya bayılmanın eşlik ettiği herhangi bir kanama.",
+            "Hemen: dinlenmeyle geçmeyen şiddetli veya süregelen karın ağrısı ya da ani nefes darlığı veya göğüs ağrısı.",
+            "Hemen: geçmeyen şiddetli baş ağrısı, ani görme sorunları (bulanık görme veya ışık çakmaları) ya da yüz, el, bacak veya ayaklarda ani şişlik.",
+            "Hemen: vajinadan sıvı sızması veya aniden sıvı gelmesi (bir uzmanın kontrol edebilmesi için tampon yerine ped kullan).",
+            "Hemen: her zamankinden azalan, duran veya alışılmış düzeni değişen bebek hareketleri. Hemen ebenle veya bir doğum kliniğiyle iletişime geç.",
+            "Gecikmeden: gebelikte daha hafif herhangi bir vajinal kanama veya lekelenme. Ağrısız olsa bile mutlaka bir doktor veya ebe tarafından değerlendirilmelidir.",
+            "Gecikmeden: yüksek ateş (38 °C ve üzeri) veya üşüme ve titreme ya da 24. haftaya kadar hâlâ bebek hareketi hissetmemiş olman."
+          ]
+        },
+        {
+          "heading": "Gebelik sona erdikten sonra",
+          "paragraphs": [
+            "Bir gebelik nasıl sona ererse ersin, doğum, düşük veya gebeliğin sonlandırılması sonrasında yaşanan kanama iyileşme sürecinin parçasıdır ve olağan bir regl değildir. Doğum sonrası loşi adı verilen akıntı birkaç hafta (genellikle yaklaşık 2 ile 6 hafta) sürer; düşükten sonra kanama veya lekelenme 2 haftaya kadar sürebilir; gebeliğin sonlandırılmasından sonra ise birkaç günden birkaç haftaya kadar devam edebilir. İyileşme döneminde tampon yerine ped kullan; çok yoğun kanama (arka arkaya iki saat boyunca saatte iki veya daha fazla büyük pedi doldurma), büyük pıhtılar, baş dönmesi, bayılma, ateş, kötü kokulu akıntı veya şiddetli ağrı varsa hemen acil tıbbi yardım al.",
+            "Regllerin ne zaman döneceği kişiden kişiye çok değişir: doğumdan sonra emzirmeyenlerde 4 ile 6 hafta gibi erken bir sürede (ve genellikle ilk 3 ay içinde), yalnızca anne sütüyle emzirenlerde ise çok daha geç dönebilir; düşükten sonra 8 haftaya kadar sürebilir; gebeliğin sonlandırılmasından sonra genellikle 4 ile 6 hafta içinde gelir. İlk reglin dönmeden önce yeniden gebe kalabilirsin: doğumdan 3 hafta sonra (emzirirken bile), erken düşükten 2 hafta sonra veya nadir durumlarda gebeliğin sonlandırılmasından yaklaşık 10 gün sonra. Ayrıntılar için “Yaşam evreleri boyunca döngün” ve “Gebeliğin sonlandırılması: açık ve güvenilir bilgiler” makalelerine bakabilirsin."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Süvea’da takip ve gizliliğin",
+          "paragraphs": [
+            "“Hamileyim” seçeneğini seçtiğinde Süvea tamamlanmış hafta ve günleri ile tahmini doğum tarihini gösterir; bu tarih son regline göre hesaplanır veya doktor ya da ebenin verdiği tarihle değiştirilebilir. Döngü tahminleri ve döngü hatırlatmaları duraklatılır, gebelik İçgörüler’de hiçbir zaman uzun bir döngü olarak sayılmaz ve bildirimler gebelikten asla söz etmez.",
+            "Ayarlar’da “Gebelik sona erdi” seçeneğini işaretlediğinde Süvea asla nedenini sormaz, kayıtlarını saklar ve sen “Reglim geri döndü” diyene kadar sonraki kanamaları regl olarak saymaz. Neyi kaydedeceğin her zaman sana bağlıdır; kayıtlarının nasıl korunduğu “Verilerin, gizliliğin” makalesinde anlatılır. Bu makale genel bilgidir, kişisel tıbbi tavsiye yerine geçmez."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Gebelik son reglin ilk gününden itibaren sayılır (40 hafta / 280 gün) ve erken ultrasonla netleştirilir; doğumların çoğu tahmini doğum tarihinden önceki ya da sonraki iki hafta içinde gerçekleşir.",
+        "Günlük folik asit (12. haftaya kadar 400 mikrogram) ve bir doktor veya ebe ile düzenli kontroller gebelik boyunca sağlığı destekler.",
+        "Gebelikte her türlü kanamayı mutlaka kontrol ettir; yoğun kanama, şiddetli karın veya omuz ağrısı, sıvı gelmesi, azalan veya değişen bebek hareketleri, şiddetli baş ağrısı, görme değişiklikleri, ani şişlik veya göğüs ağrısı için hemen yardım al.",
+        "Bir gebelik sona erdikten sonra (doğum, düşük veya gebeliğin sonlandırılması) iyileşme kanaması regl değildir, çok yoğun kanama veya ateş acil yardım gerektirir ve ilk regl dönmeden önce yeniden gebelik mümkündür."
+      ],
+      "daily": []
+    },
+    "ru": {
+      "title": "Беременность: сроки, наблюдение и цикл",
+      "summary": "Спокойные и точные факты о том, как считают недели беременности и предполагаемую дату родов, какие изменения бывают, на какие тревожные признаки важно реагировать и как цикл возвращается после завершения беременности.",
+      "sections": [
+        {
+          "heading": "Как считают недели и предполагаемую дату родов",
+          "paragraphs": [
+            "Поскольку точный день зачатия редко известен, срок беременности отсчитывают от первого дня последней менструации. По такому подсчёту беременность в среднем длится 280 дней, или 40 недель, включая примерно две недели до самого зачатия. В клиниках указывают полные недели и дни: запись «14 + 2» означает 14 полных недель и 2 дня.",
+            "Раннее УЗИ в первом триместре позволяет точнее определить срок и при необходимости уточнить предполагаемую дату родов. Лишь примерно 1 из 20 родов начинается точно в эту дату; обычная беременность длится от 37 до 42 недель, и большинство родов происходит в пределах двух недель до или после неё. После 40 недель врач или акушерка назначают более частые осмотры и между 41 и 42 неделями обсуждают дальнейшие шаги."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Частые изменения во время беременности",
+          "paragraphs": [
+            "Во время беременности менструации прекращаются, пока слизистая оболочка матки остаётся на месте. Ранние физические признаки часто появляются примерно между 4 и 6 неделями и могут включать сильную усталость, чувствительность или болезненность груди, более частые позывы к мочеиспусканию и тошноту. Тем не менее каждая беременность ощущается по-своему, и слабые или редкие симптомы тоже встречаются часто.",
+            "Позже нередко возникают лёгкие тянущие ощущения внизу живота или в тазу по мере роста матки, и обычно они стихают в покое. Шевеления плода чаще всего впервые ощущаются между 16 и 24 неделями (при первой беременности иногда после 20 недель), сначала как лёгкое трепетание, а затем как более отчётливые толчки. Эмоции так же разнообразны, как и физические ощущения: радость, тревога, сомнения или спокойствие одинаково нормальны."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Медицинское наблюдение и фолиевая кислота",
+          "paragraphs": [
+            "Раннее обращение к врачу или акушерке даёт доступ к плановым осмотрам, включая измерение давления, анализы мочи и крови и УЗИ, а также спокойную возможность обсудить постоянные лекарства, прививки и любые вопросы. Если есть сомнения, продолжать ли беременность, врач, акушерка или нейтральная консультационная служба помогут обсудить все варианты без давления; также можно прочитать статью «Прерывание беременности: чёткая и надёжная информация».",
+            "Ежедневный приём 400 микрограммов фолиевой кислоты, в идеале ещё до беременности и в течение первых 12 недель, помогает защитить раннее развитие головного и спинного мозга. Некоторым людям требуется более высокая доза по рецепту; уточни у врача или акушерки, что подходит в твоём случае, и посоветуйся перед началом приёма других добавок, таких как витамин D или железо."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Когда нужна медицинская помощь",
+          "paragraphs": [
+            "Многие ощущения и изменения при беременности безвредны, а раннее обращение помогает не допустить осложнений. При перечисленных ниже признаках, требующих немедленной помощи, сразу звони по номеру экстренной помощи, в неотложное отделение или роддом. Не жди до следующего дня и не садись за руль самостоятельно. При остальных признаках как можно скорее свяжись с врачом или акушеркой:"
+          ],
+          "bullets": [
+            "Немедленно: вагинальное кровотечение такое же обильное, как менструация, или сильнее, либо любое кровотечение в сочетании с сильной болью в животе или плече, головокружением или обмороком.",
+            "Немедленно: сильная или не проходящая в покое боль в животе, а также внезапная одышка или боль в груди.",
+            "Немедленно: сильная головная боль, которая не проходит, внезапные нарушения зрения (размытость или вспышки света) либо резкая отёчность лица, рук, ног или стоп.",
+            "Немедленно: подтекание жидкости или внезапное излитие жидкости из влагалища (используй прокладку, а не тампон, чтобы специалист мог её оценить).",
+            "Немедленно: шевеления плода, которые стали реже обычного, прекратились или изменили привычный ритм. Сразу свяжись с акушеркой или роддомом.",
+            "Как можно скорее: любое более лёгкое вагинальное кровотечение или мажущие выделения при беременности. Даже если боли нет, его всегда должен оценить врач или акушерка.",
+            "Как можно скорее: повышенная температура (38 °C и выше) или озноб, либо если к 24 неделям шевеления плода ещё не ощущались."
+          ]
+        },
+        {
+          "heading": "После завершения беременности",
+          "paragraphs": [
+            "Независимо от того, как завершилась беременность, родами, выкидышем или прерыванием беременности, последующие кровотечения относятся к процессу заживления, а не являются обычной менструацией. После родов выделения (лохии) продолжаются несколько недель (обычно от 2 до 6 недель); после выкидыша кровотечение или мажущие выделения могут длиться до 2 недель; после прерывания беременности от нескольких дней до нескольких недель. Во время восстановления используй прокладки, а не тампоны, и немедленно обращайся за срочной медицинской помощью при очень обильном кровотечении (две или более большие прокладки в час два часа подряд), крупных сгустках, головокружении, обмороке, температуре, выделениях с неприятным запахом или сильной боли.",
+            "Срок возвращения менструации сильно различается: после родов без грудного вскармливания он составляет уже от 4 до 6 недель (и обычно не превышает 3 месяцев), а при исключительном грудном вскармливании гораздо больше; после выкидыша до 8 недель; после прерывания беременности обычно от 4 до 6 недель. Новая беременность возможна ещё до возвращения первой менструации: уже через 3 недели после родов (даже при грудном вскармливании), через 2 недели после раннего выкидыша или в редких случаях примерно через 10 дней после прерывания беременности. Подробнее читай в статьях «Твой цикл на разных этапах жизни» и «Прерывание беременности: чёткая и надёжная информация»."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Записи в Süvea и твоя приватность",
+          "paragraphs": [
+            "Когда ты выбираешь «У меня беременность», Süvea показывает полные недели и дни, а также предполагаемую дату родов, рассчитанную от последней менструации или заменённую датой от врача либо акушерки. Прогнозы цикла и напоминания приостановлены, беременность никогда не учитывается в Аналитике как длинный цикл, а уведомления никогда не упоминают беременность.",
+            "Если отметить в Настройках «Беременность завершилась», Süvea никогда не спрашивает причину, сохраняет все записи и не считает последующие кровотечения менструацией, пока ты не отметишь «Менструация вернулась». Что именно записывать, всегда решаешь только ты; о защите данных рассказано в статье «Твои данные, твоя приватность». Эта статья носит общий информационный характер и не заменяет личную медицинскую консультацию."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Срок беременности отсчитывают от первого дня последней менструации (40 недель / 280 дней) и уточняют по раннему УЗИ; большинство родов происходит в пределах двух недель до или после предполагаемой даты.",
+        "Ежедневный приём фолиевой кислоты (400 микрограммов до 12 недель) и регулярные осмотры у врача или акушерки поддерживают здоровье во время беременности.",
+        "Любое кровотечение при беременности всегда требует проверки, а при обильном кровотечении, сильной боли в животе или плече, подтекании жидкости, ослаблении или изменении шевелений плода, сильной головной боли, нарушениях зрения, резких отёках или боли в груди помощь нужна немедленно.",
+        "После завершения беременности (родов, выкидыша или прерывания) кровотечения при заживлении не являются менструацией, очень обильное кровотечение или температура требуют срочной помощи, а новая беременность возможна ещё до возвращения первой менструации."
+      ],
+      "daily": []
+    }
+  }
+}

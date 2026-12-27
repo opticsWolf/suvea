@@ -1,0 +1,435 @@
+{
+  "id": "a01-what-is-a-period",
+  "section": "menstruation",
+  "icon": "drop",
+  "triggers": [
+    "calendar",
+    "period_detail"
+  ],
+  "disclaimer": "general_info",
+  "sources": [
+    "who",
+    "acog",
+    "nhs"
+  ],
+  "art": "scene-period",
+  "section_art": [
+    "spot-uterus",
+    "spot-calendar",
+    "spot-drop",
+    "spot-dandelion",
+    "spot-stethoscope"
+  ],
+  "color": "p",
+  "locales": {
+    "en": {
+      "title": "What is a period?",
+      "summary": "A period is your body shedding the lining of the uterus when no pregnancy happens. It is a normal biological process and marks Day 1 of your menstrual cycle.",
+      "sections": [
+        {
+          "heading": "What is actually happening in your body",
+          "paragraphs": [
+            "A period, also called menstruation, is the regular shedding of the inner lining of the uterus through the vagina. That lining is called the endometrium, a soft layer of tissue and tiny blood vessels that builds up each cycle in case a fertilized egg implants there. When no pregnancy occurs, hormone levels drop, signaling your uterus to gently release that lining.",
+            "Menstrual fluid is not just blood. It is a mix of blood, endometrium tissue, and natural cervical and vaginal secretions. Even when flow feels heavy, the total amount of fluid lost across an entire period is usually much smaller than it looks, often only a few tablespoons."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "How your cycle count begins",
+          "paragraphs": [
+            "Day 1 of your menstrual cycle is the first day of full period bleeding, not light spotting that may show up a day or two earlier. If bleeding starts late at night, most people count the next morning as Day 1, and what matters most is staying consistent with your own rule.",
+            "Logging Day 1 each time your period arrives helps you see your personal pattern over time. It makes it easier to notice how long your bleeding lasts, how your body feels beforehand, and whether your rhythm stays steady or shifts during stressful months."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "What typical bleeding looks and feels like",
+          "paragraphs": [
+            "Most periods last between 3 and 8 days, though everyone has their own pattern. Your flow often starts light, becomes heavier on days two and three, and tapers off toward the end. Color can shift from bright red on heavier days to dark brown or rusty red when blood moves more slowly and mixes with air.",
+            "Common companions during a period include mild to moderate cramps, lower back tension, bloating, softer stools, tiredness, or mood shifts. These happen because the body releases natural messengers called prostaglandins, which help the uterus contract and push the lining out."
+          ],
+          "bullets": [
+            "Bright red blood usually means fresh, steadier flow.",
+            "Dark red or brown blood is simply older blood taking longer to leave the body.",
+            "Lighter or shorter periods can happen naturally, especially with hormonal contraception.",
+            "Mild discomfort is common, and rest, warmth, or gentle stretching can help."
+          ]
+        },
+        {
+          "heading": "Letting go of old myths",
+          "paragraphs": [
+            "Periods are clean, healthy, and completely normal. For generations, cultural taboos have treated menstruation as something dirty or secret, which can leave people feeling awkward about talking openly or buying supplies. There is nothing shameful about bleeding.",
+            "You can shower, swim, exercise, and have sex during your period if you feel like it. Listening to your comfort level is always the best guide, whether that means staying active or slowing down on the couch with a heating pad."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "When to check in with a clinician",
+          "paragraphs": [
+            "While mild cramps and changing flow are part of everyday menstruation for many people, you never have to silently push through symptoms that disrupt your life. A doctor or midwife can help you understand what is happening and explore relief options.",
+            "Consider making an appointment if your period regularly lasts longer than 8 days, if bleeding suddenly becomes much heavier than usual, if pain keeps you from school, work, or daily plans, or if your periods stop unexpectedly when you are not pregnant."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "A period is the shedding of the uterine lining and blood when no pregnancy occurs, and it is completely normal and not dirty.",
+        "Day 1 of your cycle is the first day of full bleeding, not light spotting.",
+        "Typical periods last 3 to 8 days, with flow and color changing from day to day.",
+        "Cramps, bloating, and tiredness are common and treatable, and severe pain is always worth discussing with a clinician."
+      ],
+      "daily": [
+        { "section": 0, "text": "Even when a period feels heavy, the total fluid lost over the whole bleed is usually much less than it looks, often only a few tablespoons." },
+        { "section": 1, "text": "Day 1 of your cycle is the first day of full bleeding, not light spotting. If flow starts late at night, many people simply count the next morning." },
+        { "section": 2, "text": "Dark brown period blood is usually nothing to worry about. It is simply older blood that moved slowly and mixed with air on its way out." }
+      ]
+    },
+    "de": {
+      "title": "Was ist eine Periode?",
+      "summary": "Bei einer Periode stößt dein Körper die Gebärmutterschleimhaut ab, wenn keine Schwangerschaft entstanden ist. Sie ist ein ganz normaler Vorgang und markiert Tag 1 deines Zyklus.",
+      "sections": [
+        {
+          "heading": "Was dabei in deinem Körper passiert",
+          "paragraphs": [
+            "Eine Periode, auch Menstruation genannt, ist das regelmäßige Abstoßen der inneren Schleimhaut der Gebärmutter über die Vagina. Diese Schleimhaut heißt Endometrium und ist eine weiche Schicht aus Gewebe und feinen Blutgefäßen, die sich in jedem Zyklus aufbaut, falls sich eine befruchtete Eizelle einnistet. Tritt keine Schwangerschaft ein, sinken die Hormonspiegel ab und geben der Gebärmutter das Signal, diese Schicht wieder abzugeben.",
+            "Menstruationsflüssigkeit besteht nicht nur aus Blut. Sie ist eine Mischung aus Blut, Schleimhautgewebe und natürlichen Sekreten aus Gebärmutterhals und Vagina. Auch wenn sich die Blutung manchmal stark anfühlt, ist die gesamte Flüssigkeitsmenge über die ganze Periode hinweg oft deutlich kleiner als gedacht und entspricht häufig nur wenigen Esslöffeln."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Wie deine Zykluszählung beginnt",
+          "paragraphs": [
+            "Tag 1 deines Menstruationszyklus ist der erste Tag mit richtiger Blutung und nicht schon leichte Schmierblutung, die manchmal ein oder zwei Tage vorher auftritt. Wenn deine Blutung erst spät abends einsetzt, zählen die meisten Menschen den nächsten Morgen als Tag 1. Am wichtigsten ist, dass du bei deiner eigenen Regel bleibst.",
+            "Wenn du Tag 1 jedes Mal einträgst, erkennst du mit der Zeit dein persönliches Muster. So siehst du leichter, wie lange deine Blutung dauert, wie sich dein Körper davor anfühlt und ob dein Rhythmus stabil bleibt oder sich in stressigen Monaten verschiebt."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Wie eine typische Blutung aussieht und sich anfühlt",
+          "paragraphs": [
+            "Die meisten Perioden dauern zwischen 3 und 8 Tagen, aber jeder Körper hat seinen eigenen Rhythmus. Oft beginnt die Blutung leicht, wird am zweiten und dritten Tag stärker und klingt dann langsam wieder ab. Die Farbe kann sich verändern, von hellem Rot an stärkeren Tagen bis zu dunklem Braun, wenn das Blut langsamer abfließt und mit Luft in Kontakt kommt.",
+            "Typische Begleiter sind leichte bis mittlere Krämpfe, ein Ziehen im unteren Rücken, Blähungen, weicherer Stuhlgang, Müdigkeit oder Stimmungsschwankungen. Das liegt unter anderem an körpereigenen Botenstoffen namens Prostaglandine, die dafür sorgen, dass sich die Gebärmutter zusammenzieht und die Schleimhaut löst."
+          ],
+          "bullets": [
+            "Helles Rot zeigt meist frisches, schneller fließendes Blut an.",
+            "Dunkles Rot oder Braun ist einfach älteres Blut, das etwas länger unterwegs war.",
+            "Leichtere oder kürzere Blutungen kommen ganz natürlich vor, besonders bei hormoneller Verhütung.",
+            "Leichte Beschwerden sind verbreitet, und Wärme, Ruhe oder sanfte Bewegung tun oft gut."
+          ]
+        },
+        {
+          "heading": "Alte Mythen hinter dir lassen",
+          "paragraphs": [
+            "Die Periode ist sauber, gesund und völlig normal. Über Generationen hinweg haben Tabus die Menstruation als schmutzig oder peinlich dargestellt, sodass es manchen Menschen schwerfällt, offen darüber zu sprechen oder Periodenprodukte zu kaufen. Am Bluten ist nichts, wofür man sich schämen müsste.",
+            "Du kannst während deiner Periode duschen, schwimmen, Sport machen oder Sex haben, wenn du Lust darauf hast. Dein eigenes Wohlgefühl ist immer der beste Maßstab, egal ob du aktiv bleibst oder es dir mit einer Wärmflasche gemütlich machst."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Wann ärztlicher Rat sinnvoll ist",
+          "paragraphs": [
+            "Auch wenn leichte Krämpfe und wechselnde Blutungsstärken für viele Menschen dazugehören, musst du Beschwerden, die deinen Alltag stark beeinträchtigen, nicht einfach aushalten. Eine Ärztin, ein Arzt oder eine Hebamme kann mit dir klären, was dahintersteckt, und passende Hilfe finden.",
+            "Lass es abklären, wenn deine Periode regelmäßig länger als 8 Tage dauert, die Blutung plötzlich deutlich stärker wird als gewohnt, Schmerzen dich von Schule, Arbeit oder Alltag abhalten oder deine Periode unerwartet ausbleibt, obwohl keine Schwangerschaft vorliegt."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Bei der Periode stößt der Körper Blut und Gebärmutterschleimhaut ab; das ist völlig normal und nicht unrein.",
+        "Tag 1 deines Zyklus ist der erste Tag mit voller Blutung, nicht leichte Schmierblutung.",
+        "Die meisten Perioden dauern 3 bis 8 Tage, wobei Stärke und Farbe von Tag zu Tag wechseln können.",
+        "Krämpfe, Blähungen und Müdigkeit sind häufig und gut behandelbar; starke Schmerzen solltest du ärztlich abklären lassen."
+      ],
+      "daily": [
+        { "section": 0, "text": "Selbst wenn sich deine Periode stark anfühlt, ist die gesamte Flüssigkeitsmenge meist viel kleiner als gedacht, oft nur wenige Esslöffel." },
+        { "section": 1, "text": "Tag 1 deines Zyklus ist der erste Tag mit voller Blutung, nicht mit Schmierblutung. Beginnt die Blutung spät abends, zählen viele erst den nächsten Tag." },
+        { "section": 2, "text": "Dunkelbraunes Periodenblut ist meist harmlos: Es ist einfach älteres Blut, das langsamer abfloss und unterwegs mit Luft in Kontakt kam." }
+      ]
+    },
+    "it": {
+      "title": "Cosa sono le mestruazioni?",
+      "summary": "Le mestruazioni sono il modo in cui il tuo corpo elimina il rivestimento interno dell'utero quando non avviene una gravidanza. È un processo biologico del tutto normale e segna il Giorno 1 del tuo ciclo mestruale.",
+      "sections": [
+        {
+          "heading": "Cosa succede davvero nel tuo corpo",
+          "paragraphs": [
+            "Le mestruazioni sono il regolare sfaldamento del rivestimento interno dell'utero attraverso la vagina. Questo rivestimento si chiama endometrio: uno strato morbido di tessuto e piccoli vasi sanguigni che si forma a ogni ciclo nel caso in cui un ovulo fecondato debba impiantarsi lì. Quando non inizia una gravidanza, i livelli ormonali scendono e segnalano all'utero di rilasciare delicatamente quello strato.",
+            "Il fluido mestruale non è solo sangue. È una miscela di sangue, tessuto endometriale e naturali secrezioni cervicali e vaginali. Anche quando il flusso sembra abbondante, la quantità totale di liquido perso durante l'intera mestruazione è di solito molto più piccola di quanto sembri, spesso appena qualche cucchiaio."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Come inizia il conteggio del tuo ciclo",
+          "paragraphs": [
+            "Il Giorno 1 del tuo ciclo mestruale è il primo giorno di flusso vero e proprio, non il leggero spotting che a volte compare uno o due giorni prima. Se il sanguinamento inizia a tarda sera, molte persone contano la mattina seguente come Giorno 1; la cosa più importante è mantenere sempre la stessa regola.",
+            "Registrare il Giorno 1 ogni volta che arrivano le mestruazioni ti aiuta a riconoscere il tuo ritmo personale nel tempo. Rende più semplice notare quanto dura il flusso, come si sente il tuo corpo nei giorni precedenti e se il tuo andamento resta regolare o cambia nei mesi più stressanti."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Aspetto e sensazioni di un flusso tipico",
+          "paragraphs": [
+            "La maggior parte delle mestruazioni dura tra 3 e 8 giorni, anche se ogni corpo ha il proprio ritmo. Spesso il flusso inizia leggero, diventa più abbondante il secondo e il terzo giorno e poi si attenua verso la fine. Il colore può cambiare da rosso vivo nei giorni più intensi a marrone scuro o rosso ruggine quando il sangue scorre più lentamente e si ossida a contatto con l'aria.",
+            "Compagni comuni durante le mestruazioni sono crampi lievi o moderati, tensione alla parte bassa della schiena, gonfiore, feci più morbide, stanchezza o cambiamenti d'umore. Tutto questo accade perché il corpo rilascia sostanze messaggere naturali chiamate prostaglandine, che aiutano l'utero a contrarsi per espellere il rivestimento."
+          ],
+          "bullets": [
+            "Il sangue rosso vivo indica di solito un flusso fresco e più rapido.",
+            "Il sangue rosso scuro o marrone è semplicemente sangue meno recente che ha impiegato più tempo a uscire.",
+            "Mestruazioni più leggere o più brevi possono capitare naturalmente, soprattutto con la contraccezione ormonale.",
+            "Un leggero fastidio è comune, e riposo, calore o stretching dolce possono dare sollievo."
+          ]
+        },
+        {
+          "heading": "Lasciare andare i vecchi miti",
+          "paragraphs": [
+            "Le mestruazioni sono pulite, sane e del tutto normali. Per generazioni i tabù culturali hanno trattato il sangue mestruale come qualcosa di sporco o segreto, facendo sentire molte persone a disagio nel parlarne apertamente o nell'acquistare assorbenti e altri prodotti. Non c'è assolutamente nulla di cui vergognarsi.",
+            "Durante le mestruazioni puoi fare la doccia, nuotare, allenarti e fare sesso, se ne hai voglia. Ascoltare il tuo livello di benessere resta sempre la bussola migliore, sia che significhi restare in movimento sia che voglia dire rallentare sul divano con una borsa dell'acqua calda."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Quando confrontarti con un professionista sanitario",
+          "paragraphs": [
+            "Anche se crampi lievi e variazioni di flusso fanno parte della quotidianità mestruale per molte persone, non devi mai sopportare in silenzio sintomi che compromettono le tue giornate. Un medico o un'ostetrica possono aiutarti a capire cosa sta succedendo e trovare soluzioni efficaci per stare meglio.",
+            "Valuta di prenotare una visita se le mestruazioni durano regolarmente più di 8 giorni, se il flusso diventa improvvisamente molto più abbondante del solito, se il dolore ti impedisce di andare a scuola, lavorare o svolgere le tue attività quotidiane, o se le mestruazioni si fermano all'improvviso senza che ci sia una gravidanza."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Le mestruazioni sono lo sfaldamento del rivestimento uterino e sangue quando non c'è gravidanza: sono completamente normali e non sono sporche.",
+        "Il Giorno 1 del ciclo è il primo giorno di flusso vero e proprio, non il leggero spotting.",
+        "Un flusso tipico dura dai 3 agli 8 giorni, con intensità e colore che cambiano di giorno in giorno.",
+        "Crampi, gonfiore e stanchezza sono comuni e gestibili, mentre il dolore intenso merita sempre un confronto con un medico o un'ostetrica."
+      ]
+    },
+    "es": {
+      "title": "¿Qué es un periodo?",
+      "summary": "Un periodo es el momento en que tu cuerpo desprende el revestimiento del útero cuando no hay embarazo. Es un proceso biológico normal y marca el Día 1 de tu ciclo menstrual.",
+      "sections": [
+        {
+          "heading": "Qué está pasando realmente en tu cuerpo",
+          "paragraphs": [
+            "Un periodo, también llamado menstruación, es el desprendimiento regular del revestimiento interno del útero a través de la vagina. Ese revestimiento se llama endometrio y es una capa suave de tejido y diminutos vasos sanguíneos que se forma en cada ciclo por si un óvulo fecundado se implanta allí. Cuando no ocurre un embarazo, los niveles hormonales bajan y le indican al útero que libere con suavidad ese revestimiento.",
+            "El fluido menstrual no es solo sangre. Es una mezcla de sangre, tejido del endometrio y secreciones naturales del cuello uterino y la vagina. Aunque a veces el flujo se sienta abundante, la cantidad total de líquido que se pierde durante todo un periodo suele ser mucho menor de lo que parece, a menudo solo unas cuantas cucharadas."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Cómo empieza la cuenta de tu ciclo",
+          "paragraphs": [
+            "El Día 1 de tu ciclo menstrual es el primer día de sangrado completo del periodo, no el manchado ligero que puede aparecer uno o dos días antes. Si el sangrado empieza tarde por la noche, la mayoría de las personas cuentan la mañana siguiente como el Día 1, y lo más importante es mantener siempre tu propia regla de forma constante.",
+            "Registrar el Día 1 cada vez que llega tu periodo te ayuda a ver tu patrón personal con el tiempo. Así resulta más fácil notar cuánto dura tu sangrado, cómo se siente tu cuerpo antes y si tu ritmo se mantiene estable o cambia durante meses de estrés."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Cómo se ve y se siente un sangrado típico",
+          "paragraphs": [
+            "La mayoría de los periodos duran entre 3 y 8 días, aunque cada persona tiene su propio patrón. El flujo suele empezar ligero, volverse más abundante en los días dos y tres, e ir disminuyendo hacia el final. El color puede cambiar de rojo brillante en los días más abundantes a marrón oscuro o rojo óxido cuando la sangre sale más despacio y entra en contacto con el aire.",
+            "Entre los acompañantes habituales durante un periodo están los cólicos leves a moderados, tensión en la zona lumbar, hinchazón, heces más blandas, cansancio o cambios de humor. Esto ocurre porque el cuerpo libera mensajeros naturales llamados prostaglandinas, que ayudan al útero a contraerse y expulsar el revestimiento."
+          ],
+          "bullets": [
+            "La sangre de color rojo brillante suele indicar un flujo fresco y más continuo.",
+            "La sangre de color rojo oscuro o marrón es simplemente sangre más antigua que tardó un poco más en salir del cuerpo.",
+            "Los periodos más ligeros o cortos pueden darse de forma natural, sobre todo con métodos anticonceptivos hormonales.",
+            "Las molestias leves son frecuentes, y el descanso, el calor o los estiramientos suaves pueden ayudar."
+          ]
+        },
+        {
+          "heading": "Dejar atrás viejos mitos",
+          "paragraphs": [
+            "Los periodos son limpios, saludables y completamente normales. Durante generaciones, los tabúes culturales han tratado la menstruación como algo sucio o secreto, lo que puede hacer que algunas personas se sientan incómodas al hablar abiertamente o al comprar productos menstruales. No hay nada vergonzoso en sangrar.",
+            "Puedes ducharte, nadar, hacer ejercicio y tener sexo durante tu periodo si te apetece. Escuchar tu nivel de comodidad es siempre la mejor guía, ya sea mantenerte en movimiento o bajar el ritmo en el sofá con una bolsa de agua caliente."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Cuándo consultar con un profesional de la salud",
+          "paragraphs": [
+            "Aunque los cólicos leves y los cambios en el flujo forman parte de la menstruación cotidiana para muchas personas, nunca tienes que aguantar en silencio síntomas que alteran tu vida diaria. Un profesional médico o una matrona puede ayudarte a entender qué ocurre y explorar opciones de alivio.",
+            "Considera pedir cita si tu periodo dura habitualmente más de 8 días, si el sangrado se vuelve de repente mucho más abundante de lo normal, si el dolor te impide ir a clase, al trabajo o hacer tus planes diarios, o si tus periodos se detienen de forma inesperada sin que haya embarazo."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Un periodo es el desprendimiento del revestimiento uterino y sangre cuando no hay embarazo, y es completamente normal y no es sucio.",
+        "El Día 1 de tu ciclo es el primer día de sangrado completo, no el manchado ligero.",
+        "Los periodos típicos duran de 3 a 8 días, y el flujo y el color cambian de un día a otro.",
+        "Los cólicos, la hinchazón y el cansancio son comunes y tratables, y el dolor intenso siempre merece hablarse con un profesional de la salud."
+      ]
+    },
+    "fr": {
+      "title": "Qu’est-ce que les règles ?",
+      "summary": "Les règles correspondent à l’évacuation de la muqueuse utérine lorsqu’aucune grossesse n’a eu lieu. C’est un processus biologique normal qui marque le jour 1 de ton cycle menstruel.",
+      "sections": [
+        {
+          "heading": "Ce qui se passe réellement dans ton corps",
+          "paragraphs": [
+            "Les règles, aussi appelées menstruations, sont l’évacuation régulière de la paroi interne de l’utérus par le vagin. Cette paroi s’appelle l’endomètre : c’est une couche souple de tissus et de minuscules vaisseaux sanguins qui s’épaissit à chaque cycle au cas où un ovule fécondé viendrait s’y implanter. Lorsqu’aucune grossesse ne commence, le taux d’hormones baisse, ce qui envoie à l’utérus le signal de libérer doucement cette muqueuse.",
+            "Le flux menstruel ne se compose pas uniquement de sang. C’est un mélange de sang, de fragments d’endomètre et de sécrétions naturelles du col de l’utérus et du vagin. Même quand le flux paraît abondant, la quantité totale de liquide perdue sur l’ensemble des règles est généralement bien plus faible qu’elle n’en a l’air, souvent l’équivalent de quelques cuillères à soupe seulement."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Comment commence le décompte de ton cycle",
+          "paragraphs": [
+            "Le jour 1 de ton cycle menstruel correspond au premier jour de véritable saignement, et non au léger spotting qui peut apparaître un ou deux jours avant. Si tes saignements commencent tard le soir, la plupart des personnes comptent le lendemain matin comme jour 1. Le plus important est simplement de garder la même règle d’un cycle à l’autre.",
+            "Noter le jour 1 à chaque début de règles t’aide à repérer ton rythme personnel au fil du temps. Cela te permet de voir plus facilement combien de temps durent tes saignements, comment tu te sens juste avant, et si ton rythme reste stable ou se décale lors des mois plus stressants."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "À quoi ressemblent et comment se vivent des règles typiques",
+          "paragraphs": [
+            "La plupart des règles durent entre 3 et 8 jours, même si chaque personne a son propre schéma. Souvent, le flux commence doucement, devient plus abondant les deuxième et troisième jours, puis diminue progressivement jusqu’à la fin. La couleur peut passer du rouge vif les jours plus abondants au brun foncé ou rouge rouille lorsque le sang s’écoule plus lentement et s’oxyde au contact de l’air.",
+            "Il est fréquent d’avoir aussi des crampes légères à modérées, des tensions dans le bas du dos, des ballonnements, des selles plus molles, de la fatigue ou des variations d’humeur. Tout cela s’explique en partie par la libération de messagers naturels appelés prostaglandines, qui aident l’utérus à se contracter pour évacuer la muqueuse."
+          ],
+          "bullets": [
+            "Un sang rouge vif indique en général un flux frais et plus rapide.",
+            "Un sang rouge foncé ou brun est simplement du sang plus ancien qui a mis plus de temps à sortir.",
+            "Des règles plus légères ou plus courtes surviennent naturellement, notamment avec une contraception hormonale.",
+            "Un léger inconfort est courant, et le repos, la chaleur ou des étirements doux peuvent aider."
+          ]
+        },
+        {
+          "heading": "Laisser derrière soi les vieux mythes",
+          "paragraphs": [
+            "Les règles sont propres, saines et tout à fait normales. Pendant des générations, des tabous culturels ont présenté les menstruations comme quelque chose de sale ou de secret, ce qui peut encore mettre mal à l’aise à l’idée d’en parler ouvertement ou d’acheter des protections. Il n’y a absolument rien de honteux à avoir ses règles.",
+            "Tu peux te doucher, nager, faire du sport et avoir des rapports sexuels pendant tes règles si tu en as envie. Écouter ton niveau de confort reste toujours le meilleur repère, que cela veuille dire rester en mouvement ou ralentir sur le canapé avec une bouillotte."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Quand consulter un professionnel de santé",
+          "paragraphs": [
+            "Même si de légères crampes et un flux changeant font partie du quotidien menstruel de beaucoup de personnes, tu n’as jamais à subir en silence des symptômes qui bouleversent ta vie. Un médecin ou une sage-femme peut t’aider à comprendre ce qui se passe et à trouver des solutions qui te soulagent vraiment.",
+            "Pense à prendre rendez-vous si tes règles durent régulièrement plus de 8 jours, si tes saignements deviennent soudain beaucoup plus abondants que d’habitude, si la douleur t’empêche d’aller en cours, au travail ou de profiter de ta journée, ou si tes règles s’arrêtent de façon inattendue en l’absence de grossesse."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Les règles sont l’évacuation de la muqueuse utérine et du sang en l’absence de grossesse : c’est parfaitement normal et propre.",
+        "Le jour 1 de ton cycle est le premier jour de véritable saignement, pas le léger spotting.",
+        "Les règles durent généralement de 3 à 8 jours, avec un flux et une couleur qui varient d’un jour à l’autre.",
+        "Les crampes, ballonnements et coups de fatigue sont fréquents et peuvent être soulagés, et une douleur intense mérite toujours un avis médical."
+      ]
+    },
+    "tr": {
+      "title": "Regl nedir?",
+      "summary": "Regl, gebelik oluşmadığında vücudunun rahim iç tabakasını dökmesidir. Tamamen doğal bir biyolojik süreçtir ve adet döngünün 1. gününü işaret eder.",
+      "sections": [
+        {
+          "heading": "Vücudunda aslında neler oluyor",
+          "paragraphs": [
+            "Regl, diğer adıyla adet veya menstrüasyon, rahmin iç tabakasının vajina yoluyla düzenli olarak dışarı atılmasıdır. Endometriyum adı verilen bu yumuşak doku ve ince kan damarları tabakası, döllenmiş bir yumurtanın yerleşmesi ihtimaline karşı her döngüde yeniden oluşur. Gebelik gerçekleşmediğinde hormon seviyeleri düşer ve bu durum rahmine o tabakayı nazikçe bırakması için sinyal gönderir.",
+            "Regl sıvısı yalnızca kandan oluşmaz. Kan, endometriyum dokusu ile rahim ağzından ve vajinadan gelen doğal salgıların bir karışımıdır. Akış bazen yoğun hissettirse de tüm regl boyunca kaybedilen toplam sıvı miktarı genellikle göründüğünden çok daha azdır ve çoğu zaman yalnızca birkaç yemek kaşığı kadardır."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Döngü sayımın nasıl başlar",
+          "paragraphs": [
+            "Adet döngünün 1. günü, bir iki gün önce gelebilen hafif lekelenme değil, tam regl kanamasının başladığı ilk gündür. Kanama gece geç saatte başlarsa çoğu kişi ertesi sabahı 1. gün olarak sayar; en önemli şey kendi belirlediğin kurala tutarlı şekilde uymandır.",
+            "Reglin her başladığında 1. günü kaydetmek zaman içinde kendi kişisel örüntünü görmene yardımcı olur. Böylece kanamanın ne kadar sürdüğünü, öncesinde vücudunun nasıl hissettiğini ve ritminin sabit mi kaldığını yoksa stresli aylarda mı kaydığını fark etmen kolaylaşır."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Tipik bir kanama nasıl görünür ve hissettirir",
+          "paragraphs": [
+            "Çoğu regl 3 ila 8 gün arasında sürer, ancak herkesin kendi ritmi vardır. Akış genellikle hafif başlar, ikinci ve üçüncü günlerde yoğunlaşır ve sona doğru azalır. Renk de yoğun günlerde parlak kırmızıdan, kan daha yavaş akıp havayla temas ettiğinde koyu kahverengiye ya da pas kırmızısına dönebilir.",
+            "Regl sırasında hafif veya orta şiddette kramplar, bel gerginliği, şişkinlik, daha yumuşak dışkılama, yorgunluk ya da duygu değişimleri sık görülür. Bunlar, rahmin kasılıp iç tabakayı dışarı atmasına yardımcı olan prostaglandin adlı doğal habercilerin salgılanmasından kaynaklanır."
+          ],
+          "bullets": [
+            "Parlak kırmızı kan genellikle taze ve daha hızlı akan kanamayı gösterir.",
+            "Koyu kırmızı veya kahverengi kan yalnızca vücuttan çıkması biraz daha uzun süren daha eski kandır.",
+            "Özellikle hormonal korunma yöntemleriyle daha hafif veya kısa regller doğal olarak görülebilir.",
+            "Hafif rahatsızlık yaygındır; dinlenme, sıcaklık veya yumuşak esneme hareketleri iyi gelebilir."
+          ]
+        },
+        {
+          "heading": "Eski mitleri geride bırakmak",
+          "paragraphs": [
+            "Regl temiz, sağlıklı ve tamamen normaldir. Nesiller boyu süren kültürel tabular menstrüasyonu kirli ya da gizlenmesi gereken bir şey gibi gösterdi; bu da birçok kişinin regl hakkında açıkça konuşurken veya regl ürünleri alırken çekinmesine yol açtı. Kanamakta utanılacak hiçbir şey yoktur.",
+            "Regl dönemindeyken canın istiyorsa duş alabilir, yüzebilir, spor yapabilir ve seks yapabilirsin. İster aktif kal ister sıcak su torbasıyla koltukta dinlen, kendi rahatlık düzeyini dinlemek her zaman en iyi rehberdir."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Ne zaman bir sağlık uzmanına danışmalısın",
+          "paragraphs": [
+            "Hafif kramplar ve değişen kanama yoğunluğu birçok kişi için reglin olağan bir parçası olsa da hayatını zorlaştıran belirtilere sessizce katlanmak zorunda değilsin. Bir doktor veya ebe neler olduğunu anlamana ve seni rahatlatacak seçenekleri keşfetmene yardımcı olabilir.",
+            "Reglin düzenli olarak 8 günden uzun sürüyorsa, kanaman aniden her zamankinden çok daha yoğun hâle geldiyse, ağrı seni okuldan, işten ya da günlük planlarından alıkoyuyorsa veya hamile olmadığın hâlde reglin beklenmedik şekilde kesildiyse randevu almayı düşün."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Regl, gebelik oluşmadığında rahim iç tabakasının ve kanın dökülmesidir; tamamen normaldir ve kirli değildir.",
+        "Döngünün 1. günü hafif lekelenme değil, tam kanamanın başladığı ilk gündür.",
+        "Tipik regller 3 ila 8 gün sürer; yoğunluk ve renk günden güne değişebilir.",
+        "Kramplar, şişkinlik ve yorgunluk yaygındır ve yönetilebilir; şiddetli ağrıları bir sağlık uzmanıyla konuşmaya her zaman değer."
+      ]
+    },
+    "ru": {
+      "title": "Что такое менструация?",
+      "summary": "Во время менструации организм отторгает внутреннюю оболочку матки, если беременность не наступила. Это естественный биологический процесс, который обозначает 1-й день твоего менструального цикла.",
+      "sections": [
+        {
+          "heading": "Что на самом деле происходит в твоём теле",
+          "paragraphs": [
+            "Во время менструации, или месячных, внутренняя слизистая оболочка матки регулярно выводится через влагалище. Эта оболочка называется эндометрием: это мягкий слой ткани и тончайших кровеносных сосудов, который нарастает каждый цикл на случай, если в него имплантируется оплодотворённая яйцеклетка. Когда беременность не наступает, уровень гормонов падает, подавая матке сигнал бережно отслоить этот слой.",
+            "Менструальные выделения состоят не только из крови. Это смесь крови, тканей эндометрия и естественных выделений шейки матки и влагалища. Даже когда выделения кажутся обильными, общий объём жидкости за всю менструацию обычно намного меньше, чем кажется: часто всего несколько столовых ложек."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "С чего начинается отсчёт цикла",
+          "paragraphs": [
+            "1-м днём менструального цикла становится первый день полноценного кровотечения, а не лёгких мажущих выделений, которые могут появиться за день или два до начала. Если менструация начинается поздно вечером, большинство людей считают 1-м днём следующее утро, но важнее всего придерживаться одного и того же правила для себя.",
+            "Если отмечать 1-й день каждый раз с приходом месячных, со временем ты увидишь свой личный ритм. Так проще замечать, сколько длится кровотечение, как тело чувствует себя накануне и остаётся ли цикл стабильным или сдвигается в стрессовые месяцы."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Как выглядят и ощущаются обычные месячные",
+          "paragraphs": [
+            "Большинство менструаций длится от 3 до 8 дней, хотя у каждого человека свой собственный ритм. Часто выделения начинаются скудно, становятся обильнее на второй и третий день и постепенно сходят на нет к концу. Цвет может меняться от ярко-красного в более обильные дни до тёмно-коричневого или ржаво-красного, когда кровь выходит медленнее и успевает вступить в контакт с воздухом.",
+            "Менструацию часто сопровождают лёгкие или умеренные спазмы, напряжение в пояснице, вздутие живота, более мягкий стул, усталость или перепады настроения. Они возникают потому, что организм вырабатывает природные вещества (простагландины), которые помогают матке сокращаться и выводить эндометрий."
+          ],
+          "bullets": [
+            "Ярко-красная кровь обычно означает свежие, более активные выделения.",
+            "Когда кровь тёмно-красная или коричневая, это просто более старая кровь, которой потребовалось больше времени, чтобы выйти из организма.",
+            "Более скудные или короткие месячные могут быть естественной нормой, особенно при использовании гормональной контрацепции.",
+            "Лёгкий дискомфорт встречается часто, и в этом обычно помогают отдых, тепло или мягкая растяжка."
+          ]
+        },
+        {
+          "heading": "Прощаемся со старыми мифами",
+          "paragraphs": [
+            "Поколениями культурные табу представляли месячные как нечто грязное или постыдное, хотя на самом деле это чистый, здоровый и совершенно нормальный процесс. Из-за таких табу люди могут стесняться говорить о них открыто или покупать средства гигиены. В менструации нет ничего, чего стоило бы стыдиться.",
+            "Во время месячных можно принимать душ, плавать, заниматься спортом и сексом, если тебе этого хочется. Твой собственный комфорт всегда остаётся лучшим ориентиром, будь то активный день или отдых на диване с тёплой грелкой."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Когда стоит обратиться к врачу",
+          "paragraphs": [
+            "Хотя лёгкие спазмы и меняющаяся обильность выделений для многих являются привычной частью месячных, тебе вовсе не нужно молча терпеть симптомы, которые мешают жить. Врач или акушерка помогут разобраться в причинах и подобрать способы облегчить состояние.",
+            "Стоит записаться на приём, если менструация регулярно длится дольше 8 дней, выделения внезапно стали намного обильнее обычного, боль мешает учиться, работать или заниматься повседневными делами, либо месячные неожиданно пропали при отсутствии беременности."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Во время менструации выводятся кровь и внутренняя оболочка матки, если беременность не наступила; это совершенно нормально и вовсе не грязно.",
+        "1-м днём цикла считается первый день полноценного кровотечения, а не лёгких мажущих выделений.",
+        "Обычно менструация длится от 3 до 8 дней, а обильность и цвет выделений меняются день ото дня.",
+        "Спазмы, вздутие и усталость встречаются часто и поддаются облегчению, а сильную боль всегда стоит обсудить с врачом."
+      ]
+    }
+  }
+}

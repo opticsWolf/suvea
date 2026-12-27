@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(12 45) rotate(-30) scale(0.2)"><path fill="var(--il-c)" d="M0 0C-30-18-34-62-6-100C22-78 28-30 0 0Z"/><path fill="var(--il-c-s)" d="M0 0C-2-34-10-70-6-100C22-78 28-30 0 0Z"/></g>
+  <g transform="translate(37 45) rotate(32) scale(0.2)"><path fill="var(--il-c-l)" d="M0 0C-30-18-34-62-6-100C22-78 28-30 0 0Z"/><path fill="var(--il-c)" d="M0 0C-2-34-10-70-6-100C22-78 28-30 0 0Z"/></g>
+  <g transform="translate(24 21) scale(1)"><path fill="var(--il-red)" d="M0-20C1-10 15-2 15 9C15 18 8 24 0 24S-15 18-15 9C-15-2-1-10 0-20Z"/><path fill="var(--il-red-s)" d="M0-20C1-10 15-2 15 9C15 18 8 24 0 24C9 18 9 2 0-20Z"/></g>
+  <path stroke="var(--il-red-l)" stroke-width="3.4" d="M15 26C15 32 18 36 23 38"/>
+</svg>

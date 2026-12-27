@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path fill="var(--il-bg-1)" d="M22 86C16 44 56 12 104 14C154 16 188 48 184 90C180 130 144 150 98 148C52 146 26 126 22 86Z"/>
+  <g transform="translate(100 78)"><circle class="lk-glow" r="40" fill="var(--il-bg-3)"/></g>
+  <g transform="translate(100 78)"><g class="lk-heart"><path fill="var(--il-red)" d="M0 21C-28 2-25-20-11-20C-4-20 0-15 0-10C0-15 4-20 11-20C25-20 28 2 0 21Z"/><path stroke="var(--il-red-l)" stroke-width="4.5" d="M-14-6C-14-10-12-12-9-12.5"/></g></g>
+  <g transform="translate(100 143) rotate(-10)"><g class="lk-left"><path fill="var(--il-b)" d="M0 0C-54-4-90-56-32-112C-46-80-40-34 0 0Z"/><path fill="var(--il-b-s)" d="M0 0C-54-4-90-56-32-112C-66-68-54-20 0 0Z"/></g></g>
+  <g transform="translate(100 143) scale(-1 1) rotate(-10)"><g class="lk-right"><path fill="var(--il-c)" d="M0 0C-54-4-90-56-32-112C-46-80-40-34 0 0Z"/><path fill="var(--il-c-s)" d="M0 0C-54-4-90-56-32-112C-66-68-54-20 0 0Z"/></g></g>
+</svg>

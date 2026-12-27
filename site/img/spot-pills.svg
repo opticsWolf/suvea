@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path fill="var(--il-bg-1)" d="M22 86C16 44 56 12 104 14C154 16 188 48 184 90C180 130 144 150 98 148C52 146 26 126 22 86Z"/><circle cx="48" cy="42" r="15" fill="var(--il-sun)"/>
+  <g transform="translate(26 142) rotate(-18) scale(0.5)"><path fill="var(--il-c)" d="M0 0C-30-18-34-62-6-100C22-78 28-30 0 0Z"/><path fill="var(--il-c-s)" d="M0 0C-2-34-10-70-6-100C22-78 28-30 0 0Z"/></g>
+  <path fill="var(--il-hair-3)" d="M118 44H170L163 138H125Z" opacity=".55"/>
+  <path fill="var(--il-e)" d="M121 74C132 68 148 80 167.5 73L163 138H125Z"/>
+  <path fill="var(--il-e-s)" d="M152 77C158 77 163 75 167.5 73L163 138H146C152 118 154 98 152 77Z"/>
+  <path stroke="var(--il-hair-3-s)" stroke-width="4" d="M118 44H170M118 44L125 138H163L170 44"/>
+  <g transform="translate(74 88) rotate(-14) scale(1.2)"><path fill="var(--il-a-s)" d="M-29 -24H29Q36 -24 36 -17V17Q36 24 29 24H-29Q-36 24 -36 17V-17Q-36 -24 -29 -24Z"/><path fill="var(--il-bg-1)" d="M-28 -20H28Q32 -20 32 -16V16Q32 20 28 20H-28Q-32 20 -32 16V-16Q-32 -20 -28 -20Z"/><circle cx="-23.5" cy="-12" r="4.6" fill="var(--il-b)"/><circle cx="-7.9" cy="-12" r="4.6" fill="var(--il-b)"/><circle cx="7.7" cy="-12" r="4.6" fill="var(--il-b)"/><circle cx="23.3" cy="-12" r="4.6" fill="var(--il-b)"/><circle cx="-23.5" cy="0" r="4.6" fill="var(--il-b)"/><circle cx="-7.9" cy="0" r="4.6" fill="var(--il-b)"/><circle cx="7.7" cy="0" r="4.6" fill="var(--il-b)"/><circle cx="23.3" cy="0" r="4.6" fill="var(--il-b)"/><circle cx="-23.5" cy="12" r="4.6" fill="var(--il-sun)"/><circle cx="-7.9" cy="12" r="4.6" fill="var(--il-sun)"/><circle cx="7.7" cy="12" r="4.6" fill="var(--il-sun)"/><circle cx="23.3" cy="12" r="4.6" fill="var(--il-bg-2)"/></g>
+</svg>

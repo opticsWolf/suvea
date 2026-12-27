@@ -1,0 +1,44 @@
+# Works by third parties in Süvea
+
+Süvea itself stands under the [Süvea License](LICENSE.md). It contains the
+libraries and fonts below, which keep their own licenses. Not every library is
+part of every version: some are only needed on one system.
+
+This file is made by a program. To renew it after a change to `Cargo.lock`:
+
+```bash
+cargo install cargo-about --locked --features cli
+cargo about generate --locked -m packages/ui/Cargo.toml -c about.toml about.hbs -o THIRD-PARTY-LICENSES.md
+```
+
+## Fonts
+
+All under the SIL Open Font License 1.1. The full texts with the copyright lines
+are in `packages/ui/assets/fonts/`: DM Sans, Fraunces, Lora, Manrope, Nunito
+Sans, Onest, Plus Jakarta Sans and Sora.
+
+## Libraries by license
+
+{{#each overview}}
+- {{{name}}}: {{count}}
+{{/each}}
+
+The source code of every library is at the address given with it. This also
+holds for those under the Mozilla Public License 2.0, which Süvea uses unchanged.
+
+## License texts
+
+{{#each licenses}}
+### {{{name}}}
+
+Used by:
+
+{{#each used_by}}
+- {{crate.name}} {{crate.version}}: <{{#if crate.repository}}{{{crate.repository}}}{{else}}https://crates.io/crates/{{crate.name}}{{/if}}>
+{{/each}}
+
+````text
+{{{text}}}
+````
+
+{{/each}}

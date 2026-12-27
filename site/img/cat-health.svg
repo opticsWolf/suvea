@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path fill="var(--il-red-l)" d="M24 44C-6 24 2 5 13.5 5C20 5 24 10 24 14C24 10 28 5 34.5 5C46 5 54 24 24 44Z"/>
+  <path fill="var(--il-red)" d="M24 44C54 24 46 5 34.5 5C42 14 38 32 24 44Z" opacity=".55"/>
+  <path stroke="var(--il-sun)" stroke-width="4.6" d="M24 16V30M17 23H31"/>
+</svg>

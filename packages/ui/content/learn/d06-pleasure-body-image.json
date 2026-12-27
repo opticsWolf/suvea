@@ -1,0 +1,434 @@
+{
+  "id": "d06-pleasure-body-image",
+  "section": "sexual_wellbeing",
+  "icon": "heart",
+  "triggers": [
+    "insights"
+  ],
+  "disclaimer": "general_info",
+  "sources": [
+    "who",
+    "ama",
+    "nhs"
+  ],
+  "art": "scene-body-image",
+  "section_art": [
+    "spot-dandelion",
+    "spot-mirror",
+    "spot-sprout",
+    "spot-boundary",
+    "spot-support"
+  ],
+  "color": "o",
+  "locales": {
+    "en": {
+      "title": "Pleasure, body image and dismantling shame",
+      "summary": "Your body is not a project to fix before you deserve pleasure or respect. Shame around bodies, genitals, periods, and sexuality is learned from culture, and it can be unlearned with curiosity and kindness.",
+      "sections": [
+        {
+          "heading": "Why shame around bodies and sexuality runs so deep",
+          "paragraphs": [
+            "Most people absorb messages about how bodies and sex are supposed to look long before adulthood. Edited images, unrealistic movies, locker-room jokes, and hush-hush attitudes around menstruation and genitals can quietly convince you that your belly, skin, vulva, body hair, stretch marks, or desires are somehow wrong.",
+            "That shame is learned, not an objective truth about your body. Real human bodies come in an extraordinary variety of shapes, sizes, colors, textures, asymmetrical features, and scents. Normal changes across your cycle, such as bloating, breast fullness, or acne, are simply signs of living biology."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "How body image affects pleasure",
+          "paragraphs": [
+            "It is hard to enjoy touch or feel present during intimacy when a harsh inner critic is judging how your stomach looks from a certain angle or worrying whether you smell or sound right. Sex researchers call this spectatoring: watching yourself from the outside instead of feeling what is happening inside your skin.",
+            "Shifting attention from how your body looks to how your body feels opens the door to real pleasure. Pleasure is not reserved for a narrow beauty standard, a specific age, or a certain body type. Every body deserves curiosity, warmth, and enjoyment."
+          ],
+          "bullets": [
+            "Normal genitals look wildly diverse in size, color, folds, and symmetry; filtered media rarely shows reality.",
+            "Mild natural vaginal scent changes slightly across your cycle and after exercise or sex. Clean does not mean smelling like perfume.",
+            "Bloating, skin changes, and fluctuating energy across the month are ordinary body rhythms, not flaws.",
+            "Solo exploration is a healthy, shame-free way to learn what sensations you actually like."
+          ]
+        },
+        {
+          "heading": "Unlearning shame at your own pace",
+          "paragraphs": [
+            "You do not have to wake up loving every inch of yourself overnight. Many people find body neutrality a gentler, more realistic bridge than forced positivity: respecting what your body allows you to feel, move through, and experience without demanding constant admiration.",
+            "Small daily habits help rewire old scripts. Curate your social feeds to follow diverse, unedited bodies; notice when self-criticism flares before your period; practice speaking about your body parts using accurate, neutral words; and remind yourself that a good partner is drawn to your presence and connection, not airbrushed perfection."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Claiming boundaries alongside curiosity",
+          "paragraphs": [
+            "Being sex-positive never means saying yes to everything or pressuring yourself to feel adventurous. True sex-positivity means honoring your own pace, your boundaries, and your right to choose what feels genuinely good, including choosing rest, slowness, or no sex at all.",
+            "When shame fades, it gets much easier to ask for what feels pleasurable, laugh when bodies make funny noises during sex, and set clear limits when something does not feel right."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Getting support when distress runs deep",
+          "paragraphs": [
+            "Unlearning years of cultural, religious, or family shame can take time, especially if you have lived through body-shaming, bullying, gender dysphoria, or painful past experiences. You never have to carry that weight alone.",
+            "If body image worries, sexual guilt, or anxiety regularly steal your joy or keep you from feeling at home in yourself, speaking with a body-affirming therapist, sex educator, or counselor can offer practical, compassionate tools."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Your worth and your right to pleasure are never tied to body size, shape, skin, hair, or meeting beauty standards.",
+        "Shame around bodies, genitals, periods, and sexuality is culturally learned and can be unlearned over time.",
+        "Focusing on how your body feels rather than how it looks makes intimacy much more relaxed and enjoyable.",
+        "If body image or sexual shame causes ongoing distress, talking with an affirming therapist or counselor genuinely helps."
+      ],
+      "daily": [
+        { "section": 1, "text": "Judging how your body looks during sex pulls you out of the moment. Shifting focus from how you look to how touch feels opens the door to pleasure." },
+        { "section": 2, "text": "You don't have to love every inch of your body overnight. Body neutrality means respecting what your body lets you feel and live, and can be a steadier bridge." },
+        { "section": 3, "text": "Being sex-positive never means saying yes to everything. It means honoring your own pace and boundaries, including choosing rest, slowness, or no sex." }
+      ]
+    },
+    "de": {
+      "title": "Lust, Körperbild und Scham ablegen",
+      "summary": "Dein Körper ist kein Problem, das erst repariert werden muss, bevor du Lust und Respekt verdienst. Scham rund um Körper, Genitalien, Periode und Sexualität ist anerzogen und lässt sich mit Neugier und Freundlichkeit wieder verlernen.",
+      "sections": [
+        {
+          "heading": "Warum Körper- und Sexualscham so verbreitet ist",
+          "paragraphs": [
+            "Die meisten Menschen nehmen schon lange vor dem Erwachsenenalter Botschaften darüber auf, wie Körper und Sex angeblich auszusehen haben. Bearbeitete Bilder, unrealistische Filme, dumme Kommentare und das Verschweigen von Menstruation oder Genitalien können leise den Eindruck wecken, dein Bauch, deine Haut, deine Vulva, deine Körperbehaarung, Dehnungsstreifen oder deine Wünsche seien irgendwie falsch.",
+            "Diese Scham ist erlernt und keine Wahrheit über deinen Körper. Echte menschliche Körper sind unglaublich vielfältig in Form, Größe, Farbe, Struktur, Asymmetrie und Geruch. Und normale Zyklusveränderungen wie ein gewölbter Bauch, vollere Brüste oder unreine Haut sind schlicht Zeichen lebendiger Biologie."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Wie dein Körperbild deine Lust beeinflusst",
+          "paragraphs": [
+            "Es fällt schwer, Berührungen zu genießen und im Moment zu bleiben, wenn gleichzeitig ein strenger innerer Kritiker überlegt, wie dein Bauch aus diesem Blickwinkel aussieht oder ob du richtig riechst oder klingst. Wer sich selbst wie eine Zuschauerin oder ein Zuschauer von außen bewertet, rutscht aus dem eigentlichen Spüren heraus.",
+            "Den Fokus davon wegzulenken, wie dein Körper aussieht, hin zu dem, wie er sich anfühlt, öffnet die Tür zu echter Lust. Genuss ist kein Privileg für ein enges Schönheitsideal, ein bestimmtes Alter oder eine bestimmte Körperform. Jeder Körper verdient Wärme, Neugier und Freude."
+          ],
+          "bullets": [
+            "Gesunde Genitalien sind extrem unterschiedlich in Form, Farbe, Falten und Symmetrie; Medien zeigen fast nie diese Vielfalt.",
+            "Ein leichter, natürlicher vaginaler Eigengeruch verändert sich im Zyklus und nach Sport oder Sex; sauber heißt nicht parfümiert.",
+            "Blähungen, Hautveränderungen und wechselnde Energie im Monat sind normale Rhythmen, keine Makel.",
+            "Selbstbefriedigung ist ein gesunder, schamfreier Weg herauszufinden, welche Berührungen dir wirklich gefallen."
+          ]
+        },
+        {
+          "heading": "Scham im eigenen Tempo verlernen",
+          "paragraphs": [
+            "Du musst deinen Körper nicht über Nacht rundum lieben. Für viele ist Körperneutralität eine viel realistischere und sanftere Brücke als erzwungene Selbstliebe: deinen Körper für das zu respektieren, was er dich spüren und erleben lässt, ohne ständige Bewunderung zu erzwingen.",
+            "Kleine Alltagsgewohnheiten helfen, alte Muster umzuschreiben. Folge in sozialen Medien vielfältigen, unbearbeiteten Körpern; beobachte, ob Selbstkritik kurz vor der Periode lauter wird; benenne Körperteile mit normalen, neutralen Worten; und erinnere dich daran, dass respektvolle Partnerpersonen deine Nähe und Echtheit schätzen, nicht künstliche Perfektion."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Grenzen und Neugier gehören zusammen",
+          "paragraphs": [
+            "Sex-positiv zu sein heißt niemals, zu allem Ja sagen oder besonders experimentierfreudig sein zu müssen. Echte Sex-Positivität bedeutet, dein eigenes Tempo, deine Grenzen und dein Recht zu achten, selbst zu wählen, was sich stimmig anfühlt, einschließlich Ruhe, Langsamkeit oder gar keinem Sex.",
+            "Wenn Scham kleiner wird, fällt es deutlich leichter, Wünsche klar zu benennen, über lustige Körpergeräusche beim Sex einfach zu lachen und deutlich Stopp zu sagen, wenn etwas nicht passt."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Unterstützung holen, wenn der Druck tief sitzt",
+          "paragraphs": [
+            "Jahrelange kulturelle, religiöse oder familiäre Scham abzulegen braucht Zeit, besonders nach abwertenden Kommentaren, Mobbing, Körperdysphorie oder verletzenden Erfahrungen. Du musst das nicht allein tragen.",
+            "Wenn Sorgen um dein Körperbild, Schuldgefühle oder Angst rund um Sexualität dir regelmäßig die Freude nehmen, kann ein Gespräch mit einer wertschätzenden Therapeutin, einem Therapeuten oder einer Sexualberatung spürbar entlasten."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Dein Wert und dein Recht auf Lust hängen niemals von Größe, Form, Haut, Haaren oder Schönheitsidealen ab.",
+        "Scham rund um Körper, Genitalien, Periode und Sexualität ist kulturell erlernt und lässt sich schrittweise verlernen.",
+        "Sich darauf zu konzentrieren, wie sich dein Körper anfühlt statt wie er aussieht, macht Nähe entspannter und genussvoller.",
+        "Wenn Körperbild oder sexuelle Scham dich stark belasten, hilft das Gespräch mit einer unterstützenden Fachperson."
+      ],
+      "daily": [
+        { "section": 1, "text": "Dich beim Sex von außen zu bewerten reißt dich aus dem Moment. Der Wechsel vom Aussehen hin zum Spüren öffnet den Raum für echten Genuss." },
+        { "section": 2, "text": "Du musst deinen Körper nicht über Nacht lieben. Oft ist Körperneutralität die entspanntere Brücke: ihn dafür zu achten, was er dich erleben lässt." },
+        { "section": 3, "text": "Sex-positiv zu sein heißt niemals, zu allem Ja zu sagen. Es heißt, dein eigenes Tempo und deine Grenzen zu achten, auch wenn dir nach Ruhe oder keinem Sex ist." }
+      ]
+    },
+    "it": {
+      "title": "Piacere, immagine corporea e liberarsi dalla vergogna",
+      "summary": "Il tuo corpo non è un progetto da sistemare prima di meritare piacere o rispetto. La vergogna legata al corpo, ai genitali, alle mestruazioni e alla sessualità si impara dalla cultura, e si può disimparare con curiosità e gentilezza.",
+      "sections": [
+        {
+          "heading": "Perché la vergogna su corpo e sessualità è così profonda",
+          "paragraphs": [
+            "La maggior parte delle persone assorbe messaggi su come dovrebbero apparire i corpi e il sesso ben prima dell'età adulta. Immagini ritoccate, film irrealistici, battute da spogliatoio e silenzi imbarazzati su mestruazioni e genitali possono insinuare l'idea che pancia, pelle, vulva, peli, smagliature o desideri siano in qualche modo sbagliati.",
+            "Quella vergogna è appresa, non una verità oggettiva sul tuo corpo. I corpi umani reali hanno una varietà straordinaria di forme, taglie, colori, consistenze, asimmetrie e odori, e i normali cambiamenti lungo il ciclo, come gonfiore, seno più pieno o acne, sono semplicemente segni di biologia viva."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Come l'immagine corporea influenza il piacere",
+          "paragraphs": [
+            "È difficile godersi una carezza o restare presenti durante l'intimità quando una voce interiore severa giudica come appare la pancia da una certa angolazione o si preoccupa del proprio odore o dei propri suoni. I ricercatori in sessuologia chiamano questo fenomeno spectatoring: osservarsi dall'esterno anziché sentire ciò che accade dentro la propria pelle.",
+            "Spostare l'attenzione da come appare il tuo corpo a come si sente apre la porta al piacere autentico. Il piacere non è riservato a un ristretto canone estetico, a una certa età o a un unico tipo di fisico. Ogni corpo merita curiosità, calore e godimento."
+          ],
+          "bullets": [
+            "I genitali sani variano moltissimo per forma, colore, pieghe e simmetria; i media filtrati mostrano raramente la realtà.",
+            "Un leggero odore vaginale naturale cambia leggermente lungo il ciclo e dopo sport o sesso: pulito non significa profumato di cosmetici.",
+            "Gonfiore, variazioni della pelle ed energia mutevole lungo il mese sono ritmi corporei normali, non difetti.",
+            "L'esplorazione in autonomia è un modo sano e privo di vergogna per scoprire quali sensazioni ti piacciono davvero."
+          ]
+        },
+        {
+          "heading": "Disimparare la vergogna con i tuoi tempi",
+          "paragraphs": [
+            "Non devi svegliarti domani amando ogni centimetro di te. Molte persone trovano nella neutralità corporea un ponte più dolce e realistico della positività forzata: rispettare ciò che il tuo corpo ti permette di sentire, vivere e attraversare senza pretendere ammirazione costante.",
+            "Piccole abitudini quotidiane aiutano a riscrivere vecchi copioni. Seleziona i tuoi profili social per seguire corpi vari e non ritoccati; nota se l'autocritica aumenta prima delle mestruazioni; abituati a nominare le parti del corpo con parole corrette e neutre; e ricorda che un buon partner è attratto dalla tua presenza e dalla connessione, non dalla perfezione da copertina."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Unire confini chiari e curiosità",
+          "paragraphs": [
+            "Avere un approccio sex-positive non significa mai dover dire sì a tutto né forzarsi a sperimentare. La vera positività sessuale significa onorare il tuo ritmo, i tuoi confini e il tuo diritto di scegliere cosa ti fa stare davvero bene, incluso scegliere riposo, lentezza o nessun rapporto sessuale.",
+            "Quando la vergogna si attenua, diventa molto più semplice chiedere ciò che dà piacere, ridere se durante il sesso i corpi fanno rumori buffi e porre limiti netti quando qualcosa non ti convince."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Chiedere supporto quando il disagio è profondo",
+          "paragraphs": [
+            "Disimparare anni di vergogna culturale, religiosa o familiare può richiedere tempo, soprattutto se hai vissuto giudizi sul corpo, bullismo, disforia di genere o esperienze passate dolorose. Non devi portare questo peso in solitudine.",
+            "Se le preoccupazioni sull'aspetto fisico, i sensi di colpa sessuali o l'ansia ti rubano regolarmente serenità o ti impediscono di sentirti a casa nel tuo corpo, parlare con uno psicoterapeuta accogliente, un sessuologo o un counselor può offrirti strumenti concreti e rispettosi."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Il tuo valore e il tuo diritto al piacere non dipendono mai da taglia, forma, pelle, peli o canoni estetici.",
+        "La vergogna attorno a corpo, genitali, mestruazioni e sessualità è appresa dalla cultura e può essere disimparata nel tempo.",
+        "Concentrarsi su come si sente il corpo invece di come appare rende l'intimità molto più rilassata e piacevole.",
+        "Se l'immagine corporea o la vergogna sessuale causano un disagio persistente, parlarne con un professionista accogliente aiuta davvero."
+      ]
+    },
+    "es": {
+      "title": "Placer, imagen corporal y desmontar la vergüenza",
+      "summary": "Tu cuerpo no es un proyecto que debas arreglar antes de merecer placer o respeto. La vergüenza en torno al cuerpo, los genitales, el periodo y la sexualidad se aprende de la cultura, y puede desaprenderse con curiosidad y amabilidad.",
+      "sections": [
+        {
+          "heading": "Por qué la vergüenza sobre el cuerpo y la sexualidad cala tan hondo",
+          "paragraphs": [
+            "La mayoría de las personas absorben mensajes sobre cómo supuestamente deben verse los cuerpos y el sexo mucho antes de la edad adulta. Las imágenes retocadas, las películas poco realistas, las bromas de vestuario y las actitudes llenas de secretismo sobre la menstruación y los genitales pueden convencerte en silencio de que tu vientre, tu piel, tu vulva, tu vello corporal, tus estrías o tus deseos tienen algo mal.",
+            "Esa vergüenza es aprendida, no una verdad objetiva sobre tu cuerpo. Los cuerpos humanos reales existen en una variedad extraordinaria de formas, tamaños, colores, texturas, asimetrías y aromas, y los cambios normales durante tu ciclo, como la hinchazón, mayor volumen en los pechos o el acné, son simplemente señales de biología viva."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Cómo influye la imagen corporal en el placer",
+          "paragraphs": [
+            "Es difícil disfrutar de las caricias o estar presente durante la intimidad cuando una voz crítica interna juzga cómo se ve tu barriga desde cierto ángulo o se preocupa por si hueles o suenas bien. Quienes investigan la sexualidad llaman a esto observarse desde fuera: vigilarte como espectador en lugar de sentir lo que pasa en tu propia piel.",
+            "Desplazar la atención desde cómo se ve tu cuerpo hacia cómo se siente abre la puerta al placer real. El placer no está reservado a un canon de belleza estrecho, una edad concreta ni un tipo de cuerpo determinado. Todo cuerpo merece curiosidad, calidez y disfrute."
+          ],
+          "bullets": [
+            "Los genitales normales tienen una enorme diversidad en tamaño, color, pliegues y simetría; los medios con filtros casi nunca muestran la realidad.",
+            "El aroma vaginal natural y suave cambia ligeramente a lo largo del ciclo y tras hacer ejercicio o tener sexo; estar limpio no significa oler a perfume.",
+            "La hinchazón, los cambios en la piel y la energía cambiante a lo largo del mes son ritmos corporales comunes, no defectos.",
+            "La exploración a solas es una forma sana y libre de vergüenza de descubrir qué sensaciones te gustan de verdad."
+          ]
+        },
+        {
+          "heading": "Desaprender la vergüenza a tu propio ritmo",
+          "paragraphs": [
+            "No tienes que despertar amando cada centímetro de tu cuerpo de la noche a la mañana. Muchas personas encuentran en la neutralidad corporal un puente más amable y realista que la positividad forzada: respetar lo que tu cuerpo te permite sentir, recorrer y experimentar sin exigir admiración constante.",
+            "Pequeños hábitos diarios ayudan a reescribir viejos guiones. Ajusta tus redes sociales para seguir cuerpos diversos y sin retoques; fíjate si la autocrítica sube justo antes de tu periodo; practica nombrar las partes de tu cuerpo con palabras precisas y neutras; y recuerda que una buena pareja se siente atraída por tu presencia y conexión, no por una perfección retocada."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Reivindicar límites junto con la curiosidad",
+          "paragraphs": [
+            "Tener una actitud positiva hacia el sexo nunca significa decir que sí a todo ni presionarte para ser más audaz. La verdadera positividad sexual consiste en respetar tu propio ritmo, tus límites y tu derecho a elegir lo que se siente genuinamente bien, incluido elegir descanso, lentitud o nada de sexo.",
+            "Cuando la vergüenza se reduce, se vuelve mucho más fácil pedir lo que te da placer, reírte cuando los cuerpos hacen ruidos graciosos durante el sexo y poner límites claros cuando algo no se siente bien."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Buscar apoyo cuando el malestar cala profundo",
+          "paragraphs": [
+            "Desaprender años de vergüenza cultural, religiosa o familiar puede llevar tiempo, sobre todo si has vivido comentarios hirientes sobre tu cuerpo, acoso, disforia de género o experiencias dolorosas pasadas. Nunca tienes que cargar ese peso en soledad.",
+            "Si las preocupaciones por la imagen corporal, la culpa sexual o la ansiedad te roban con frecuencia la alegría o te impiden sentir comodidad contigo, hablar con un terapeuta respetuoso con la diversidad corporal, un educador sexual o un profesional de apoyo puede darte herramientas prácticas y compasivas."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Tu valor y tu derecho al placer nunca dependen de la talla, la forma, la piel, el vello ni de cumplir cánones de belleza.",
+        "La vergüenza sobre el cuerpo, los genitales, el periodo y la sexualidad se aprende culturalmente y puede desaprenderse con el tiempo.",
+        "Centrarte en cómo se siente tu cuerpo en lugar de en cómo se ve hace que la intimidad sea mucho más relajada y disfrutable.",
+        "Si la imagen corporal o la vergüenza sexual te generan malestar continuo, hablar con un terapeuta o profesional que te respalde ayuda de verdad."
+      ]
+    },
+    "fr": {
+      "title": "Plaisir, image corporelle et se libérer de la honte",
+      "summary": "Ton corps n’est pas un projet à réparer avant de mériter du plaisir ou du respect. La honte autour des corps, des organes génitaux, des règles et de la sexualité est transmise par la culture, et elle peut se désapprendre avec curiosité et bienveillance.",
+      "sections": [
+        {
+          "heading": "Pourquoi la honte autour du corps et de la sexualité est si tenace",
+          "paragraphs": [
+            "La plupart des personnes absorbent bien avant l’âge adulte des messages sur ce à quoi un corps ou le sexe devraient ressembler. Les images retouchées, les films irréalistes, les moqueries et le silence gêné autour des règles et des organes génitaux peuvent peu à peu faire croire que ton ventre, ta peau, ta vulve, tes poils, tes vergetures ou tes désirs posent problème.",
+            "Cette honte s’apprend : elle n’est pas une vérité objective sur ton corps. Les vrais corps humains offrent une diversité extraordinaire de formes, de tailles, de couleurs, de textures, d’asymétries et d’odeurs, et les variations normales du cycle comme les ballonnements, la poitrine plus tendue ou l’acné sont simplement les signes d’une biologie vivante."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Comment l’image de soi influence le plaisir",
+          "paragraphs": [
+            "Il est difficile de savourer une caresse ou de rester dans l’instant quand une petite voix critique juge l’aspect de ton ventre sous tel angle ou s’inquiète de ton odeur ou des sons que tu fais. En sexologie, on appelle cela se regarder de l’extérieur au lieu de ressentir ce qui se passe dans sa peau.",
+            "Déplacer ton attention de l’apparence de ton corps vers ce qu’il ressent ouvre la porte à un vrai plaisir. Le plaisir n’est réservé ni à un canon de beauté étroit, ni à un âge particulier, ni à une silhouette précise. Chaque corps mérite curiosité, chaleur et jouissance."
+          ],
+          "bullets": [
+            "Des organes génitaux normaux sont extrêmement variés en taille, couleur, plis et symétrie ; les médias filtrés montrent rarement cette réalité.",
+            "Une légère odeur vaginale naturelle varie un peu au fil du cycle, après le sport ou après un rapport : être propre ne veut pas dire sentir le parfum.",
+            "Les ballonnements, les variations de la peau et les fluctuations d’énergie dans le mois sont des rythmes corporels ordinaires, pas des défauts.",
+            "L’exploration en solo est une manière saine et sans honte d’apprendre quelles sensations tu aimes vraiment."
+          ]
+        },
+        {
+          "heading": "Désapprendre la honte à ton propre rythme",
+          "paragraphs": [
+            "Tu n’as pas besoin de te réveiller un matin en adorant chaque centimètre de ton corps. Beaucoup de personnes trouvent la neutralité corporelle plus douce et plus réaliste qu’une positivité forcée : respecter ce que ton corps te permet de sentir, de traverser et de vivre, sans t’imposer une admiration permanente.",
+            "De petites habitudes quotidiennes aident à réécrire les vieux réflexes. Choisis sur les réseaux sociaux des comptes montrant des corps divers et non retouchés ; remarque si ton autocritique devient plus forte juste avant tes règles ; habitue-toi à nommer les parties de ton corps avec des mots justes et neutres ; et rappelle-toi qu’un bon partenaire est attiré par ta présence et votre lien, pas par une perfection artificielle."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Associer limites et curiosité",
+          "paragraphs": [
+            "Avoir une approche positive de la sexualité ne signifie jamais devoir dire oui à tout ni se forcer à être aventureux. C’est avant tout honorer ton propre rythme, tes limites et ton droit de choisir ce qui te fait vraiment du bien, y compris choisir le repos, la lenteur ou l’absence de sexe.",
+            "Quand la honte recule, il devient beaucoup plus facile de demander ce qui procure du plaisir, de rire des bruits rigolos que font les corps pendant le sexe et de poser une limite claire quand quelque chose ne convient pas."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Demander du soutien quand le mal-être est profond",
+          "paragraphs": [
+            "Déconstruire des années de honte culturelle, religieuse ou familiale prend du temps, surtout si tu as vécu des remarques blessantes sur ton corps, du harcèlement, une dysphorie de genre ou des expériences douloureuses. Tu n’as jamais à porter ce poids tout seul.",
+            "Si les complexes, la culpabilité sexuelle ou l’anxiété te volent régulièrement ta joie ou t’empêchent de te sentir bien chez toi dans ton corps, parler à un thérapeute bienveillant, un sexologue ou un conseiller peut t’apporter des outils concrets et apaisants."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Ta valeur et ton droit au plaisir ne dépendent jamais de ta taille, ta forme, ta peau, tes poils ni d’aucun standard de beauté.",
+        "La honte liée aux corps, aux organes génitaux, aux règles et à la sexualité est apprise culturellement et peut se désapprendre avec le temps.",
+        "Te concentrer sur ce que ton corps ressent plutôt que sur son apparence rend l’intimité beaucoup plus détendue et agréable.",
+        "Si l’image corporelle ou la honte sexuelle provoque une souffrance durable, parler à un thérapeute ou un accompagnant bienveillant aide vraiment."
+      ]
+    },
+    "tr": {
+      "title": "Haz, beden algısı ve utancı geride bırakmak",
+      "summary": "Bedenin haz ya da saygı hak etmeden önce düzeltilmesi gereken bir proje değildir. Bedenler, genital bölgeler, regller ve cinsellik etrafındaki utanç kültürden öğrenilir; merak ve şefkatle yeniden çözülebilir.",
+      "sections": [
+        {
+          "heading": "Beden ve cinsellik etrafındaki utanç neden bu kadar köklüdür",
+          "paragraphs": [
+            "Çoğu kişi bedenlerin ve seksin nasıl görünmesi gerektiğine dair mesajları daha yetişkin olmadan çok önce içine alır. Filtrelenmiş görseller, gerçek dışı filmler, kırıcı şakalar ve regl ile genital bölgeler etrafındaki fısıltılı tavırlar; karnının, cildinin, vulvanın, vücut kıllarının, çatlaklarının ya da arzularının bir şekilde yanlış olduğuna seni sessizce inandırabilir.",
+            "Bu utanç öğrenilmiş bir şeydir, bedeninle ilgili nesnel bir gerçek değildir. Gerçek insan bedenleri olağanüstü bir biçim, boyut, renk, doku, asimetri ve koku çeşitliliğine sahiptir; şişkinlik, göğüs dolgunluğu veya sivilce gibi döngü boyunca görülen normal değişimler de sadece canlı biyolojinin işaretleridir."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Beden algısı hazzı nasıl etkiler",
+          "paragraphs": [
+            "Sert bir iç eleştirmen karnının belli bir açıdan nasıl göründüğünü yargılarken ya da doğru kokup kokmadığın veya nasıl ses çıkardığın konusunda endişelenirken dokunuşun tadını çıkarmak ve yakınlık sırasında anda kalmak zordur. Cinsellik araştırmacıları buna seyirci konumuna geçmek der: kendi teninin içinde olanları hissetmek yerine kendini dışarıdan izlemek.",
+            "Dikkatini bedeninin nasıl göründüğünden nasıl hissettiğine kaydırmak gerçek hazzın kapısını açar. Haz dar bir güzellik standardına, belirli bir yaşa veya belirli bir beden tipine ayrılmış değildir. Her beden merakı, sıcaklığı ve keyfi hak eder."
+          ],
+          "bullets": [
+            "Normal genital bölgeler boyut, renk, kıvrım ve simetri açısından son derece çeşitlidir; filtrelenmiş medya gerçeği nadiren gösterir.",
+            "Hafif doğal vajinal koku döngün boyunca, egzersizden veya seksten sonra hafifçe değişir; temiz olmak parfüm gibi kokmak demek değildir.",
+            "Ay boyunca yaşanan şişkinlik, cilt değişimleri ve dalgalanan enerji kusur değil, olağan beden ritimleridir.",
+            "Tek başına keşif yapmak, hangi duyumlardan gerçekten hoşlandığını öğrenmenin sağlıklı ve utançsız bir yoludur."
+          ]
+        },
+        {
+          "heading": "Utancı kendi hızında geride bırakmak",
+          "paragraphs": [
+            "Bir gecede kendinin her santimini severek uyanmak zorunda değilsin. Birçok kişi beden nötrlüğünü zorlama bir pozitiflikten çok daha yumuşak ve gerçekçi bir köprü olarak bulur: sürekli hayranlık duymayı şart koşmadan bedeninin hissetmene, hareket etmene ve deneyimlemene izin verdiklerine saygı duymak.",
+            "Küçük günlük alışkanlıklar eski kalıpları yeniden yazmaya yardımcı olur. Sosyal medya akışını çeşitli ve düzenlenmemiş bedenleri takip edecek şekilde düzenle; reglden önce öz eleştirinin ne zaman yükseldiğini fark et; beden bölgelerin hakkında doğru ve nötr sözcükler kullanma pratiği yap ve iyi bir partnerin kusursuz rötuşlara değil, senin varlığına ve kurduğun bağa çekildiğini kendine hatırlat."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Merakla birlikte sınırlarına da sahip çıkmak",
+          "paragraphs": [
+            "Seks-pozitif olmak asla her şeye evet demek ya da kendini maceracı olmaya zorlamak anlamına gelmez. Gerçek seks-pozitiflik kendi hızına, sınırlarına ve gerçekten iyi hissettireni seçme hakkına saygı duymaktır; buna dinlenmeyi, yavaşlığı ya da hiç seks yapmamayı seçmek de dâhildir.",
+            "Utanç azaldığında haz veren şeyi istemek, seks sırasında bedenlerden komik sesler çıktığında gülebilmek ve bir şey doğru hissettirmediğinde net sınırlar koymak çok daha kolaylaşır."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Sıkıntı derin olduğunda destek almak",
+          "paragraphs": [
+            "Özellikle beden utandırmasına, zorbalığa, cinsiyet disforisine veya acı verici geçmiş deneyimlere maruz kaldıysan yılların kültürel, dinî veya ailesel utancını çözmek zaman alabilir. Bu yükü asla tek başına taşımak zorunda değilsin.",
+            "Beden algısı kaygıları, cinsel suçluluk veya endişe düzenli olarak neşeni çalıyorsa ya da kendi içinde evinde hissetmeni engelliyorsa beden olumlayıcı bir terapist, cinsellik eğitmeni veya danışmanla konuşmak pratik ve şefkatli araçlar sunabilir."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Değerin ve haz hakkın asla beden ölçüsüne, şekline, cildine, kıllarına veya güzellik standartlarına uymaya bağlı değildir.",
+        "Bedenler, genital bölgeler, regller ve cinsellik etrafındaki utanç kültürel olarak öğrenilir ve zamanla geride bırakılabilir.",
+        "Bedeninin nasıl göründüğünden çok nasıl hissettiğine odaklanmak yakınlığı çok daha rahat ve keyifli hâle getirir.",
+        "Beden algısı veya cinsel utanç süregelen bir sıkıntı yaratıyorsa destekleyici bir terapist veya danışmanla konuşmak gerçekten işe yarar."
+      ]
+    },
+    "ru": {
+      "title": "Удовольствие, образ тела и освобождение от стыда",
+      "summary": "Твоё тело не нужно сначала исправлять как проект, чтобы заслужить удовольствие или уважение. Стыд вокруг тела, гениталий, менструации и сексуальности навязан культурой, и от него можно постепенно избавиться с любопытством и добротой.",
+      "sections": [
+        {
+          "heading": "Почему стыд за тело и сексуальность сидит так глубоко",
+          "paragraphs": [
+            "Большинство людей впитывает представления о том, как «должны» выглядеть тело и секс, задолго до взросления. Отретушированные фотографии, нереалистичные фильмы, неуместные шутки и замалчивание темы менструации и гениталий незаметно внушают, будто твой живот, кожа, вульва, волосы на теле, растяжки или желания какие-то «неправильные».",
+            "Этот стыд усвоен извне, а не является объективной правдой о тебе. Настоящие человеческие тела поразительно разнообразны по формам, размерам, оттенкам, текстуре, асимметрии и запахам. Естественные перемены в течение цикла, такие как вздутие, нагрубание груди или высыпания, просто говорят о живой биологии."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Как восприятие тела влияет на удовольствие",
+          "paragraphs": [
+            "Трудно наслаждаться прикосновениями и оставаться в моменте во время близости, когда строгий внутренний критик оценивает, как выглядит живот с этого ракурса или достаточно ли «правильно» ты пахнешь и звучишь. Исследователи сексуальности называют это эффектом стороннего наблюдателя: когда ты смотришь на себя со стороны вместо того, чтобы чувствовать происходящее изнутри.",
+            "Перевод внимания с того, как тело выглядит, на то, что оно чувствует, открывает дорогу к настоящему удовольствию. Удовольствие не зарезервировано за узким стандартом красоты, определённым возрастом или конкретным типом фигуры. Любое тело заслуживает любопытства, тепла и радости."
+          ],
+          "bullets": [
+            "Здоровые гениталии невероятно разнообразны по размеру, оттенку, складкам и симметрии; отфильтрованные медиа почти никогда не показывают реальность.",
+            "Лёгкий естественный запах влагалища слегка меняется в течение цикла, после спорта или секса. Чистота не означает запах парфюма.",
+            "Вздутие, изменения кожи и колебания энергии в течение месяца отражают обычные ритмы тела, а не изъяны.",
+            "Исследование себя наедине даёт здоровый, свободный от стыда способ узнать, какие ощущения действительно тебе нравятся."
+          ]
+        },
+        {
+          "heading": "Избавляйся от стыда в своём темпе",
+          "paragraphs": [
+            "Тебе вовсе не нужно проснуться завтра и полюбить каждый сантиметр своего тела. Многим гораздо ближе и бережнее телесная нейтральность, чем навязанный позитив: спокойное уважение к тому, что тело позволяет тебе чувствовать, двигаться и проживать жизнь, без требования постоянного восхищения.",
+            "Небольшие ежедневные шаги помогают переписать старые установки. Настрой ленты соцсетей так, чтобы видеть живые, неотретушированные тела разных людей; замечай, когда самокритика обостряется перед менструацией; привыкай называть части тела точными, нейтральными словами и напоминай себе, что достойного партнёра привлекают твоя живость и близость, а не отфотошопленное совершенство."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Границы и любопытство идут рука об руку",
+          "paragraphs": [
+            "Быть секс-позитивным человеком никогда не значит соглашаться на всё или заставлять себя казаться раскрепощённой или раскрепощённым. Настоящий секс-позитив означает уважать свой собственный темп, свои границы и право выбирать то, что действительно приятно, включая выбор отдыха, неспешности или полного отказа от секса.",
+            "Когда стыд отступает, становится намного легче просить о том, что приносит удовольствие, смеяться, если тело издаёт забавные звуки во время секса, и спокойно обозначать границы, когда что-то не подходит."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Поддержка, если переживания заходят глубоко",
+          "paragraphs": [
+            "Освобождение от многолетнего культурного, религиозного или семейного стыда может занять время, особенно если в прошлом были бодишейминг, травля, гендерная дисфория или болезненный опыт. Тебе не нужно нести этот груз в одиночку.",
+            "Если тревога по поводу внешности, чувство вины за сексуальность или скованность регулярно крадут радость и мешают чувствовать себя дома в собственном теле, разговор с поддерживающим психологом, секс-просветителем или терапевтом даст бережные и рабочие инструменты."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Твоя ценность и твоё право на удовольствие никогда не зависят от размера, формы тела, кожи, волос или стандартов красоты.",
+        "Стыд вокруг тела, гениталий, менструации и сексуальности навязан культурой, и от него можно постепенно отвыкнуть.",
+        "Фокус на том, что тело чувствует, а не на том, как оно выглядит, делает близость намного спокойнее и приятнее.",
+        "Если переживания о теле или сексуальный стыд причиняют постоянный дискомфорт, разговор с бережным специалистом действительно помогает."
+      ]
+    }
+  }
+}

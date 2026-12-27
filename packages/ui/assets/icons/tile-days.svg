@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path fill="var(--il-a-s)" d="M10 8H38Q43 8 43 13V40Q43 45 38 45H10Q5 45 5 40V13Q5 8 10 8Z"/>
+  <path fill="var(--il-sun)" d="M5 18H43V37Q43 42 38 42H10Q5 42 5 37Z"/>
+  <path fill="var(--il-red-l)" d="M10 7H38Q43 7 43 12V18H5V12Q5 7 10 7Z"/>
+  <path stroke="var(--il-a-s)" stroke-width="3.4" d="M15 3V10M33 3V10"/>
+  <circle cx="13.5" cy="25" r="3" fill="var(--il-red)"/>
+  <circle cx="20.5" cy="25" r="3" fill="var(--il-red)"/>
+  <circle cx="27.5" cy="25" r="3" fill="var(--il-a)"/>
+  <circle cx="34.5" cy="25" r="3" fill="var(--il-a)"/>
+  <circle cx="13.5" cy="34" r="3" fill="var(--il-a)"/>
+  <circle cx="20.5" cy="34" r="3" fill="var(--il-c)"/>
+  <circle cx="27.5" cy="34" r="3" fill="var(--il-c)"/>
+  <circle cx="34.5" cy="34" r="3" fill="var(--il-a)"/>
+</svg>

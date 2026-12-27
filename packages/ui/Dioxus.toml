@@ -1,0 +1,68 @@
+# Süvea — dx (Dioxus 0.7) project config.
+#
+# This file is what turns `dx build --platform android` from a
+# `com.example.*` placeholder into our app: the `[bundle] identifier` is the
+# OS-level identity (updates, notification channel ownership, signing), so it
+# is fixed BEFORE the first install — changing it later orphans installed
+# data. Kept next to the binary crate's Cargo.toml (dx reads it from cwd).
+
+[application]
+# Display name (used by desktop bundling; the Android launcher label is
+# currently hardcoded by dx to the PascalCase exe name, i.e. "MenstrualUi"
+# — no Dioxus.toml override exists in dx 0.7.10).
+name = "Süvea"
+# dx 0.7.10 does not render raw.application / a single `<application>` attr
+# injection; the supported project-config route is a full custom manifest
+# (dx merges required build settings into it). Ours mirrors dx's generated
+# manifest and adds `android:allowBackup="false"` (no Auto Backup).
+android_manifest = "android/AndroidManifest.xml"
+android_main_activity = "android/MainActivity.kt"
+
+[bundle]
+# Reverse-DNS app id. Pre-release placeholder under dev.*; promote to the
+# final store id before any public release (it can never change after).
+identifier = "dev.suvea.app"
+publisher = "Süvea"
+# Windows takes the .ico, Mac the .icns, Linux the pictures. Android: build.rs.
+# iOS: dx 0.7.10 cannot set an icon; icons/ios is ready for Xcode on a Mac.
+icon = [
+    "icons/suvea.ico",
+    "icons/suvea.icns",
+    "icons/suvea-32.png",
+    "icons/suvea-128.png",
+    "icons/suvea-256.png",
+    "icons/suvea-512.png",
+]
+
+[bundle.windows]
+# Fetch the small Microsoft WebView2 bootstrapper if WebView2 is missing.
+webview_install_mode = { DownloadBootstrapper = { silent = true } }
+allow_downgrades = false
+
+[bundle.windows.nsis]
+installer_icon = "icons/suvea.ico"
+# Current-user install (%LOCALAPPDATA%\Programs\Suvea) with no administrator prompt.
+install_mode = "CurrentUser"
+# Match the app's seven languages; NSIS picks from the Windows UI language.
+languages = ["English", "German", "Italian", "Spanish", "French", "Turkish", "Russian"]
+display_language_selector = false
+# Custom UTF-8 BOM template: fixed install dir, no recursive delete, running-app
+# check, conditional WebView2 install, no desktop shortcut, AppUserModelId, and
+# clean "ü" everywhere (including VersionInfo).
+template = "nsis/installer.nsi"
+
+# Reminder toasts (see src/notify_android.rs) need POST_NOTIFICATIONS in the
+# manifest on API 33+: without it the OS silently drops notifications and
+# our runtime `requestPermissions` dialog never appears. Unified schema
+# (dx maps it to AndroidManifest.xml; iOS needs no plist entry — its
+# authorization runs at runtime). Verified in the generated manifest after
+# `dx build --platform android`.
+[permissions]
+notifications = { description = "Reminders about upcoming periods and fertile days." }
+biometrics = { description = "Süvea uses Face ID only to unlock the app and never receives any face data. Your passphrase always works." }
+
+# iOS shows this text when it asks for the camera, and the one for biometrics
+# above when it asks for Face ID. dx cannot translate them:
+# ios/<language>.lproj has to be copied into the finished app, before signing.
+[ios.plist]
+NSCameraUsageDescription = "Süvea uses the camera only to scan the pairing QR code when connecting two of your devices, and never saves or sends photos."

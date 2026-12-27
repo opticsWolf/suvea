@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path fill="var(--il-bg-2)" d="M3 25C1 11 12 2 25 2C38 2 47 12 46 25C45 38 36 46 24 46C12 46 4 38 3 25Z"/>
+  <path stroke="var(--il-hair-2)" stroke-width="2.4" d="M38 4C36 9 33 13 31 18M31 17C25 18 21 21 19 26M31 17C30 21 29 24 29 27M31 17C35 19 38 22 39 26"/>
+  <path stroke="var(--il-c-s)" stroke-width="1.8" d="M35 10C24 7 13 10 6 19"/>
+  <path fill="var(--il-c-s)" d="M27 9C28.8 12.5 27 17.2 24.2 19.4C22.9 16.1 23.8 11.1 27 9ZM19.5 10.5C21.4 13.9 20 18.7 17.3 21.1C15.7 17.8 16.4 12.8 19.5 10.5ZM12.5 14C14.7 17.2 13.5 22.1 11 24.7C9.3 21.5 9.5 16.5 12.5 14Z"/>
+  <path fill="var(--il-c)" d="M27 9C23.1 9 19.7 5.3 19 1.8C22.6 2.1 26.6 5.1 27 9ZM19.5 10.5C15.6 10.8 11.9 7.3 11 3.9C14.6 3.9 18.8 6.7 19.5 10.5ZM12.5 14C8.7 14.8 4.6 11.9 3.1 8.6C6.7 8.2 11.3 10.3 12.5 14ZM7.5 17C7.5 20.9 3.8 24.3 0.3 25C0.6 21.4 3.6 17.4 7.5 17Z"/>
+  <circle cx="19" cy="28" r="4.9" fill="var(--il-red)"/><circle cx="29" cy="27.5" r="4.9" fill="var(--il-red)"/><circle cx="39" cy="28" r="4.9" fill="var(--il-red)"/><circle cx="14.5" cy="36.5" r="4.9" fill="var(--il-red)"/><circle cx="24" cy="36.8" r="4.9" fill="var(--il-red)"/><circle cx="34" cy="36.8" r="4.9" fill="var(--il-red)"/>
+  <path stroke="var(--il-red-l)" stroke-width="1.8" d="M17.7 26.8h.1M27.7 26.3h.1M37.7 26.8h.1M13.2 35.3h.1M22.7 35.6h.1M32.7 35.6h.1"/>
+</svg>

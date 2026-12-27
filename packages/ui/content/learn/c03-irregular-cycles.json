@@ -1,0 +1,435 @@
+{
+  "id": "c03-irregular-cycles",
+  "section": "health",
+  "icon": "arrows-branch",
+  "triggers": [
+    "calendar",
+    "insights"
+  ],
+  "disclaimer": "health_facts",
+  "sources": [
+    "acog",
+    "nhs",
+    "who"
+  ],
+  "art": "scene-irregular-cycles",
+  "section_art": [
+    "spot-beads",
+    "spot-suitcase",
+    "spot-magnifier",
+    "spot-chart",
+    "spot-stethoscope"
+  ],
+  "color": "l",
+  "locales": {
+    "en": {
+      "title": "Irregular cycles: what they can mean",
+      "summary": "An irregular cycle means your cycle length shifts widely from month to month, runs shorter than 21 days or longer than 35 days, or skips periods. Occasional shifts are human, while ongoing irregularity deserves a check.",
+      "sections": [
+        {
+          "heading": "What counts as an irregular cycle",
+          "paragraphs": [
+            "Almost no one has the exact same cycle length every single month, so shifting by two or three days is normal variation rather than irregularity. Clinicians generally consider adult cycles irregular when they regularly fall outside the 21 to 35 day range, swing widely by more than about 7 to 9 days from one cycle to the next, or skip months altogether.",
+            "Remember that irregularity is a description of a pattern, not a diagnosis or a moral grade on your health. Your brain and ovaries continuously respond to what is happening across your whole body, so cycles can widen or pause for many different reasons."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Everyday and life-stage reasons cycles vary",
+          "paragraphs": [
+            "Before jumping to worst-case explanations, it helps to look at ordinary life factors. High emotional stress, major life changes, poor sleep, acute illness, or travel can temporarily delay ovulation and stretch a cycle out by a week or two.",
+            "Energy balance matters too. Intense endurance training, rapid weight loss or weight gain, or not eating enough to match your body's energy needs can signal the brain to pause ovulation to conserve resources. Natural life stages such as the first few years after your first period, postpartum recovery, breastfeeding, stopping hormonal birth control, and perimenopause also commonly bring irregular cycles."
+          ],
+          "bullets": [
+            "Ongoing stress, burnout, grief, or disrupted sleep schedules.",
+            "Under-fueling, sudden weight changes, or very intense physical training.",
+            "Coming off hormonal contraception, postpartum healing, or breastfeeding.",
+            "Natural hormone transitions in the teen years or in perimenopause."
+          ]
+        },
+        {
+          "heading": "Medical causes worth ruling out",
+          "paragraphs": [
+            "If pregnancy is possible, a missed or very late period should always be checked with a pregnancy test first. Beyond pregnancy, several common, treatable medical conditions can cause persistent irregular cycles.",
+            "Polycystic ovary syndrome (PCOS) is one of the most frequent causes of long or skipped cycles. An overactive or underactive thyroid gland, elevated levels of a hormone called prolactin, uterine fibroids or polyps, or certain medicines can also shift cycle timing. Simple blood work and a conversation with a clinician often uncover the reason quickly."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "How tracking helps even when cycles are unpredictable",
+          "paragraphs": [
+            "It can feel frustrating to open a cycle tracker when your dates bounce around, and you might wonder if logging is even worthwhile. In fact, tracking is especially valuable when cycles are irregular because it creates an accurate timeline that memory alone cannot keep straight.",
+            "When cycles vary widely, prediction apps cannot forecast exact ovulation or period dates reliably and will flag estimates as lower confidence. Still, your log shows a doctor or midwife concrete patterns: how long the gaps actually are, how heavy bleeds get after long gaps, and whether symptoms cluster around stressful weeks."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "When to check in with a doctor or midwife",
+          "paragraphs": [
+            "One off-schedule cycle after a tough month usually settles on its own. Book a checkup if your cycles stay irregular for three or more months, if your periods suddenly stop for three months without pregnancy, if you bleed heavily after long gaps, or if irregularity comes with acne, excess hair growth, hot flashes, breast milk discharge when not breastfeeding, or severe fatigue.",
+            "Getting checked helps protect both your day-to-day comfort and your long-term bone and uterine health. This article shares general information and is not a personal medical diagnosis."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Irregular cycles usually mean adult lengths consistently outside 21 to 35 days, large swings between months, or skipped periods.",
+        "Common causes include stress, under-fueling, heavy training, life stages, stopping hormonal birth control, PCOS, and thyroid changes.",
+        "Always rule out pregnancy first if a period is unexpectedly late and pregnancy is possible.",
+        "Keep tracking even when predictions are low confidence, because your dates give a clinician valuable data."
+      ],
+      "daily": [
+        { "section": 0, "text": "Shifting by two or three days is normal. Adult cycles are usually called irregular when they skip months, swing by over 7 to 9 days, or stay outside 21 to 35." },
+        { "section": 1, "text": "Very intense training, rapid weight shifts, or not eating enough for your energy needs can signal your brain to pause ovulation to conserve resources." },
+        { "section": 3, "text": "Tracking is especially useful when cycles are irregular: even if forecasts are low confidence, your dates give a clinician an accurate timeline." }
+      ]
+    },
+    "de": {
+      "title": "Unregelmäßige Zyklen: Was dahinterstecken kann",
+      "summary": "Ein unregelmäßiger Zyklus bedeutet, dass die Länge von Monat zu Monat stark schwankt, unter 21 oder über 35 Tagen liegt oder Perioden ausfallen. Gelegentliche Abweichungen sind normal, dauerhafte Unregelmäßigkeit lohnt eine Abklärung.",
+      "sections": [
+        {
+          "heading": "Was als unregelmäßiger Zyklus gilt",
+          "paragraphs": [
+            "Kaum jemand hat jeden Monat exakt dieselbe Zykluslänge; Abweichungen von zwei oder drei Tagen sind völlig normal. Medizinisch spricht man bei Erwachsenen meist dann von unregelmäßigen Zyklen, wenn sie dauerhaft kürzer als 21 Tage oder länger als 35 Tage sind, von Zyklus zu Zyklus um mehr als etwa 7 bis 9 Tage schwanken oder einzelne Perioden ganz ausfallen.",
+            "Unregelmäßigkeit ist zunächst nur eine Beschreibung deines Musters, keine Diagnose und kein Urteil über deine Gesundheit. Gehirn und Eierstöcke reagieren sensibel auf alles, was in deinem Körper passiert, weshalb Zyklen aus ganz unterschiedlichen Gründen schwanken können."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Alltagsgründe und natürliche Lebensphasen",
+          "paragraphs": [
+            "Bevor du an ernste Erkrankungen denkst, lohnt sich ein Blick auf den Alltag. Starker emotionaler Stress, große Veränderungen, Schlafmangel, akute Infekte oder Reisen können den Eisprung vorübergehend verzögern und einen Zyklus um ein oder zwei Wochen verlängern.",
+            "Auch die Energiebilanz spielt eine große Rolle. Sehr intensiver Ausdauersport, rascher Gewichtsverlust oder starke Gewichtszunahme sowie zu wenig Energie über die Ernährung können dem Gehirn signalisieren, den Eisprung vorübergehend auszusetzen. Außerdem sind unregelmäßige Zyklen in den ersten Jahren nach der ersten Periode, nach einer Geburt, in der Stillzeit, nach dem Absetzen hormoneller Verhütung und in der Perimenopause ganz typisch."
+          ],
+          "bullets": [
+            "Anhaltender Stress, Erschöpfung, Trauer oder gestörter Schlafrhythmus.",
+            "Zu geringe Energiezufuhr, starke Gewichtsschwankungen oder sehr intensives Training.",
+            "Umstellung nach hormoneller Verhütung, Wochenbett oder Stillzeit.",
+            "Natürliche Hormonübergänge in der Jugend oder in den Wechseljahren."
+          ]
+        },
+        {
+          "heading": "Medizinische Ursachen, die sich prüfen lassen",
+          "paragraphs": [
+            "Wenn eine Schwangerschaft möglich ist, sollte bei einer deutlich verspäteten oder ausbleibenden Periode immer zuerst ein Schwangerschaftstest gemacht werden. Darüber hinaus gibt es mehrere verbreitete und gut behandelbare medizinische Gründe für dauerhaft unregelmäßige Zyklen.",
+            "Das polyzystische Ovarialsyndrom, kurz PCOS, ist eine der häufigsten Ursachen für lange oder ausbleibende Zyklen. Auch eine Schilddrüsenunter- oder -überfunktion, erhöhte Prolaktinwerte, Myome, Polypen oder bestimmte Medikamente können den Takt verändern. Ein Gespräch und einfache Blutwerte bringen oft rasch Klarheit."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Warum Tracken auch bei Schwankungen sinnvoll bleibt",
+          "paragraphs": [
+            "Wenn deine Daten ständig hin- und herspringen, fragst du dich vielleicht, ob sich das Eintragen überhaupt lohnt. Gerade bei unregelmäßigen Zyklen ist dein Protokoll aber besonders wertvoll, weil es Abstände zuverlässig festhält, die man sich im Kopf kaum merken kann.",
+            "Bei starken Schwankungen können Apps den Eisprung und die nächste Periode nicht genau vorhersagen und zeigen eine geringere Prognosesicherheit an. Trotzdem zeigt dein Verlauf einer Ärztin, einem Arzt oder einer Hebamme genau, wie lang die Pausen wirklich sind, wie stark Blutungen danach ausfallen und ob Stressphasen mitspielen."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Wann du es ärztlich abklären solltest",
+          "paragraphs": [
+            "Ein einzelner verschobener Zyklus nach einer anstrengenden Zeit pendelt sich oft von selbst wieder ein. Mach einen Termin aus, wenn deine Zyklen drei Monate oder länger unregelmäßig bleiben, deine Periode ohne Schwangerschaft drei Monate ausbleibt, nach langen Pausen sehr starke Blutungen auftreten oder zusätzlich Akne, vermehrter Haarwuchs, Hitzewallungen, Milchfluss außerhalb der Stillzeit oder starke Erschöpfung dazukommen.",
+            "Eine Abklärung schützt sowohl dein tägliches Wohlbefinden als auch langfristig deine Knochen- und Gebärmuttergesundheit. Diese Infos ersetzen keine persönliche Diagnose."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Unregelmäßige Zyklen bedeuten meist Längen dauerhaft außerhalb von 21 bis 35 Tagen, starke Schwankungen oder ausbleibende Perioden.",
+        "Häufige Auslöser sind Stress, Energiemangel, intensiver Sport, Lebensübergänge, Absetzen von Hormonen, PCOS oder die Schilddrüse.",
+        "Schließe bei überraschend verspäteter Periode zuerst eine mögliche Schwangerschaft aus.",
+        "Bleib beim Tracken, auch wenn Prognosen unsicher sind: Deine Daten sind für die Praxis sehr hilfreich."
+      ],
+      "daily": [
+        { "section": 0, "text": "Zwei oder drei Tage Abweichung sind normal. Unregelmäßig heißt meist: fehlende Perioden, Schwankungen über 7 bis 9 Tage oder dauerhaft außerhalb von 21 bis 35." },
+        { "section": 1, "text": "Sehr intensiver Sport, rasche Gewichtsschwankungen oder zu wenig Energie aus der Nahrung können das Gehirn dazu bringen, den Eisprung zu pausieren." },
+        { "section": 3, "text": "Gerade bei unregelmäßigen Zyklen lohnt sich das Tracken: Selbst wenn Prognosen unsicher sind, liefert dein Verlauf Ärztinnen und Ärzten klare Fakten." }
+      ]
+    },
+    "it": {
+      "title": "Cicli irregolari: cosa possono significare",
+      "summary": "Un ciclo irregolare significa che la sua durata cambia molto di mese in mese, scende sotto i 21 giorni o supera i 35 giorni, oppure salta delle mestruazioni. Piccole variazioni occasionali sono umane, mentre un'irregolarità costante merita un controllo.",
+      "sections": [
+        {
+          "heading": "Cosa si intende per ciclo irregolare",
+          "paragraphs": [
+            "Quasi nessuno ha esattamente la stessa lunghezza di ciclo ogni singolo mese: spostarsi di due o tre giorni è una normale variabilità, non irregolarità. In ambito medico i cicli adulti vengono in genere considerati irregolari quando escono stabilmente dall'intervallo da 21 a 35 giorni, variano da un ciclo all'altro con una differenza da 7 a 9 giorni o più oppure saltano interi mesi.",
+            "Ricorda che l'irregolarità è la descrizione di un andamento, non una diagnosi né un voto sulla tua salute. Cervello e ovaie rispondono continuamente a ciò che accade in tutto il corpo, quindi i cicli possono allungarsi o mettersi in pausa per moltissimi motivi diversi."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Motivi quotidiani e fasi della vita che fanno variare il ciclo",
+          "paragraphs": [
+            "Prima di pensare agli scenari peggiori, aiuta guardare ai fattori della vita di ogni giorno. Forte stress emotivo, grandi cambiamenti, poco sonno, una malattia acuta o un viaggio possono ritardare temporaneamente l'ovulazione e allungare un ciclo di una o due settimane.",
+            "Conta molto anche il bilancio energetico. Allenamenti di resistenza molto intensi, cali o aumenti rapidi di peso oppure un apporto calorico insufficiente rispetto al fabbisogno del corpo possono spingere il cervello a mettere in pausa l'ovulazione per risparmiare energie. Anche fasi naturali come i primi anni dopo le prime mestruazioni, il post-parto, l'allattamento, la sospensione della contraccezione ormonale e la perimenopausa portano comunemente cicli irregolari."
+          ],
+          "bullets": [
+            "Stress prolungato, esaurimento, lutti o ritmi di sonno alterati.",
+            "Alimentazione insufficiente rispetto al dispendio, cambi improvvisi di peso o allenamenti molto intensi.",
+            "Sospensione della contraccezione ormonale, recupero post-parto o allattamento.",
+            "Transizioni ormonali naturali durante l'adolescenza o la perimenopausa."
+          ]
+        },
+        {
+          "heading": "Cause mediche da escludere",
+          "paragraphs": [
+            "Se una gravidanza è possibile, una mestruazione saltata o molto in ritardo va sempre verificata per prima cosa con un test di gravidanza. Oltre alla gravidanza, diverse condizioni mediche comuni e curabili possono provocare cicli persistentemente irregolari.",
+            "La sindrome dell'ovaio policistico (PCOS) è una delle cause più frequenti di cicli lunghi o saltati. Anche una tiroide iperattiva o ipoattiva, livelli elevati di prolattina, fibromi o polipi uterini o determinati farmaci possono modificare i tempi del ciclo. Semplici analisi del sangue e una chiacchierata con un medico aiutano spesso a trovare in fretta la spiegazione."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Perché registrare aiuta anche con cicli imprevedibili",
+          "paragraphs": [
+            "Può sembrare frustrante aprire un'app del ciclo quando le date saltano continuamente, e potresti chiederti se valga davvero la pena annotarle. In realtà, tenere traccia è particolarmente prezioso proprio quando i cicli sono irregolari, perché crea una cronologia precisa che la sola memoria non riesce a conservare.",
+            "Quando i cicli variano molto, le app di previsione non possono stimare con precisione ovulazione o prossime mestruazioni e segnaleranno un'affidabilità più bassa. Tuttavia il tuo diario mostra al medico o all'ostetrica dati concreti: quanto durano davvero le pause, quanto diventano abbondanti i flussi dopo lunghi intervalli e se i sintomi si concentrano intorno a settimane stressanti."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Quando confrontarti con un medico o un'ostetrica",
+          "paragraphs": [
+            "Un singolo ciclo fuori programma dopo un mese difficile si riassesta di solito da solo. Prenota un controllo se i tuoi cicli restano irregolari per tre o più mesi, se le mestruazioni si fermano improvvisamente per tre mesi senza una gravidanza, se dopo lunghe pause il flusso è molto abbondante, oppure se l'irregolarità si accompagna ad acne, crescita eccessiva di peli, vampate di calore, secrezione di latte fuori dall'allattamento o forte stanchezza.",
+            "Fare un controllo protegge sia il tuo benessere quotidiano sia la salute a lungo termine di ossa e utero. Questo articolo fornisce informazioni generali e non sostituisce una diagnosi medica personale."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "I cicli irregolari indicano in genere durate adulte stabilmente fuori dall'intervallo da 21 a 35 giorni, forti oscillazioni tra un mese e l'altro o mestruazioni saltate.",
+        "Le cause comuni includono stress, scarso apporto energetico, allenamenti intensi, fasi della vita, sospensione di contraccettivi ormonali, PCOS e tiroide.",
+        "Escludi sempre per prima cosa una gravidanza se una mestruazione tarda inaspettatamente ed è possibile un concepimento.",
+        "Continua a registrare anche quando le previsioni hanno bassa affidabilità, perché le tue date offrono dati preziosi al medico."
+      ]
+    },
+    "es": {
+      "title": "Ciclos irregulares: qué pueden significar",
+      "summary": "Un ciclo irregular significa que su duración cambia mucho de un mes a otro, dura menos de 21 días o más de 35 días, o se salta periodos. Los cambios ocasionales son humanos, mientras que la irregularidad sostenida merece una revisión.",
+      "sections": [
+        {
+          "heading": "Qué se considera un ciclo irregular",
+          "paragraphs": [
+            "Casi nadie tiene exactamente la misma duración del ciclo todos los meses, así que variar dos o tres días es una variación normal y no irregularidad. En personas adultas, los profesionales de la salud suelen considerar irregulares los ciclos que caen con regularidad fuera del rango de 21 a 35 días, que oscilan en más de unos 7 a 9 días entre un ciclo y el siguiente, o que se saltan meses enteros.",
+            "Recuerda que la irregularidad describe un patrón, no es un diagnóstico ni una nota sobre tu salud. Tu cerebro y tus ovarios responden continuamente a lo que sucede en todo tu cuerpo, por lo que los ciclos pueden alargarse o pausarse por muchos motivos distintos."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Motivos cotidianos y de etapa vital por los que los ciclos varían",
+          "paragraphs": [
+            "Antes de pensar en los peores escenarios, conviene fijarse en factores cotidianos. Un estrés emocional intenso, grandes cambios vitales, dormir mal, una enfermedad aguda o un viaje pueden retrasar temporalmente la ovulación y alargar un ciclo una o dos semanas.",
+            "El equilibrio energético también importa. El entrenamiento intenso de resistencia, la pérdida o ganancia rápida de peso o no comer suficiente para cubrir la energía que necesita tu cuerpo pueden indicarle al cerebro que pause la ovulación para ahorrar recursos. Etapas naturales de la vida como los primeros años tras la primera menstruación, la recuperación posparto, la lactancia, dejar los anticonceptivos hormonales y la perimenopausia también suelen traer ciclos irregulares."
+          ],
+          "bullets": [
+            "Estrés continuo, agotamiento, duelo o horarios de sueño alterados.",
+            "Falta de energía suficiente en la alimentación, cambios bruscos de peso o entrenamiento físico muy intenso.",
+            "Dejar la anticoncepción hormonal, recuperación posparto o lactancia.",
+            "Transiciones hormonales naturales en la adolescencia o en la perimenopausia."
+          ]
+        },
+        {
+          "heading": "Causas médicas que conviene descartar",
+          "paragraphs": [
+            "Si el embarazo es posible, ante un periodo ausente o con mucho retraso conviene hacer primero una prueba de embarazo. Más allá del embarazo, varias afecciones médicas frecuentes y tratables pueden causar ciclos irregulares persistentes.",
+            "El síndrome de ovario poliquístico (SOP) es una de las causas más habituales de ciclos largos o ausentes. Una glándula tiroides hiperactiva o hipoactiva, niveles elevados de una hormona llamada prolactina, miomas o pólipos uterinos o ciertos medicamentos también pueden alterar el ritmo del ciclo. Unos análisis de sangre sencillos y una charla con un profesional de la salud suelen aclarar la causa rápidamente."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Cómo ayuda registrar incluso cuando los ciclos son impredecibles",
+          "paragraphs": [
+            "Puede resultar frustrante abrir una app de seguimiento cuando tus fechas saltan de un lado a otro, y tal vez te preguntes si vale la pena registrar. En realidad, llevar un registro es especialmente valioso cuando los ciclos son irregulares porque crea una cronología precisa que la memoria sola no puede retener.",
+            "Cuando los ciclos varían mucho, las apps de predicción no pueden anticipar con fiabilidad las fechas exactas de ovulación o periodo y marcarán las estimaciones con una confianza menor. Aun así, tu registro le muestra a un profesional médico o a una matrona patrones concretos: cuánto duran realmente las pausas, qué tan abundantes son los sangrados tras intervalos largos y si los síntomas se concentran en semanas estresantes."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Cuándo consultar con un profesional médico o una matrona",
+          "paragraphs": [
+            "Un ciclo fuera de horario después de un mes difícil suele regularse solo. Pide una revisión si tus ciclos siguen siendo irregulares durante tres meses o más, si tus periodos se detienen de repente durante tres meses sin embarazo, si sangras con abundancia tras pausas largas o si la irregularidad viene acompañada de acné, exceso de vello, sofocos, secreción de leche fuera de la lactancia o cansancio intenso.",
+            "Hacerte una revisión ayuda a proteger tanto tu bienestar cotidiano como tu salud ósea y uterina a largo plazo. Este artículo comparte información general y no es un diagnóstico médico personal."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Los ciclos irregulares suelen significar duraciones adultas constantes fuera de 21 a 35 días, grandes variaciones entre meses o periodos ausentes.",
+        "Entre las causas comunes están el estrés, el déficit energético, el entrenamiento intenso, distintas etapas de la vida, dejar anticonceptivos hormonales, el SOP y cambios en la tiroides.",
+        "Descarta siempre un embarazo primero si un periodo se retrasa de forma inesperada y existe esa posibilidad.",
+        "Sigue registrando incluso cuando la confianza de la predicción sea baja, porque tus fechas aportan datos valiosos a un profesional de la salud."
+      ]
+    },
+    "fr": {
+      "title": "Cycles irréguliers : ce qu’ils peuvent signifier",
+      "summary": "Un cycle irrégulier signifie que sa durée varie fortement d’un mois à l’autre, passe sous 21 jours ou dépasse 35 jours, ou saute des règles. Des écarts ponctuels sont humains, tandis qu’une irrégularité durable mérite un bilan.",
+      "sections": [
+        {
+          "heading": "Ce qui définit un cycle irrégulier",
+          "paragraphs": [
+            "Presque personne n’a exactement la même durée de cycle chaque mois : un décalage de deux ou trois jours relève d’une variation normale plutôt que d’une irrégularité. En médecine, on considère généralement que les cycles d’un adulte sont irréguliers lorsqu’ils sortent régulièrement de la fourchette de 21 à 35 jours, varient de plus de 7 à 9 jours d’un cycle au suivant, ou sautent complètement certains mois.",
+            "Rappelle-toi que l’irrégularité décrit simplement une tendance, pas un diagnostic ni une note morale sur ta santé. Ton cerveau et tes ovaires réagissent en permanence à ce que vit tout ton corps, si bien que les cycles peuvent s’allonger ou marquer une pause pour de nombreuses raisons."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Raisons du quotidien et étapes de vie qui font varier les cycles",
+          "paragraphs": [
+            "Avant d’imaginer le pire, il est utile de regarder du côté du quotidien. Un stress émotionnel intense, de grands changements de vie, un mauvais sommeil, une maladie aiguë ou un voyage peuvent retarder temporairement l’ovulation et allonger un cycle d’une ou deux semaines.",
+            "L’équilibre énergétique compte aussi beaucoup. Un entraînement d’endurance intense, une perte ou prise de poids rapide, ou des apports alimentaires insuffisants face aux besoins de ton corps peuvent inciter le cerveau à mettre l’ovulation en pause pour économiser ses ressources. Des étapes naturelles comme les premières années après les premières règles, le post-partum, l’allaitement, l’arrêt d’une contraception hormonale et la périménopause s’accompagnent aussi souvent de cycles irréguliers."
+          ],
+          "bullets": [
+            "Stress prolongé, épuisement, deuil ou rythmes de sommeil bouleversés.",
+            "Apports énergétiques insuffisants, variations brusques de poids ou entraînement physique très intense.",
+            "Arrêt d’une contraception hormonale, récupération après un accouchement ou allaitement.",
+            "Transitions hormonales naturelles à l’adolescence ou pendant la périménopause."
+          ]
+        },
+        {
+          "heading": "Les causes médicales à vérifier",
+          "paragraphs": [
+            "Si une grossesse est possible, un retard important ou une absence de règles doit toujours amener à faire un test de grossesse en premier lieu. En dehors d’une grossesse, plusieurs troubles médicaux courants et traitables peuvent expliquer des cycles durablement irréguliers.",
+            "Le syndrome des ovaires polykystiques (SOPK) fait partie des causes les plus fréquentes de cycles longs ou absents. Une thyroïde trop active ou trop lente, un taux élevé d’une hormone appelée prolactine, des fibromes ou polypes utérins, ou certains médicaments peuvent aussi modifier le rythme du cycle. Une simple prise de sang et un échange avec un médecin permettent souvent d’en trouver vite la cause."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Pourquoi le suivi reste utile même avec des cycles imprévisibles",
+          "paragraphs": [
+            "Ouvrir un suivi de cycle quand les dates changent tout le temps peut sembler décourageant, et tu te demandes peut-être si noter tes jours en vaut la peine. En réalité, le suivi est particulièrement précieux quand les cycles sont irréguliers, car il crée une chronologie fiable que la mémoire seule ne peut pas retenir.",
+            "Quand les cycles varient fortement, les applications ne peuvent pas prédire avec précision l’ovulation ou les prochaines règles et indiquent une fiabilité plus faible. Malgré cela, ton journal montre à un médecin ou une sage-femme des données concrètes : la durée réelle des intervalles, l’abondance des saignements après de longues pauses, et l’éventuel lien entre symptômes et semaines stressantes."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Quand consulter un médecin ou une sage-femme",
+          "paragraphs": [
+            "Un cycle décalé après un mois difficile rentre généralement dans l’ordre tout seul. Prends rendez-vous si tes cycles restent irréguliers pendant trois mois ou plus, si tes règles s’arrêtent brusquement pendant trois mois sans grossesse, si tu saignes très abondamment après de longs intervalles, ou si l’irrégularité s’accompagne d’acné, d’une pilosité accrue, de bouffées de chaleur, d’un écoulement de lait hors allaitement ou d’une fatigue marquée.",
+            "Consulter aide à protéger aussi bien ton confort au quotidien que ta santé osseuse et utérine sur le long terme. Cet article partage des informations générales et ne constitue pas un diagnostic médical personnel."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Les cycles irréguliers désignent généralement chez l’adulte des durées régulièrement hors de 21 à 35 jours, de grands écarts d’un mois à l’autre ou des règles absentes.",
+        "Les causes courantes incluent le stress, un manque d’apport énergétique, un entraînement intense, certaines étapes de vie, l’arrêt d’une contraception hormonale, le SOPK et la thyroïde.",
+        "Écarte toujours d’abord une grossesse si des règles tardent de façon inattendue et qu’une grossesse est possible.",
+        "Continue de noter tes cycles même quand les prévisions sont peu fiables : tes dates apportent des informations précieuses en consultation."
+      ]
+    },
+    "tr": {
+      "title": "Düzensiz döngüler: Ne anlama gelebilir",
+      "summary": "Düzensiz döngü, döngü sürenin aydan aya büyük farklarla değişmesi, 21 günden kısa ya da 35 günden uzun sürmesi veya regllerin atlanması demektir. Ara sıra kaymalar insanidir, süregelen düzensizlik ise kontrole değer.",
+      "sections": [
+        {
+          "heading": "Ne zaman düzensiz döngü sayılır",
+          "paragraphs": [
+            "Neredeyse hiç kimsenin her ay tıpatıp aynı uzunlukta döngüsü olmaz; bu yüzden iki üç günlük oynamalar düzensizlik değil, normal çeşitliliktir. Sağlık uzmanları yetişkin döngülerini genellikle düzenli olarak 21 ila 35 gün aralığının dışına çıktığında, bir döngüden diğerine yaklaşık 7 ila 9 günden fazla sıçrama yaptığında veya bazı aylar hiç gelmediğinde düzensiz kabul eder.",
+            "Düzensizliğin bir tanı ya da sağlığına verilmiş ahlaki bir not değil, yalnızca bir örüntünün tarifi olduğunu unutma. Beynin ve yumurtalıkların tüm vücudunda olup bitenlere sürekli yanıt verir; bu yüzden döngüler pek çok farklı nedenle uzayabilir ya da duraklayabilir."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Döngülerin değişmesinin günlük ve yaşamsal nedenleri",
+          "paragraphs": [
+            "En kötü senaryolara atlamadan önce sıradan yaşam etkenlerine bakmak işe yarar. Yüksek duygusal stres, büyük yaşam değişiklikleri, kötü uyku, akut bir hastalık veya seyahat yumurtlamayı geçici olarak geciktirebilir ve bir döngüyü bir iki hafta uzatabilir.",
+            "Enerji dengesi de önemlidir. Yoğun dayanıklılık antrenmanları, hızlı kilo kaybı veya alımı ya da vücudunun enerji ihtiyacını karşılayacak kadar beslenmemek, beynine kaynakları korumak için yumurtlamayı duraklatma sinyali gönderebilir. İlk reglden sonraki ilk birkaç yıl, doğum sonrası iyileşme, emzirme, hormonal doğum kontrolünü bırakma ve perimenopoz gibi doğal yaşam evreleri de sık sık düzensiz döngüler getirir."
+          ],
+          "bullets": [
+            "Süregelen stres, tükenmişlik, yas veya bozulmuş uyku düzeni.",
+            "Yetersiz beslenme, ani kilo değişiklikleri veya çok yoğun fiziksel antrenman.",
+            "Hormonal korunmayı bırakma, doğum sonrası iyileşme veya emzirme dönemi.",
+            "Ergenlik yıllarında veya perimenopozda doğal hormon geçişleri."
+          ]
+        },
+        {
+          "heading": "Dışlanması gereken tıbbi nedenler",
+          "paragraphs": [
+            "Gebelik ihtimali varsa gelmeyen veya çok geciken bir regl her zaman önce bir gebelik testiyle kontrol edilmelidir. Gebeliğin ötesinde, kalıcı düzensiz döngülere yol açabilen birkaç yaygın ve tedavi edilebilir tıbbi durum vardır.",
+            "Polikistik over sendromu (PKOS) uzun veya atlanan döngülerin en sık nedenlerinden biridir. Aşırı çalışan ya da az çalışan bir tiroit bezi, prolaktin adlı hormonun yüksekliği, rahim miyomları veya polipleri ya da bazı ilaçlar da döngü zamanlamasını kaydırabilir. Basit kan testleri ve bir sağlık uzmanıyla görüşme çoğu zaman nedeni hızla ortaya çıkarır."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Döngüler öngörülemezken bile takip neden işe yarar",
+          "paragraphs": [
+            "Tarihlerin sürekli oynarken bir döngü takip uygulamasını açmak sinir bozucu gelebilir ve kaydetmeye değip değmediğini düşünebilirsin. Oysa takip, özellikle döngüler düzensizken çok değerlidir; çünkü tek başına hafızanın tutamayacağı doğru bir zaman çizelgesi oluşturur.",
+            "Döngüler büyük farklarla değiştiğinde tahmin uygulamaları kesin yumurtlama veya regl tarihlerini güvenilir biçimde öngöremez ve tahminleri düşük güven olarak işaretler. Yine de kayıtların bir doktora veya ebeye somut örüntüler gösterir: araların gerçekte ne kadar uzun olduğunu, uzun aralardan sonra kanamaların ne kadar yoğunlaştığını ve belirtilerin stresli haftalarda toplanıp toplanmadığını."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Ne zaman bir doktor veya ebeye danışmalısın",
+          "paragraphs": [
+            "Zorlu bir ayın ardından zamanından sapan tek bir döngü genellikle kendiliğinden normale döner. Döngülerin üç ay veya daha uzun süre düzensiz kalıyorsa, hamile olmadığın hâlde reglin üç ay boyunca aniden kesildiyse, uzun araların ardından çok yoğun kanıyorsan ya da düzensizliğe sivilce, kıllanma artışı, sıcak basmaları, emzirmediğin hâlde göğüslerden süt gelmesi veya şiddetli yorgunluk eşlik ediyorsa kontrol randevusu al.",
+            "Kontrol ettirmek hem günlük konforunu hem de uzun vadeli kemik ve rahim sağlığını korumaya yardımcı olur. Bu yazı genel bilgilendirme paylaşır, kişisel bir tıbbi tanı değildir."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Düzensiz döngüler yetişkinlerde genellikle sürekli 21 ila 35 gün dışındaki süreler, aylar arası büyük sıçramalar veya atlanan regller anlamına gelir.",
+        "Yaygın nedenler arasında stres, yetersiz beslenme, ağır antrenman, yaşam evreleri, hormonal korunmayı bırakma, PKOS ve tiroit değişimleri yer alır.",
+        "Regl beklenmedik biçimde geciktiyse ve gebelik ihtimali varsa her zaman önce gebeliği kontrol et.",
+        "Tahminlerin güveni düşük olsa bile kaydetmeye devam et, çünkü tarihlerin bir sağlık uzmanına çok değerli veriler sunar."
+      ]
+    },
+    "ru": {
+      "title": "Нерегулярные циклы: что они могут означать",
+      "summary": "Нерегулярный цикл означает, что его длина сильно скачет от месяца к месяцу, выходит за пределы диапазона от 21 до 35 дней или менструации пропускаются. Единичные сбои естественны, а стойкая нерегулярность заслуживает проверки.",
+      "sections": [
+        {
+          "heading": "Что считается нерегулярным циклом",
+          "paragraphs": [
+            "Почти ни у кого цикл не длится абсолютно одинаковое число дней каждый месяц, поэтому колебания в два или три дня вполне обычны и не говорят о нарушении. Врачи обычно считают циклы у взрослых нерегулярными, если они систематически оказываются короче 21 или длиннее 35 дней, резко меняются от цикла к циклу с разницей от 7 до 9 дней и больше или пропускают целые месяцы.",
+            "Помни, что нерегулярность лишь описывает картину, а не ставит диагноз и не оценивает твоё здоровье. Мозг и яичники постоянно реагируют на всё, что происходит во всём организме, поэтому цикл может удлиняться или брать паузу по самым разным причинам."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Повседневные причины и естественные этапы жизни",
+          "paragraphs": [
+            "Прежде чем думать о самых тревожных вариантах, стоит посмотреть на обычные жизненные обстоятельства. Сильный эмоциональный стресс, крупные перемены, недосып, острая болезнь или переезды способны временно отложить овуляцию и растянуть цикл на неделю или две.",
+            "Баланс энергии тоже очень важен. Интенсивные тренировки на выносливость, резкое похудение или набор веса либо недостаточное питание относительно потребностей тела могут подать мозгу сигнал приостановить овуляцию ради экономии ресурсов. Нерегулярными циклами также часто сопровождаются естественные этапы жизни: первые годы после первой менструации, восстановление после родов, грудное вскармливание, отмена гормональной контрацепции и перименопауза."
+          ],
+          "bullets": [
+            "Длительный стресс, выгорание, переживание утраты или сбитый режим сна.",
+            "Недостаток питания, резкие колебания веса или очень интенсивные физические нагрузки.",
+            "Отмена гормональной контрацепции, восстановление после родов или грудное вскармливание.",
+            "Естественные гормональные перестройки в подростковом возрасте или в перименопаузе."
+          ]
+        },
+        {
+          "heading": "Медицинские причины, которые стоит исключить",
+          "paragraphs": [
+            "Если возможна беременность, при пропущенной или заметно задержавшейся менструации первым шагом всегда стоит сделать тест на беременность. Помимо беременности, стойкую нерегулярность цикла могут вызывать несколько частых и поддающихся лечению состояний.",
+            "Синдром поликистозных яичников (СПКЯ) входит в число наиболее частых причин длинных или выпадающих циклов. Повышенная или сниженная активность щитовидной железы, повышенный уровень гормона пролактина, миомы или полипы матки, а также некоторые лекарства тоже способны смещать сроки цикла. Простые анализы крови и беседа с врачом нередко быстро проясняют причину."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Чем полезно отслеживание, даже если цикл непредсказуем",
+          "paragraphs": [
+            "Когда даты постоянно скачут, открывать трекер цикла может быть неприятно, и порой кажется, что вести записи нет смысла. На самом деле при нерегулярных циклах дневник особенно ценен, потому что создаёт точную хронологию, которую память сама по себе не удержит.",
+            "При сильных колебаниях длины цикла приложения не могут точно предсказать день овуляции или менструации и помечают прогнозы как менее надёжные. Тем не менее твои записи покажут врачу или акушерке конкретные факты: насколько долгие паузы на самом деле, насколько обильными бывают выделения после перерыва и совпадают ли сбои со стрессовыми неделями."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Когда обратиться к врачу или акушерке",
+          "paragraphs": [
+            "Один сбившийся цикл после тяжёлого месяца обычно выравнивается сам. Запишись на обследование, если циклы остаются нерегулярными три месяца и дольше, если месячные внезапно пропали на три месяца при отсутствии беременности, если после долгих перерывов идут очень обильные кровотечения, либо если нерегулярность сопровождается высыпаниями, усиленным ростом волос, приливами, выделением молока вне грудного вскармливания или сильной усталостью.",
+            "Своевременная проверка помогает защитить не только повседневный комфорт, но и долгосрочное здоровье костей и матки. Эта статья даёт общую информацию и не является индивидуальным медицинским диагнозом."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Нерегулярными обычно называют циклы у взрослых, постоянно выходящие за пределы диапазона от 21 до 35 дней, с сильными скачками между месяцами или пропусками менструаций.",
+        "К частым причинам относятся стресс, нехватка питания, тяжёлые тренировки, этапы жизни, отмена гормональной контрацепции, СПКЯ и изменения щитовидной железы.",
+        "Если менструация неожиданно задержалась и беременность возможна, сначала всегда исключи её тестом.",
+        "Продолжай вести записи, даже если точность прогнозов низкая: твои даты дадут врачу ценную информацию."
+      ]
+    }
+  }
+}

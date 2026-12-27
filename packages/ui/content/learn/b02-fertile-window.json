@@ -1,0 +1,435 @@
+{
+  "id": "b02-fertile-window",
+  "section": "fertility",
+  "icon": "sparkles",
+  "triggers": [
+    "fertility_view",
+    "calendar"
+  ],
+  "disclaimer": "fertility_or_sexual_health",
+  "sources": [
+    "acog",
+    "nhs",
+    "who"
+  ],
+  "art": "scene-fertile-window",
+  "section_art": [
+    "spot-beads",
+    "spot-flowers",
+    "spot-dew",
+    "spot-compass",
+    "spot-signpost"
+  ],
+  "color": "f",
+  "locales": {
+    "en": {
+      "title": "Your fertile window",
+      "summary": "Each cycle includes a fertile window of about 6 days: the 5 days before ovulation and the day of ovulation itself. Because ovulation can shift, calendar estimates are guides rather than guarantees.",
+      "sections": [
+        {
+          "heading": "Why the fertile window lasts about 6 days",
+          "paragraphs": [
+            "Even though a released egg lives for only 12 to 24 hours, pregnancy can result from sex that happens several days beforehand. That is because healthy sperm can survive inside the reproductive tract for up to 5 days when fertile cervical mucus is present to nourish and protect them.",
+            "Putting those two lifespans together creates a fertile window of roughly 6 days in each ovulatory cycle: the 5 days leading up to ovulation plus the day the egg is released. Sperm waiting in the fallopian tube can meet the egg as soon as it arrives."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "When the chance of conception is highest",
+          "paragraphs": [
+            "Not every day inside the fertile window carries the exact same probability. Research shows that the chance of pregnancy is highest during the 2 to 3 days right before ovulation and on ovulation day itself. Earlier in the window, fewer sperm survive long enough to reach the egg.",
+            "Once roughly 24 hours have passed after ovulation and the egg breaks down, conception is not possible again until the next cycle's ovulation. The catch in real life is that without specialized monitoring, you cannot pinpoint the exact hour ovulation finished."
+          ],
+          "bullets": [
+            "Days 5 to 4 before ovulation: lower chance, though pregnancy is still possible if sperm survive.",
+            "Days 3 to 1 before ovulation: peak fertility, when fertile cervical mucus helps sperm wait for the egg.",
+            "Ovulation day: high chance while the egg is fresh and viable.",
+            "After the egg dissolves: no conception until the next ovulation, though knowing that moment for sure requires careful confirmation."
+          ]
+        },
+        {
+          "heading": "How cervical fluid supports fertility",
+          "paragraphs": [
+            "Sperm cannot survive for days in a dry or acidic environment. As estrogen climbs ahead of ovulation, glands in the cervix produce wetter, clearer, more slippery fluid that raises the pH and creates smooth channels for sperm to swim upward.",
+            "After ovulation, progesterone takes over and dries or thickens that mucus, forming a natural barrier at the cervix. Watching how cervical fluid shifts across the cycle gives a much clearer real-time clue about your fertile window than looking at calendar dates alone."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Why calendar windows are estimates, not certainty",
+          "paragraphs": [
+            "Cycle apps estimate your fertile window using past cycle lengths and average luteal phases. That gives a useful rough picture when your cycles are steady, and it can help you notice patterns in mood, energy, or desire.",
+            "However, ovulation does not follow an alarm clock. A stressful week, a cold, poor sleep, or a shorter cycle can move ovulation several days earlier or later without warning. You can even ovulate early enough that sex during the final days of a period overlaps with the fertile window."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Using this knowledge safely for your goals",
+          "paragraphs": [
+            "If you are trying to conceive, knowing the fertile window helps you time sex around those key days before ovulation without needing to pinpoint a single exact hour. If you want to avoid pregnancy, remember that calendar and rhythm estimates are not reliable on their own.",
+            "For reliable pregnancy prevention, use an effective contraceptive method such as condoms, an IUD, an implant, or hormonal contraception, or talk with a doctor, midwife, or sexual health clinic about what fits you best. This information is for general education and does not replace personal medical advice."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Your fertile window is about 6 days: the 5 days before ovulation plus ovulation day itself.",
+        "Sperm can survive up to 5 days in fertile cervical mucus, while the egg lives for about 12 to 24 hours.",
+        "Fertility peaks in the 2 to 3 days before ovulation and drops sharply once the egg breaks down.",
+        "Calendar-only fertile windows are estimates, not reliable contraception; use a reliable contraceptive method or talk with a clinician to prevent pregnancy."
+      ],
+      "daily": [
+        { "section": 0, "text": "An egg lives only about 12 to 24 hours, yet the fertile window spans roughly 6 days because sperm can survive up to 5 days in fertile cervical mucus." },
+        { "section": 2, "text": "Rising estrogen makes cervical mucus clearer and more slippery to help sperm swim; after ovulation, progesterone thickens it into a natural barrier." },
+        { "section": 3, "text": "Ovulation does not follow an alarm clock. Stress, poor sleep, or a cold can shift it by days, so calendar fertile windows are only rough estimates." }
+      ]
+    },
+    "de": {
+      "title": "Dein fruchtbares Fenster",
+      "summary": "In jedem Zyklus mit Eisprung gibt es ein fruchtbares Fenster von etwa 6 Tagen: die 5 Tage vor dem Eisprung und den Tag des Eisprungs selbst. Weil sich der Eisprung verschieben kann, sind Kalenderdaten nur Schätzungen.",
+      "sections": [
+        {
+          "heading": "Warum das fruchtbare Fenster rund 6 Tage dauert",
+          "paragraphs": [
+            "Obwohl eine freigesetzte Eizelle nur etwa 12 bis 24 Stunden befruchtungsfähig ist, kann eine Schwangerschaft auch durch Sex entstehen, der mehrere Tage vorher stattgefunden hat. Der Grund dafür ist, dass Spermien im weiblichen Genitaltrakt bis zu 5 Tage überleben können, wenn fruchtbarer Zervixschleim sie schützt und nährt.",
+            "Rechnet man beide Zeiträume zusammen, entsteht pro Zyklus ein fruchtbares Fenster von ungefähr 6 Tagen: die 5 Tage vor dem Eisprung plus der Tag des Eisprungs selbst. Spermien, die bereits im Eileiter warten, können die Eizelle direkt nach ihrer Freisetzung befruchten."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Wann die Wahrscheinlichkeit am höchsten ist",
+          "paragraphs": [
+            "Nicht jeder Tag innerhalb dieser sechs Tage hat genau die gleiche Wahrscheinlichkeit für eine Befruchtung. Am höchsten ist die Fruchtbarkeit in den 2 bis 3 Tagen unmittelbar vor dem Eisprung sowie am Eisprungtag selbst. Ganz am Anfang des Fensters überleben weniger Spermien lange genug.",
+            "Sobald etwa 24 Stunden nach dem Eisprung vergangen sind und die Eizelle sich auflöst, ist in diesem Zyklus keine Befruchtung mehr möglich. Im Alltag liegt die Schwierigkeit darin, dass man ohne gezielte Beobachtung nicht genau weiß, zu welcher Stunde der Eisprung tatsächlich vorbei ist."
+          ],
+          "bullets": [
+            "Tag 5 bis 4 vor dem Eisprung: geringere Chance, aber eine Schwangerschaft ist bereits möglich.",
+            "Tag 3 bis 1 vor dem Eisprung: höchste Fruchtbarkeit, da der Zervixschleim die Spermien optimal unterstützt.",
+            "Tag des Eisprungs: hohe Chance, solange die Eizelle befruchtungsfähig ist.",
+            "Nach dem Abbau der Eizelle: keine Befruchtung bis zum nächsten Eisprung, doch dieser Zeitpunkt lässt sich nicht allein am Kalender sicher ablesen."
+          ]
+        },
+        {
+          "heading": "Wie Zervixschleim die Fruchtbarkeit unterstützt",
+          "paragraphs": [
+            "In einer trockenen oder sauren Umgebung überleben Spermien nicht lange. Wenn vor dem Eisprung der Östrogenspiegel steigt, bilden Drüsen im Gebärmutterhals feuchteren, klareren und glatteren Schleim, der den pH-Wert anhebt und den Spermien das Aufsteigen erleichtert.",
+            "Nach dem Eisprung übernimmt Progesteron und macht diesen Schleim wieder fester oder trockener, sodass eine natürliche Barriere entsteht. Diese Veränderung im Blick zu behalten sagt dir im Alltag viel mehr über deine fruchtbaren Tage als ein reiner Blick auf den Kalender."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Warum Kalenderfenster nur Schätzungen sind",
+          "paragraphs": [
+            "Zyklus-Apps schätzen dein fruchtbares Fenster anhand vergangener Zykluslängen und typischer Durchschnittswerte. Bei sehr regelmäßigen Zyklen gibt das eine hilfreiche grobe Orientierung und hilft dir, Muster bei Stimmung, Energie oder Lust zu entdecken.",
+            "Dein Eisprung hält sich aber nicht an einen Wecker. Eine stressige Woche, ein Infekt, wenig Schlaf oder ein kürzerer Zyklus können ihn ohne Vorwarnung um mehrere Tage verschieben. Bei kurzen Zyklen kann selbst Sex an den letzten Tagen der Periode bereits ins fruchtbare Fenster fallen."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Dieses Wissen sicher für dein Ziel nutzen",
+          "paragraphs": [
+            "Wenn du schwanger werden möchtest, hilft dir das Wissen über das fruchtbare Fenster dabei, Sex entspannt rund um die Tage vor dem Eisprung einzuplanen, ohne eine einzelne Stunde treffen zu müssen. Wenn du eine Schwangerschaft vermeiden möchtest, denk daran, dass reine Kalender- oder Rhythmusmethoden allein nicht zuverlässig sind.",
+            "Für sicheren Schutz vor Schwangerschaft nutze eine verlässliche Verhütungsmethode wie Kondome, Spirale, Implantat oder hormonelle Verhütung oder lass dich von einer Ärztin, einem Arzt, einer Hebamme oder einer Beratungsstelle beraten. Diese Informationen sind allgemeine Bildung und ersetzen keine persönliche medizinische Beratung."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Das fruchtbare Fenster dauert etwa 6 Tage: die 5 Tage vor dem Eisprung plus der Eisprungtag.",
+        "Spermien können im fruchtbaren Zervixschleim bis zu 5 Tage überleben, die Eizelle etwa 12 bis 24 Stunden.",
+        "Die Fruchtbarkeit ist in den 2 bis 3 Tagen vor dem Eisprung am höchsten.",
+        "Kalenderberechnungen sind nur Schätzungen und keine sichere Verhütung; nutze zur Schwangerschaftsverhütung eine zuverlässige Methode oder ärztliche Beratung."
+      ],
+      "daily": [
+        { "section": 0, "text": "Eine Eizelle lebt nur etwa 12 bis 24 Stunden, doch das fruchtbare Fenster dauert rund 6 Tage, weil Spermien im fruchtbaren Schleim bis zu 5 Tage überleben." },
+        { "section": 2, "text": "Steigendes Östrogen macht den Zervixschleim klar und glitschig für Spermien; nach dem Eisprung verdickt Progesteron ihn wieder zu einer Barriere." },
+        { "section": 3, "text": "Dein Eisprung richtet sich nach keinem Wecker. Stress, wenig Schlaf oder ein Infekt können ihn um Tage verschieben. Kalenderfenster sind nur Schätzungen." }
+      ]
+    },
+    "it": {
+      "title": "La tua finestra fertile",
+      "summary": "Ogni ciclo include una finestra fertile di circa 6 giorni: i 5 giorni prima dell'ovulazione e il giorno stesso dell'ovulazione. Poiché l'ovulazione può spostarsi, le stime del calendario sono un orientamento e non una garanzia.",
+      "sections": [
+        {
+          "heading": "Perché la finestra fertile dura circa 6 giorni",
+          "paragraphs": [
+            "Anche se un ovulo rilasciato vive soltanto da 12 a 24 ore, una gravidanza può iniziare da un rapporto avvenuto diversi giorni prima. Questo accade perché spermatozoi sani possono sopravvivere nell'apparato riproduttivo fino a 5 giorni quando è presente muco cervicale fertile che li nutre e li protegge.",
+            "Mettendo insieme questi due tempi di sopravvivenza si ottiene una finestra fertile di circa 6 giorni in ogni ciclo ovulatorio: i 5 giorni che precedono l'ovulazione più il giorno in cui l'ovulo viene liberato. Gli spermatozoi già in attesa nella tuba possono incontrare l'ovulo non appena arriva."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Quando le probabilità di concepimento sono più alte",
+          "paragraphs": [
+            "Non tutti i giorni dentro la finestra fertile hanno esattamente la stessa probabilità. Gli studi mostrano che le probabilità di gravidanza sono massime negli ultimi 2 o 3 giorni subito prima dell'ovulazione e nel giorno dell'ovulazione stessa. All'inizio della finestra un numero minore di spermatozoi sopravvive abbastanza a lungo da raggiungere l'ovulo.",
+            "Trascorsi circa 24 ore dopo l'ovulazione, quando l'ovulo si degrada, il concepimento non è più possibile fino all'ovulazione del ciclo successivo. Nella vita reale, però, senza un monitoraggio mirato non è possibile stabilire l'ora esatta in cui l'ovulazione si è conclusa."
+          ],
+          "bullets": [
+            "Giorni 5 e 4 prima dell'ovulazione: probabilità più bassa, ma la gravidanza è comunque possibile se gli spermatozoi sopravvivono.",
+            "Giorni 3, 2 e 1 prima dell'ovulazione: picco di fertilità, quando il muco cervicale fertile aiuta gli spermatozoi ad attendere l'ovulo.",
+            "Giorno dell'ovulazione: probabilità alta finché l'ovulo è fresco e vitale.",
+            "Dopo che l'ovulo si è riassorbito: nessun concepimento fino all'ovulazione successiva, anche se sapere con certezza quel momento richiede conferme accurate."
+          ]
+        },
+        {
+          "heading": "Come il muco cervicale sostiene la fertilità",
+          "paragraphs": [
+            "Gli spermatozoi non riescono a sopravvivere per giorni in un ambiente secco o acido. Mentre gli estrogeni aumentano prima dell'ovulazione, le ghiandole della cervice producono un fluido più umido, trasparente e scivoloso che alza il pH e crea canali scorrevoli attraverso cui gli spermatozoi risalgono facilmente.",
+            "Dopo l'ovulazione subentra il progesterone, che asciuga o addensa quel muco formando una barriera naturale a livello cervicale. Osservare come cambia il muco lungo il ciclo offre un indizio in tempo reale molto più chiaro sulla tua finestra fertile rispetto alle sole date del calendario."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Perché le finestre da calendario sono stime, non certezze",
+          "paragraphs": [
+            "Le app per il ciclo stimano la tua finestra fertile usando la lunghezza dei cicli passati e durate medie della fase luteale. Quando i cicli sono regolari questo offre un utile quadro orientativo e ti aiuta a notare schemi di umore, energia o desiderio.",
+            "Tuttavia l'ovulazione non segue una sveglia. Una settimana stressante, un raffreddore, sonno scarso o un ciclo più corto possono spostarla di diversi giorni in anticipo o in ritardo senza preavviso. Può perfino capitare di ovulare abbastanza presto perché un rapporto negli ultimi giorni delle mestruazioni ricada nella finestra fertile."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Usare queste conoscenze in sicurezza per i tuoi obiettivi",
+          "paragraphs": [
+            "Se stai cercando una gravidanza, conoscere la finestra fertile ti aiuta a concentrare i rapporti intorno a quei giorni chiave prima dell'ovulazione senza doverti fissare su una singola ora esatta. Se invece vuoi evitare una gravidanza, ricorda che le stime basate su calendario e ritmo da sole non sono affidabili.",
+            "Per prevenire una gravidanza in modo sicuro, usa un metodo contraccettivo affidabile come preservativi, spirale, impianto o contraccezione ormonale, oppure parla con un medico, un'ostetrica o un consultorio di ciò che si adatta meglio a te. Queste informazioni hanno scopo divulgativo e non sostituiscono un parere medico personale."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "La tua finestra fertile dura circa 6 giorni: i 5 giorni prima dell'ovulazione più il giorno stesso dell'ovulazione.",
+        "Gli spermatozoi possono sopravvivere fino a 5 giorni nel muco cervicale fertile, mentre l'ovulo vive da 12 a 24 ore circa.",
+        "La fertilità raggiunge il picco negli ultimi 2 o 3 giorni prima dell'ovulazione e cala bruscamente una volta degradato l'ovulo.",
+        "Le finestre fertili calcolate solo sul calendario sono stime e non un metodo contraccettivo affidabile; per evitare una gravidanza usa un metodo sicuro o confrontati con un medico."
+      ]
+    },
+    "es": {
+      "title": "Tu ventana fértil",
+      "summary": "Cada ciclo incluye una ventana fértil de unos 6 días: los 5 días anteriores a la ovulación y el propio día de la ovulación. Como la ovulación puede cambiar de fecha, las estimaciones del calendario son guías y no garantías.",
+      "sections": [
+        {
+          "heading": "Por qué la ventana fértil dura alrededor de 6 días",
+          "paragraphs": [
+            "Aunque un óvulo liberado solo vive entre 12 y 24 horas, un embarazo puede producirse por relaciones sexuales que ocurrieron varios días antes. Esto se debe a que los espermatozoides sanos pueden sobrevivir dentro del aparato reproductor hasta 5 días cuando hay moco cervical fértil que los nutre y protege.",
+            "Al sumar ambos periodos de supervivencia se forma una ventana fértil de aproximadamente 6 días en cada ciclo ovulatorio: los 5 días previos a la ovulación más el día en que se libera el óvulo. Los espermatozoides que esperan en la trompa de Falopio pueden encontrarse con el óvulo en cuanto llega."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Cuándo es más alta la probabilidad de concepción",
+          "paragraphs": [
+            "No todos los días dentro de la ventana fértil tienen exactamente la misma probabilidad. Las investigaciones muestran que la probabilidad de embarazo es más alta durante los 2 a 3 días inmediatamente anteriores a la ovulación y el propio día de la ovulación. Al comienzo de la ventana, menos espermatozoides sobreviven el tiempo suficiente para alcanzar el óvulo.",
+            "Una vez que pasan aproximadamente 24 horas después de la ovulación y el óvulo se desintegra, la concepción ya no es posible hasta la ovulación del siguiente ciclo. El detalle en la vida real es que, sin un seguimiento especializado, no se puede precisar la hora exacta en que terminó la ovulación."
+          ],
+          "bullets": [
+            "Días 5 a 4 antes de la ovulación: probabilidad más baja, aunque el embarazo sigue siendo posible si los espermatozoides sobreviven.",
+            "Días 3 a 1 antes de la ovulación: fertilidad máxima, cuando el moco cervical fértil ayuda a los espermatozoides a esperar al óvulo.",
+            "Día de la ovulación: probabilidad alta mientras el óvulo está fresco y viable.",
+            "Después de que el óvulo se disuelve: no hay concepción hasta la siguiente ovulación, aunque saber ese momento con certeza requiere confirmación cuidadosa."
+          ]
+        },
+        {
+          "heading": "Cómo el fluido cervical favorece la fertilidad",
+          "paragraphs": [
+            "Los espermatozoides no pueden sobrevivir varios días en un entorno seco o ácido. Conforme sube el estrógeno antes de la ovulación, las glándulas del cuello uterino producen un fluido más húmedo, claro y resbaladizo que eleva el pH y crea canales suaves para que los espermatozoides naden hacia arriba.",
+            "Después de la ovulación, la progesterona toma el relevo y seca o espesa ese moco, formando una barrera natural en el cuello uterino. Observar cómo cambia el fluido cervical a lo largo del ciclo ofrece una pista en tiempo real mucho más clara sobre tu ventana fértil que mirar solo las fechas del calendario."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Por qué las ventanas del calendario son estimaciones, no certezas",
+          "paragraphs": [
+            "Las aplicaciones de ciclo estiman tu ventana fértil usando la duración de tus ciclos anteriores y promedios de fase lútea. Eso ofrece una referencia útil cuando tus ciclos son estables, y puede ayudarte a notar patrones de ánimo, energía o deseo.",
+            "Sin embargo, la ovulación no funciona con despertador. Una semana de estrés, un resfriado, dormir mal o un ciclo más corto pueden mover la ovulación varios días antes o después sin previo aviso. Incluso es posible ovular tan pronto que el sexo durante los últimos días del periodo coincida con la ventana fértil."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Usar este conocimiento de forma segura según tus objetivos",
+          "paragraphs": [
+            "Si buscas un embarazo, conocer la ventana fértil te ayuda a planificar las relaciones alrededor de esos días clave antes de la ovulación sin necesidad de acertar una hora exacta. Si quieres evitar un embarazo, recuerda que las estimaciones de calendario y del ritmo no son fiables por sí solas.",
+            "Para prevenir el embarazo de forma fiable, utiliza un método anticonceptivo eficaz como preservativos, un DIU, un implante o anticoncepción hormonal, o habla con un profesional médico, una matrona o un centro de salud sexual sobre lo que mejor encaja contigo. Esta información es educativa y no sustituye el consejo médico personal."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Tu ventana fértil dura unos 6 días: los 5 días anteriores a la ovulación más el día de la ovulación.",
+        "Los espermatozoides pueden sobrevivir hasta 5 días en el moco cervical fértil, mientras que el óvulo vive unas 12 a 24 horas.",
+        "La fertilidad alcanza su punto máximo en los 2 a 3 días previos a la ovulación y cae bruscamente cuando el óvulo se descompone.",
+        "Las ventanas fértiles basadas solo en el calendario son estimaciones, no anticoncepción fiable; usa un método anticonceptivo eficaz o habla con un profesional para evitar un embarazo."
+      ]
+    },
+    "fr": {
+      "title": "Ta fenêtre fertile",
+      "summary": "Chaque cycle comporte une fenêtre fertile d’environ 6 jours : les 5 jours précédant l’ovulation et le jour même de l’ovulation. Comme l’ovulation peut se décaler, les estimations du calendrier sont des repères et non des certitudes.",
+      "sections": [
+        {
+          "heading": "Pourquoi la fenêtre fertile dure environ 6 jours",
+          "paragraphs": [
+            "Même si un ovule libéré ne vit que 12 à 24 heures, une grossesse peut résulter d’un rapport sexuel ayant eu lieu plusieurs jours plus tôt. En effet, des spermatozoïdes en bonne santé peuvent survivre jusqu’à 5 jours dans l’appareil reproducteur lorsqu’une glaire cervicale fertile est présente pour les nourrir et les protéger.",
+            "En combinant ces deux durées de vie, on obtient une fenêtre fertile d’environ 6 jours lors de chaque cycle avec ovulation : les 5 jours qui précèdent l’ovulation plus le jour où l’ovule est libéré. Des spermatozoïdes qui attendent déjà dans la trompe de Fallope peuvent ainsi rencontrer l’ovule dès son arrivée."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Quand les chances de conception sont les plus élevées",
+          "paragraphs": [
+            "Tous les jours de la fenêtre fertile ne présentent pas exactement la même probabilité. Les études montrent que les chances de grossesse sont les plus élevées pendant les 2 à 3 jours qui précèdent directement l’ovulation ainsi que le jour de l’ovulation lui-même. Plus tôt dans la fenêtre, moins de spermatozoïdes survivent assez longtemps pour atteindre l’ovule.",
+            "Une fois qu’environ 24 heures se sont écoulées après l’ovulation et que l’ovule s’est désagrégé, une conception n’est plus possible avant l’ovulation du cycle suivant. La difficulté dans la vraie vie est que, sans suivi spécifique, on ne peut pas savoir à quelle heure exacte l’ovulation s’est terminée."
+          ],
+          "bullets": [
+            "Jours 5 à 4 avant l’ovulation : probabilité plus faible, mais une grossesse reste possible si des spermatozoïdes survivent.",
+            "Jours 3 à 1 avant l’ovulation : pic de fertilité, quand la glaire cervicale fertile aide les spermatozoïdes à patienter jusqu’à l’ovule.",
+            "Jour de l’ovulation : probabilité élevée tant que l’ovule reste frais et viable.",
+            "Après la disparition de l’ovule : pas de conception possible jusqu’à la prochaine ovulation, mais connaître ce moment avec certitude demande une confirmation rigoureuse."
+          ]
+        },
+        {
+          "heading": "Comment la glaire cervicale soutient la fertilité",
+          "paragraphs": [
+            "Les spermatozoïdes ne peuvent pas survivre plusieurs jours dans un milieu sec ou acide. Lorsque les œstrogènes montent à l’approche de l’ovulation, les glandes du col de l’utérus produisent un fluide plus humide, plus clair et plus glissant, qui adoucit le pH et crée de véritables couloirs pour aider les spermatozoïdes à remonter.",
+            "Après l’ovulation, la progestérone prend le relais et assèche ou épaissit cette glaire, formant une barrière naturelle au niveau du col. Observer l’évolution de la glaire cervicale au fil du cycle donne un indice en temps réel bien plus clair sur ta fenêtre fertile qu’une simple date sur un calendrier."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Pourquoi les fenêtres du calendrier sont des estimations",
+          "paragraphs": [
+            "Les applications de suivi estiment ta fenêtre fertile à partir de la durée de tes cycles passés et d’une phase lutéale moyenne. Lorsque tes cycles sont réguliers, cela donne une bonne vue d’ensemble et t’aide à repérer des tendances dans ton humeur, ton énergie ou ton désir.",
+            "Cependant, l’ovulation ne suit pas un réveil. Une semaine stressante, un rhume, un mauvais sommeil ou un cycle plus court peuvent avancer ou retarder l’ovulation de plusieurs jours sans prévenir. Il peut même arriver d’ovuler assez tôt pour qu’un rapport durant les derniers jours des règles coïncide avec la fenêtre fertile."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Utiliser ces connaissances en sécurité selon ton objectif",
+          "paragraphs": [
+            "Si tu essaies de concevoir, connaître la fenêtre fertile t’aide à situer les rapports autour de ces jours clés avant l’ovulation sans avoir à viser une heure précise. Si tu souhaites éviter une grossesse, rappelle-toi que les estimations du calendrier et du rythme ne sont pas fiables seules.",
+            "Pour éviter une grossesse de manière fiable, utilise une méthode contraceptive efficace comme le préservatif, le stérilet, l’implant ou une contraception hormonale, ou parle avec un médecin, une sage-femme ou un centre de santé sexuelle de ce qui te convient le mieux. Ces informations ont un but éducatif et ne remplacent pas un avis médical personnalisé."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Ta fenêtre fertile dure environ 6 jours : les 5 jours avant l’ovulation plus le jour de l’ovulation.",
+        "Les spermatozoïdes peuvent survivre jusqu’à 5 jours dans une glaire cervicale fertile, tandis que l’ovule vit environ 12 à 24 heures.",
+        "La fertilité atteint son pic dans les 2 à 3 jours précédant l’ovulation puis retombe nettement une fois l’ovule disparu.",
+        "Les fenêtres fertiles calculées par calendrier seul sont des estimations et non une contraception fiable ; utilise une méthode contraceptive reconnue ou consulte un professionnel pour éviter une grossesse."
+      ]
+    },
+    "tr": {
+      "title": "Doğurganlık penceren",
+      "summary": "Her döngü yaklaşık 6 günlük bir doğurganlık penceresi içerir: yumurtlamadan önceki 5 gün ve yumurtlama gününün kendisi. Yumurtlama kayabildiği için takvim tahminleri kesinlik değil, yalnızca bir rehberdir.",
+      "sections": [
+        {
+          "heading": "Doğurganlık penceresi neden yaklaşık 6 gün sürer",
+          "paragraphs": [
+            "Serbest bırakılan bir yumurta yalnızca 12 ila 24 saat yaşasa da birkaç gün önce gerçekleşen bir cinsel ilişkiden de gebelik oluşabilir. Bunun nedeni, sağlıklı spermlerin onları besleyip koruyan doğurgan rahim ağzı akıntısı varken üreme yolunda 5 güne kadar hayatta kalabilmesidir.",
+            "Bu iki yaşam süresini bir araya getirdiğinde yumurtlamalı her döngüde yaklaşık 6 günlük bir doğurganlık penceresi ortaya çıkar: yumurtlamaya giden 5 gün artı yumurtanın bırakıldığı gün. Fallop tüpünde bekleyen spermler, yumurta gelir gelmez onunla buluşabilir."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Gebe kalma olasılığının en yüksek olduğu zaman",
+          "paragraphs": [
+            "Doğurganlık penceresindeki her gün tam olarak aynı olasılığı taşımaz. Araştırmalar, gebelik olasılığının yumurtlamadan hemen önceki 2 ila 3 günde ve yumurtlama gününün kendisinde en yüksek olduğunu gösterir. Pencerenin daha erken günlerinde yumurtaya ulaşacak kadar uzun yaşayan sperm sayısı daha azdır.",
+            "Yumurtlamadan sonra yaklaşık 24 saat geçip yumurta çözüldüğünde, bir sonraki döngünün yumurtlamasına kadar gebelik yeniden mümkün olmaz. Gerçek hayattaki zorluk şudur: özel bir takip olmadan yumurtlamanın tam olarak hangi saatte bittiğini kesin biçimde bilemezsin."
+          ],
+          "bullets": [
+            "Yumurtlamadan 5 ila 4 gün önce: olasılık daha düşüktür, ancak spermler hayatta kalırsa gebelik yine de mümkündür.",
+            "Yumurtlamadan 3 ila 1 gün önce: doğurganlığın zirvesidir; doğurgan rahim ağzı akıntısı spermlerin yumurtayı beklemesine yardımcı olur.",
+            "Yumurtlama günü: yumurta taze ve canlı olduğu sürece olasılık yüksektir.",
+            "Yumurta çözüldükten sonra: bir sonraki yumurtlamaya kadar gebelik olmaz, ancak bu anı kesin bilmek dikkatli doğrulama gerektirir."
+          ]
+        },
+        {
+          "heading": "Rahim ağzı sıvısı doğurganlığı nasıl destekler",
+          "paragraphs": [
+            "Spermler kuru veya asidik bir ortamda günlerce yaşayamaz. Yumurtlama öncesinde östrojen yükselirken rahim ağzındaki bezler daha ıslak, daha berrak ve daha kaygan bir sıvı üretir; bu sıvı pH değerini yükseltir ve spermlerin yukarı doğru yüzmesi için pürüzsüz kanallar oluşturur.",
+            "Yumurtlamadan sonra progesteron devreye girerek bu mukusu kurutur veya koyulaştırır ve rahim ağzında doğal bir bariyer oluşturur. Rahim ağzı sıvısının döngü boyunca nasıl değiştiğini izlemek, doğurganlık penceren hakkında yalnızca takvim tarihlerine bakmaktan çok daha net, gerçek zamanlı bir ipucu verir."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Takvim pencereleri neden kesinlik değil tahmindir",
+          "paragraphs": [
+            "Döngü uygulamaları doğurganlık pencereni geçmiş döngü uzunluklarına ve ortalama luteal faz sürelerine göre tahmin eder. Döngülerin düzenliyse bu sana faydalı bir genel tablo sunar; ruh hâli, enerji veya istek örüntülerini fark etmene yardımcı olur.",
+            "Ancak yumurtlama bir çalar saate uymaz. Stresli bir hafta, soğuk algınlığı, kötü uyku ya da daha kısa bir döngü yumurtlamayı hiçbir uyarı vermeden birkaç gün öne veya arkaya kaydırabilir. Hatta bazen yumurtlama o kadar erken gerçekleşir ki reglin son günlerindeki cinsel ilişki bile doğurganlık penceresiyle çakışabilir."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Bu bilgiyi hedeflerin için güvenle kullanmak",
+          "paragraphs": [
+            "Gebe kalmaya çalışıyorsan doğurganlık penceresini bilmek, tek bir saati tutturmaya çalışmadan yumurtlama öncesi o önemli günlerde cinselliği zamanlamana yardımcı olur. Gebelikten korunmak istiyorsan takvim ve ritim tahminlerinin tek başına güvenilir olmadığını unutma.",
+            "Güvenilir gebelikten korunma için prezervatif, spiral, implant veya hormonal korunma gibi etkili bir yöntem kullan ya da sana en uygun seçeneği konuşmak için bir doktor, ebe veya cinsel sağlık kliniğiyle görüş. Bu bilgiler genel eğitim amaçlıdır ve kişisel tıbbi tavsiyenin yerini tutmaz."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Doğurganlık penceren yaklaşık 6 gündür: yumurtlamadan önceki 5 gün artı yumurtlama gününün kendisi.",
+        "Spermler doğurgan rahim ağzı akıntısında 5 güne kadar yaşayabilir; yumurta ise yaklaşık 12 ila 24 saat canlı kalır.",
+        "Doğurganlık yumurtlamadan önceki 2 ila 3 günde zirve yapar ve yumurta çözüldüğünde keskin biçimde düşer.",
+        "Yalnızca takvime dayalı doğurganlık pencereleri tahmindir, güvenilir korunma değildir; gebeliği önlemek için güvenilir bir korunma yöntemi kullan veya bir sağlık uzmanıyla konuş."
+      ]
+    },
+    "ru": {
+      "title": "Твоё фертильное окно",
+      "summary": "В каждом цикле с овуляцией есть фертильное окно длительностью около 6 дней: 5 дней до овуляции и сам день овуляции. Поскольку овуляция может сдвигаться, календарные прогнозы служат ориентиром, а не гарантией.",
+      "sections": [
+        {
+          "heading": "Почему фертильное окно длится около 6 дней",
+          "paragraphs": [
+            "Хотя вышедшая яйцеклетка живёт всего от 12 до 24 часов, беременность может наступить после секса, который произошёл за несколько дней до этого. Причина в том, что здоровые сперматозоиды способны выживать в репродуктивном тракте до 5 дней, когда присутствует фертильная цервикальная слизь, питающая и защищающая их.",
+            "Если сложить оба срока, в каждом овуляторном цикле получается фертильное окно примерно в 6 дней: 5 дней перед овуляцией плюс сам день выхода яйцеклетки. Сперматозоиды, уже ожидающие в фаллопиевой трубе, могут встретить яйцеклетку сразу после её появления."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Когда вероятность зачатия наиболее высока",
+          "paragraphs": [
+            "Не каждый день внутри фертильного окна имеет одинаковую вероятность зачатия. Исследования показывают, что шансы на беременность выше всего в последние 2 или 3 дня непосредственно перед овуляцией и в сам день овуляции. В начале окна меньше сперматозоидов успевает дожить до встречи с яйцеклеткой.",
+            "Как только проходит примерно 24 часа после овуляции и яйцеклетка разрушается, зачатие снова становится невозможным до овуляции следующего цикла. Сложность в реальной жизни в том, что без специального наблюдения невозможно точно определить час, когда овуляция завершилась."
+          ],
+          "bullets": [
+            "От 4 до 5 дней до овуляции: вероятность ниже, но беременность всё же возможна, если сперматозоиды сохранят жизнеспособность.",
+            "От 1 до 3 дней до овуляции: пик фертильности, когда фертильная цервикальная слизь помогает сперматозоидам дождаться яйцеклетки.",
+            "День овуляции: высокая вероятность, пока яйцеклетка свежая и жизнеспособная.",
+            "После разрушения яйцеклетки: зачатие невозможно до следующей овуляции, но уверенно определить этот момент можно только с помощью тщательного подтверждения."
+          ]
+        },
+        {
+          "heading": "Как цервикальная жидкость поддерживает фертильность",
+          "paragraphs": [
+            "В сухой или кислой среде сперматозоиды не способны прожить несколько дней. По мере роста эстрогена перед овуляцией железы шейки матки вырабатывают более влажную, прозрачную и скользкую жидкость, которая повышает pH и создаёт удобные каналы для движения сперматозоидов вверх.",
+            "После овуляции ведущую роль берёт прогестерон: он подсушивает или сгущает слизь, формируя естественный барьер у шейки матки. Наблюдение за изменениями цервикальной жидкости в течение цикла даёт гораздо более точный ориентир в реальном времени, чем одни лишь календарные даты."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Почему календарные окна дают ориентир, а не точность",
+          "paragraphs": [
+            "Приложения для отслеживания цикла оценивают фертильное окно на основе прошлых циклов и средней длины лютеиновой фазы. Это даёт полезную общую картину при стабильных циклах и помогает замечать закономерности в настроении, энергии или сексуальном желании.",
+            "Однако овуляция не работает по будильнику. Напряжённая неделя, простуда, плохой сон или просто более короткий цикл могут сдвинуть овуляцию на несколько дней раньше или позже без предупреждения. Иногда овуляция случается настолько рано, что секс в последние дни менструации уже пересекается с фертильным окном."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Как безопасно применять эти знания для своих целей",
+          "paragraphs": [
+            "Если ты планируешь беременность, знание фертильного окна помогает ориентироваться на ключевые дни перед овуляцией без необходимости угадывать один конкретный час. Если же ты хочешь избежать беременности, помни: календарные и ритмические расчёты сами по себе ненадёжны.",
+            "Для надёжного предотвращения беременности используй эффективный метод контрацепции, такой как презервативы, внутриматочная спираль, имплант или гормональная контрацепция. Ты также можешь обсудить с врачом, акушеркой или специалистом по репродуктивному здоровью, что подойдёт именно тебе. Эта информация носит образовательный характер и не заменяет личную медицинскую консультацию."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Фертильное окно длится около 6 дней: 5 дней до овуляции плюс сам день овуляции.",
+        "Сперматозоиды могут жить до 5 дней в фертильной цервикальной слизи, а яйцеклетка живёт примерно от 12 до 24 часов.",
+        "Фертильность достигает пика в последние 2 или 3 дня до овуляции и резко падает после разрушения яйцеклетки.",
+        "Фертильные окна по календарю дают лишь ориентир, а не надёжную контрацепцию; для защиты от беременности используй проверенный метод или проконсультируйся со специалистом."
+      ]
+    }
+  }
+}

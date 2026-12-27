@@ -1,0 +1,434 @@
+{
+  "id": "b03-tracking-fertility",
+  "section": "fertility",
+  "icon": "search",
+  "triggers": [
+    "fertility_view"
+  ],
+  "disclaimer": "fertility_or_sexual_health",
+  "sources": [
+    "acog",
+    "nhs",
+    "cdc"
+  ],
+  "art": "scene-tracking-fertility",
+  "section_art": [
+    "spot-flowers",
+    "spot-dew",
+    "spot-thermometer",
+    "spot-test",
+    "spot-compass"
+  ],
+  "color": "o",
+  "locales": {
+    "en": {
+      "title": "Tracking fertility signs naturally",
+      "summary": "Your body offers real-time clues around ovulation, including cervical mucus, basal body temperature, and LH urine tests. Combining signs gives a clearer picture, though no single clue is foolproof.",
+      "sections": [
+        {
+          "heading": "Why body signs beat calendar dates alone",
+          "paragraphs": [
+            "Calendar predictions only look backward at past cycles. Fertility signs, sometimes called biomarkers, let you observe what your hormones are doing right now in the current cycle. Learning them can feel empowering whether you are trying to conceive or simply want to understand why your body feels different from week to week.",
+            "The three most widely studied fertility clues are cervical mucus, basal body temperature, and urinary luteinizing hormone tests. Each tells you something slightly different: mucus and hormone tests point to approaching ovulation, while temperature confirms that ovulation has already happened."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Cervical mucus: your everyday forward-looking clue",
+          "paragraphs": [
+            "Cervical mucus is natural fluid produced by the cervix, and its texture shifts with estrogen and progesterone. Right after your period, you may notice dry days or very little discharge. As estrogen rises during the follicular phase, fluid often becomes sticky or creamy.",
+            "Close to ovulation, mucus typically turns clear, watery, slippery, and stretchy between your fingers, much like raw egg white. That fertile texture helps sperm survive and swim. After ovulation, rising progesterone quickly shifts mucus back to thicker, cloudy, or dry. You can check gently on toilet paper before urinating."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Basal body temperature: confirming ovulation after the fact",
+          "paragraphs": [
+            "Your basal body temperature, or BBT, is your lowest resting body temperature measured first thing in the morning before getting out of bed, talking, or drinking water. Because the shift is small, usually around 0.2 to 0.5 degrees Celsius, you need a basal thermometer that reads to two decimal places.",
+            "After ovulation, progesterone gently raises your resting temperature, and it stays higher until your next period starts. That means BBT cannot warn you in advance that ovulation is coming today, but seeing a sustained rise for three days confirms that ovulation likely occurred."
+          ],
+          "bullets": [
+            "Cervical mucus predicts approaching ovulation as estrogen rises.",
+            "LH urine test strips detect the hormone surge roughly 24 to 36 hours before egg release.",
+            "Basal body temperature rises after ovulation and confirms progesterone is active.",
+            "Tracking more than one signal gives a much clearer picture than relying on one alone."
+          ]
+        },
+        {
+          "heading": "LH ovulation tests and what can skew signs",
+          "paragraphs": [
+            "Over-the-counter ovulation predictor kits measure luteinizing hormone in urine. When the test line turns as dark as or darker than the control line, an LH surge is underway, signaling that ovulation is likely within the next day or two. Some people with conditions like PCOS have elevated baseline LH or multiple surges in one cycle, which can make strips tricky to interpret.",
+            "Everyday life can also blur individual clues. Fever, poor sleep, alcohol, shift work, or waking at different times can spike BBT. Arousal fluid, semen, lubricants, or vaginal infections can look like fertile mucus. Looking at overall trends across several cycles matters far more than stressing over one odd day."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Keeping expectations realistic and safe",
+          "paragraphs": [
+            "Tracking fertility signs works best as calm self-observation, not a stressful chore. Give yourself two or three cycles to recognize your personal pattern without worrying about perfection.",
+            "Remember that observing fertility signs casually, or relying on calendar and rhythm estimates alone, is not a reliable method of pregnancy prevention. If you want to prevent pregnancy, use a reliable contraceptive method or speak with a doctor, midwife, or trained fertility-awareness educator. This is general information, not personal medical advice."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Cervical mucus and LH urine tests help predict approaching ovulation, while basal body temperature confirms ovulation after it happens.",
+        "Fertile cervical mucus typically becomes clear, watery, and stretchy near ovulation.",
+        "Sleep changes, illness, lubricants, and conditions like PCOS can make individual signs harder to read.",
+        "Casual tracking and calendar methods are not reliable on their own for preventing pregnancy; use a reliable contraceptive method or talk with a clinician."
+      ],
+      "daily": [
+        { "section": 0, "text": "Cervical mucus and LH urine tests point to approaching ovulation, while basal body temperature confirms afterward that ovulation likely happened." },
+        { "section": 2, "text": "After ovulation, progesterone nudges your morning resting temperature up by roughly 0.2 to 0.5 °C. That small shift needs a two-decimal basal thermometer." },
+        { "section": 3, "text": "Fever, poor sleep, alcohol, or waking at different times can skew basal temperature, and lubricants or infections can look like fertile cervical mucus." }
+      ]
+    },
+    "de": {
+      "title": "Fruchtbarkeitszeichen natürlich beobachten",
+      "summary": "Dein Körper sendet rund um den Eisprung konkrete Signale, darunter Zervixschleim, Basaltemperatur und LH-Urintests. Mehrere Zeichen zusammen ergeben ein klareres Bild, doch keines ist allein unfehlbar.",
+      "sections": [
+        {
+          "heading": "Warum Körperzeichen mehr zeigen als der Kalender",
+          "paragraphs": [
+            "Kalenderprognosen schauen immer nur auf vergangene Zyklen zurück. Körperliche Fruchtbarkeitszeichen zeigen dir dagegen in Echtzeit, was deine Hormone gerade in diesem Zyklus tun. Sie zu beobachten kann sehr hilfreich sein, ob du einen Kinderwunsch hast oder einfach besser verstehen willst, warum sich dein Körper im Laufe des Monats verändert.",
+            "Die drei am besten untersuchten Signale sind der Zervixschleim, die Basaltemperatur und LH-Tests aus dem Urin. Jedes liefert eine andere Information: Zervixschleim und LH-Tests kündigen einen nahenden Eisprung an, während die Temperatur im Nachhinein bestätigt, dass er stattgefunden hat."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Zervixschleim: dein vorausschauendes Alltagssignal",
+          "paragraphs": [
+            "Zervixschleim ist eine natürliche Flüssigkeit aus dem Gebärmutterhals, deren Beschaffenheit sich mit Östrogen und Progesteron verändert. Direkt nach der Periode spüren viele Menschen trockene Tage oder kaum Ausfluss. Wenn Östrogen in der Follikelphase steigt, wird der Schleim oft zäh oder cremig.",
+            "Kurz vor dem Eisprung wird er meist klar, wässrig, glitschig und zwischen den Fingern ziehbar, ähnlich wie rohes Eiweiß. Diese fruchtbare Qualität erleichtert es Spermien zu überleben und aufzusteigen. Nach dem Eisprung macht Progesteron den Schleim schnell wieder dicklicher, trüber oder trockener. Am einfachsten beobachtest du ihn sanft am Toilettenpapier vor dem Wasserlassen."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Basaltemperatur: den Eisprung im Nachhinein bestätigen",
+          "paragraphs": [
+            "Deine Basaltemperatur ist deine niedrigste Ruhetemperatur direkt morgens nach dem Aufwachen, noch vor dem Aufstehen, Sprechen oder Trinken. Da der Anstieg klein ist, meist etwa 0,2 bis 0,5 Grad Celsius, brauchst du dafür ein Basalthermometer mit zwei Nachkommastellen.",
+            "Nach dem Eisprung lässt Progesteron die Ruhetemperatur leicht ansteigen, und sie bleibt bis zur nächsten Periode erhöht. Die Temperatur warnt dich also nicht im Voraus vor dem Eisprung, aber ein anhaltender Anstieg über mindestens drei Tage bestätigt, dass ein Eisprung sehr wahrscheinlich stattgefunden hat."
+          ],
+          "bullets": [
+            "Zervixschleim kündigt den nahenden Eisprung an, wenn Östrogen ansteigt.",
+            "LH-Teststreifen messen den Hormonschub etwa 24 bis 36 Stunden vor dem Eisprung.",
+            "Die Basaltemperatur steigt erst nach dem Eisprung an und bestätigt die Progesteronphase.",
+            "Mehrere Zeichen zu kombinieren ergibt ein verlässlicheres Bild als ein einzelnes Signal."
+          ]
+        },
+        {
+          "heading": "LH-Tests und mögliche Störfaktoren",
+          "paragraphs": [
+            "Frei verkäufliche Ovulationstests messen das luteinisierende Hormon im Urin. Ist die Testlinie mindestens so dunkel wie die Kontrolllinie, läuft gerade ein LH-Anstieg, und ein Eisprung folgt häufig innerhalb von ein bis zwei Tagen. Bei manchen Menschen, etwa mit PCOS, ist LH dauerhaft erhöht oder steigt mehrfach im Zyklus an, was die Streifen schwerer lesbar macht.",
+            "Auch der Alltag beeinflusst einzelne Zeichen. Fieber, schlechter Schlaf, Alkohol, Schichtarbeit oder unterschiedliche Aufstehzeiten können die Temperatur verfälschen. Erregungsflüssigkeit, Sperma, Gleitgel oder vaginale Infektionen können wie fruchtbarer Schleim wirken. Entscheidend ist immer der Verlauf über mehrere Zyklen, nicht ein einzelner Ausreißer."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Realistisch und sicher bleiben",
+          "paragraphs": [
+            "Das Beobachten von Fruchtbarkeitszeichen klappt am besten als ruhige Selbstbeobachtung ohne Leistungsdruck. Gib dir zwei bis drei Zyklen Zeit, um dein persönliches Muster kennenzulernen.",
+            "Wichtig ist: Lockeres Beobachten oder reine Kalender- und Rhythmusmethoden sind allein keine zuverlässige Verhütung. Wenn du eine Schwangerschaft sicher vermeiden willst, nutze eine verlässliche Verhütungsmethode oder lass dich von einer Ärztin, einem Arzt, einer Hebamme oder einer zertifizierten NFP-Beratung begleiten. Diese Infos ersetzen keine persönliche medizinische Beratung."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Zervixschleim und LH-Tests kündigen einen nahenden Eisprung an; die Basaltemperatur bestätigt ihn danach.",
+        "Fruchtbarer Zervixschleim wird rund um den Eisprung meist klar, feucht und spinnbar.",
+        "Schlaf, Krankheit, Gleitgel oder PCOS können einzelne Zeichen verändern und schwerer deutbar machen.",
+        "Lockeres Tracken und Kalendermethoden sind allein keine sichere Verhütung; nutze eine zuverlässige Methode oder ärztliche Beratung."
+      ],
+      "daily": [
+        { "section": 0, "text": "Zervixschleim und LH-Tests kündigen einen nahenden Eisprung an, während die Basaltemperatur erst im Nachhinein bestätigt, dass er wahrscheinlich war." },
+        { "section": 2, "text": "Nach dem Eisprung steigt deine morgendliche Ruhetemperatur durch Progesteron meist um 0,2 bis 0,5 Grad. Dafür braucht es zwei Nachkommastellen." },
+        { "section": 3, "text": "Fieber, wenig Schlaf oder Alkohol verfälschen die Basaltemperatur leicht, und Gleitgel oder Infektionen können wie fruchtbarer Schleim aussehen." }
+      ]
+    },
+    "it": {
+      "title": "Osservare naturalmente i segni della fertilità",
+      "summary": "Il tuo corpo offre segnali in tempo reale attorno all'ovulazione, tra cui muco cervicale, temperatura basale e test urinari dell'LH. Combinare più segnali offre un quadro più chiaro, anche se nessun indizio da solo è infallibile.",
+      "sections": [
+        {
+          "heading": "Perché i segnali del corpo superano il solo calendario",
+          "paragraphs": [
+            "Le previsioni da calendario guardano soltanto indietro ai cicli passati. I segnali di fertilità, chiamati talvolta biomarcatori, ti permettono invece di osservare cosa stanno facendo i tuoi ormoni proprio ora, nel ciclo in corso. Imparare a leggerli può darti maggiore consapevolezza, sia che tu stia cercando una gravidanza sia che voglia semplicemente capire perché il tuo corpo cambia di settimana in settimana.",
+            "I tre indizi di fertilità più studiati sono il muco cervicale, la temperatura basale e i test urinari dell'ormone luteinizzante. Ognuno fornisce un'informazione leggermente diversa: muco e test ormonali indicano che l'ovulazione si avvicina, mentre la temperatura conferma che l'ovulazione è già avvenuta."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Muco cervicale: il tuo segnale quotidiano in anticipo",
+          "paragraphs": [
+            "Il muco cervicale è una secrezione naturale prodotta dalla cervice, la cui consistenza cambia con estrogeni e progesterone. Subito dopo le mestruazioni potresti notare giorni asciutti o pochissime perdite. Man mano che gli estrogeni salgono durante la fase follicolare, il fluido diventa spesso appiccicoso o cremoso.",
+            "In prossimità dell'ovulazione il muco diventa in genere trasparente, acquoso, scivoloso e filante tra le dita, molto simile all'albume d'uovo crudo. Quella consistenza fertile aiuta gli spermatozoi a sopravvivere e risalire. Dopo l'ovulazione, l'aumento del progesterone riporta rapidamente il muco a una consistenza più densa, opaca o asciutta. Puoi osservarlo delicatamente sulla carta igienica prima di urinare."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Temperatura basale: confermare l'ovulazione a posteriori",
+          "paragraphs": [
+            "La temperatura basale, o BBT, è la temperatura corporea minima a riposo misurata appena al risveglio, prima di alzarti dal letto, parlare o bere acqua. Poiché la variazione è piccola, di solito tra 0,2 e 0,5 gradi Celsius, serve un termometro basale capace di rilevare due cifre decimali.",
+            "Dopo l'ovulazione il progesterone innalza leggermente la temperatura a riposo, che resta più alta fino all'arrivo delle mestruazioni successive. Ciò significa che la temperatura basale non può avvisarti in anticipo che stai per ovulare oggi, ma osservare un rialzo stabile per tre giorni conferma che l'ovulazione è molto probabilmente avvenuta."
+          ],
+          "bullets": [
+            "Il muco cervicale preannuncia l'arrivo dell'ovulazione mentre salgono gli estrogeni.",
+            "Gli stick urinari dell'LH rilevano il picco ormonale da 24 a 36 ore circa prima del rilascio dell'ovulo.",
+            "La temperatura basale sale dopo l'ovulazione e conferma che il progesterone è attivo.",
+            "Seguire più di un segnale offre un quadro molto più chiaro rispetto ad affidarsi a uno solo."
+          ]
+        },
+        {
+          "heading": "Test di ovulazione LH e cosa può alterare i segnali",
+          "paragraphs": [
+            "I test di ovulazione da banco misurano l'ormone luteinizzante nelle urine. Quando la linea del test diventa scura quanto o più della linea di controllo, è in corso un picco di LH, segno che l'ovulazione è probabile entro il giorno o i due giorni successivi. Alcune persone con condizioni come la sindrome dell'ovaio policistico (PCOS) hanno livelli basali di LH più alti o più picchi nello stesso ciclo, rendendo gli stick più difficili da interpretare.",
+            "Anche la vita quotidiana può confondere i singoli indizi. Febbre, sonno scarso, alcol, lavoro su turni o sveglie a orari diversi possono far salire la temperatura basale. Fluido di eccitazione, sperma, lubrificanti o infezioni vaginali possono sembrare muco fertile. Guardare l'andamento complessivo lungo più cicli conta molto più che preoccuparsi per un singolo giorno strano."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Mantenere aspettative realistiche e sicure",
+          "paragraphs": [
+            "Seguire i segnali di fertilità funziona al meglio come auto-osservazione serena, non come un compito stressante. Concediti due o tre cicli per riconoscere il tuo andamento personale senza cercare la perfezione.",
+            "Ricorda che osservare i segnali di fertilità in modo informale, o affidarsi alle sole stime di calendario e ritmo, non è un metodo affidabile per prevenire una gravidanza. Se vuoi evitare una gravidanza, usa un metodo contraccettivo sicuro o parla con un medico, un'ostetrica o un insegnante certificato di metodi naturali. Queste sono informazioni generali, non un parere medico personale."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Il muco cervicale e i test urinari dell'LH aiutano a prevedere l'arrivo dell'ovulazione, mentre la temperatura basale la conferma dopo che è avvenuta.",
+        "Il muco cervicale fertile diventa in genere trasparente, acquoso e filante vicino all'ovulazione.",
+        "Cambiamenti del sonno, malattie, lubrificanti e condizioni come la PCOS possono rendere più difficile leggere i singoli segnali.",
+        "Il monitoraggio informale e i metodi del calendario non sono affidabili da soli per prevenire una gravidanza; usa un metodo contraccettivo affidabile o parla con un medico."
+      ]
+    },
+    "es": {
+      "title": "Observar las señales de fertilidad de forma natural",
+      "summary": "Tu cuerpo ofrece pistas en tiempo real alrededor de la ovulación, como el moco cervical, la temperatura basal corporal y las pruebas de LH en orina. Combinar señales da una imagen más clara, aunque ninguna es infalible por sí sola.",
+      "sections": [
+        {
+          "heading": "Por qué las señales del cuerpo superan al calendario solo",
+          "paragraphs": [
+            "Las predicciones de calendario solo miran hacia atrás, a ciclos pasados. Las señales de fertilidad, a veces llamadas biomarcadores, te permiten observar qué están haciendo tus hormonas ahora mismo en el ciclo actual. Aprender a leerlas puede resultar muy empoderador tanto si buscas un embarazo como si simplemente quieres entender por qué tu cuerpo cambia de una semana a otra.",
+            "Las tres pistas de fertilidad más estudiadas son el moco cervical, la temperatura basal corporal y las pruebas urinarias de hormona luteinizante. Cada una te indica algo ligeramente distinto: el moco y las pruebas hormonales avisan de que la ovulación se acerca, mientras que la temperatura confirma que la ovulación ya ocurrió."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Moco cervical: tu pista cotidiana anticipada",
+          "paragraphs": [
+            "El moco cervical es un fluido natural producido por el cuello uterino y su textura cambia con el estrógeno y la progesterona. Justo después del periodo, puedes notar días secos o muy poco flujo. Conforme sube el estrógeno durante la fase folicular, el fluido suele volverse pegajoso o cremoso.",
+            "Cerca de la ovulación, el moco normalmente se vuelve transparente, acuoso, resbaladizo y elástico entre los dedos, muy parecido a la clara de huevo cruda. Esa textura fértil ayuda a los espermatozoides a sobrevivir y nadar. Después de la ovulación, el aumento de progesterona vuelve rápidamente el moco más espeso, opaco o seco. Puedes observarlo con suavidad en el papel higiénico antes de orinar."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Temperatura basal corporal: confirmar la ovulación a posteriori",
+          "paragraphs": [
+            "Tu temperatura basal corporal es tu temperatura más baja en reposo, medida a primera hora de la mañana antes de levantarte de la cama, hablar o beber agua. Como el cambio es pequeño, normalmente de unos 0,2 a 0,5 grados Celsius, necesitas un termómetro basal que muestre dos decimales.",
+            "Después de la ovulación, la progesterona eleva suavemente tu temperatura en reposo y la mantiene más alta hasta que empieza tu próximo periodo. Eso significa que la temperatura basal no puede avisarte por adelantado de que vas a ovular hoy, pero ver una subida sostenida durante tres días confirma que probablemente ya ovulaste."
+          ],
+          "bullets": [
+            "El moco cervical anticipa la proximidad de la ovulación conforme sube el estrógeno.",
+            "Las tiras reactivas de LH en orina detectan el pico hormonal entre 24 y 36 horas antes de la liberación del óvulo.",
+            "La temperatura basal corporal sube después de la ovulación y confirma que la progesterona está activa.",
+            "Seguir más de una señal ofrece un panorama mucho más claro que depender de una sola."
+          ]
+        },
+        {
+          "heading": "Pruebas de ovulación LH y factores que alteran las señales",
+          "paragraphs": [
+            "Las pruebas de ovulación de venta libre miden la hormona luteinizante en la orina. Cuando la línea de prueba se vuelve igual de oscura o más oscura que la línea de control, hay un pico de LH en marcha, lo que indica que la ovulación es probable en el plazo de uno o dos días. Algunas personas con afecciones como el SOP (síndrome de ovario poliquístico) tienen niveles basales altos de LH o varios picos en un mismo ciclo, lo que dificulta interpretar las tiras.",
+            "La vida cotidiana también puede desdibujar pistas aisladas. La fiebre, dormir mal, el alcohol, el trabajo por turnos o despertarte a horas distintas pueden alterar la temperatura basal. El fluido de excitación, el semen, los lubricantes o las infecciones vaginales pueden parecer moco fértil. Fijarse en las tendencias generales a lo largo de varios ciclos importa mucho más que angustiarse por un día extraño."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Mantener expectativas realistas y seguras",
+          "paragraphs": [
+            "Seguir las señales de fertilidad funciona mejor como una autoobservación tranquila y no como una tarea estresante. Date dos o tres ciclos para reconocer tu patrón personal sin preocuparte por la perfección.",
+            "Recuerda que observar señales de fertilidad de manera informal, o depender solo de estimaciones de calendario y del ritmo, no es un método fiable para evitar un embarazo. Si quieres prevenir el embarazo, utiliza un método anticonceptivo eficaz o habla con un profesional médico, una matrona o un especialista certificado en conocimiento de la fertilidad. Esta es información general, no consejo médico personal."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "El moco cervical y las pruebas de LH en orina ayudan a anticipar la ovulación, mientras que la temperatura basal la confirma una vez ocurrida.",
+        "El moco cervical fértil suele volverse transparente, acuoso y elástico cerca de la ovulación.",
+        "Los cambios de sueño, las enfermedades, los lubricantes y afecciones como el SOP pueden dificultar la lectura de señales aisladas.",
+        "El seguimiento informal y los métodos de calendario no son fiables por sí solos para evitar un embarazo; usa un método anticonceptivo fiable o consulta con un profesional."
+      ]
+    },
+    "fr": {
+      "title": "Observer naturellement les signes de fertilité",
+      "summary": "Ton corps envoie des indices en temps réel autour de l’ovulation, notamment la glaire cervicale, la température basale et les tests urinaires de LH. Croiser plusieurs signes donne une image plus claire, même si aucun indice isolé n’est infaillible.",
+      "sections": [
+        {
+          "heading": "Pourquoi les signes du corps disent plus que le calendrier",
+          "paragraphs": [
+            "Les prévisions de calendrier regardent uniquement en arrière, vers tes cycles passés. Les signes de fertilité, parfois appelés biomarqueurs, te permettent d’observer ce que font tes hormones en ce moment même dans le cycle en cours. Apprendre à les reconnaître peut être très utile, que tu essaies de concevoir ou que tu veuilles simplement comprendre pourquoi ton corps change d’une semaine à l’autre.",
+            "Les trois signes de fertilité les plus étudiés sont la glaire cervicale, la température basale et les tests urinaires d’hormone lutéinisante. Chacun apporte une information différente : la glaire et les tests hormonaux annoncent l’approche de l’ovulation, tandis que la température confirme qu’elle a déjà eu lieu."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "La glaire cervicale : ton repère quotidien tourné vers l’avenir",
+          "paragraphs": [
+            "La glaire cervicale est un fluide naturel sécrété par le col de l’utérus, dont la texture évolue avec les œstrogènes et la progestérone. Juste après tes règles, tu peux remarquer des jours secs ou très peu de pertes. Quand les œstrogènes montent pendant la phase folliculaire, les pertes deviennent souvent collantes ou crémeuses.",
+            "À l’approche de l’ovulation, la glaire devient généralement transparente, fluide, glissante et étirable entre les doigts, un peu comme du blanc d’œuf cru. Cette texture fertile aide les spermatozoïdes à survivre et à progresser. Après l’ovulation, la montée de progestérone rend vite la glaire plus épaisse, trouble ou absente. Tu peux l’observer doucement sur le papier toilette avant d’uriner."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "La température basale : confirmer l’ovulation après coup",
+          "paragraphs": [
+            "Ta température basale est ta température corporelle la plus basse au repos, mesurée dès le réveil avant de sortir du lit, de parler ou de boire de l’eau. Comme la variation est faible, généralement autour de 0,2 à 0,5 degré Celsius, il faut un thermomètre basal affichant deux décimales.",
+            "Après l’ovulation, la progestérone fait légèrement monter ta température au repos, qui reste plus élevée jusqu’au début des règles suivantes. La température basale ne peut donc pas te prévenir à l’avance que l’ovulation arrive aujourd’hui, mais une hausse maintenue pendant trois jours confirme qu’une ovulation a très probablement eu lieu."
+          ],
+          "bullets": [
+            "La glaire cervicale annonce l’approche de l’ovulation à mesure que les œstrogènes augmentent.",
+            "Les bandelettes urinaires de LH détectent le pic hormonal environ 24 à 36 heures avant la libération de l’ovule.",
+            "La température basale grimpe après l’ovulation et confirme l’action de la progestérone.",
+            "Suivre plusieurs signaux à la fois offre une lecture bien plus fiable que de s’appuyer sur un seul indice."
+          ]
+        },
+        {
+          "heading": "Tests d’ovulation LH et facteurs qui peuvent brouiller les pistes",
+          "paragraphs": [
+            "Les tests d’ovulation en vente libre mesurent l’hormone lutéinisante dans les urines. Quand la ligne de test devient aussi foncée ou plus foncée que la ligne témoin, un pic de LH est en cours, ce qui indique que l’ovulation est probable dans les un à deux jours suivants. Certaines personnes ayant un SOPK présentent un taux de base de LH plus élevé ou plusieurs pics dans un même cycle, ce qui peut rendre les bandelettes plus délicates à interpréter.",
+            "La vie quotidienne peut aussi brouiller certains signes. La fièvre, un mauvais sommeil, l’alcool, le travail en horaires décalés ou des heures de réveil variables peuvent faire grimper la température basale. Le liquide d’excitation, le sperme, les lubrifiants ou une infection vaginale peuvent ressembler à de la glaire fertile. Regarder les tendances globales sur plusieurs cycles compte bien plus que de s’inquiéter d’une journée atypique."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Garder des attentes réalistes et sûres",
+          "paragraphs": [
+            "Suivre ses signes de fertilité fonctionne mieux comme une observation calme de soi que comme une corvée stressante. Laisse-toi deux ou trois cycles pour reconnaître ton rythme personnel sans chercher la perfection.",
+            "Garde en tête qu’observer ses signes de fertilité de manière informelle, ou se fier uniquement aux estimations du calendrier et du rythme, n’est pas une méthode fiable pour éviter une grossesse. Si tu veux prévenir une grossesse, utilise une contraception fiable ou consulte un médecin, une sage-femme ou une personne formée aux méthodes d’observation du cycle. Ces informations sont générales et ne remplacent pas un avis médical personnel."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "La glaire cervicale et les tests urinaires de LH aident à repérer l’approche de l’ovulation, tandis que la température basale confirme l’ovulation après coup.",
+        "La glaire cervicale fertile devient généralement transparente, humide et étirable près de l’ovulation.",
+        "Les changements de sommeil, une maladie, les lubrifiants ou un SOPK peuvent rendre certains indices plus difficiles à lire.",
+        "Le suivi informel et les méthodes du calendrier ne sont pas fiables seuls pour éviter une grossesse ; utilise une méthode contraceptive sûre ou parle-en à un professionnel de santé."
+      ]
+    },
+    "tr": {
+      "title": "Doğurganlık işaretlerini doğal yollarla takip etmek",
+      "summary": "Vücudun yumurtlama civarında servikal mukus, bazal vücut sıcaklığı ve LH idrar testleri gibi gerçek zamanlı ipuçları verir. İşaretleri birlikte izlemek daha net bir tablo sunar, ancak tek başına hiçbir ipucu yanılmaz değildir.",
+      "sections": [
+        {
+          "heading": "Beden işaretleri neden tek başına takvim tarihlerinden üstündür",
+          "paragraphs": [
+            "Takvim tahminleri yalnızca geçmiş döngülere geriye dönük bakar. Bazen biyobelirteç olarak da adlandırılan doğurganlık işaretleri ise mevcut döngünde hormonlarının tam şu anda ne yaptığını gözlemlemeni sağlar. Bunları öğrenmek ister hamile kalmaya çalışıyor ol, ister vücudunun haftadan haftaya neden farklı hissettiğini anlamak iste, güçlendirici bir deneyim olabilir.",
+            "Üzerinde en çok çalışılmış üç doğurganlık ipucu servikal mukus, bazal vücut sıcaklığı ve idrarda luteinizan hormon testleridir. Her biri biraz farklı bir şey söyler: mukus ve hormon testleri yaklaşan yumurtlamaya işaret ederken, sıcaklık yumurtlamanın çoktan gerçekleştiğini doğrular."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Servikal mukus: Günlük ileriye dönük ipucun",
+          "paragraphs": [
+            "Servikal mukus, rahim ağzının ürettiği doğal sıvıdır ve dokusu östrojen ile progesterona bağlı olarak değişir. Reglinden hemen sonra kuru günler veya çok az akıntı fark edebilirsin. Foliküler fazda östrojen yükselirken sıvı genellikle yapışkan veya kremsi bir kıvam alır.",
+            "Yumurtlamaya yaklaştıkça mukus tipik olarak çiğ yumurta akına çok benzeyen berrak, sulu, kaygan ve parmakların arasında uzayan bir dokuya dönüşür. Bu doğurgan doku spermlerin hayatta kalmasına ve yüzmesine yardımcı olur. Yumurtlamadan sonra yükselen progesteron mukusu hızla yeniden koyu, bulanık veya kuru hâle getirir. İdrar yapmadan önce tuvalet kâğıdında nazikçe kontrol edebilirsin."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Bazal vücut sıcaklığı: Yumurtlamayı sonradan doğrulamak",
+          "paragraphs": [
+            "Bazal vücut sıcaklığın, kısaca BBT, sabah yataktan kalkmadan, konuşmadan ve su içmeden hemen önce ölçülen en düşük dinlenme vücut sıcaklığındır. Değişim küçük olduğundan, genellikle yaklaşık 0,2 ila 0,5 santigrat derece civarında, virgülden sonra iki basamak gösteren bir bazal termometre gerekir.",
+            "Yumurtlamadan sonra progesteron dinlenme sıcaklığını hafifçe yükseltir ve sıcaklık bir sonraki reglin başlayana kadar yüksek kalır. Yani BBT bugün yumurtlayacağını önceden haber veremez, ancak üç gün boyunca süren bir yükseliş görmek yumurtlamanın büyük olasılıkla gerçekleştiğini doğrular."
+          ],
+          "bullets": [
+            "Servikal mukus, östrojen yükseldikçe yaklaşan yumurtlamayı haber verir.",
+            "LH idrar test şeritleri, yumurta bırakılmadan yaklaşık 24 ila 36 saat önce hormon dalgasını yakalar.",
+            "Bazal vücut sıcaklığı yumurtlama sonrasında yükselir ve progesteronun aktif olduğunu doğrular.",
+            "Birden fazla sinyali birlikte takip etmek, tek bir işarete güvenmekten çok daha net bir tablo verir."
+          ]
+        },
+        {
+          "heading": "LH yumurtlama testleri ve işaretleri yanıltabilecek etkenler",
+          "paragraphs": [
+            "Eczanelerde satılan yumurtlama test kitleri idrardaki luteinizan hormonu ölçer. Test çizgisi kontrol çizgisi kadar koyu veya ondan daha koyu olduğunda bir LH yükselişi yaşanıyordur ve yumurtlamanın önümüzdeki bir iki gün içinde gerçekleşmesi olasıdır. PKOS gibi durumları olan bazı kişilerde temel LH seviyesi yüksek olabilir ya da tek döngüde birden fazla yükseliş görülebilir; bu da şeritleri yorumlamayı zorlaştırabilir.",
+            "Günlük hayat da tekil ipuçlarını bulanıklaştırabilir. Ateş, kötü uyku, alkol, vardiyalı çalışma veya farklı saatlerde uyanmak bazal sıcaklığı yükseltebilir. Uyarılma sıvısı, meni, kayganlaştırıcılar veya vajinal enfeksiyonlar doğurgan mukusa benzeyebilir. Tek bir tuhaf gün yüzünden stres yapmak yerine birkaç döngü boyunca genel eğilimlere bakmak çok daha önemlidir."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Beklentileri gerçekçi ve güvenli tutmak",
+          "paragraphs": [
+            "Doğurganlık işaretlerini takip etmek stresli bir görev değil, sakin bir öz gözlem olarak en iyi sonucu verir. Mükemmel olma kaygısı taşımadan kendi kişisel örüntünü tanımak için kendine iki üç döngü zaman ver.",
+            "Doğurganlık işaretlerini gelişigüzel gözlemlemenin veya yalnızca takvim ve ritim tahminlerine güvenmenin gebelikten korunmak için güvenilir bir yöntem olmadığını unutma. Gebeliği önlemek istiyorsan güvenilir bir korunma yöntemi kullan ya da bir doktor, ebe veya eğitimli bir doğurganlık farkındalığı danışmanıyla görüş. Bu yazı genel bilgilendirmedir, kişisel tıbbi tavsiye değildir."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Servikal mukus ve LH idrar testleri yaklaşan yumurtlamayı öngörmeye yardımcı olur; bazal vücut sıcaklığı ise yumurtlamayı gerçekleştikten sonra doğrular.",
+        "Doğurgan servikal mukus yumurtlama civarında genellikle berrak, sulu ve esnek hâle gelir.",
+        "Uyku değişiklikleri, hastalık, kayganlaştırıcılar ve PKOS gibi durumlar tek tek işaretleri okumayı zorlaştırabilir.",
+        "Gelişigüzel takip ve takvim yöntemleri tek başına gebelikten korunmak için güvenilir değildir; güvenilir bir korunma yöntemi kullan veya bir sağlık uzmanıyla konuş."
+      ]
+    },
+    "ru": {
+      "title": "Как естественным образом отслеживать признаки фертильности",
+      "summary": "Твоё тело подаёт реальные сигналы вокруг овуляции, включая цервикальную слизь, базальную температуру тела и тесты на ЛГ в моче. Сочетание нескольких признаков даёт более ясную картину, хотя ни один из них сам по себе не идеален.",
+      "sections": [
+        {
+          "heading": "Почему телесные признаки информативнее одного календаря",
+          "paragraphs": [
+            "Календарные прогнозы смотрят только в прошлое, на уже завершившиеся циклы. Признаки фертильности, которые иногда называют биомаркерами, позволяют наблюдать, что гормоны делают прямо сейчас в текущем цикле. Умение замечать их даёт ощущение ясности независимо от того, планируешь ли ты беременность или просто хочешь понимать, почему тело меняется от недели к неделе.",
+            "К трём наиболее изученным признакам фертильности относятся цервикальная слизь, базальная температура тела и тесты на лютеинизирующий гормон в моче. Каждый из них говорит о своём: слизь и гормональные тесты указывают на приближающуюся овуляцию, а температура подтверждает, что овуляция уже произошла."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Цервикальная слизь: ежедневный ориентир наперёд",
+          "paragraphs": [
+            "Цервикальной слизью называют естественную жидкость, которую вырабатывает шейка матки; её консистенция меняется под влиянием эстрогена и прогестерона. Сразу после менструации могут быть сухие дни или совсем мало выделений. По мере роста эстрогена в фолликулярной фазе жидкость часто становится липкой или кремообразной.",
+            "Ближе к овуляции слизь обычно становится прозрачной, водянистой, скользкой и растягивается между пальцами, сильно напоминая сырой яичный белок. Такая фертильная консистенция помогает сперматозоидам выживать и двигаться. После овуляции рост прогестерона быстро делает слизь более густой, мутной или совсем скудной. Проверять её удобно аккуратно на туалетной бумаге перед мочеиспусканием."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Базальная температура тела: подтверждение овуляции постфактум",
+          "paragraphs": [
+            "Базальной температурой тела (БТТ) называют самую низкую температуру тела в покое, измеренную сразу после пробуждения утром, ещё до того как встать с кровати, заговорить или выпить воды. Этот сдвиг невелик и обычно составляет примерно от 0,2 до 0,5 градуса Цельсия, поэтому нужен базальный термометр, показывающий два знака после запятой.",
+            "После овуляции прогестерон слегка повышает температуру в покое, и она остаётся повышенной до начала следующей менструации. Это значит, что БТТ не может заранее предупредить о приближающейся сегодня овуляции, но устойчивый подъём в течение трёх дней подтверждает, что овуляция, скорее всего, уже состоялась."
+          ],
+          "bullets": [
+            "Цервикальная слизь подсказывает приближение овуляции по мере роста эстрогена.",
+            "Тест-полоски на ЛГ в моче фиксируют гормональный всплеск в период примерно от 24 до 36 часов до выхода яйцеклетки.",
+            "Базальная температура повышается после овуляции и подтверждает активность прогестерона.",
+            "Отслеживание сразу нескольких сигналов даёт куда более точную картину, чем опора на один признак."
+          ]
+        },
+        {
+          "heading": "Тесты на овуляцию по ЛГ и факторы, искажающие признаки",
+          "paragraphs": [
+            "Аптечные тесты на овуляцию определяют уровень лютеинизирующего гормона в моче. Когда тестовая полоска становится такой же яркой или темнее контрольной, идёт пик ЛГ, сигнализирующий о вероятной овуляции в ближайшие день или два. У некоторых людей, например при СПКЯ, базовый уровень ЛГ повышен или в одном цикле случается несколько пиков, что усложняет чтение полосок.",
+            "Повседневная жизнь тоже способна смазывать отдельные сигналы. Температура при болезни, плохой сон, алкоголь, сменная работа или подъём в разное время могут искажать БТТ. Смазка при возбуждении, сперма, лубриканты или вагинальные инфекции порой выглядят как фертильная слизь. Общие тенденции за несколько циклов намного важнее одного выбивающегося дня."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Реалистичные ожидания и безопасность",
+          "paragraphs": [
+            "Отслеживание признаков фертильности лучше всего работает как спокойное самонаблюдение, а не стрессовая обязанность. Дай себе два или три цикла, чтобы заметить свой личный рисунок, не стремясь к идеальной точности с первого дня.",
+            "Помни, что несистемное наблюдение за признаками фертильности или опора только на календарный и ритмический методы не являются надёжным способом предотвращения беременности. Если ты хочешь избежать беременности, используй надёжный метод контрацепции или поговори с врачом, акушеркой или сертифицированным специалистом по методам распознавания плодности. Это общая информация, а не индивидуальный медицинский совет."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Цервикальная слизь и тесты на ЛГ в моче помогают предсказать приближение овуляции, а базальная температура подтверждает её уже после.",
+        "Фертильная цервикальная слизь ближе к овуляции обычно становится прозрачной, влажной и тягучей.",
+        "Сбои сна, болезни, лубриканты и состояния вроде СПКЯ могут затруднять оценку отдельных признаков.",
+        "Несистемное отслеживание и календарные методы сами по себе ненадёжны для предотвращения беременности; используй надёжную контрацепцию или проконсультируйся со специалистом."
+      ]
+    }
+  }
+}

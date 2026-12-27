@@ -1,0 +1,3 @@
+# Normalize line endings: store LF in the repo, check out LF everywhere
+# (cargo, rustc and the editors used here all handle LF on Windows fine).
+* text=auto eol=lf

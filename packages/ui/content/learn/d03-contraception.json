@@ -1,0 +1,436 @@
+{
+  "id": "d03-contraception",
+  "section": "sexual_wellbeing",
+  "icon": "shield-check",
+  "triggers": [
+    "fertility_view",
+    "insights"
+  ],
+  "disclaimer": "fertility_or_sexual_health",
+  "sources": [
+    "cdc",
+    "who",
+    "acog",
+    "nhs"
+  ],
+  "art": "scene-contraception",
+  "section_art": [
+    "spot-signpost",
+    "spot-iud",
+    "spot-pills",
+    "spot-condom",
+    "spot-talk"
+  ],
+  "color": "f",
+  "locales": {
+    "en": {
+      "title": "Contraception: an overview",
+      "summary": "Contraception is personal, with hormonal, hormone-free, long-acting, and barrier choices to match different bodies and lives. Only condoms also protect against sexually transmitted infections.",
+      "sections": [
+        {
+          "heading": "Choosing a method that fits your real life",
+          "paragraphs": [
+            "There is no single best contraceptive for everyone. The right option depends on how reliable you want it to be, whether you prefer hormones or hormone-free options, how easy it is to remember every day, your medical history, and whether you also want lighter periods or reduced cramps.",
+            "Effectiveness varies noticeably between methods, as well as between perfect use and typical everyday use. Long-acting methods that you do not have to remember daily tend to have the highest real-world reliability, while user-dependent methods work best when built smoothly into your routine."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Long-acting reversible options (IUDs and implants)",
+          "paragraphs": [
+            "Intrauterine devices, or IUDs, are tiny T-shaped devices placed inside the uterus by a clinician and work for several years while remaining easily reversible whenever you want them removed. Hormonal IUDs release a small local dose of progestin that thickens cervical mucus and often makes periods much lighter or stop completely. The copper IUD is completely hormone-free and uses copper to prevent fertilization; it can make periods heavier or crampier for some users.",
+            "The contraceptive implant is a flexible, matchstick-sized rod placed under the skin of the upper arm. It releases progestin steadily for up to three years and prevents ovulation. Irregular spotting is a common side effect with implants, though many people love not having to think about a daily pill."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Short-acting hormonal methods",
+          "paragraphs": [
+            "Combined hormonal methods contain both estrogen and progestin and include the combined pill, skin patch, and vaginal ring. They work mainly by stopping ovulation and often create predictable withdrawal bleeds, lighter flow, or clearer skin. Estrogen carries specific risks for people with certain health conditions, such as migraines with aura, blood clot history, or smoking over age 35, so clinicians screen your history first.",
+            "Progestin-only options include the mini-pill and the contraceptive injection given every few months. They are safe for many people who cannot use estrogen, including while breastfeeding. With short-acting pills, consistent daily timing matters for keeping protection high."
+          ],
+          "bullets": [
+            "Long-acting reversible methods: hormonal IUD, copper IUD, and arm implant (highest everyday reliability).",
+            "Short-acting hormonal methods: combined pill, progestin-only pill, patch, vaginal ring, and injection.",
+            "Barrier methods: external and internal condoms, plus diaphragms or cervical caps used with gel.",
+            "Permanent options: tubal procedures or vasectomy for people certain they do not want future pregnancy."
+          ]
+        },
+        {
+          "heading": "Barrier methods, emergency contraception, and STI protection",
+          "paragraphs": [
+            "External condoms and internal condoms are widely available, hormone-free, and easy to pair with any other method. Crucially, condoms are the only contraceptives that also reduce the risk of sexually transmitted infections. Using water-based or silicone lubricant with latex condoms helps prevent breakage and improves comfort.",
+            "If a condom breaks, a pill is missed, or unprotected sex happens, emergency contraception can still prevent pregnancy. Emergency contraceptive pills work best the sooner they are taken within 3 to 5 days, and an emergency copper or certain hormonal IUD placed by a clinician within 5 days is the most effective emergency option. Emergency contraception prevents a pregnancy and is not an abortion. If you are already pregnant, the article on abortion explains your options."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Talking through side effects and switching",
+          "paragraphs": [
+            "Calendar and rhythm methods are not reliable on their own for preventing pregnancy. If your current contraceptive causes bothersome side effects like mood shifts, headaches, heavy bleeding, or lowered libido, you do not have to stick with it. Switching methods is completely normal.",
+            "A doctor, midwife, or sexual health clinic can walk through effectiveness, side effects, cost, and medical fit so you can choose freely and confidently. This overview is general information, not personal medical advice."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Contraception includes long-acting options (hormonal IUD, copper IUD, implant), short-acting hormonal methods, and hormone-free barriers.",
+        "Only external and internal condoms protect against STIs; pregnancy prevention and STI protection are separate needs.",
+        "Calendar and rhythm methods are not reliable on their own; choose an effective method that fits your daily routine.",
+        "Emergency contraception is available after unprotected sex or condom failure, and a clinician can help you switch methods if side effects bother you."
+      ],
+      "daily": [
+        { "section": 1, "text": "Hormonal IUDs often make periods lighter or stop them, while a hormone-free copper IUD can make bleeding heavier or crampier for some users." },
+        { "section": 3, "text": "External and internal condoms are the only contraceptives that also lower STI risk. Pairing water- or silicone-based lube with latex helps prevent breakage." },
+        { "section": 4, "text": "If your contraception causes bothersome side effects like mood shifts, headaches, or low libido, you don't have to push through. Switching is completely normal." }
+      ]
+    },
+    "de": {
+      "title": "Verhütung im Überblick",
+      "summary": "Verhütung ist eine persönliche Entscheidung: Es gibt hormonelle, hormonfreie, langfristige und Barrieremethoden für unterschiedliche Körper und Lebensphasen. Nur Kondome schützen gleichzeitig vor sexuell übertragbaren Infektionen.",
+      "sections": [
+        {
+          "heading": "Eine Methode finden, die zu deinem Alltag passt",
+          "paragraphs": [
+            "Es gibt nicht die eine perfekte Verhütungsmethode für alle. Was zu dir passt, hängt davon ab, wie sicher der Schutz sein soll, ob du Hormone möchtest oder nicht, wie leicht dir tägliches Drandenken fällt, wie deine medizinische Vorgeschichte aussieht und ob du dir nebenbei leichtere Blutungen oder weniger Krämpfe wünschst.",
+            "Die Zuverlässigkeit unterscheidet sich deutlich zwischen einzelnen Methoden sowie zwischen idealer und alltäglicher Anwendung. Langfristige Methoden, an die du im Alltag nicht denken musst, bieten meist die höchste Alltagssicherheit, während anwendungsabhängige Methoden vor allem mit stabilen Routinen gut funktionieren."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Langfristige, umkehrbare Methoden (Spirale und Implantat)",
+          "paragraphs": [
+            "Spiralen sind winzige, meist T-förmige Verhütungsmittel, die von einer Ärztin oder einem Arzt in die Gebärmutter eingesetzt werden, mehrere Jahre wirken und jederzeit wieder entfernt werden können. Hormonspiralen geben lokal eine geringe Menge Gestagen ab, verdicken den Zervixschleim und machen Blutungen oft deutlich schwächer oder lassen sie ganz ausbleiben. Die Kupferspirale ist völlig hormonfrei und wirkt über Kupferionen; bei manchen Menschen verstärkt sie Blutungen oder Krämpfe.",
+            "Das Verhütungsstäbchen ist ein kleines, biegsames Kunststoffstäbchen unter der Haut des Oberarms. Es gibt bis zu drei Jahre lang gleichmäßig Gestagen ab und verhindert den Eisprung. Unregelmäßige Schmierblutungen sind eine häufige Nebenwirkung, doch viele schätzen die unkomplizierte Anwendung ohne tägliche Pille."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Kurzfristige hormonelle Methoden",
+          "paragraphs": [
+            "Kombinierte hormonelle Methoden enthalten Östrogen und Gestagen, darunter die klassische Pille, das Verhütungspflaster und der Vaginalring. Sie verhindern hauptsächlich den Eisprung und führen oft zu planbaren Abbruchblutungen, leichterem Fluss oder reinerer Haut. Weil Östrogen bei bestimmten Risiken, etwa Migräne mit Aura, Thrombosen in der Vorgeschichte oder Rauchen ab 35, nicht geeignet ist, fragt eine Praxis immer zuerst deine Gesundheit ab.",
+            "Östrogenfreie Optionen wie die Minipille oder die Dreimonatsspritze enthalten nur Gestagen und kommen für viele Menschen infrage, die kein Östrogen vertragen oder stillen. Bei Pillen ist eine regelmäßige, zuverlässige Einnahme entscheidend für den Schutz."
+          ],
+          "bullets": [
+            "Langfristig und umkehrbar: Hormonspirale, Kupferspirale und Verhütungsstäbchen (höchste Alltagssicherheit).",
+            "Kurzfristig hormonell: Kombinationspille, Minipille, Pflaster, Vaginalring und Dreimonatsspritze.",
+            "Barrieremethoden: Kondome für Penis oder Vagina sowie Diaphragma mit Gel.",
+            "Dauerhafte Optionen: Sterilisation oder Vasektomie bei sicher abgeschlossener Familienplanung."
+          ]
+        },
+        {
+          "heading": "Barrieremethoden, Notfallverhütung und STI-Schutz",
+          "paragraphs": [
+            "Äußere und innere Kondome sind leicht verfügbar, hormonfrei und lassen sich mit jeder anderen Methode kombinieren. Besonders wichtig: Nur Kondome senken gleichzeitig das Risiko für sexuell übertragbare Infektionen. Gleitgel auf Wasser- oder Silikonbasis schützt Latexkondome vor dem Reißen und sorgt für mehr Komfort.",
+            "Falls ein Kondom reißt, eine Pille vergessen wurde oder ungeschützter Sex stattfand, kann Notfallverhütung eine Schwangerschaft noch verhindern. Die Pille danach wirkt am besten so früh wie möglich innerhalb von 3 bis 5 Tagen; eine ärztlich eingesetzte Notfall-Kupferspirale innerhalb von 5 Tagen ist die sicherste Notfalloption. Notfallverhütung verhindert eine Schwangerschaft und ist kein Schwangerschaftsabbruch. Wenn du schon schwanger bist, findest du deine Möglichkeiten im Artikel zum Schwangerschaftsabbruch."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Über Nebenwirkungen sprechen und frei wechseln",
+          "paragraphs": [
+            "Kalender- und Rhythmusmethoden sind allein nicht zuverlässig zur Schwangerschaftsverhütung. Wenn deine aktuelle Methode unangenehme Nebenwirkungen wie Stimmungsschwankungen, Kopfschmerzen, starke Blutungen oder Lustverlust verursacht, musst du nicht dabei bleiben; ein Wechsel ist völlig normal.",
+            "Eine Ärztin, ein Arzt, eine Hebamme oder eine Beratungsstelle kann mit dir Sicherheit, Nebenwirkungen, Kosten und Eignung durchgehen, damit du frei und gut informiert entscheidest. Diese Infos ersetzen keine persönliche medizinische Beratung."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Zur Verhütung gehören langfristige Methoden (Hormonspirale, Kupferspirale, Implantat), kurzfristige hormonelle Methoden und hormonfreie Barrieren.",
+        "Nur Kondome schützen zusätzlich vor STIs; Schwangerschaftsschutz und STI-Schutz sind zwei verschiedene Dinge.",
+        "Kalender- und Rhythmusmethoden allein sind nicht zuverlässig; wähle eine wirksame Methode, die zu deinem Leben passt.",
+        "Nach einer Panne hilft Notfallverhütung, und bei störenden Nebenwirkungen darfst du jederzeit ärztlich über Alternativen sprechen."
+      ],
+      "daily": [
+        { "section": 1, "text": "Hormonspiralen machen Blutungen oft deutlich schwächer oder lassen sie ausbleiben, während die hormonfreie Kupferspirale sie bei manchen verstärkt." },
+        { "section": 3, "text": "Nur äußere und innere Kondome senken gleichzeitig das STI-Risiko. Gleitgel auf Wasser- oder Silikonbasis schützt Latexkondome vor dem Reißen." },
+        { "section": 4, "text": "Wenn deine Verhütung unangenehme Nebenwirkungen wie Kopfweh, Stimmungstiefs oder Lustverlust auslöst, musst du nicht dabei bleiben. Wechseln ist normal." }
+      ]
+    },
+    "it": {
+      "title": "Contraccezione: una panoramica",
+      "summary": "La contraccezione è una scelta personale, con opzioni ormonali, senza ormoni, a lunga durata e di barriera adatte a corpi e vite diverse. Solo i preservativi proteggono anche dalle infezioni sessualmente trasmissibili.",
+      "sections": [
+        {
+          "heading": "Scegliere un metodo adatto alla tua vita reale",
+          "paragraphs": [
+            "Non esiste un unico contraccettivo migliore per tutte le persone. La scelta giusta dipende dal livello di affidabilità che desideri, se preferisci metodi ormonali o senza ormoni, da quanto ti è facile ricordarlo ogni giorno, dalla tua storia clinica e se desideri anche flussi più leggeri o meno crampi.",
+            "L'efficacia varia sensibilmente da un metodo all'altro, e tra uso perfetto e uso tipico nella vita di ogni giorno. I metodi a lunga durata a cui non devi pensare quotidianamente offrono in genere la massima affidabilità reale, mentre i metodi che dipendono dall'uso regolare funzionano al meglio se si integrano facilmente nella tua routine."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Opzioni reversibili a lunga durata (spirali e impianto)",
+          "paragraphs": [
+            "I dispositivi intrauterini, o spirali (IUD), sono piccoli dispositivi a forma di T inseriti nell'utero da un medico: durano diversi anni e restano facilmente reversibili non appena decidi di rimuoverli. Le spirali ormonali rilasciano una piccola dose locale di progestinico che addensa il muco cervicale e rende spesso le mestruazioni molto più leggere o assenti. La spirale al rame è completamente priva di ormoni e usa il rame per impedire la fecondazione; in alcune persone può rendere i flussi più abbondanti o con più crampi.",
+            "L'impianto contraccettivo è un bastoncino flessibile grande quanto un fiammifero inserito sotto la pelle del braccio. Rilascia progestinico in modo costante fino a tre anni e blocca l'ovulazione. Lo spotting irregolare è un effetto collaterale frequente, ma molte persone apprezzano il fatto di non dover pensare a una pillola ogni giorno."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Metodi ormonali a breve durata",
+          "paragraphs": [
+            "I metodi ormonali combinati contengono sia estrogeni sia progestinico e includono la pillola combinata, il cerotto transdermico e l'anello vaginale. Agiscono soprattutto bloccando l'ovulazione e creano spesso sanguinamenti da sospensione prevedibili, flusso più leggero o pelle più pulita. Gli estrogeni comportano rischi specifici per chi ha determinate condizioni, come emicrania con aura, storia di trombosi o fumo oltre i 35 anni. Per questo il medico valuta sempre prima la tua storia clinica.",
+            "Le opzioni solo progestiniche comprendono la minipillola e l'iniezione contraccettiva somministrata ogni pochi mesi. Sono sicure per molte persone che non possono usare estrogeni, anche durante l'allattamento. Con le pillole a breve durata la puntualità quotidiana è essenziale per mantenere alta la protezione."
+          ],
+          "bullets": [
+            "Metodi reversibili a lunga durata: spirale ormonale, spirale al rame e impianto sottocutaneo (massima affidabilità quotidiana).",
+            "Metodi ormonali a breve durata: pillola combinata, minipillola, cerotto, anello vaginale e iniezione.",
+            "Metodi di barriera: preservativi esterni e interni, oltre a diaframma o cappuccio cervicale usati con gel.",
+            "Opzioni permanenti: chiusura delle tube o vasectomia per chi ha la certezza di non volere gravidanze future."
+          ]
+        },
+        {
+          "heading": "Metodi di barriera, contraccezione d'emergenza e protezione dalle IST",
+          "paragraphs": [
+            "Preservativi esterni e interni sono facilmente reperibili, privi di ormoni e semplici da abbinare a qualsiasi altro metodo. Aspetto fondamentale: i preservativi sono gli unici contraccettivi che riducono anche il rischio di infezioni sessualmente trasmissibili. Usare lubrificante a base d'acqua o silicone con i preservativi in lattice aiuta a prevenirne la rottura e migliora il comfort.",
+            "Se un preservativo si rompe, dimentichi una pillola o hai un rapporto non protetto, la contraccezione d'emergenza può ancora prevenire una gravidanza. Le pillole del giorno dopo funzionano tanto meglio quanto prima vengono assunte entro 3 o 5 giorni, mentre una spirale al rame o determinate spirali ormonali inserite d'emergenza da un medico entro 5 giorni rappresentano l'opzione d'emergenza più efficace. La contraccezione d'emergenza previene una gravidanza e non è un'interruzione di gravidanza. Se è già in corso una gravidanza, l'articolo sull'aborto e l'interruzione di gravidanza spiega le tue opzioni."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Parlare di effetti collaterali e cambiare metodo",
+          "paragraphs": [
+            "I metodi del calendario e del ritmo da soli non sono affidabili per prevenire una gravidanza. Se il contraccettivo che usi ti provoca effetti indesiderati fastidiosi come sbalzi d'umore, mal di testa, flussi abbondanti o calo della libido, non hai alcun obbligo di tenerlo: cambiare metodo è del tutto normale.",
+            "Un medico, un'ostetrica o un consultorio possono esaminare insieme a te efficacia, effetti collaterali, costi e idoneità medica così da permetterti di scegliere con libertà e sicurezza. Questa panoramica ha scopo informativo e non sostituisce un parere medico personale."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "La contraccezione include opzioni a lunga durata (spirale ormonale, spirale al rame, impianto), metodi ormonali a breve durata e barriere senza ormoni.",
+        "Solo preservativi esterni e interni proteggono dalle IST: prevenire la gravidanza e prevenire le IST sono due esigenze distinte.",
+        "I metodi del calendario e del ritmo da soli non sono affidabili; scegli un metodo efficace adatto alla tua routine quotidiana.",
+        "Dopo un rapporto non protetto o la rottura del preservativo esiste la contraccezione d'emergenza, e un medico può aiutarti a cambiare metodo se gli effetti collaterali ti disturbano."
+      ]
+    },
+    "es": {
+      "title": "Anticoncepción: un panorama general",
+      "summary": "La anticoncepción es personal, con opciones hormonales, sin hormonas, de larga duración y de barrera para distintos cuerpos y estilos de vida. Solo los preservativos protegen además contra las infecciones de transmisión sexual.",
+      "sections": [
+        {
+          "heading": "Elegir un método que encaje con tu vida real",
+          "paragraphs": [
+            "No existe un único anticonceptivo ideal para todo el mundo. La opción adecuada depende de cuánta fiabilidad buscas, de si prefieres hormonas u opciones sin hormonas, de qué tan fácil te resulta recordarlo a diario, de tu historial médico y de si además deseas periodos más ligeros o menos cólicos.",
+            "La eficacia varía notablemente entre métodos, y también entre el uso perfecto y el uso cotidiano típico. Los métodos de larga duración que no requieren acordarse cada día suelen tener la mayor fiabilidad en la vida real, mientras que los métodos que dependen del uso diario funcionan mejor cuando se integran con facilidad en tu rutina."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Opciones reversibles de larga duración (DIU e implantes)",
+          "paragraphs": [
+            "Los dispositivos intrauterinos, o DIU, son pequeños dispositivos en forma de T que un profesional de la salud coloca dentro del útero; funcionan durante varios años y son fácilmente reversibles en cuanto quieras retirarlos. Los DIU hormonales liberan una pequeña dosis local de progestágeno que espesa el moco cervical y a menudo hace los periodos mucho más ligeros o los detiene por completo. El DIU de cobre no contiene hormonas y usa cobre para evitar la fecundación; en algunas personas puede hacer los periodos más abundantes o con más cólicos.",
+            "El implante anticonceptivo es una varilla flexible del tamaño de un fósforo que se coloca bajo la piel de la parte superior del brazo. Libera progestágeno de forma constante hasta por tres años y evita la ovulación. El manchado irregular es un efecto secundario frecuente con el implante, aunque muchas personas valoran no tener que pensar en una píldora diaria."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Métodos hormonales de corta duración",
+          "paragraphs": [
+            "Los métodos hormonales combinados contienen estrógeno y progestágeno e incluyen la píldora combinada, el parche cutáneo y el anillo vaginal. Actúan principalmente deteniendo la ovulación y suelen generar sangrados por deprivación predecibles, flujo más ligero o piel más despejada. El estrógeno conlleva riesgos específicos para personas con ciertas condiciones médicas, como migrañas con aura, antecedentes de coágulos sanguíneos o fumar después de los 35 años. Por eso los profesionales revisan primero tu historial.",
+            "Las opciones solo de progestágeno incluyen la minipíldora y la inyección anticonceptiva que se aplica cada pocos meses. Son seguras para muchas personas que no pueden usar estrógeno, incluso durante la lactancia. Con las píldoras de corta duración, tomarlas con constancia a la misma hora es clave para mantener alta la protección."
+          ],
+          "bullets": [
+            "Métodos reversibles de larga duración: DIU hormonal, DIU de cobre e implante en el brazo (máxima fiabilidad cotidiana).",
+            "Métodos hormonales de corta duración: píldora combinada, píldora solo de progestágeno, parche, anillo vaginal e inyección.",
+            "Métodos de barrera: preservativos externos e internos, además de diafragmas o capuchones cervicales usados con gel.",
+            "Opciones permanentes: procedimientos tubáricos o vasectomía para personas seguras de no desear embarazos futuros."
+          ]
+        },
+        {
+          "heading": "Métodos de barrera, anticoncepción de urgencia y protección frente a ITS",
+          "paragraphs": [
+            "Los preservativos externos e internos son muy accesibles, no tienen hormonas y resultan fáciles de combinar con cualquier otro método. Fundamentalmente, los preservativos son los únicos anticonceptivos que también reducen el riesgo de infecciones de transmisión sexual. Usar lubricante a base de agua o silicona con preservativos de látex ayuda a evitar roturas y mejora la comodidad.",
+            "Si se rompe un preservativo, se olvida una píldora o hay sexo sin protección, la anticoncepción de urgencia todavía puede evitar un embarazo. Las píldoras anticonceptivas de urgencia funcionan mejor cuanto antes se tomen dentro de un plazo de 3 a 5 días, y un DIU de cobre o ciertos DIU hormonales colocados por un profesional dentro de los 5 días son la opción de urgencia más eficaz. La anticoncepción de urgencia previene un embarazo y no es un aborto. Si ya hay un embarazo, el artículo sobre el aborto y la interrupción del embarazo explica tus opciones."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Hablar sobre efectos secundarios y cambiar de método",
+          "paragraphs": [
+            "Los métodos de calendario y del ritmo no son fiables por sí solos para evitar un embarazo. Si tu anticonceptivo actual te produce efectos secundarios molestos como cambios de ánimo, dolores de cabeza, sangrado abundante o menor libido, no tienes que aguantarte: cambiar de método es completamente normal.",
+            "Un profesional médico, una matrona o un centro de salud sexual puede repasar contigo la eficacia, los efectos secundarios, el precio y la compatibilidad médica para que elijas libremente y con confianza. Este resumen es información general, no consejo médico personal."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "La anticoncepción incluye opciones de larga duración (DIU hormonal, DIU de cobre, implante), métodos hormonales de corta duración y barreras sin hormonas.",
+        "Solo los preservativos externos e internos protegen contra las ITS; prevenir un embarazo y protegerse de ITS son necesidades distintas.",
+        "Los métodos de calendario y del ritmo no son fiables por sí solos; elige un método eficaz que encaje con tu rutina diaria.",
+        "La anticoncepción de urgencia está disponible tras sexo sin protección o rotura del preservativo, y un profesional puede ayudarte a cambiar de método si los efectos secundarios te molestan."
+      ]
+    },
+    "fr": {
+      "title": "La contraception : tour d’horizon",
+      "summary": "La contraception est un choix personnel, avec des options hormonales, sans hormones, de longue durée et barrières pour s’adapter à chaque corps et chaque vie. Seuls les préservatifs protègent aussi contre les infections sexuellement transmissibles.",
+      "sections": [
+        {
+          "heading": "Choisir une méthode adaptée à ta vraie vie",
+          "paragraphs": [
+            "Il n’existe pas une seule meilleure contraception pour tout le monde. La bonne option dépend du niveau de fiabilité recherché, de ton envie d’utiliser ou non des hormones, de ta facilité à y penser chaque jour, de tes antécédents médicaux et de ton éventuel souhait d’avoir des règles plus légères ou moins douloureuses.",
+            "L’efficacité varie nettement selon les méthodes, ainsi qu’entre une utilisation parfaite et une utilisation courante au quotidien. Les méthodes de longue durée qui ne demandent aucun geste quotidien offrent généralement la plus grande fiabilité réelle, tandis que les méthodes dépendant de l’utilisateur fonctionnent mieux lorsqu’elles s’intègrent facilement à ta routine."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Options réversibles de longue durée (stérilets et implants)",
+          "paragraphs": [
+            "Les dispositifs intra-utérins, ou stérilets, sont de minuscules dispositifs en forme de T posés dans l’utérus par un professionnel de santé ; ils agissent plusieurs années tout en restant facilement réversibles dès que tu souhaites les retirer. Les stérilets hormonaux diffusent localement une faible dose de progestatif qui épaissit la glaire cervicale et rend souvent les règles beaucoup plus légères, voire inexistantes. Le stérilet au cuivre est totalement sans hormones et utilise le cuivre pour empêcher la fécondation ; il peut rendre les règles plus abondantes ou plus douloureuses chez certaines personnes.",
+            "L’implant contraceptif est un petit bâtonnet souple de la taille d’une allumette, placé sous la peau du bras. Il libère régulièrement un progestatif pendant jusqu’à trois ans et bloque l’ovulation. Un spotting irrégulier est un effet secondaire fréquent avec l’implant, mais beaucoup de personnes apprécient de ne plus avoir à penser à une pilule chaque jour."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Méthodes hormonales de courte durée",
+          "paragraphs": [
+            "Les méthodes hormonales combinées contiennent à la fois des œstrogènes et un progestatif : pilule combinée, patch cutané et anneau vaginal. Elles agissent principalement en bloquant l’ovulation et entraînent souvent des saignements de privation prévisibles, un flux plus léger ou une peau plus nette. Comme les œstrogènes comportent des risques particuliers dans certaines situations, telles que les migraines avec aura, des antécédents de caillots sanguins ou le tabagisme après 35 ans, le soignant vérifie d’abord tes antécédents.",
+            "Les options progestatives seules comprennent la pilule microprogestative et l’injection contraceptive réalisée tous les quelques mois. Elles conviennent à beaucoup de personnes qui ne peuvent pas utiliser d’œstrogènes, y compris pendant l’allaitement. Avec les pilules, une prise quotidienne régulière reste essentielle pour maintenir une protection élevée."
+          ],
+          "bullets": [
+            "Méthodes réversibles de longue durée : stérilet hormonal, stérilet au cuivre et implant au bras (plus haute fiabilité au quotidien).",
+            "Méthodes hormonales de courte durée : pilule combinée, pilule progestative seule, patch, anneau vaginal et injection.",
+            "Méthodes barrières : préservatifs externes et internes, ainsi que diaphragme ou cape cervicale utilisés avec un gel.",
+            "Options permanentes : ligature des trompes ou vasectomie pour les personnes certaines de ne pas vouloir de grossesse à l’avenir."
+          ]
+        },
+        {
+          "heading": "Méthodes barrières, contraception d’urgence et protection contre les IST",
+          "paragraphs": [
+            "Les préservatifs externes et internes sont faciles à trouver, sans hormones et simples à associer à n’importe quelle autre méthode. Point essentiel : les préservatifs sont les seuls contraceptifs qui réduisent également le risque d’infections sexuellement transmissibles. Ajouter un lubrifiant à base d’eau ou de silicone avec les préservatifs en latex aide à éviter les ruptures et améliore le confort.",
+            "Si un préservatif craque, si une pilule est oubliée ou après un rapport non protégé, la contraception d’urgence peut encore éviter une grossesse. Les pilules d’urgence sont d’autant plus efficaces qu’elles sont prises rapidement dans les 3 à 5 jours, et la pose d’un stérilet au cuivre ou de certains stérilets hormonaux en urgence dans les 5 jours par un professionnel est l’option d’urgence la plus efficace. La contraception d’urgence prévient une grossesse et n’est pas une IVG. Si une grossesse est déjà en cours, l’article sur l’interruption de grossesse (IVG) explique tes options."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Parler des effets secondaires et changer de méthode",
+          "paragraphs": [
+            "Les méthodes du calendrier et du rythme ne sont pas fiables seules pour éviter une grossesse. Si ta contraception actuelle provoque des effets gênants comme des variations d’humeur, des maux de tête, des saignements abondants ou une baisse de libido, tu n’es pas obligé de la garder : changer de méthode est tout à fait normal.",
+            "Un médecin, une sage-femme ou un centre de santé sexuelle peut passer en revue l’efficacité, les effets secondaires, le coût et l’adéquation médicale afin que tu choisisses librement et en confiance. Ce tour d’horizon est informatif et ne remplace pas un avis médical personnel."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "La contraception regroupe des méthodes longue durée (stérilet hormonal, stérilet au cuivre, implant), des méthodes hormonales courte durée et des barrières sans hormones.",
+        "Seuls les préservatifs externes et internes protègent contre les IST ; éviter une grossesse et se protéger des IST sont deux besoins distincts.",
+        "Les méthodes du calendrier et du rythme ne sont pas fiables seules ; choisis une méthode efficace qui s’adapte à ton quotidien.",
+        "La contraception d’urgence existe après un rapport non protégé ou un incident de préservatif, et un soignant peut t’aider à changer de méthode si des effets secondaires te gênent."
+      ]
+    },
+    "tr": {
+      "title": "Doğum kontrolüne genel bakış",
+      "summary": "Doğum kontrolü kişiseldir; farklı bedenlere ve yaşam biçimlerine uyan hormonal, hormonsuz, uzun etkili ve bariyer seçenekleri vardır. Yalnızca prezervatifler aynı zamanda cinsel yolla bulaşan enfeksiyonlara karşı korur.",
+      "sections": [
+        {
+          "heading": "Gerçek hayatına uyan bir yöntem seçmek",
+          "paragraphs": [
+            "Herkes için en iyi olan tek bir doğum kontrol yöntemi yoktur. Doğru seçenek ne kadar yüksek güvenilirlik istediğine, hormonlu mu yoksa hormonsuz mu tercih ettiğine, her gün hatırlamanın senin için ne kadar kolay olduğuna, tıbbi öyküne ve daha hafif regller ya da daha az kramp isteyip istemediğine bağlıdır.",
+            "Etkinlik yöntemden yönteme ve kusursuz kullanım ile günlük tipik kullanım arasında belirgin biçimde değişir. Her gün hatırlaman gerekmeyen uzun etkili yöntemler günlük hayatta en yüksek güvenilirliğe sahip olma eğilimindedir; kullanıcıya bağlı yöntemler ise rutinine akıcı şekilde yerleştiğinde en iyi sonucu verir."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Uzun etkili geri döndürülebilir seçenekler (spiraller ve implantlar)",
+          "paragraphs": [
+            "Rahim içi araçlar, yani spiraller, bir sağlık uzmanı tarafından rahmin içine yerleştirilen T biçimli minik araçlardır; yıllarca etkilidirler ve çıkarılmasını istediğin her an kolayca geri döndürülebilirler. Hormonlu spiraller rahim ağzı mukusunu koyulaştıran küçük ve yerel bir progestin dozu salgılar ve çoğu zaman reglleri oldukça hafifletir veya tamamen durdurur. Bakırlı spiral tamamen hormonsuzdur ve döllenmeyi önlemek için bakır kullanır; bazı kullanıcılarda reglleri daha yoğun veya kramplı hâle getirebilir.",
+            "Doğum kontrol implantı, üst kol derisinin altına yerleştirilen kibrit çöpü büyüklüğünde esnek bir çubuktur. Üç yıla kadar düzenli progestin salgılar ve yumurtlamayı önler. İmplantlarda düzensiz lekelenme yaygın bir yan etkidir, ancak birçok kişi her gün hap düşünmek zorunda kalmamayı çok sever."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Kısa etkili hormonal yöntemler",
+          "paragraphs": [
+            "Kombine hormonal yöntemler hem östrojen hem progestin içerir; kombine hap, cilt bandı ve vajinal halkayı kapsar. Temel olarak yumurtlamayı durdurarak çalışırlar ve çoğu zaman öngörülebilir çekilme kanamaları, daha hafif akış veya daha duru bir cilt sağlarlar. Östrojen auralı migren, kan pıhtısı öyküsü veya 35 yaş üstü sigara kullanımı gibi belirli durumlarda özel riskler taşıdığı için sağlık uzmanları önce tıbbi öykünü değerlendirir.",
+            "Yalnızca progestin içeren seçenekler arasında mini hap ve birkaç ayda bir yapılan doğum kontrol iğnesi yer alır. Emzirme dönemi dâhil östrojen kullanamayan birçok kişi için güvenlidirler. Kısa etkili haplarda korumayı yüksek tutmak için her gün düzenli saatte almak önemlidir."
+          ],
+          "bullets": [
+            "Uzun etkili geri döndürülebilir yöntemler: hormonlu spiral, bakırlı spiral ve kol implantı (günlük hayatta en yüksek güvenilirlik).",
+            "Kısa etkili hormonal yöntemler: kombine hap, yalnızca progestinli hap, bant, vajinal halka ve iğne.",
+            "Bariyer yöntemleri: dış ve iç prezervatifler ile jelle birlikte kullanılan diyafram veya servikal başlıklar.",
+            "Kalıcı seçenekler: gelecekte gebelik istemediğinden emin olan kişiler için tüp bağlama işlemleri veya vazektomi."
+          ]
+        },
+        {
+          "heading": "Bariyer yöntemleri, acil korunma ve enfeksiyon koruması",
+          "paragraphs": [
+            "Dış prezervatifler ve iç prezervatifler kolayca erişilebilirdir, hormonsuzdur ve diğer tüm yöntemlerle rahatça birlikte kullanılabilir. En önemlisi, prezervatifler cinsel yolla bulaşan enfeksiyon riskini de azaltan tek doğum kontrol yöntemidir. Lateks prezervatiflerle su bazlı veya silikon kayganlaştırıcı kullanmak yırtılmayı önlemeye yardımcı olur ve konforu artırır.",
+            "Bir prezervatif yırtılırsa, bir hap unutulursa veya korunmasız ilişki yaşanırsa acil korunma gebeliği hâlâ önleyebilir. Acil korunma hapları 3 ila 5 gün içinde ne kadar erken alınırsa o kadar etkili olur; bir sağlık uzmanınca 5 gün içinde yerleştirilen acil bakırlı spiral veya belirli hormonlu spiraller ise en etkili acil seçenektir. Acil korunma gebeliği önler ve gebeliğin sonlandırılması değildir. Zaten bir gebelik söz konusuysa gebeliğin sonlandırılması hakkındaki yazı seçeneklerini açıklar."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Yan etkileri konuşmak ve yöntem değiştirmek",
+          "paragraphs": [
+            "Takvim ve ritim yöntemleri tek başına gebelikten korunmak için güvenilir değildir. Mevcut doğum kontrol yöntemin ruh hâli değişimleri, baş ağrısı, yoğun kanama veya düşük libido gibi rahatsız edici yan etkilere yol açıyorsa onunla devam etmek zorunda değilsin; yöntem değiştirmek tamamen normaldir.",
+            "Bir doktor, ebe veya cinsel sağlık kliniği etkinliği, yan etkileri, maliyeti ve tıbbi uygunluğu seninle birlikte gözden geçirebilir, böylece özgürce ve güvenle karar verebilirsin. Bu genel bakış kişisel tıbbi tavsiye değil, genel bilgilendirmedir."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Doğum kontrolü uzun etkili seçenekleri (hormonlu spiral, bakırlı spiral, implant), kısa etkili hormonal yöntemleri ve hormonsuz bariyerleri içerir.",
+        "Yalnızca dış ve iç prezervatifler cinsel yolla bulaşan enfeksiyonlara karşı korur; gebelikten korunma ve enfeksiyon koruması ayrı ihtiyaçlardır.",
+        "Takvim ve ritim yöntemleri tek başına güvenilir değildir; günlük rutinine uyan etkili bir yöntem seç.",
+        "Korunmasız ilişki veya prezervatif kazası sonrası acil korunma mevcuttur ve yan etkiler rahatsız ediyorsa bir uzman yöntem değiştirmene yardımcı olabilir."
+      ]
+    },
+    "ru": {
+      "title": "Контрацепция: краткий обзор",
+      "summary": "Выбор контрацепции глубоко индивидуален: существуют гормональные, негормональные, длительно действующие и барьерные методы для разных тел и образов жизни. Только презервативы дополнительно защищают от инфекций, передающихся половым путём.",
+      "sections": [
+        {
+          "heading": "Выбор метода, который подходит твоей реальной жизни",
+          "paragraphs": [
+            "Не существует одного лучшего контрацептива для всех. Подходящий вариант зависит от того, какая степень надёжности тебе нужна, предпочитаешь ли ты гормональные или негормональные методы, насколько легко помнить о приёме каждый день, какова твоя медицинская история и хочешь ли ты заодно сделать менструации скуднее или уменьшить спазмы.",
+            "Эффективность заметно различается между методами, а также между идеальным и обычным повседневным применением. Длительно действующие методы, о которых не нужно вспоминать ежедневно, обычно дают самую высокую надёжность в реальной жизни, тогда как методы, зависящие от регулярных действий, работают лучше всего, когда гармонично встроены в твой распорядок."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Длительно действующие обратимые методы (спирали и импланты)",
+          "paragraphs": [
+            "Внутриматочные спирали (ВМС) выглядят как крошечные Т-образные устройства, которые врач устанавливает в полость матки; они работают несколько лет и легко удаляются, когда ты захочешь. Гормональные спирали местно выделяют небольшую дозу прогестина, который сгущает цервикальную слизь и часто делает менструации намного скуднее или полностью останавливает их. Медная спираль полностью негормональна и использует медь для предотвращения оплодотворения; у части людей она может делать месячные более обильными или болезненными.",
+            "Контрацептивный имплант напоминает гибкий стержень размером со спичку; его устанавливают под кожу плеча. Он равномерно выделяет прогестин до трёх лет и подавляет овуляцию. При ношении импланта часто бывают нерегулярные мажущие выделения, однако многие ценят свободу от необходимости помнить о ежедневной таблетке."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Краткосрочные гормональные методы",
+          "paragraphs": [
+            "Комбинированные гормональные методы содержат эстроген и прогестин; к ним относятся комбинированные таблетки, кожный пластырь и вагинальное кольцо. Они работают главным образом за счёт подавления овуляции и часто обеспечивают предсказуемые кровотечения отмены, более скудные выделения или более чистую кожу. Эстроген несёт особые риски при некоторых состояниях, например при мигрени с аурой, тромбозах в анамнезе или курении старше 35 лет. Поэтому врач сначала проверяет твою историю здоровья.",
+            "Прогестиновые варианты включают мини-пили и контрацептивные инъекции, которые делают раз в несколько месяцев. Они подходят многим людям, которым противопоказан эстроген, в том числе во время грудного вскармливания. При приёме таблеток регулярность времени приёма каждый день важна для сохранения высокой защиты."
+          ],
+          "bullets": [
+            "Длительно действующие обратимые методы: гормональная ВМС, медная ВМС и подкожный имплант (самая высокая повседневная надёжность).",
+            "Краткосрочные гормональные методы: комбинированные таблетки, прогестиновые таблетки, пластырь, вагинальное кольцо и инъекции.",
+            "Барьерные методы: наружные и внутренние презервативы, а также диафрагмы или шеечные колпачки со спермицидным гелем.",
+            "Постоянные варианты: хирургическая стерилизация труб или вазэктомия для людей, уверенных, что не хотят беременности в будущем."
+          ]
+        },
+        {
+          "heading": "Барьерные методы, экстренная контрацепция и защита от ИППП",
+          "paragraphs": [
+            "Наружные и внутренние презервативы широко доступны, не содержат гормонов и легко сочетаются с любым другим методом. Принципиально важно помнить: только презервативы среди всех средств контрацепции также снижают риск инфекций, передающихся половым путём. Использование смазки на водной или силиконовой основе с латексными презервативами снижает риск разрыва и повышает комфорт.",
+            "Если презерватив порвался, таблетка была пропущена или случился незащищённый секс, экстренная контрацепция всё ещё может предотвратить беременность. Таблетки экстренной контрацепции тем эффективнее, чем раньше их принять в срок до 3 или 5 дней, а самой надёжной экстренной мерой остаётся установка врачом экстренной медной или определённой гормональной ВМС в течение 5 дней. Экстренная контрацепция предотвращает беременность и не является прерыванием беременности. Если беременность уже наступила, твои варианты описаны в статье о прерывании беременности."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Обсуждение побочных эффектов и право сменить метод",
+          "paragraphs": [
+            "Календарный и ритмический методы сами по себе ненадёжны для предотвращения беременности. Если твой текущий метод вызывает неприятные побочные эффекты, такие как перепады настроения, головные боли, обильные кровотечения или снижение либидо, тебе не нужно терпеть. Сменить контрацепцию совершенно нормально.",
+            "Врач, акушерка или клиника репродуктивного здоровья помогут сравнить эффективность, побочные эффекты, стоимость и медицинскую совместимость, чтобы ты могла или мог выбрать свободно и уверенно. Этот обзор содержит общую информацию и не заменяет личную медицинскую консультацию."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Контрацепция включает длительно действующие варианты (гормональная и медная ВМС, имплант), краткосрочные гормональные методы и негормональные барьеры.",
+        "Только наружные и внутренние презервативы защищают от ИППП, ведь защита от беременности и защита от инфекций решают разные задачи.",
+        "Календарный и ритмический методы сами по себе ненадёжны; выбирай эффективный способ, который вписывается в твою повседневность.",
+        "После незащищённого секса или разрыва презерватива доступна экстренная контрацепция, а при неприятных побочных эффектах врач поможет подобрать другой метод."
+      ]
+    }
+  }
+}

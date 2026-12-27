@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path fill="var(--il-bg-1)" d="M22 86C16 44 56 12 104 14C154 16 188 48 184 90C180 130 144 150 98 148C52 146 26 126 22 86Z"/><circle cx="48" cy="44" r="15" fill="var(--il-sun)"/>
+  <g transform="translate(31 142) rotate(-18) scale(0.7)"><path fill="var(--il-c)" d="M0 0C-30-18-34-62-6-100C22-78 28-30 0 0Z"/><path fill="var(--il-c-s)" d="M0 0C-2-34-10-70-6-100C22-78 28-30 0 0Z"/></g><g transform="translate(171 140) rotate(24) scale(0.6)"><path fill="var(--il-d)" d="M0 0C-30-18-34-62-6-100C22-78 28-30 0 0Z"/><path fill="var(--il-d-s)" d="M0 0C-2-34-10-70-6-100C22-78 28-30 0 0Z"/></g>
+  <path stroke="var(--il-a-s)" stroke-width="13" d="M104 110V142"/>
+  <ellipse cx="104" cy="68" rx="45" ry="51" fill="var(--il-a-s)"/>
+  <ellipse cx="104" cy="68" rx="36" ry="42" fill="var(--il-bg-3)"/>
+  <path fill="var(--il-sun)" d="M80 42C92 32 104 28 116 30L72 86C67 72 70 54 80 42Z" opacity=".85"/>
+  <g transform="translate(114 78) scale(1)"><path fill="var(--il-red-l)" d="M0-3C-9-9-8-20 0-21C8-20 9-9 0-3Z"/><path fill="var(--il-red-l)" d="M0-3C-9-9-8-20 0-21C8-20 9-9 0-3Z" transform="rotate(72)"/><path fill="var(--il-red-l)" d="M0-3C-9-9-8-20 0-21C8-20 9-9 0-3Z" transform="rotate(144)"/><path fill="var(--il-red-l)" d="M0-3C-9-9-8-20 0-21C8-20 9-9 0-3Z" transform="rotate(216)"/><path fill="var(--il-red-l)" d="M0-3C-9-9-8-20 0-21C8-20 9-9 0-3Z" transform="rotate(288)"/><circle cx="0" cy="0" r="5" fill="var(--il-d)"/></g>
+</svg>

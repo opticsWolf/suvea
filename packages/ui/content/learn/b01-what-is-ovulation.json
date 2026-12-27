@@ -1,0 +1,435 @@
+{
+  "id": "b01-what-is-ovulation",
+  "section": "fertility",
+  "icon": "baby",
+  "triggers": [
+    "calendar",
+    "fertility_view"
+  ],
+  "disclaimer": "health_facts",
+  "sources": [
+    "acog",
+    "nhs",
+    "who"
+  ],
+  "art": "scene-ovulation",
+  "section_art": [
+    "spot-egg",
+    "spot-calendar",
+    "spot-dew",
+    "spot-moon",
+    "spot-stethoscope"
+  ],
+  "color": "o",
+  "locales": {
+    "en": {
+      "title": "What is ovulation?",
+      "summary": "Ovulation is when an ovary releases a mature egg, usually about 14 days before your next period begins. Understanding how it works explains both your cycle length and your fertile days.",
+      "sections": [
+        {
+          "heading": "How an egg matures and releases",
+          "paragraphs": [
+            "Ovulation is the main biological event of the menstrual cycle: the moment one of your ovaries releases a mature egg. During the first half of your cycle, hormones from your brain encourage a handful of tiny fluid-filled sacs called follicles to start growing. Usually one dominant follicle reaches full size and produces rising estrogen.",
+            "When estrogen gets high enough, your brain releases a sharp burst of luteinizing hormone, known as LH. Within roughly 24 to 36 hours of that LH surge, the follicle opens and releases the egg into the nearby fallopian tube. Once released, the egg survives for only about 12 to 24 hours."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Why ovulation is not always on Day 14",
+          "paragraphs": [
+            "A very common myth says everyone ovulates on Day 14 of their cycle. In truth, ovulation happens roughly 14 days before your next period begins, not 14 days after your last one started. That works out to around Day 14 only if your cycle happens to be 28 days long.",
+            "On a 35-day cycle, ovulation is more likely around Day 21. On a 24-day cycle, it might happen as early as Day 10. Even in the same person, ovulation day can shift earlier or later from one month to the next because stress, sleep, travel, or illness easily nudge the first half of the cycle."
+          ],
+          "bullets": [
+            "Shorter cycles usually mean earlier ovulation, sometimes even near the end of bleeding.",
+            "Longer cycles usually mean delayed ovulation, which pushes the next period later.",
+            "Luteal phases vary slightly between people, commonly falling between 11 and 17 days.",
+            "Because ovulation shifts, calendar dates alone can only estimate it, never guarantee the exact day."
+          ]
+        },
+        {
+          "heading": "What ovulation can feel like",
+          "paragraphs": [
+            "Many people do not feel ovulation at all, and that is completely normal. Others notice subtle physical clues as estrogen rises and the egg is released. The most reliable bodily clue is cervical mucus becoming clear, slippery, and stretchy, similar to raw egg white.",
+            "Some people feel a brief twinge, ache, or mild cramp on one side of the lower belly, known as mittelschmerz, German for middle pain. Others notice slightly heightened libido, breast sensitivity, or a tiny trace of pink spotting. Feeling none of these signs does not mean you did not ovulate."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "When ovulation does not happen",
+          "paragraphs": [
+            "It is possible to have bleeding without ovulating. An anovulatory cycle happens when an egg is not released that month; estrogen still builds the uterine lining, and eventually it sheds, sometimes irregularly or heavily. An occasional anovulatory cycle can happen during times of high stress, heavy training, illness, or in the teen years and perimenopause.",
+            "If you use combined hormonal contraception such as the pill, patch, or vaginal ring, those methods work primarily by preventing ovulation altogether, so your body does not release an egg while you use them consistently."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "When to check in with a clinician",
+          "paragraphs": [
+            "Understanding ovulation is useful whether you want to get pregnant, avoid pregnancy, or simply learn your own hormonal rhythm. Even if pregnancy is not on your mind, regular ovulation is a helpful sign of overall hormone balance.",
+            "Consider talking with a doctor or midwife if your cycles are frequently longer than 35 days or shorter than 21 days, if periods vanish for months, if mid-cycle pain is severe, or if you suspect you rarely ovulate. This article provides general information, not a personal diagnosis."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Ovulation is the release of a mature egg from an ovary, and the egg survives for roughly 12 to 24 hours.",
+        "Ovulation typically happens about 14 days before your next period starts, not always on Day 14.",
+        "You may notice clear stretchy mucus or mild one-sided cramps, or you may feel nothing at all.",
+        "Occasional cycles without ovulation happen, but persistent irregularity is worth discussing with a doctor or midwife."
+      ],
+      "daily": [
+        { "section": 1, "text": "Ovulation usually happens about 14 days before your next period, not always on Day 14. On a 35-day cycle it is more likely around Day 21." },
+        { "section": 2, "text": "Many people feel nothing at all during ovulation, and that is completely normal. Others notice clear, stretchy mucus or a brief one-sided twinge." },
+        { "section": 3, "text": "You can bleed without having ovulated that month. An occasional anovulatory cycle can happen during high stress, illness, adolescence, or perimenopause." }
+      ]
+    },
+    "de": {
+      "title": "Was ist der Eisprung?",
+      "summary": "Beim Eisprung gibt ein Eierstock eine reife Eizelle frei, meist etwa 14 Tage vor Beginn der nächsten Periode. Zu verstehen, wie er abläuft, erklärt sowohl deine Zykluslänge als auch deine fruchtbaren Tage.",
+      "sections": [
+        {
+          "heading": "Wie eine Eizelle reift und freigesetzt wird",
+          "paragraphs": [
+            "Der Eisprung, medizinisch Ovulation genannt, ist das zentrale Ereignis im Menstruationszyklus: der Moment, in dem einer deiner Eierstöcke eine reife Eizelle freigibt. In der ersten Zyklushälfte regen Hormone aus dem Gehirn mehrere kleine Bläschen namens Follikel zum Wachsen an. Meist reift ein führender Follikel vollständig heran und bildet immer mehr Östrogen.",
+            "Sobald der Östrogenspiegel hoch genug ist, schüttet das Gehirn einen raschen Schub des luteinisierenden Hormons, kurz LH, aus. Etwa 24 bis 36 Stunden nach diesem LH-Anstieg öffnet sich der Follikel und entlässt die Eizelle in den nahegelegenen Eileiter. Dort bleibt sie nur rund 12 bis 24 Stunden befruchtungsfähig."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Warum der Eisprung nicht immer an Tag 14 stattfindet",
+          "paragraphs": [
+            "Ein weit verbreiteter Irrtum lautet, der Eisprung sei immer an Zyklustag 14. Tatsächlich findet er meistens etwa 14 Tage vor der nächsten Periode statt und nicht 14 Tage nach Beginn der letzten. Auf Tag 14 fällt er also nur zufällig bei einem genau 28-tägigen Zyklus.",
+            "Bei einem 35-Tage-Zyklus liegt der Eisprung eher um Tag 21, bei einem 24-Tage-Zyklus manchmal schon um Tag 10. Selbst beim selben Menschen kann sich der Zeitpunkt von Monat zu Monat nach vorn oder hinten verschieben, weil Stress, Schlafmangel, Reisen oder Krankheit die erste Zyklushälfte leicht beeinflussen."
+          ],
+          "bullets": [
+            "Kürzere Zyklen bedeuten meist einen früheren Eisprung, manchmal schon kurz nach der Blutung.",
+            "Längere Zyklen entstehen häufig durch einen späteren Eisprung, der die nächste Periode nach hinten schiebt.",
+            "Die zweite Zyklushälfte variiert leicht von Person zu Person, oft zwischen 11 und 17 Tagen.",
+            "Weil sich der Eisprung verschieben kann, liefern Kalenderdaten immer nur Schätzungen, keine Garantie."
+          ]
+        },
+        {
+          "heading": "Wie sich der Eisprung anfühlen kann",
+          "paragraphs": [
+            "Viele Menschen spüren ihren Eisprung überhaupt nicht, und das ist völlig normal. Andere bemerken feine körperliche Hinweise, wenn Östrogen ansteigt und die Eizelle freigesetzt wird. Das deutlichste Anzeichen ist oft klarer, glatter, spinnbarer Zervixschleim, der an rohes Eiweiß erinnert.",
+            "Manche spüren ein kurzes Ziehen, Stechen oder leichtes Krampfen auf einer Seite des Unterbauchs, bekannt als Mittelschmerz. Auch etwas mehr Lust, empfindliche Brüste oder eine winzige rosa Schmierblutung können auftreten. Keine dieser Zeichen zu spüren bedeutet keineswegs, dass kein Eisprung stattgefunden hat."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Wenn einmal kein Eisprung stattfindet",
+          "paragraphs": [
+            "Es ist möglich zu bluten, ohne dass ein Eisprung stattgefunden hat. Bei einem anovulatorischen Zyklus reift keine Eizelle bis zur Freisetzung heran; trotzdem baut Östrogen Schleimhaut auf, die irgendwann unregelmäßig oder stärker abblutet. Ein einzelner solcher Zyklus kommt gelegentlich vor, etwa bei großem Stress, intensiver Belastung, in der Jugend oder in den Wechseljahren.",
+            "Bei kombinierten hormonellen Verhütungsmitteln wie Pille, Pflaster oder Vaginalring wird der Eisprung gezielt unterdrückt, sodass bei korrekter Anwendung gar keine Eizelle freigesetzt wird."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Wann ärztlicher Rat sinnvoll ist",
+          "paragraphs": [
+            "Den Eisprung zu verstehen hilft dir sowohl bei Kinderwunsch als auch bei Verhütungsfragen oder einfach, um deinen eigenen Körper besser kennenzulernen. Selbst wenn eine Schwangerschaft kein Thema ist, gilt regelmäßiges Ovulationsgeschehen als gutes Zeichen für deine allgemeine Hormonbalance.",
+            "Sprich gerne mit einer Ärztin, einem Arzt oder einer Hebamme, wenn deine Zyklen häufig länger als 35 oder kürzer als 21 Tage sind, Blutungen monatelang ausbleiben, der Mittelschmerz sehr stark ist oder du vermutest, nur selten einen Eisprung zu haben. Diese Hinweise ersetzen keine persönliche Diagnose."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Beim Eisprung setzt ein Eierstock eine reife Eizelle frei, die etwa 12 bis 24 Stunden befruchtungsfähig bleibt.",
+        "Der Eisprung geschieht meist rund 14 Tage vor der nächsten Periode, nicht automatisch an Tag 14.",
+        "Klarer spinnbarer Zervixschleim oder ein leichtes einseitiges Ziehen können auftreten, müssen es aber nicht.",
+        "Gelegentliche Zyklen ohne Eisprung kommen vor; anhaltende Unregelmäßigkeiten solltest du ärztlich besprechen."
+      ],
+      "daily": [
+        { "section": 1, "text": "Der Eisprung liegt meist rund 14 Tage vor der nächsten Periode, nicht immer an Tag 14. Bei einem 35-Tage-Zyklus fällt er oft eher auf Tag 21." },
+        { "section": 2, "text": "Viele Menschen spüren ihren Eisprung gar nicht, und das ist völlig normal. Andere merken klaren, spinnbaren Schleim oder ein kurzes einseitiges Ziehen." },
+        { "section": 3, "text": "Man kann bluten, ohne dass ein Eisprung stattgefunden hat. Einzelne solche Zyklen kommen bei viel Stress, Krankheit, in der Jugend oder den Wechseljahren vor." }
+      ]
+    },
+    "it": {
+      "title": "Cos'è l'ovulazione?",
+      "summary": "L'ovulazione è il momento in cui un ovaio rilascia un ovulo maturo, di solito circa 14 giorni prima dell'inizio delle mestruazioni successive. Capire come funziona spiega sia la durata del tuo ciclo sia i tuoi giorni fertili.",
+      "sections": [
+        {
+          "heading": "Come matura e viene rilasciato un ovulo",
+          "paragraphs": [
+            "L'ovulazione è l'evento biologico centrale del ciclo mestruale: il momento in cui una delle ovaie libera un ovulo maturo. Nella prima metà del ciclo gli ormoni cerebrali stimolano un gruppo di piccole sacche piene di liquido chiamate follicoli a iniziare a crescere. Di solito un follicolo dominante raggiunge la piena maturazione e produce livelli crescenti di estrogeni.",
+            "Quando gli estrogeni salgono abbastanza, il cervello libera un picco rapido di ormone luteinizzante, chiamato LH. Entro un intervallo da 24 a 36 ore circa da quel picco di LH il follicolo si apre e rilascia l'ovulo nella vicina tuba di Falloppio. Una volta liberato, l'ovulo sopravvive solo da 12 a 24 ore circa."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Perché l'ovulazione non cade sempre al Giorno 14",
+          "paragraphs": [
+            "Un mito diffusissimo afferma che tutte le persone ovulino al Giorno 14 del ciclo. In realtà, l'ovulazione avviene di norma circa 14 giorni prima dell'inizio delle mestruazioni successive, non 14 giorni dopo l'inizio delle precedenti. Cade quindi intorno al Giorno 14 solo se il tuo ciclo dura esattamente 28 giorni.",
+            "In un ciclo di 35 giorni è più probabile ovulare intorno al Giorno 21. In un ciclo di 24 giorni può succedere già al Giorno 10. Perfino nella stessa persona il giorno dell'ovulazione può anticipare o ritardare da un mese all'altro, perché stress, sonno, viaggi o malattie influenzano facilmente la prima metà del ciclo."
+          ],
+          "bullets": [
+            "Cicli più brevi significano di solito un'ovulazione più precoce, a volte persino verso la fine del flusso.",
+            "Cicli più lunghi indicano in genere un'ovulazione ritardata, che sposta più avanti anche le mestruazioni successive.",
+            "La fase luteale varia leggermente da persona a persona, collocandosi spesso tra 11 e 17 giorni.",
+            "Poiché l'ovulazione si sposta, le date sul calendario possono solo stimarla, mai garantirne il giorno esatto."
+          ]
+        },
+        {
+          "heading": "Come può farsi sentire l'ovulazione",
+          "paragraphs": [
+            "Molte persone non avvertono l'ovulazione in alcun modo, ed è completamente normale. Altre notano piccoli segnali fisici mentre salgono gli estrogeni e l'ovulo viene rilasciato. L'indizio corporeo più affidabile è il muco cervicale che diventa trasparente, scivoloso ed elastico, simile all'albume d'uovo crudo.",
+            "Alcune persone avvertono una breve fitta, un fastidio o un leggero crampo su un lato del basso ventre, noto come mittelschmerz, termine tedesco che significa dolore di metà ciclo. Altre notano un leggero aumento della libido, sensibilità al seno o una minuscola traccia di spotting rosato. Non avvertire nessuno di questi segnali non significa non aver ovulato."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Quando l'ovulazione non avviene",
+          "paragraphs": [
+            "È possibile avere sanguinamento senza aver ovulato. Un ciclo anovulatorio si verifica quando in quel mese non viene rilasciato alcun ovulo: gli estrogeni ispessiscono comunque il rivestimento uterino, che prima o poi si sfalda, a volte in modo irregolare o più abbondante. Un ciclo anovulatorio isolato può capitare durante periodi di forte stress, allenamento intenso, malattie, nell'adolescenza o in perimenopausa.",
+            "Se usi contraccezione ormonale combinata come pillola, cerotto o anello vaginale, questi metodi agiscono principalmente impedendo del tutto l'ovulazione, quindi il tuo corpo non rilascia ovuli finché li utilizzi con costanza."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Quando confrontarti con un professionista sanitario",
+          "paragraphs": [
+            "Capire l'ovulazione è utile sia se desideri una gravidanza, sia se vuoi evitarla, sia semplicemente per conoscere il tuo ritmo ormonale. Anche quando la gravidanza non è nei tuoi piani, un'ovulazione regolare è un buon segnale dell'equilibrio ormonale generale.",
+            "Valuta di parlare con un medico o un'ostetrica se i tuoi cicli superano spesso i 35 giorni o durano meno di 21 giorni, se le mestruazioni scompaiono per mesi, se il dolore a metà ciclo è molto intenso o se sospetti di ovulare raramente. Questo articolo fornisce informazioni generali, non una diagnosi personale."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "L'ovulazione è il rilascio di un ovulo maturo da parte di un ovaio, e l'ovulo sopravvive da 12 a 24 ore circa.",
+        "L'ovulazione avviene di solito circa 14 giorni prima delle mestruazioni successive, non sempre al Giorno 14.",
+        "Puoi notare muco trasparente ed elastico o lievi crampi su un lato, oppure non sentire nulla.",
+        "Cicli occasionali senza ovulazione possono capitare, ma irregolarità persistenti meritano un confronto con un medico o un'ostetrica."
+      ]
+    },
+    "es": {
+      "title": "¿Qué es la ovulación?",
+      "summary": "La ovulación ocurre cuando un ovario libera un óvulo maduro, por lo general unos 14 días antes de que empiece tu próximo periodo. Entender cómo funciona explica tanto la duración de tu ciclo como tus días fértiles.",
+      "sections": [
+        {
+          "heading": "Cómo madura y se libera un óvulo",
+          "paragraphs": [
+            "La ovulación es el acontecimiento biológico principal del ciclo menstrual: el momento en que uno de tus ovarios libera un óvulo maduro. Durante la primera mitad del ciclo, las hormonas del cerebro estimulan el crecimiento de varios pequeños sacos llenos de líquido llamados folículos. Normalmente un folículo dominante alcanza su tamaño completo y produce cantidades crecientes de estrógeno.",
+            "Cuando el estrógeno sube lo suficiente, el cerebro libera un pico rápido de hormona luteinizante, conocida como LH. Aproximadamente entre 24 y 36 horas después de ese pico de LH, el folículo se abre y libera el óvulo hacia la trompa de Falopio cercana. Una vez liberado, el óvulo solo sobrevive entre 12 y 24 horas."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Por qué la ovulación no siempre es el Día 14",
+          "paragraphs": [
+            "Un mito muy extendido dice que todo el mundo ovula el Día 14 del ciclo. En realidad, la ovulación suele ocurrir unos 14 días antes de que empiece el próximo periodo, no 14 días después de que comenzó el anterior. Eso coincide alrededor del Día 14 únicamente si tu ciclo dura exactamente 28 días.",
+            "En un ciclo de 35 días, es más probable que la ovulación ocurra cerca del Día 21. En un ciclo de 24 días, puede darse tan pronto como el Día 10. Incluso en la misma persona, el día de ovulación puede adelantarse o retrasarse de un mes a otro porque el estrés, el sueño, los viajes o las enfermedades influyen fácilmente en la primera mitad del ciclo."
+          ],
+          "bullets": [
+            "Los ciclos más cortos suelen implicar una ovulación más temprana, a veces incluso cerca del final del sangrado.",
+            "Los ciclos más largos suelen deberse a una ovulación más tardía, lo que desplaza el próximo periodo hacia adelante.",
+            "La fase lútea varía ligeramente entre personas y suele durar entre 11 y 17 días.",
+            "Como la ovulación puede moverse, las fechas del calendario solo pueden estimarla y nunca garantizar el día exacto."
+          ]
+        },
+        {
+          "heading": "Cómo puede sentirse la ovulación",
+          "paragraphs": [
+            "Muchas personas no sienten la ovulación en absoluto, y eso es completamente normal. Otras notan pistas físicas sutiles a medida que sube el estrógeno y se libera el óvulo. La señal corporal más fiable es que el moco cervical se vuelve transparente, resbaladizo y elástico, parecido a la clara de huevo cruda.",
+            "Algunas personas sienten un breve pinchazo, molestia o cólico leve en un lado del bajo vientre, conocido como dolor ovulatorio o mittelschmerz. Otras notan un ligero aumento de la libido, sensibilidad en los pechos o una pequeña traza de manchado rosado. No sentir ninguna de estas señales no significa que no hayas ovulado."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Cuando no ocurre la ovulación",
+          "paragraphs": [
+            "Es posible tener sangrado sin haber ovulado. Un ciclo anovulatorio ocurre cuando no se libera ningún óvulo ese mes; el estrógeno sigue formando el revestimiento uterino y finalmente este se desprende, a veces de forma irregular o abundante. Un ciclo anovulatorio ocasional puede darse en etapas de mucho estrés, entrenamiento intenso, enfermedad o durante la adolescencia y la perimenopausia.",
+            "Si utilizas anticoncepción hormonal combinada como la píldora, el parche o el anillo vaginal, esos métodos actúan principalmente evitando la ovulación por completo, de modo que tu cuerpo no libera ningún óvulo mientras los usas de forma constante."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Cuándo consultar con un profesional de la salud",
+          "paragraphs": [
+            "Entender la ovulación resulta útil tanto si buscas un embarazo como si quieres evitarlo o simplemente conocer tu propio ritmo hormonal. Incluso si el embarazo no está en tus planes, ovular con regularidad es una señal útil del equilibrio hormonal general.",
+            "Considera hablar con un profesional médico o una matrona si tus ciclos duran con frecuencia más de 35 días o menos de 21 días, si los periodos desaparecen durante meses, si el dolor a mitad de ciclo es intenso o si sospechas que rara vez ovulas. Este artículo ofrece información general, no un diagnóstico personal."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "La ovulación es la liberación de un óvulo maduro desde un ovario, y el óvulo sobrevive aproximadamente de 12 a 24 horas.",
+        "La ovulación suele ocurrir unos 14 días antes de que empiece tu próximo periodo, no siempre en el Día 14.",
+        "Puedes notar moco claro y elástico o cólicos leves en un lado, o puedes no notar nada en absoluto.",
+        "Los ciclos ocasionales sin ovulación ocurren, pero la irregularidad persistente merece hablarse con un profesional médico o una matrona."
+      ]
+    },
+    "fr": {
+      "title": "Qu’est-ce que l’ovulation ?",
+      "summary": "L’ovulation est le moment où un ovaire libère un ovule mature, généralement environ 14 jours avant le début de tes prochaines règles. Comprendre son fonctionnement éclaire à la fois la durée de ton cycle et tes jours fertiles.",
+      "sections": [
+        {
+          "heading": "Comment un ovule mûrit et est libéré",
+          "paragraphs": [
+            "L’ovulation est l’événement central du cycle menstruel : le moment où l’un de tes ovaires libère un ovule mature. Pendant la première moitié du cycle, des hormones produites par le cerveau encouragent plusieurs petits sacs remplis de liquide, appelés follicules, à se développer. En général, un follicule dominant atteint sa pleine taille et sécrète de plus en plus d’œstrogènes.",
+            "Lorsque le taux d’œstrogènes devient suffisamment élevé, le cerveau envoie une poussée marquée d’hormone lutéinisante, appelée LH. Environ 24 à 36 heures après ce pic de LH, le follicule s’ouvre et libère l’ovule dans la trompe de Fallope voisine. Une fois libéré, l’ovule ne survit qu’environ 12 à 24 heures."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Pourquoi l’ovulation n’a pas toujours lieu au jour 14",
+          "paragraphs": [
+            "Un mythe très répandu affirme que tout le monde ovule au jour 14 du cycle. En réalité, l’ovulation survient environ 14 jours avant le début des règles suivantes, et non 14 jours après le début des précédentes. Elle tombe donc autour du jour 14 uniquement si ton cycle dure précisément 28 jours.",
+            "Sur un cycle de 35 jours, l’ovulation a plutôt lieu vers le jour 21. Sur un cycle de 24 jours, elle peut arriver dès le jour 10. Même chez une seule et même personne, le jour de l’ovulation peut avancer ou reculer d’un mois à l’autre, car le stress, le sommeil, les voyages ou une maladie influencent facilement la première moitié du cycle."
+          ],
+          "bullets": [
+            "Des cycles plus courts impliquent en général une ovulation plus précoce, parfois même près de la fin des règles.",
+            "Des cycles plus longs indiquent souvent une ovulation plus tardive, qui décale d’autant les prochaines règles.",
+            "La phase lutéale varie légèrement d’une personne à l’autre, se situant généralement entre 11 et 17 jours.",
+            "Parce que l’ovulation bouge, les dates du calendrier ne donnent qu’une estimation et ne garantissent jamais le jour exact."
+          ]
+        },
+        {
+          "heading": "Ce que l’on peut ressentir pendant l’ovulation",
+          "paragraphs": [
+            "Beaucoup de personnes ne sentent absolument pas leur ovulation, et c’est tout à fait normal. D’autres remarquent des indices physiques subtils à mesure que les œstrogènes montent et que l’ovule est libéré. Le signe corporel le plus fiable est une glaire cervicale qui devient transparente, glissante et étirable, un peu comme du blanc d’œuf cru.",
+            "Certaines personnes ressentent un bref pincement, un tiraillement ou une légère crampe d’un seul côté du bas-ventre, parfois appelé douleur ovulatoire ou mittelschmerz. D’autres notent un léger regain de libido, des seins plus sensibles ou une infime trace de spotting rosé. Ne remarquer aucun de ces signes ne signifie pas que tu n’as pas ovulé."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Quand l’ovulation n’a pas lieu",
+          "paragraphs": [
+            "Il est possible d’avoir des saignements sans avoir ovulé. Un cycle anovulatoire se produit lorsqu’aucun ovule n’est libéré ce mois-là : les œstrogènes font tout de même épaissir la muqueuse utérine, qui finit par s’évacuer, parfois de manière irrégulière ou abondante. Un cycle sans ovulation occasionnel peut survenir lors d’une période de grand stress, d’un entraînement intense, d’une maladie, à l’adolescence ou en périménopause.",
+            "Si tu utilises une contraception hormonale combinée comme la pilule, le patch ou l’anneau vaginal, ces méthodes fonctionnent principalement en bloquant l’ovulation : ton corps ne libère donc pas d’ovule tant que tu les utilises correctement."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Quand faire le point avec un professionnel de santé",
+          "paragraphs": [
+            "Comprendre l’ovulation est utile que tu souhaites concevoir, éviter une grossesse ou simplement mieux connaître ton rythme hormonal. Même si un projet de grossesse n’est pas d’actualité, ovuler régulièrement reste un bon indicateur de ton équilibre hormonal général.",
+            "Pense à consulter un médecin ou une sage-femme si tes cycles durent souvent plus de 35 jours ou moins de 21 jours, si tes règles disparaissent pendant plusieurs mois, si la douleur en milieu de cycle est intense, ou si tu soupçonnes d’ovuler rarement. Cet article fournit des informations générales et non un diagnostic personnel."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "L’ovulation est la libération d’un ovule mature par un ovaire, et cet ovule survit environ 12 à 24 heures.",
+        "L’ovulation a généralement lieu environ 14 jours avant les prochaines règles, et pas systématiquement au jour 14.",
+        "Tu peux observer une glaire transparente et étirable ou un léger tiraillement d’un côté, ou ne rien ressentir du tout.",
+        "Un cycle occasionnel sans ovulation peut arriver, mais des irrégularités persistantes méritent d’en parler à un médecin ou une sage-femme."
+      ]
+    },
+    "tr": {
+      "title": "Yumurtlama (ovülasyon) nedir?",
+      "summary": "Yumurtlama, bir yumurtalığın olgun bir yumurta bırakmasıdır ve genellikle bir sonraki reglin başlamasından yaklaşık 14 gün önce gerçekleşir. Nasıl işlediğini bilmek hem döngü süreni hem doğurgan günlerini açıklar.",
+      "sections": [
+        {
+          "heading": "Bir yumurta nasıl olgunlaşır ve serbest bırakılır",
+          "paragraphs": [
+            "Yumurtlama, tıbbi adıyla ovülasyon, adet döngüsünün temel biyolojik olayıdır: yumurtalıklarından birinin olgun bir yumurta bıraktığı andır. Döngünün ilk yarısında beyninden gelen hormonlar, folikül adı verilen bir avuç küçük sıvı dolu keseciğin büyümeye başlamasını destekler. Genellikle baskın bir folikül tam boyutuna ulaşır ve artan miktarda östrojen üretir.",
+            "Östrojen yeterince yükseldiğinde beynin, kısaca LH olarak bilinen luteinizan hormondan keskin bir dalga salgılar. Bu LH yükselişinden yaklaşık 24 ila 36 saat sonra folikül açılır ve yumurtayı yakındaki fallop tüpüne bırakır. Serbest bırakılan yumurta yalnızca yaklaşık 12 ila 24 saat boyunca canlı kalır."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Yumurtlama neden her zaman 14. günde olmaz",
+          "paragraphs": [
+            "Çok yaygın bir mit, herkesin döngüsünün 14. gününde yumurtladığını söyler. Oysa yumurtlama, son reglinin başlamasından 14 gün sonra değil, bir sonraki reglin başlamasından yaklaşık 14 gün önce gerçekleşir. Bu durum yalnızca döngün tam 28 gün sürüyorsa 14. güne denk gelir.",
+            "35 günlük bir döngüde yumurtlama büyük olasılıkla 21. gün civarında olur. 24 günlük bir döngüde ise 10. gün kadar erken gerçekleşebilir. Aynı kişide bile stres, uyku, seyahat veya hastalık döngünün ilk yarısını kolayca kaydırdığı için yumurtlama günü aydan aya öne ya da arkaya kayabilir."
+          ],
+          "bullets": [
+            "Daha kısa döngüler genellikle daha erken yumurtlama anlamına gelir; bazen kanamanın bitimine bile yakın olabilir.",
+            "Daha uzun döngüler genellikle gecikmiş yumurtlamaya işaret eder ve bu da bir sonraki regli ileri iter.",
+            "Luteal fazlar kişiden kişiye hafifçe değişir ve yaygın olarak 11 ila 17 gün arasındadır.",
+            "Yumurtlama kayabildiği için takvim tarihleri onu yalnızca tahmin edebilir, kesin günü asla garanti edemez."
+          ]
+        },
+        {
+          "heading": "Yumurtlama nasıl hissettirebilir",
+          "paragraphs": [
+            "Birçok kişi yumurtlamayı hiç hissetmez ve bu tamamen normaldir. Bazıları ise östrojen yükselip yumurta bırakılırken ince fiziksel ipuçları fark eder. En güvenilir bedensel ipucu, rahim ağzı akıntısının çiğ yumurta akı gibi berrak, kaygan ve esnek hâle gelmesidir.",
+            "Bazı kişiler alt karınlarının bir tarafında kısa bir sızı, ağrı ya da hafif bir kramp hisseder; bu duruma Almancada orta ağrı anlamına gelen mittelschmerz denir. Bazıları da libidoda hafif bir artış, göğüs hassasiyeti veya çok az pembe lekelenme fark edebilir. Bu işaretlerin hiçbirini hissetmemek yumurtlamadığın anlamına gelmez."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Yumurtlama gerçekleşmediğinde",
+          "paragraphs": [
+            "Yumurtlama olmadan da kanama yaşamak mümkündür. Anovülatuar döngü, o ay yumurta bırakılmadığında oluşur; östrojen yine de rahim iç tabakasını büyütür ve bu tabaka sonunda bazen düzensiz veya yoğun biçimde dökülür. Yüksek stres, ağır antrenman, hastalık dönemlerinde ya da ergenlik ve perimenopozda ara sıra yumurtlamasız bir döngü yaşanabilir.",
+            "Hap, bant veya vajinal halka gibi kombine hormonal korunma yöntemleri kullanıyorsan bu yöntemler temel olarak yumurtlamayı tamamen engelleyerek çalışır; yani düzenli kullandığın sürece vücudun yumurta bırakmaz."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Ne zaman bir sağlık uzmanına danışmalısın",
+          "paragraphs": [
+            "Yumurtlamayı anlamak ister hamile kalmak iste, ister gebelikten korunmak iste, ister sadece kendi hormonal ritmini tanımak iste her durumda işe yarar. Aklında gebelik olmasa bile düzenli yumurtlama genel hormon dengesinin faydalı bir göstergesidir.",
+            "Döngülerin sık sık 35 günden uzun veya 21 günden kısa sürüyorsa, reglin aylarca kesiliyorsa, döngü ortası ağrın şiddetliyse ya da nadiren yumurtladığından şüpheleniyorsan bir doktor veya ebeyle görüşmeyi düşün. Bu yazı genel bilgilendirmedir, kişisel bir tanı değildir."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Yumurtlama, bir yumurtalığın olgun bir yumurta bırakmasıdır ve yumurta yaklaşık 12 ila 24 saat canlı kalır.",
+        "Yumurtlama her zaman 14. günde değil, genellikle bir sonraki reglin başlamasından yaklaşık 14 gün önce olur.",
+        "Berrak ve esnek akıntı ya da tek taraflı hafif kramplar fark edebilirsin veya hiçbir şey hissetmeyebilirsin.",
+        "Ara sıra yumurtlamasız döngüler olabilir, ancak kalıcı düzensizlikleri bir doktor veya ebeyle konuşmaya değer."
+      ]
+    },
+    "ru": {
+      "title": "Что такое овуляция?",
+      "summary": "Овуляцией называют момент, когда яичник выпускает зрелую яйцеклетку, обычно примерно за 14 дней до начала следующей менструации. Понимание этого процесса объясняет и длину цикла, и сроки фертильных дней.",
+      "sections": [
+        {
+          "heading": "Как яйцеклетка созревает и выходит",
+          "paragraphs": [
+            "Главным биологическим событием менструального цикла становится овуляция: момент, когда один из яичников выпускает созревшую яйцеклетку. В первой половине цикла гормоны мозга стимулируют рост нескольких крошечных пузырьков с жидкостью, называемых фолликулами. Обычно один доминантный фолликул достигает полного размера и вырабатывает всё больше эстрогена.",
+            "Когда уровень эстрогена становится достаточно высоким, мозг делает резкий выброс лютеинизирующего гормона (ЛГ). В промежутке примерно от 24 до 36 часов после этого пика ЛГ фолликул раскрывается и выпускает яйцеклетку в ближайшую фаллопиеву трубу. После выхода яйцеклетка остаётся жизнеспособной всего примерно от 12 до 24 часов."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Почему овуляция происходит не всегда на 14-й день",
+          "paragraphs": [
+            "Очень распространённый миф утверждает, что овуляция у всех случается на 14-й день цикла. На самом деле она происходит примерно за 14 дней до начала следующей менструации, а не через 14 дней после начала предыдущей. На 14-й день цикла она попадает только в том случае, если длина цикла составляет ровно 28 дней.",
+            "При 35-дневном цикле овуляция вероятнее произойдёт около 21-го дня, а при 24-дневном она наступит уже примерно на 10-й день. Даже у одного и того же человека день овуляции может сдвигаться раньше или позже от месяца к месяцу, потому что стресс, сон, поездки или болезнь легко влияют на первую половину цикла."
+          ],
+          "bullets": [
+            "Более короткие циклы обычно означают более раннюю овуляцию, иногда даже ближе к концу менструации.",
+            "Более длинные циклы обычно связаны с более поздней овуляцией, которая отодвигает следующую менструацию.",
+            "Длина лютеиновой фазы слегка различается у разных людей и обычно составляет от 11 до 17 дней.",
+            "Поскольку овуляция может сдвигаться, одни лишь календарные даты дают прогноз, но никогда не гарантируют точный день."
+          ]
+        },
+        {
+          "heading": "Как может ощущаться овуляция",
+          "paragraphs": [
+            "Многие люди вообще не чувствуют овуляцию, и это совершенно нормально. Другие замечают тонкие телесные подсказки по мере роста эстрогена и выхода яйцеклетки. Самый надёжный телесный признак такой: цервикальная слизь становится прозрачной, скользкой и тягучей, напоминая сырой яичный белок.",
+            "Некоторые ощущают кратковременное покалывание, тянущую боль или лёгкий спазм с одной стороны внизу живота. Это явление известно как овуляторная боль (миттельшмерц). У других слегка повышается либидо, появляется чувствительность груди или крошечный след розовых мажущих выделений. Отсутствие всех этих признаков вовсе не означает, что овуляции не было."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Когда овуляция не происходит",
+          "paragraphs": [
+            "Кровотечение возможно и без овуляции. Ановуляторный цикл случается, когда в этом месяце яйцеклетка не выходит: эстроген всё равно наращивает эндометрий, и со временем он отторгается, иногда нерегулярно или обильно. Единичный ановуляторный цикл может случиться при сильном стрессе, тяжёлых тренировках, болезни, а также в подростковом возрасте и в перименопаузе.",
+            "Если ты используешь комбинированную гормональную контрацепцию, например таблетки, пластырь или вагинальное кольцо, она работает прежде всего за счёт подавления овуляции, поэтому при правильном применении организм не выпускает яйцеклетку."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Когда стоит проконсультироваться с врачом",
+          "paragraphs": [
+            "Понимание овуляции полезно независимо от того, планируешь ли ты беременность, хочешь её избежать или просто изучаешь собственный гормональный ритм. Даже если беременность не входит в твои планы, регулярная овуляция говорит о хорошем общем гормональном равновесии.",
+            "Стоит поговорить с врачом или акушеркой, если циклы часто длиннее 35 или короче 21 дня, если месячные пропадают на несколько месяцев, если боль в середине цикла очень сильная или если ты подозреваешь, что овуляция бывает редко. Эта статья даёт общую информацию, а не индивидуальный диагноз."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Во время овуляции зрелая яйцеклетка выходит из яичника; после выхода она жизнеспособна примерно от 12 до 24 часов.",
+        "Обычно овуляция происходит примерно за 14 дней до начала следующей менструации, а не всегда на 14-й день цикла.",
+        "Можно заметить прозрачную тягучую слизь или лёгкую одностороннюю боль, а можно не чувствовать ничего. Оба варианта нормальны.",
+        "Единичные циклы без овуляции случаются, но стойкую нерегулярность стоит обсудить с врачом или акушеркой."
+      ]
+    }
+  }
+}

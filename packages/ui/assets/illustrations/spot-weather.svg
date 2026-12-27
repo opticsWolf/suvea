@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path fill="var(--il-bg-1)" d="M22 86C16 44 56 12 104 14C154 16 188 48 184 90C180 130 144 150 98 148C52 146 26 126 22 86Z"/>
+  <circle cx="134" cy="58" r="28" fill="var(--il-d-s)"/>
+  <circle cx="134" cy="58" r="22" fill="var(--il-sun)"/>
+  <path stroke="var(--il-d-s)" stroke-width="5" d="M134 20v-6M166 32l5-5M174 60h7M162 88l5 5"/>
+  <g transform="translate(88 84) scale(1.6)"><path fill="var(--il-hair-3)" d="M-30 16C-46 16-48-6-32-8C-30-28-2-32 5-17C19-26 36-13 29 0C44 1 42 16 28 16Z"/><path fill="var(--il-hair-3-s)" d="M-30 16C-38 16-42.5 10.5-43 4.8C-26 11 12 13 39.4 8.4C39 12.3 35 16 28 16Z"/></g>
+  <g transform="translate(62 126) scale(0.7)"><path fill="var(--il-e)" d="M0-20C1-10 15-2 15 9C15 18 8 24 0 24S-15 18-15 9C-15-2-1-10 0-20Z"/><path fill="var(--il-e-s)" d="M0-20C1-10 15-2 15 9C15 18 8 24 0 24C9 18 9 2 0-20Z"/></g>
+  <g transform="translate(90 134) scale(0.7)"><path fill="var(--il-e)" d="M0-20C1-10 15-2 15 9C15 18 8 24 0 24S-15 18-15 9C-15-2-1-10 0-20Z"/><path fill="var(--il-e-s)" d="M0-20C1-10 15-2 15 9C15 18 8 24 0 24C9 18 9 2 0-20Z"/></g>
+  <g transform="translate(118 126) scale(0.7)"><path fill="var(--il-e)" d="M0-20C1-10 15-2 15 9C15 18 8 24 0 24S-15 18-15 9C-15-2-1-10 0-20Z"/><path fill="var(--il-e-s)" d="M0-20C1-10 15-2 15 9C15 18 8 24 0 24C9 18 9 2 0-20Z"/></g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path fill="var(--il-bg-2)" d="M3 25C1 11 12 2 25 2C38 2 47 12 46 25C45 38 36 46 24 46C12 46 4 38 3 25Z"/>
+  <path fill="var(--il-c)" d="M24 46C11 45 4 36 4 25C14 27 22 34 24 46Z"/>
+  <path fill="var(--il-c-s)" d="M24 46C37 45 44 36 44 25C34 27 26 34 24 46Z"/>
+  <circle cx="24" cy="20" r="15.5" fill="var(--il-e-s)"/>
+  <g stroke="var(--il-sun)" stroke-width="2"><circle cx="24" cy="20" r="15.5"/><ellipse cx="24" cy="20" rx="6.8" ry="15.5"/><path d="M8.5 20H39.5M11.5 12H36.5M11.5 28H36.5"/></g>
+</svg>

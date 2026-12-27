@@ -1,0 +1,442 @@
+{
+  "id": "c01-when-to-see-doctor",
+  "section": "health",
+  "icon": "heart-pulse",
+  "triggers": [
+    "insights",
+    "calendar"
+  ],
+  "disclaimer": "health_facts",
+  "sources": [
+    "acog",
+    "nhs",
+    "who"
+  ],
+  "art": "scene-doctor",
+  "section_art": [
+    "spot-journal",
+    "spot-drop",
+    "spot-magnifier",
+    "spot-clipboard",
+    "spot-talk"
+  ],
+  "color": "l",
+  "locales": {
+    "en": {
+      "title": "When to see a doctor or midwife",
+      "summary": "You know your body best. While minor cycle shifts are normal, persistent changes in cycle length, heavy bleeding, severe pain, or worrying symptoms are clear reasons to check in with a clinician.",
+      "sections": [
+        {
+          "heading": "Listening to your baseline without panic",
+          "paragraphs": [
+            "Every cycle has small variations, and one stressful month does not automatically point to a medical problem. Still, your menstrual cycle is often called a helpful vital sign because ongoing changes can highlight shifts in hormones, iron stores, thyroid function, or pelvic health.",
+            "Seeking medical care is not overreacting. You do not need to wait until pain is unbearable or bleeding feels overwhelming before booking an appointment with a doctor, gynecologist, nurse practitioner, or midwife. Getting checked simply for peace of mind is always valid."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Cycle and bleeding signs worth booking an appointment for",
+          "paragraphs": [
+            "Clinicians look at patterns over several months as well as sudden departures from your usual baseline. If you notice any of the signs below happening repeatedly, schedule a routine visit so a provider can listen and run any helpful checks.",
+            "Remember that these signs are clues, not a diagnosis on their own. Many common causes are benign and very treatable once identified."
+          ],
+          "bullets": [
+            "Cycles consistently shorter than 21 days or longer than 35 days in adults.",
+            "Periods that stop for three or more months when you are not pregnant, or bleeding that returns after menopause.",
+            "Very heavy flow, such as soaking through a pad or tampon every hour for two or more hours, or passing large clots regularly.",
+            "Bleeding between periods, bleeding after sex, or periods lasting longer than 8 days.",
+            "Severe pelvic pain, painful sex, or cramps that keep you from work, school, or sleep."
+          ]
+        },
+        {
+          "heading": "Other symptoms to bring up",
+          "paragraphs": [
+            "Reproductive health is closely connected to the rest of your body. Mention symptoms like unusual vaginal discharge with a strong odor, itching, or burning, new urinary pain, persistent bloating, unexplained fatigue, dizziness, or intense premenstrual mood crashes that disrupt your life.",
+            "Seek prompt or urgent medical attention if you have sudden severe one-sided abdominal pain, fever with pelvic pain, fainting, extremely heavy bleeding, or bleeding alongside a positive pregnancy test."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "How to prepare so you feel heard",
+          "paragraphs": [
+            "Walking into a clinic appointment can feel rushed or intimidating, especially if you have ever had symptoms brushed off in the past. Bringing your cycle log turns vague memories into clear facts: your last three to six period start dates, average bleed length, how many products you use on heavy days, and when pain or mood changes hit.",
+            "Writing down two or three main questions ahead of time helps keep the visit focused. Be specific about how symptoms affect daily life, such as missing work or waking up in pain, because real-life impact helps clinicians take action."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "You deserve respectful care",
+          "paragraphs": [
+            "Good healthcare should feel collaborative, non-judgmental, and respectful of your boundaries, identity, and comfort. You have the right to ask what an exam involves, ask a provider to pause at any time, bring a support person, or seek a second opinion if your concerns feel dismissed.",
+            "This article offers general information and is not a personal medical diagnosis. When in doubt, reach out to a qualified clinician who can look at your full picture."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Book a visit for cycles persistently outside 21 to 35 days, missed periods without pregnancy, heavy bleeding, or bleeding after sex.",
+        "Severe period pain, painful sex, or intense premenstrual mood changes deserve medical evaluation, not silent endurance.",
+        "Bring your tracked dates, symptom notes, and a short list of questions to help your clinician see the full pattern.",
+        "Seek prompt care for sudden severe pelvic pain, fever with pain, fainting, or bleeding with a positive pregnancy test."
+      ],
+      "daily": [
+        { "section": 0, "text": "You do not have to wait until pain is unbearable or bleeding feels overwhelming to see a doctor or midwife. Getting checked for peace of mind is always valid." },
+        { "section": 3, "text": "Bringing your last three to six period dates and specific notes on how symptoms disrupt daily life turns vague memories into clear facts at a medical visit." },
+        { "section": 4, "text": "During any medical visit, you have the right to ask what an exam involves, ask to pause at any time, bring support, or seek a second opinion." }
+      ]
+    },
+    "de": {
+      "title": "Wann du ärztlichen Rat suchen solltest",
+      "summary": "Du kennst deinen Körper am besten. Kleine Schwankungen sind normal, aber anhaltende Veränderungen bei Zykluslänge, sehr starke Blutungen, heftige Schmerzen oder neue Beschwerden sind gute Gründe für einen Termin.",
+      "sections": [
+        {
+          "heading": "Auf dein Körpergefühl hören ohne Panik",
+          "paragraphs": [
+            "Jeder Zyklus schwankt ab und zu leicht, und ein einzelner stressiger Monat weist nicht gleich auf ein medizinisches Problem hin. Dennoch gilt der Menstruationszyklus oft als wichtiges Gesundheitssignal, weil dauerhafte Veränderungen auf Hormonumstellungen, Eisenmangel, Schilddrüsenthemen oder gynäkologische Ursachen hindeuten können.",
+            "Sich medizinischen Rat zu holen ist keine Überreaktion. Du musst nicht warten, bis Schmerzen unerträglich sind oder Blutungen deinen Alltag komplett bestimmen, bevor du eine Ärztin, einen Arzt oder eine Hebamme aufsuchst. Ein Termin einfach zur Beruhigung ist immer völlig legitim."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Zyklus- und Blutungszeichen, die du abklären solltest",
+          "paragraphs": [
+            "Ärztinnen und Ärzte achten sowohl auf Muster über mehrere Monate als auch auf plötzliche Abweichungen von deinem gewohnten Rhythmus. Wenn eines der folgenden Zeichen wiederholt auftritt, mach am besten einen regulären Termin aus.",
+            "Diese Hinweise sind Anhaltspunkte, keine fertige Diagnose. Viele Ursachen sind gutartig und lassen sich wirksam behandeln, sobald klar ist, was dahintersteckt."
+          ],
+          "bullets": [
+            "Zyklen, die bei Erwachsenen dauerhaft kürzer als 21 Tage oder länger als 35 Tage sind.",
+            "Perioden, die ohne Schwangerschaft drei Monate oder länger ausbleiben, oder Blutungen nach den Wechseljahren.",
+            "Sehr starke Blutungen, etwa stündliches Durchbluten über zwei Stunden oder regelmäßig große Blutklümpchen.",
+            "Zwischenblutungen, Blutungen nach dem Sex oder Perioden, die länger als 8 Tage dauern.",
+            "Starke Unterbauchschmerzen, Schmerzen beim Sex oder Krämpfe, die Arbeit, Schule oder Schlaf verhindern."
+          ]
+        },
+        {
+          "heading": "Weitere Symptome, die ins Gespräch gehören",
+          "paragraphs": [
+            "Deine reproduktive Gesundheit hängt eng mit dem ganzen Körper zusammen. Sprich auch ungewöhnlichen Ausfluss mit starkem Geruch, Juckreiz oder Brennen, Schmerzen beim Wasserlassen, anhaltendes Völlegefühl, ungeklärte Erschöpfung, Schwindel oder schwere prämenstruelle Stimmungstiefs an.",
+            "Hol dir rasch oder notfallmäßig medizinische Hilfe bei plötzlichen starken einseitigen Bauchschmerzen, Fieber mit Unterbauchschmerzen, Ohnmachtsgefühl, extrem starken Blutungen oder Blutungen bei positivem Schwangerschaftstest."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Gut vorbereitet in den Termin gehen",
+          "paragraphs": [
+            "Ein Praxisbesuch kann hektisch oder einschüchternd wirken, besonders wenn Beschwerden früher schon einmal abgetan wurden. Dein Zyklusprotokoll verwandelt grobe Erinnerungen in klare Fakten: die Startdaten der letzten drei bis sechs Perioden, die durchschnittliche Blutungsdauer, wie oft du Produkte wechselst und wann Schmerzen oder Stimmungstiefs auftreten.",
+            "Schreib dir vorab zwei oder drei Hauptfragen auf, damit das Gespräch fokussiert bleibt und du in der Praxis nichts Wichtiges vergisst. Beschreibe konkret, wie die Symptome deinen Alltag einschränken, etwa Ausfalltage in Schule oder Beruf, gestörter Schlaf oder die Angst vor dem Auslaufen, denn diese konkreten Auswirkungen helfen Fachpersonen einzuschätzen, wie dringend du Unterstützung brauchst."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Du hast Anspruch auf respektvolle Behandlung",
+          "paragraphs": [
+            "Gute medizinische Versorgung sollte auf Augenhöhe stattfinden und deine Grenzen, deine Identität und dein Wohlbefinden achten. Du hast jederzeit das Recht zu fragen, was bei einer Untersuchung passiert, um eine Pause zu bitten, eine Begleitperson mitzunehmen oder eine Zweitmeinung einzuholen, wenn du dich nicht ernst genommen fühlst.",
+            "Dieser Artikel bietet allgemeine Informationen und ersetzt keine persönliche Diagnose. Im Zweifel lohnt sich ein Gespräch mit einer qualifizierten Fachperson."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Vereinbare einen Termin bei Zyklen dauerhaft außerhalb von 21 bis 35 Tagen, ausbleibenden Perioden, sehr starken Blutungen oder Blutungen nach Sex.",
+        "Starke Periodenschmerzen, Schmerzen beim Sex oder schwere prämenstruelle Stimmungstiefs verdienen medizinische Abklärung.",
+        "Nimm getrackte Daten, Symptomnotizen und kurze Fragen mit, damit deine Praxis das Muster schnell erkennt.",
+        "Such rasch Hilfe bei plötzlichen starken Unterbauchschmerzen, Fieber mit Schmerzen, Kreislaufproblemen oder Blutungen bei positivem Schwangerschaftstest."
+      ],
+      "daily": [
+        { "section": 0, "text": "Du musst nicht warten, bis Schmerzen unerträglich sind, um eine Praxis aufzusuchen. Ein Termin einfach zur Beruhigung ist immer völlig legitim." },
+        { "section": 3, "text": "Deine letzten drei bis sechs Periodendaten und konkrete Beispiele, wie Beschwerden deinen Alltag einschränken, helfen im Arztgespräch enorm weiter." },
+        { "section": 4, "text": "Bei jedem Termin hast du das Recht zu fragen, was passiert, jederzeit um eine Pause zu bitten, Begleitung mitzunehmen oder eine Zweitmeinung einzuholen." }
+      ]
+    },
+    "it": {
+      "title": "Quando consultare un medico o un'ostetrica",
+      "summary": "Conosci il tuo corpo meglio di chiunque altro. Sebbene piccole variazioni del ciclo siano normali, cambiamenti persistenti nella durata, flusso molto abbondante, dolore intenso o sintomi preoccupanti sono ottimi motivi per fare un controllo.",
+      "sections": [
+        {
+          "heading": "Ascoltare il tuo equilibrio senza farti prendere dal panico",
+          "paragraphs": [
+            "Ogni ciclo presenta piccole oscillazioni, e un singolo mese stressante non indica automaticamente un problema medico. Allo stesso tempo, il ciclo mestruale viene spesso considerato un utile segno vitale, perché cambiamenti duraturi possono segnalare variazioni ormonali, riserve di ferro basse, alterazioni della tiroide o questioni di salute pelvica.",
+            "Chiedere un parere medico non è esagerare. Non devi aspettare che il dolore diventi insopportabile o che il sanguinamento ti travolga prima di prenotare una visita con un medico, un ginecologo, un'ostetrica o un altro professionista sanitario. Fare un controllo anche solo per tranquillità è sempre una scelta legittima."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Segnali del ciclo e del flusso che meritano una visita",
+          "paragraphs": [
+            "I medici osservano sia l'andamento lungo diversi mesi sia i cambiamenti improvvisi rispetto al tuo ritmo abituale. Se noti che uno o più dei segnali elencati sotto si ripetono, prenota una visita di routine così da poterli approfondire con calma e fare eventuali accertamenti utili.",
+            "Ricorda che questi segnali sono indizi, non una diagnosi. Molte cause comuni sono benigne e si possono trattare con grande efficacia una volta individuate."
+          ],
+          "bullets": [
+            "Cicli costantemente più brevi di 21 giorni o più lunghi di 35 giorni in età adulta.",
+            "Mestruazioni che si interrompono per tre o più mesi senza una gravidanza, oppure sanguinamenti che ricompaiono dopo la menopausa.",
+            "Flusso molto abbondante, come riempire un assorbente o un tampone ogni ora per due o più ore consecutive, oppure espellere spesso grandi coaguli.",
+            "Sanguinamenti tra una mestruazione e l'altra, sanguinamenti dopo il sesso o mestruazioni che durano più di 8 giorni.",
+            "Dolore pelvico intenso, dolore durante il sesso o crampi che impediscono di lavorare, studiare o dormire."
+          ]
+        },
+        {
+          "heading": "Altri sintomi di cui parlare",
+          "paragraphs": [
+            "La salute riproduttiva è strettamente collegata al resto dell'organismo. Segnala anche sintomi come perdite vaginali insolite con odore forte, prurito o bruciore, nuovo bruciore o dolore a urinare, gonfiore persistente, stanchezza inspiegabile, capogiri o cali d'umore premestruali molto intensi che ostacolano la tua quotidianità.",
+            "Cerca assistenza medica rapida o urgente se avverti un dolore addominale intenso e improvviso su un lato, febbre accompagnata da dolore pelvico, sensazione di svenimento, sanguinamento estremamente abbondante o perdite di sangue insieme a un test di gravidanza positivo."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Come prepararti per sentirti ascoltare davvero",
+          "paragraphs": [
+            "Entrare in ambulatorio può sembrare frettoloso o mettere soggezione, soprattutto se in passato hai avuto la sensazione che i tuoi sintomi venissero sminuiti. Portare con te il diario del ciclo trasforma ricordi vaghi in dati chiari: le date di inizio delle ultime tre-sei mestruazioni, la durata media del flusso, quanti prodotti usi nei giorni più intensi e quando compaiono dolore o sbalzi d'umore.",
+            "Scrivere in anticipo due o tre domande principali aiuta a mantenere la visita centrata su ciò che ti importa. Descrivi in modo concreto come i sintomi incidono sulla tua vita di tutti i giorni, ad esempio perdere giorni di lavoro o svegliarti per il dolore, perché l'impatto pratico aiuta i medici a intervenire."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Meriti cure rispettose",
+          "paragraphs": [
+            "Una buona assistenza sanitaria dovrebbe essere collaborativa, priva di giudizi e rispettosa dei tuoi limiti, della tua identità e del tuo benessere. Hai il diritto di chiedere cosa comporta ogni esame, di domandare una pausa in qualsiasi momento, di portare una persona di fiducia o di chiedere un secondo parere se le tue preoccupazioni vengono liquidate.",
+            "Questo articolo offre informazioni generali e non sostituisce una diagnosi medica personale. Nel dubbio, rivolgiti a un professionista qualificato capace di valutare il tuo quadro complessivo."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Prenota una visita per cicli stabilmente fuori dall'intervallo da 21 a 35 giorni, mestruazioni assenti senza gravidanza, flusso molto abbondante o sanguinamenti dopo il sesso.",
+        "Dolore mestruale intenso, dolore durante il sesso o forti cali d'umore premestruali meritano attenzione medica, non sopportazione in silenzio.",
+        "Porta con te date registrate, note sui sintomi e un breve elenco di domande per aiutare il medico a cogliere il quadro completo.",
+        "Cerca assistenza rapida per dolore pelvico improvviso e intenso, febbre con dolore, svenimenti o sanguinamento con test di gravidanza positivo."
+      ]
+    },
+    "es": {
+      "title": "Cuándo consultar con un profesional médico o una matrona",
+      "summary": "Tú conoces tu cuerpo mejor que nadie. Aunque los pequeños cambios en el ciclo son normales, las alteraciones persistentes en su duración, el sangrado abundante, el dolor intenso o los síntomas preocupantes son motivos claros para consultar con un profesional de la salud.",
+      "sections": [
+        {
+          "heading": "Escuchar tu referencia personal sin caer en el pánico",
+          "paragraphs": [
+            "Cada ciclo presenta pequeñas variaciones, y un mes estresante no apunta automáticamente a un problema médico. Aun así, el ciclo menstrual suele considerarse un signo vital muy útil porque los cambios sostenidos pueden reflejar variaciones en las hormonas, las reservas de hierro, la función tiroidea o la salud pélvica.",
+            "Buscar atención médica no es exagerar. No hace falta esperar a que el dolor sea insoportable o a que el sangrado resulte abrumador antes de pedir cita con un profesional médico, ginecólogo, profesional de enfermería o matrona. Hacerte una revisión simplemente por tranquilidad es siempre válido."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Señales del ciclo y del sangrado que merecen una cita",
+          "paragraphs": [
+            "Los profesionales de la salud observan tanto los patrones a lo largo de varios meses como los cambios repentinos respecto a tu normalidad habitual. Si notas cualquiera de las señales siguientes de forma repetida, programa una visita de rutina para que te escuchen y realicen las pruebas que convengan.",
+            "Recuerda que estas señales son pistas, no un diagnóstico por sí solas. Muchas causas frecuentes son benignas y tienen tratamientos muy eficaces una vez que se identifican."
+          ],
+          "bullets": [
+            "Ciclos constantemente más cortos de 21 días o más largos de 35 días en personas adultas.",
+            "Periodos que se detienen durante tres meses o más sin que haya embarazo, o sangrado que regresa después de la menopausia.",
+            "Flujo muy abundante, como empapar una toalla menstrual o un tampón cada hora durante dos o más horas seguidas, o expulsar coágulos grandes con frecuencia.",
+            "Sangrado entre periodos, sangrado después del sexo o periodos que duran más de 8 días.",
+            "Dolor pélvico intenso, dolor durante el sexo o cólicos que te impiden trabajar, estudiar o dormir."
+          ]
+        },
+        {
+          "heading": "Otros síntomas que conviene mencionar",
+          "paragraphs": [
+            "La salud reproductiva está estrechamente conectada con el resto del cuerpo. Menciona síntomas como flujo vaginal inusual con olor fuerte, picor o ardor, dolor nuevo al orinar, hinchazón persistente, cansancio sin explicación, mareos o bajones premenstruales intensos del estado de ánimo que alteran tu vida.",
+            "Busca atención médica rápida o urgente si tienes un dolor abdominal intenso y repentino en un lado, fiebre acompañada de dolor pélvico, desmayos, sangrado extremadamente abundante o sangrado junto con una prueba de embarazo positiva."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Cómo prepararte para que te escuchen de verdad",
+          "paragraphs": [
+            "Entrar a una consulta médica puede sentirse apresurado o intimidante, sobre todo si en el pasado alguna vez restaron importancia a tus síntomas. Llevar tu registro del ciclo convierte recuerdos vagos en hechos claros: las fechas de inicio de tus últimos tres a seis periodos, la duración media del sangrado, cuántos productos usas en los días abundantes y cuándo aparecen el dolor o los cambios de ánimo.",
+            "Anotar dos o tres preguntas principales de antemano ayuda a mantener la consulta enfocada. Describe con concreción cómo afectan los síntomas a tu vida diaria, como faltar al trabajo o despertarte por el dolor, porque el impacto real ayuda al personal sanitario a tomar medidas."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Mereces una atención respetuosa",
+          "paragraphs": [
+            "Una buena atención sanitaria debe sentirse colaborativa, sin juicios y respetuosa con tus límites, tu identidad y tu comodidad. Tienes derecho a preguntar en qué consiste una exploración, pedir una pausa en cualquier momento, llevar a una persona de apoyo o buscar una segunda opinión si sientes que no toman en serio tus inquietudes.",
+            "Este artículo ofrece información general y no es un diagnóstico médico personal. Ante la duda, acude a un profesional de la salud cualificado que pueda evaluar tu situación completa."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Pide cita si tienes ciclos de forma persistente fuera de 21 a 35 días, ausencia de periodos sin embarazo, sangrado abundante o sangrado tras el sexo.",
+        "El dolor menstrual intenso, el dolor durante el sexo o los cambios premenstruales fuertes del ánimo merecen evaluación médica, no aguantarse en silencio.",
+        "Lleva tus fechas registradas, notas de síntomas y una breve lista de preguntas para ayudar al profesional a ver el patrón completo.",
+        "Busca atención rápida ante dolor pélvico intenso repentino, fiebre con dolor, desmayos o sangrado con una prueba de embarazo positiva."
+      ]
+    },
+    "fr": {
+      "title": "Quand consulter un médecin ou une sage-femme",
+      "summary": "Tu connais ton corps mieux que personne. Si de petits décalages de cycle sont normaux, des changements persistants de durée, des saignements abondants, des douleurs intenses ou des symptômes inquiétants sont de vraies raisons de consulter.",
+      "sections": [
+        {
+          "heading": "Écouter tes repères habituels sans paniquer",
+          "paragraphs": [
+            "Chaque cycle connaît de légères variations, et un mois stressant n’indique pas automatiquement un problème médical. Malgré tout, le cycle menstruel est souvent considéré comme un indicateur de santé précieux, car des changements durables peuvent révéler des variations hormonales, une baisse du fer, un dérèglement thyroïdien ou un trouble gynécologique.",
+            "Demander un avis médical n’est jamais exagéré. Tu n’as pas à attendre que la douleur devienne insupportable ou que les saignements prennent toute la place avant de prendre rendez-vous avec un médecin, un gynécologue ou une sage-femme. Consulter simplement pour te rassurer est toujours légitime."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Les signes liés au cycle et aux saignements qui méritent un rendez-vous",
+          "paragraphs": [
+            "Les professionnels de santé observent autant l’évolution sur plusieurs mois que les changements brusques par rapport à tes habitudes. Si l’un des signes ci-dessous se répète, planifie une consultation de routine afin qu’on puisse t’écouter et proposer les examens utiles.",
+            "Garde en tête que ces signes sont des indices, pas un diagnostic à eux seuls. Beaucoup de causes fréquentes sont bénignes et se soignent très bien une fois identifiées."
+          ],
+          "bullets": [
+            "Des cycles régulièrement plus courts que 21 jours ou plus longs que 35 jours chez l’adulte.",
+            "Des règles absentes pendant trois mois ou plus en l’absence de grossesse, ou un saignement qui revient après la ménopause.",
+            "Un flux très abondant, par exemple traverser une serviette ou un tampon chaque heure pendant deux heures ou plus, ou évacuer souvent de gros caillots.",
+            "Des saignements entre les règles, des saignements après un rapport sexuel ou des règles qui durent plus de 8 jours.",
+            "Des douleurs pelviennes sévères, des douleurs pendant les rapports ou des crampes qui empêchent de travailler, d’étudier ou de dormir."
+          ]
+        },
+        {
+          "heading": "Autres symptômes à mentionner",
+          "paragraphs": [
+            "La santé reproductive est étroitement liée au reste de ton corps. Signale aussi des pertes vaginales inhabituelles avec une odeur forte, des démangeaisons ou des brûlures, une douleur nouvelle en urinant, des ballonnements persistants, une fatigue inexpliquée, des vertiges ou des chutes de moral prémenstruelles intenses qui bouleversent ton quotidien.",
+            "Consulte rapidement ou en urgence en cas de douleur abdominale brutale et intense d’un seul côté, de fièvre accompagnée de douleur pelvienne, de malaise, de saignement extrêmement abondant ou de saignement avec un test de grossesse positif."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Comment te préparer pour être bien écouté",
+          "paragraphs": [
+            "Un rendez-vous médical peut sembler rapide ou intimidant, surtout si tes symptômes ont déjà été minimisés par le passé. Apporter ton journal de cycle transforme des souvenirs flous en faits concrets : les dates de début de tes trois à six dernières règles, leur durée moyenne, le nombre de protections utilisées les jours abondants et le moment où apparaissent douleurs ou variations d’humeur.",
+            "Noter deux ou trois questions principales à l’avance aide à garder le fil de la consultation. Décris concrètement l’impact sur ta vie quotidienne, par exemple devoir manquer le travail ou être réveillé par la douleur, car ces effets concrets aident les soignants à agir."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Tu mérites une prise en charge respectueuse",
+          "paragraphs": [
+            "Des soins de qualité doivent être collaboratifs, sans jugement et respectueux de tes limites, de ton identité et de ton confort. Tu as le droit de demander en quoi consiste un examen, de demander une pause à tout moment, de venir avec une personne de confiance ou de solliciter un second avis si tu as le sentiment qu’on ne prend pas tes inquiétudes au sérieux.",
+            "Cet article propose des informations générales et ne constitue pas un diagnostic médical personnel. En cas de doute, adresse-toi à un professionnel de santé qualifié qui pourra évaluer ta situation dans son ensemble."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Prends rendez-vous en cas de cycles durablement hors de 21 à 35 jours, d’absence de règles sans grossesse, de saignements abondants ou de saignements après un rapport.",
+        "Les douleurs menstruelles sévères, les douleurs pendant les rapports et les baisses de moral prémenstruelles intenses méritent une évaluation médicale, pas d’être subies en silence.",
+        "Apporte tes dates notées, tes notes de symptômes et quelques questions pour aider le professionnel à voir le tableau complet.",
+        "Consulte sans attendre en cas de douleur pelvienne brutale et intense, de fièvre avec douleur, de malaise ou de saignement avec test de grossesse positif."
+      ]
+    },
+    "tr": {
+      "title": "Ne zaman bir doktor veya ebeye görünmelisin",
+      "summary": "Vücudunu en iyi sen tanırsın. Küçük döngü oynamaları normaldir; ancak döngü uzunluğunda kalıcı değişiklikler, yoğun kanama, şiddetli ağrı veya endişelendiren belirtiler bir sağlık uzmanına danışmak için açık nedenlerdir.",
+      "sections": [
+        {
+          "heading": "Panik yapmadan kendi düzenini dinlemek",
+          "paragraphs": [
+            "Her döngüde küçük farklılıklar olur ve tek bir stresli ay otomatik olarak tıbbi bir soruna işaret etmez. Yine de adet döngüsü çoğu zaman faydalı bir yaşam bulgusu olarak görülür, çünkü süregelen değişiklikler hormonlar, demir depoları, tiroit işlevi veya pelvik sağlıkla ilgili değişimleri gösterebilir.",
+            "Tıbbi destek aramak abartmak değildir. Bir doktordan, jinekologdan, uzman hemşireden veya ebeden randevu almak için ağrının dayanılmaz hâle gelmesini ya da kanamanın seni bunaltmasını beklemek zorunda değilsin. Sırf içinin rahat etmesi için kontrole gitmek bile her zaman geçerlidir."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Randevu almaya değer döngü ve kanama işaretleri",
+          "paragraphs": [
+            "Sağlık uzmanları hem birkaç aylık örüntülere hem de alışılmış düzeninden ani sapmalara bakar. Aşağıdaki işaretlerden herhangi birinin tekrar tekrar yaşandığını fark edersen, seni dinleyip gerekli kontrolleri yapabilecek bir uzmanla rutin bir görüşme planla.",
+            "Bu işaretlerin tek başına bir tanı değil, yalnızca ipucu olduğunu unutma. Birçok yaygın neden iyi huyludur ve tespit edildiğinde oldukça etkili biçimde tedavi edilebilir."
+          ],
+          "bullets": [
+            "Yetişkinlerde sürekli olarak 21 günden kısa veya 35 günden uzun süren döngüler.",
+            "Hamile olmadığın hâlde üç ay veya daha uzun süre kesilen regller ya da menopoz sonrasında geri dönen kanama.",
+            "İki saat veya daha uzun süre boyunca her saat bir ped ya da tamponu tamamen doldurmak veya düzenli olarak büyük pıhtılar düşürmek gibi çok yoğun kanama.",
+            "Regller arasında kanama, seks sonrası kanama veya 8 günden uzun süren regller.",
+            "Şiddetli kasık ağrısı, ağrılı seks veya seni işten, okuldan ya da uykudan alıkoyan kramplar."
+          ]
+        },
+        {
+          "heading": "Gündeme getirilmesi gereken diğer belirtiler",
+          "paragraphs": [
+            "Üreme sağlığı vücudunun geri kalanıyla yakından bağlantılıdır. Keskin kokulu, kaşıntı veya yanmayla birlikte görülen olağandışı vajinal akıntı, yeni başlayan idrar yaparken yanma, geçmeyen şişkinlik, açıklanamayan yorgunluk, baş dönmesi ya da hayatını aksatan yoğun regl öncesi ruh hâli düşüşlerini de mutlaka dile getir.",
+            "Aniden başlayan şiddetli tek taraflı karın ağrısı, kasık ağrısıyla birlikte ateş, bayılma hissi, aşırı yoğun kanama veya pozitif gebelik testiyle birlikte kanama varsa vakit kaybetmeden acil tıbbi yardım al."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Sesinin duyulması için görüşmeye nasıl hazırlanabilirsin",
+          "paragraphs": [
+            "Özellikle geçmişte belirtilerin önemsenmediyse bir klinik randevusuna girmek aceleye getirilmiş veya göz korkutucu hissettirebilir. Döngü günlüğünü yanında götürmek belirsiz anıları net gerçeklere dönüştürür: son üç ila altı reglinin başlangıç tarihleri, ortalama kanama süren, yoğun günlerde kaç ürün kullandığın ve ağrı ya da ruh hâli değişimlerinin ne zaman ortaya çıktığı.",
+            "Önceden iki üç ana soru yazmak görüşmenin odaklı kalmasına yardımcı olur. İşe gidememek veya ağrıyla uyanmak gibi belirtilerin günlük hayatını nasıl etkilediğini somut biçimde anlat, çünkü gerçek yaşam etkisi sağlık uzmanlarının harekete geçmesini kolaylaştırır."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Saygılı bir bakımı hak ediyorsun",
+          "paragraphs": [
+            "İyi bir sağlık hizmeti iş birliğine dayalı, yargılayıcı olmayan; sınırlarına, kimliğine ve rahatlığına saygı duyan bir deneyim olmalıdır. Bir muayenenin neleri içerdiğini sorma, istediğin an durmasını isteme, yanında güvendiğin birini götürme ya da endişelerin geçiştirildiğini hissedersen ikinci bir görüş alma hakkın her zaman vardır.",
+            "Bu yazı genel bilgilendirme sunar, kişisel bir tıbbi tanı değildir. Emin olamadığında tüm tabloyu seninle değerlendirebilecek yetkin bir sağlık uzmanına başvur."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Sürekli 21 ila 35 gün dışındaki döngüler, gebelik olmadan atlanan regller, yoğun kanama veya seks sonrası kanama için randevu al.",
+        "Şiddetli regl ağrısı, ağrılı seks veya yoğun regl öncesi ruh hâli değişimleri sessizce katlanılacak şeyler değil, tıbbi değerlendirme gerektiren durumlardır.",
+        "Sağlık uzmanının tüm örüntüyü görmesine yardımcı olmak için kaydettiğin tarihleri, belirti notlarını ve kısa bir soru listesini yanında götür.",
+        "Ani şiddetli kasık ağrısı, ağrıyla birlikte ateş, bayılma veya pozitif gebelik testiyle kanama durumunda gecikmeden tıbbi yardım al."
+      ]
+    },
+    "ru": {
+      "title": "Когда стоит обратиться к врачу или акушерке",
+      "summary": "Ты знаешь своё тело лучше всех. Небольшие колебания цикла нормальны, но стойкие изменения его длины, обильные кровотечения, сильная боль или тревожные симптомы дают ясный повод проконсультироваться со специалистом.",
+      "sections": [
+        {
+          "heading": "Прислушивайся к своей норме без паники",
+          "paragraphs": [
+            "В каждом цикле бывают небольшие колебания, и один напряжённый месяц сам по себе не указывает на медицинскую проблему. При этом менструальный цикл часто называют важным показателем здоровья, потому что повторяющиеся изменения способны подсказать о сдвигах в гормонах, запасах железа, работе щитовидной железы или здоровье органов малого таза.",
+            "Обращаться за медицинской помощью вовсе не значит перестраховываться. Не нужно ждать, пока боль станет невыносимой или кровотечение выбьет из колеи, чтобы записаться к врачу, гинекологу, фельдшеру или акушерке. Даже если ты хочешь провериться просто ради собственного спокойствия, это всегда веская причина."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Признаки со стороны цикла и кровотечения, с которыми стоит записаться на приём",
+          "paragraphs": [
+            "Специалисты оценивают как закономерности за несколько месяцев, так и резкие отклонения от твоей привычной нормы. Если какие-то из перечисленных ниже признаков повторяются, запишись на плановый приём, чтобы врач выслушал тебя и провёл нужные обследования.",
+            "Помни, что эти признаки дают лишь ориентиры, а не готовый диагноз. Многие частые причины доброкачественны и хорошо поддаются лечению, как только удаётся их выявить."
+          ],
+          "bullets": [
+            "У взрослых циклы постоянно короче 21 дня или длиннее 35 дней.",
+            "Менструация отсутствует три месяца и дольше при отсутствии беременности, либо кровотечение возвращается после менопаузы.",
+            "Очень обильные выделения, например прокладка или тампон полностью пропитываются каждый час в течение двух и более часов, либо регулярно выходят крупные сгустки.",
+            "Кровотечения между менструациями, после секса или месячные, длящиеся дольше 8 дней.",
+            "Сильная боль в тазу, боль во время секса или спазмы, мешающие работать, учиться или спать."
+          ]
+        },
+        {
+          "heading": "Другие симптомы, о которых стоит упомянуть",
+          "paragraphs": [
+            "Репродуктивное здоровье тесно связано со всем организмом. Обязательно расскажи о таких симптомах, как необычные выделения из влагалища с резким запахом, зуд или жжение, новая боль при мочеиспускании, постоянное вздутие, необъяснимая усталость, головокружение или тяжёлые предменструальные спады настроения, мешающие обычной жизни.",
+            "Немедленно обратись за срочной или неотложной медицинской помощью, если появилась внезапная сильная боль с одной стороны живота, высокая температура вместе с болью в тазу, обморочное состояние, крайне обильное кровотечение или кровотечение при положительном тесте на беременность."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Как подготовиться к приёму, чтобы тебя услышали",
+          "paragraphs": [
+            "Визит в клинику может казаться суетливым или тревожным, особенно если раньше твои жалобы уже обесценивали. Дневник цикла превращает размытые воспоминания в чёткие факты: даты начала от трёх до шести последних менструаций, среднюю длительность кровотечения, сколько средств гигиены уходит в обильные дни и когда появляются боль или перепады настроения.",
+            "Если заранее записать два или три главных вопроса, разговор останется по существу. Описывай конкретно, как симптомы влияют на повседневную жизнь, например если приходится пропускать работу или просыпаться от боли. Реальное влияние на жизнь помогает врачам действовать внимательнее."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Ты заслуживаешь уважительной помощи",
+          "paragraphs": [
+            "Хорошая медицинская помощь строится на сотрудничестве, без осуждения, с уважением к твоим границам, идентичности и комфорту. Ты имеешь право спросить, что включает осмотр, попросить специалиста остановиться в любой момент, взять с собой близкого человека для поддержки или обратиться за вторым мнением, если от твоих переживаний отмахиваются.",
+            "Эта статья содержит общую информацию и не является индивидуальным медицинским диагнозом. При любых сомнениях обратись к квалифицированному специалисту, который оценит полную картину."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Запишись на приём, если циклы постоянно выходят за пределы диапазона от 21 до 35 дней, пропали месячные без беременности, кровотечения очень обильные или появляется кровь после секса.",
+        "Сильная боль при менструации, болезненный секс или тяжёлые предменструальные перепады настроения заслуживают медицинской оценки, а не молчаливого терпения.",
+        "Возьми с собой записи дат цикла, заметки о симптомах и короткий список вопросов, чтобы врач увидел полную картину.",
+        "Срочно обратись за помощью при внезапной сильной боли в тазу, температуре с болью, обмороке или кровотечении на фоне положительного теста на беременность."
+      ]
+    }
+  }
+}

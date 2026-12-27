@@ -1,0 +1,434 @@
+{
+  "id": "a05-period-products",
+  "section": "menstruation",
+  "icon": "gift",
+  "triggers": [
+    "period_detail"
+  ],
+  "disclaimer": "general_info",
+  "sources": [
+    "nhs",
+    "acog",
+    "who"
+  ],
+  "art": "scene-period-products",
+  "section_art": [
+    "spot-underwear",
+    "spot-cup",
+    "spot-soap",
+    "spot-coins",
+    "spot-firstaid"
+  ],
+  "color": "p",
+  "locales": {
+    "en": {
+      "title": "Period products: finding what works for you",
+      "summary": "There is no single right way to manage a period. From pads and tampons to menstrual cups, discs, and period underwear, you can choose or mix whatever feels comfortable and safe.",
+      "sections": [
+        {
+          "heading": "External options: pads and period underwear",
+          "paragraphs": [
+            "Pads sit inside your underwear and absorb menstrual fluid outside the body. They come in disposable and reusable cloth versions, in many lengths and absorbencies, with or without wings. Because nothing is inserted, pads have no learning curve and are often a gentle choice on tender days, overnight, or when you want to see your flow clearly.",
+            "Period underwear looks and feels like regular underwear, with built-in absorbent and leak-resistant layers. Many people wear it on its own during light to medium days, overnight for extra comfort, or as a reliable backup alongside a tampon, cup, or disc. Rinsing in cold water before washing helps keep it fresh and long-lasting."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Internal options: tampons, cups, and discs",
+          "paragraphs": [
+            "Tampons are small rolls of absorbent fiber inserted into the vagina, either with your fingers or an applicator. They are great for swimming, sports, and days when you prefer not to feel moisture externally. Always choose the lowest absorbency that handles your flow for that day.",
+            "Menstrual cups are flexible, bell-shaped silicone or rubber cups that sit in the vaginal canal and collect fluid rather than absorbing it. Menstrual discs sit higher, tucked behind the pubic bone, and can even stay in place during penetrative sex for some people. Both cups and discs hold more than a standard tampon, can stay in for up to 8 to 12 hours depending on the brand, and save money and waste over time."
+          ],
+          "bullets": [
+            "Pads and period underwear: external, easy to start with, great for overnight or backup.",
+            "Tampons: internal, convenient for swimming and movement, single-use.",
+            "Menstrual cups and discs: internal, reusable or disposable, high capacity and eco-friendly.",
+            "Mixing products across a single period is totally normal and often the most comfortable strategy."
+          ]
+        },
+        {
+          "heading": "Safety and hygiene basics",
+          "paragraphs": [
+            "Using any period product safely starts with clean hands before and after changing it. For tampons, change every 4 to 8 hours and never leave one in longer than 8 hours. Leaving high-absorbency tampons in too long slightly raises the risk of toxic shock syndrome, often called TSS, a rare but serious bacterial infection.",
+            "Reusable cups and discs should be emptied and rinsed regularly, washed with mild unscented soap, and sanitized by boiling or steaming between cycles according to the manufacturer's directions. Avoid scented pads, sprays, or douches, as fragrances can irritate sensitive vulvar skin and disturb the vagina's natural balance."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Choosing for your body and budget",
+          "paragraphs": [
+            "What feels great for a friend might feel uncomfortable for you, and your preference may shift across your cycle or across different life stages. Cups and discs can take two or three cycles to get used to inserting and folding, so give yourself patience if you try them. Choosing a size often depends on cervical height, pelvic floor strength, and whether you have given birth.",
+            "Cost and access matter too. Reusable products such as cloth pads, cups, and period underwear cost more upfront but last for years. Disposable products can be easier when traveling or when laundry access is limited. Free period products are also increasingly available in schools, universities, workplaces, and community clinics."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Listening to comfort and warning signs",
+          "paragraphs": [
+            "A well-placed internal product should not hurt. If a tampon, cup, or disc feels painful, dry, or stuck, pause, take a breath, and switch to an external option until you feel comfortable. If you cannot locate a tampon string or feel persistent discomfort, a clinician can help calmly and quickly.",
+            "Seek urgent medical care if you develop a sudden high fever, vomiting, diarrhea, dizziness, or a sunburn-like rash while using a tampon or internal product, as those are warning signs of TSS. For everyday irritation, switching to unscented, breathable materials often solves the problem."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "There is no single best period product; pads, tampons, cups, discs, and period underwear can all be mixed and matched.",
+        "Change tampons every 4 to 8 hours and use the lowest absorbency you need to reduce the rare risk of toxic shock syndrome.",
+        "Reusable cups, discs, cloth pads, and period underwear reduce waste and save money over time.",
+        "Skip scented products and douches, and check with a clinician if internal products consistently cause pain."
+      ],
+      "daily": [
+        { "section": 1, "text": "Mixing period products across one cycle is normal and often most comfortable, like using a tampon or cup for sports and pads or period underwear overnight." },
+        { "section": 2, "text": "Change tampons every 4 to 8 hours using the lowest absorbency you need, and skip scented pads or douches that can irritate sensitive skin." },
+        { "section": 3, "text": "Menstrual cups and discs often take two or three cycles to get used to. Reusable options cost more upfront, yet they last for years." }
+      ]
+    },
+    "de": {
+      "title": "Periodenprodukte: Was zu dir passt",
+      "summary": "Es gibt nicht das eine richtige Periodenprodukt. Ob Binden, Tampons, Menstruationstasse, Scheibe oder Periodenunterwäsche: Du kannst frei wählen und kombinieren, was sich für dich sicher und angenehm anfühlt.",
+      "sections": [
+        {
+          "heading": "Äußere Optionen: Binden und Periodenunterwäsche",
+          "paragraphs": [
+            "Binden liegen in der Unterwäsche und fangen das Blut außerhalb des Körpers auf. Es gibt sie als Einweg- oder waschbare Stoffbinden in vielen Längen und Saugstärken, mit oder ohne Flügel. Da nichts eingeführt wird, brauchen sie keine Übung und sind eine sanfte Wahl für empfindliche Tage, für die Nacht oder wenn du deine Blutungsstärke genau sehen möchtest.",
+            "Periodenunterwäsche sieht aus und trägt sich wie normale Unterwäsche, hat aber integrierte saugfähige und auslaufsichere Schichten. Viele nutzen sie allein an leichten bis mittleren Tagen, nachts für mehr Ruhe oder als verlässliches Backup zu Tampon, Tasse oder Scheibe. Kurz kalt ausspülen vor der Wäsche hält sie lange frisch."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Innere Optionen: Tampons, Tassen und Scheiben",
+          "paragraphs": [
+            "Tampons sind kleine saugfähige Röllchen, die mit den Fingern oder einem Applikator in die Vagina eingeführt werden. Sie sind praktisch beim Schwimmen, beim Sport oder wenn du äußerlich kein feuchtes Gefühl magst. Wähle dabei immer die kleinste Saugstärke, die zu deinem aktuellen Tag passt.",
+            "Menstruationstassen sind weiche, glockenförmige Becher aus medizinischem Silikon oder Gummi, die das Blut in der Vagina auffangen statt es aufzusaugen. Menstruationsscheiben sitzen etwas höher hinter dem Schambein und ermöglichen manchen Menschen sogar penetrativen Sex während der Periode. Tassen und Scheiben fassen meist mehr als Tampons, können je nach Hersteller bis zu 8 bis 12 Stunden getragen werden und sparen langfristig Geld und Müll."
+          ],
+          "bullets": [
+            "Binden und Periodenunterwäsche: äußerlich, sofort nutzbar, ideal für die Nacht oder als Backup.",
+            "Tampons: innerlich, praktisch beim Schwimmen und Sport, zum einmaligen Gebrauch.",
+            "Menstruationstassen und Scheiben: innerlich, hohe Kapazität, nachhaltig und oft wiederverwendbar.",
+            "Produkte innerhalb einer Periode zu kombinieren ist völlig normal und im Alltag oft am bequemsten."
+          ]
+        },
+        {
+          "heading": "Grundregeln für Sicherheit und Hygiene",
+          "paragraphs": [
+            "Sicherer Umgang beginnt immer mit sauber gewaschenen Händen vor und nach dem Wechseln. Wechsle Tampons regelmäßig alle 4 bis 8 Stunden und lasse keinen Tampon länger als 8 Stunden im Körper. Sehr saugstarke Tampons zu lange zu tragen erhöht leicht das Risiko für das toxische Schocksyndrom, kurz TSS, eine seltene aber ernste bakterielle Infektion.",
+            "Wiederverwendbare Tassen und Scheiben solltest du regelmäßig leeren, mit klarem Wasser abspülen, mit milder parfümfreier Seife reinigen und zwischen den Zyklen laut Anleitung auskochen oder desinfizieren. Verzichte möglichst auf parfümierte Binden, Intimsprays oder Vaginalduschen, weil Duftstoffe die empfindliche Haut reizen und die natürliche Vaginalflora stören können."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Entscheiden nach Körpergefühl und Alltag",
+          "paragraphs": [
+            "Was für eine Freundin perfekt funktioniert, muss nicht zu deinem Körper passen, und deine Vorlieben dürfen sich über die Jahre verändern. Bei Tassen und Scheiben braucht es oft zwei bis drei Zyklen, bis das Falten, Einsetzen und Lösen entspannt klappt. Die passende Größe hängt unter anderem von der Höhe des Muttermunds, dem Beckenboden und davon ab, ob du bereits geboren hast.",
+            "Auch Kosten und Alltag spielen eine Rolle. Wiederverwendbare Optionen wie Stoffbinden, Tassen und Periodenunterwäsche kosten anfangs mehr, halten aber Jahre. Einwegprodukte sind manchmal praktischer auf Reisen oder ohne eigene Waschmaschine. Viele Schulen, Hochschulen, Arbeitsplätze und Beratungsstellen stellen inzwischen kostenlose Periodenprodukte bereit."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Auf Komfort und Warnzeichen achten",
+          "paragraphs": [
+            "Ein gut sitzendes inneres Produkt sollte nicht schmerzen. Wenn ein Tampon, eine Tasse oder eine Scheibe drückt, reibt oder sich trocken anfühlt, mach eine Pause, atme kurz durch und greife erst einmal zu einer äußeren Alternative. Falls du ein Tamponbändchen nicht findest oder anhaltendes Unwohlsein spürst, hilft eine Praxis schnell und unkompliziert weiter.",
+            "Hol dir sofort ärztliche Hilfe, wenn du während der Nutzung eines Tampons oder inneren Produkts plötzlich hohes Fieber, Erbrechen, Durchfall, Schwindel oder einen sonnenbrandähnlichen Ausschlag bekommst, denn das sind Warnzeichen für TSS. Bei einfacher Hautreizung hilft oft schon der Wechsel auf atmungsaktive, unparfümierte Materialien."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Es gibt kein universell bestes Produkt: Binden, Tampons, Tassen, Scheiben und Periodenunterwäsche lassen sich frei kombinieren.",
+        "Wechsle Tampons alle 4 bis 8 Stunden in der kleinstmöglichen Saugstärke, um das seltene TSS-Risiko gering zu halten.",
+        "Wiederverwendbare Tassen, Scheiben, Stoffbinden und Periodenunterwäsche sparen langfristig Geld und Abfall.",
+        "Verzichte auf parfümierte Produkte und lass es abklären, wenn innere Produkte regelmäßig Schmerzen verursachen."
+      ],
+      "daily": [
+        { "section": 1, "text": "Periodenprodukte in einem Zyklus zu mischen ist völlig normal und oft am bequemsten, etwa eine Tasse beim Sport und Periodenunterwäsche nachts." },
+        { "section": 2, "text": "Wechsle Tampons alle 4 bis 8 Stunden in der kleinsten nötigen Saugstärke und verzichte auf parfümierte Produkte, die empfindliche Haut reizen können." },
+        { "section": 3, "text": "Bei Menstruationstassen und Scheiben braucht es oft zwei bis drei Zyklen Übung. Wiederverwendbare Produkte kosten anfangs mehr, halten aber Jahre." }
+      ]
+    },
+    "it": {
+      "title": "Prodotti mestruali: trovare ciò che funziona per te",
+      "summary": "Non esiste un unico modo giusto di gestire le mestruazioni. Dagli assorbenti esterni ai tamponi, dalle coppette ai dischi mestruali fino agli slip assorbenti, puoi scegliere o combinare ciò che ti fa sentire al sicuro e a tuo agio.",
+      "sections": [
+        {
+          "heading": "Opzioni esterne: assorbenti e slip mestruali",
+          "paragraphs": [
+            "Gli assorbenti esterni si posizionano negli slip e assorbono il fluido mestruale fuori dal corpo. Esistono versioni usa e getta e lavabili in tessuto, in molte lunghezze e livelli di assorbenza, con o senza ali. Poiché non si inserisce nulla, non richiedono pratica e sono spesso una scelta delicata nei giorni più sensibili, durante la notte o quando vuoi osservare bene il tuo flusso.",
+            "Gli slip mestruali hanno l'aspetto e la vestibilità della biancheria normale, ma integrano strati assorbenti e impermeabili. Molte persone li indossano da soli nei giorni di flusso leggero o moderato, di notte per una maggiore comodità, oppure come protezione aggiuntiva insieme a tampone, coppetta o disco. Sciacquarli in acqua fredda prima del lavaggio li mantiene freschi e duraturi."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Opzioni interne: tamponi, coppette e dischi",
+          "paragraphs": [
+            "I tamponi sono piccoli cilindri di fibra assorbente che si inseriscono in vagina con le dita o tramite applicatore. Sono comodi per nuotare, fare sport e nei giorni in cui preferisci non sentire umidità all'esterno. Scegli sempre l'assorbenza più bassa sufficiente per il flusso di quel giorno.",
+            "Le coppette mestruali sono coppette flessibili a campana in silicone medicale o gomma che si collocano nel canale vaginale e raccolgono il fluido anziché assorbirlo. I dischi mestruali si posizionano più in alto, dietro l'osso pubico, e per alcune persone possono restare inseriti anche durante il sesso penetrativo. Sia coppette sia dischi hanno una capacità maggiore rispetto a un tampone standard, possono restare in sede fino a 8 o 12 ore secondo il produttore e fanno risparmiare denaro e rifiuti nel tempo."
+          ],
+          "bullets": [
+            "Assorbenti esterni e slip mestruali: esterni, immediati da usare, ottimi per la notte o come rinforzo.",
+            "Tamponi: interni, pratici per nuoto e movimento, monouso.",
+            "Coppette e dischi mestruali: interni, riutilizzabili o monouso, alta capacità e sostenibili.",
+            "Alternare prodotti diversi nello stesso ciclo è del tutto normale e spesso è la strategia più comoda."
+          ]
+        },
+        {
+          "heading": "Regole base di sicurezza e igiene",
+          "paragraphs": [
+            "Usare qualsiasi prodotto mestruale in sicurezza inizia lavandosi bene le mani prima e dopo il cambio. I tamponi vanno cambiati a intervalli da 4 a 8 ore e mai lasciati inseriti per più di 8 ore. Tenere troppo a lungo tamponi ad alta assorbenza aumenta leggermente il rischio di sindrome da shock tossico, spesso chiamata TSS, un'infezione batterica rara ma seria.",
+            "Coppette e dischi riutilizzabili vanno svuotati e sciacquati regolarmente, lavati con un detergente delicato senza profumo e igienizzati facendoli bollire o a vapore tra un ciclo e l'altro seguendo le istruzioni del produttore. Evita assorbenti profumati, spray o lavande vaginali, perché le fragranze possono irritare la pelle sensibile della vulva e alterare l'equilibrio naturale della vagina."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Scegliere in base al tuo corpo e al tuo budget",
+          "paragraphs": [
+            "Ciò che funziona benissimo per un'amica potrebbe risultare scomodo per te, e le tue preferenze possono cambiare lungo il ciclo o nelle diverse fasi della vita. Coppette e dischi possono richiedere due o tre cicli per prendere confidenza con piegatura e inserimento, quindi datti pazienza se decidi di provarli. La taglia adatta dipende spesso dall'altezza della cervice, dal tono del pavimento pelvico e da eventuali parti.",
+            "Anche costi e praticità contano. Le soluzioni riutilizzabili come assorbenti lavabili, coppette e slip mestruali richiedono una spesa iniziale maggiore ma durano anni. I prodotti monouso possono risultare più comodi in viaggio o quando non hai accesso facile al lavaggio. Inoltre, prodotti mestruali gratuiti sono sempre più disponibili in scuole, università, luoghi di lavoro e consultori."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Ascoltare il comfort e i segnali di allarme",
+          "paragraphs": [
+            "Un prodotto interno posizionato bene non deve fare male. Se un tampone, una coppetta o un disco provocano dolore, secchezza o sembrano bloccati, fermati, fai un respiro e passa a un'opzione esterna finché non ti senti a tuo agio. Se non riesci a trovare il cordoncino di un tampone o avverti fastidio persistente, un professionista sanitario può aiutarti con calma e rapidità.",
+            "Cerca cure mediche urgenti se sviluppi febbre alta improvvisa, vomito, diarrea, capogiri o un'eruzione cutanea simile a una scottatura solare mentre usi un tampone o un prodotto interno, perché sono segnali di allarme della TSS. Per una semplice irritazione cutanea, passare a materiali traspiranti e senza profumo spesso risolve subito il problema."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Non esiste un prodotto migliore in assoluto: assorbenti, tamponi, coppette, dischi e slip mestruali possono essere combinati liberamente.",
+        "Cambia i tamponi a intervalli da 4 a 8 ore e scegli l'assorbenza più bassa necessaria per ridurre il raro rischio di sindrome da shock tossico.",
+        "Coppette, dischi, assorbenti lavabili e slip mestruali riducono i rifiuti e fanno risparmiare nel tempo.",
+        "Evita prodotti profumati e lavande interne, e confrontati con un medico se i prodotti interni causano dolore."
+      ]
+    },
+    "es": {
+      "title": "Productos menstruales: encuentra lo que mejor te va",
+      "summary": "No existe una única forma correcta de manejar el periodo. Desde toallas menstruales y tampones hasta copas, discos y ropa interior menstrual, puedes elegir o combinar lo que te resulte cómodo y seguro.",
+      "sections": [
+        {
+          "heading": "Opciones externas: toallas menstruales y ropa interior menstrual",
+          "paragraphs": [
+            "Las toallas menstruales (o compresas) se colocan en la ropa interior y absorben el fluido menstrual fuera del cuerpo. Existen en versiones desechables y de tela reutilizables, en distintos largos y niveles de absorción, con o sin alas. Como no se introduce nada, no requieren curva de aprendizaje y suelen ser una opción suave para días sensibles, para la noche o cuando quieres observar bien tu flujo.",
+            "La ropa interior menstrual se ve y se siente como ropa interior normal, con capas absorbentes y antifugas integradas. Muchas personas la usan sola en días de flujo ligero a moderado, por la noche para mayor comodidad o como respaldo fiable junto con un tampón, copa o disco. Enjuagarla con agua fría antes de lavarla ayuda a mantenerla fresca y duradera."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Opciones internas: tampones, copas y discos",
+          "paragraphs": [
+            "Los tampones son pequeños rollos de fibra absorbente que se introducen en la vagina, con los dedos o con aplicador. Son geniales para nadar, hacer deporte y para los días en que prefieres no sentir humedad por fuera. Elige siempre la absorción más baja que cubra tu flujo de ese día.",
+            "Las copas menstruales son recipientes flexibles con forma de campana, hechos de silicona médica o goma, que se colocan en el canal vaginal y recogen el fluido en lugar de absorberlo. Los discos menstruales se ubican más arriba, detrás del hueso púbico, y para algunas personas incluso pueden permanecer puestos durante el sexo con penetración. Tanto las copas como los discos tienen mayor capacidad que un tampón estándar, pueden llevarse hasta 8 a 12 horas según la marca, y ahorran dinero y residuos con el tiempo."
+          ],
+          "bullets": [
+            "Toallas menstruales y ropa interior menstrual: externas, fáciles de empezar a usar, ideales para la noche o como respaldo.",
+            "Tampones: internos, prácticos para nadar y moverse, de un solo uso.",
+            "Copas y discos menstruales: internos, reutilizables o desechables, de alta capacidad y más sostenibles.",
+            "Combinar distintos productos durante un mismo periodo es totalmente normal y a menudo la estrategia más cómoda."
+          ]
+        },
+        {
+          "heading": "Conceptos básicos de seguridad e higiene",
+          "paragraphs": [
+            "Usar cualquier producto menstrual con seguridad empieza por lavarte bien las manos antes y después de cambiarlo. Con los tampones, cámbialos cada 4 a 8 horas y nunca dejes uno puesto más de 8 horas. Dejar tampones de alta absorción demasiado tiempo aumenta ligeramente el riesgo de síndrome de choque tóxico, conocido como SCT, una infección bacteriana poco frecuente pero grave.",
+            "Las copas y los discos reutilizables deben vaciarse y enjuagarse con regularidad, lavarse con jabón suave sin perfume y desinfectarse hirviéndolos o con vapor entre ciclos según las indicaciones del fabricante. Evita las toallas perfumadas, los aerosoles íntimos o las duchas vaginales, ya que las fragancias pueden irritar la piel sensible de la vulva y alterar el equilibrio natural de la vagina."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Elegir según tu cuerpo y tu presupuesto",
+          "paragraphs": [
+            "Lo que le resulta comodísimo a una amistad puede resultar incómodo para ti, y tus preferencias pueden cambiar a lo largo del ciclo o en distintas etapas de la vida. Acostumbrarse a doblar e introducir copas y discos puede llevar dos o tres ciclos, así que ten paciencia si los pruebas. Elegir la talla suele depender de la altura del cuello uterino, el tono del suelo pélvico y si has tenido partos.",
+            "El precio y el acceso también importan. Los productos reutilizables como las toallas de tela, las copas y la ropa interior menstrual cuestan más al principio, pero duran años. Los desechables pueden resultar más prácticos de viaje o cuando no tienes lavadora a mano. Además, cada vez hay más productos menstruales gratuitos disponibles en centros educativos, universidades, lugares de trabajo y centros comunitarios."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Escuchar tu comodidad y las señales de alerta",
+          "paragraphs": [
+            "Un producto interno bien colocado no debe doler. Si un tampón, copa o disco te resulta doloroso, seco o parece atascado, haz una pausa, respira hondo y cambia a una opción externa hasta sentir comodidad. Si no encuentras el cordón de un tampón o notas molestias persistentes, un profesional de la salud puede ayudarte de forma rápida y tranquila.",
+            "Busca atención médica urgente si presentas fiebre alta repentina, vómitos, diarrea, mareos o un sarpullido parecido a una quemadura solar mientras usas un tampón o producto interno, ya que son señales de alerta de SCT. Para irritaciones cotidianas, cambiar a materiales transpirables y sin perfume suele resolver el problema."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "No existe un único producto menstrual mejor; las toallas menstruales, tampones, copas, discos y ropa interior menstrual se pueden combinar libremente.",
+        "Cambia los tampones cada 4 a 8 horas y usa la menor absorción necesaria para reducir el riesgo poco frecuente de síndrome de choque tóxico.",
+        "Las copas, los discos, las toallas de tela y la ropa interior menstrual reutilizables reducen residuos y ahorran dinero con el tiempo.",
+        "Evita productos perfumados y duchas vaginales, y consulta con un profesional si los productos internos te causan dolor de forma habitual."
+      ]
+    },
+    "fr": {
+      "title": "Protections menstruelles : trouver ce qui te convient",
+      "summary": "Il n’existe pas une seule bonne façon de gérer ses règles. Serviettes, tampons, coupes, disques ou culottes menstruelles : tu peux choisir ou combiner ce qui te semble le plus confortable et sûr.",
+      "sections": [
+        {
+          "heading": "Options externes : serviettes et culottes menstruelles",
+          "paragraphs": [
+            "Les serviettes se placent dans les sous-vêtements et absorbent le flux menstruel à l’extérieur du corps. Elles existent en version jetable ou lavable en tissu, dans de nombreuses longueurs et capacités d’absorption, avec ou sans ailettes. Comme rien n’est inséré, elles ne demandent aucune prise en main et offrent souvent un choix doux les jours sensibles, la nuit ou quand tu veux observer ton flux clairement.",
+            "Les culottes menstruelles ressemblent à des sous-vêtements ordinaires et se portent comme tels, avec des couches absorbantes et antifuites intégrées. Beaucoup de personnes les portent seules les jours légers à modérés, la nuit pour dormir tranquille, ou en renfort fiable avec un tampon, une coupe ou un disque. Les rincer à l’eau froide avant lavage aide à les garder propres et durables."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Options internes : tampons, coupes et disques",
+          "paragraphs": [
+            "Les tampons sont de petits cylindres de fibres absorbantes qu’on insère dans le vagin, avec les doigts ou un applicateur. Ils sont très pratiques pour nager, faire du sport ou les jours où tu préfères ne pas sentir d’humidité à l’extérieur. Choisis toujours la capacité d’absorption la plus faible qui suffit pour ton flux du jour.",
+            "Les coupes menstruelles sont des récipients souples en silicone ou en caoutchouc, en forme de cloche, qui se placent dans le vagin et recueillent le flux au lieu de l’absorber. Les disques menstruels se logent un peu plus haut, derrière l’os pubien, et peuvent même rester en place pendant un rapport avec pénétration pour certaines personnes. Coupes et disques contiennent davantage qu’un tampon classique, se portent jusqu’à 8 à 12 heures selon la marque, et réduisent les dépenses et les déchets sur la durée."
+          ],
+          "bullets": [
+            "Serviettes et culottes menstruelles : externes, faciles à adopter, idéales pour la nuit ou en renfort.",
+            "Tampons : internes, pratiques pour la natation et le mouvement, à usage unique.",
+            "Coupes et disques menstruels : internes, réutilisables ou jetables, grande capacité et plus écologiques.",
+            "Combiner plusieurs protections au cours d’un même cycle est totalement normal et souvent le plus confortable."
+          ]
+        },
+        {
+          "heading": "Les bases de sécurité et d’hygiène",
+          "paragraphs": [
+            "Utiliser toute protection menstruelle en sécurité commence par se laver soigneusement les mains avant et après le changement. Change de tampon toutes les 4 à 8 heures et ne le garde jamais plus de 8 heures. Laisser trop longtemps un tampon très absorbant augmente légèrement le risque de syndrome du choc toxique, souvent abrégé SCT, une infection bactérienne rare mais grave.",
+            "Les coupes et disques réutilisables doivent être vidés et rincés régulièrement, lavés avec un savon doux sans parfum, puis désinfectés dans l’eau bouillante ou à la vapeur entre deux cycles selon les consignes du fabricant. Évite les serviettes parfumées, les sprays intimes ou les douches vaginales, car les parfums peuvent irriter la peau sensible de la vulve et perturber l’équilibre naturel du vagin."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Choisir selon ton corps et ton budget",
+          "paragraphs": [
+            "Ce qui convient parfaitement à une autre personne peut te sembler inconfortable, et tes préférences peuvent évoluer selon le moment du cycle ou de ta vie. Les coupes et les disques demandent parfois deux ou trois cycles pour maîtriser le pliage et l’insertion, alors laisse-toi du temps si tu les essaies. Le choix de la taille dépend souvent de la hauteur du col de l’utérus, du tonus du périnée et du fait d’avoir déjà accouché ou non.",
+            "Le coût et l’accès comptent aussi. Les protections réutilisables comme les serviettes lavables, coupes et culottes menstruelles représentent un investissement de départ plus élevé mais durent des années. Les protections jetables peuvent être plus simples en voyage ou sans accès facile à une machine à laver. Des protections gratuites sont également de plus en plus proposées dans les écoles, universités, lieux de travail et centres de santé."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Écouter ton confort et les signes d’alerte",
+          "paragraphs": [
+            "Une protection interne bien placée ne doit pas faire mal. Si un tampon, une coupe ou un disque te semble douloureux, sec ou coincé, fais une pause, respire tranquillement et passe à une option externe jusqu’à te sentir à l’aise. Si tu ne retrouves pas la ficelle d’un tampon ou que tu ressens une gêne persistante, un professionnel de santé peut t’aider calmement et rapidement.",
+            "Consulte en urgence si tu développes brusquement une forte fièvre, des vomissements, de la diarrhée, des vertiges ou une éruption cutanée ressemblant à un coup de soleil en portant un tampon ou une protection interne, car ce sont des signes d’alerte du SCT. Pour une irritation courante, passer à des matières respirantes et sans parfum suffit souvent à régler le problème."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Il n’y a pas une seule meilleure protection : serviettes, tampons, coupes, disques et culottes menstruelles peuvent tous se combiner.",
+        "Change de tampon toutes les 4 à 8 heures avec la plus petite absorption nécessaire pour limiter le risque rare de syndrome du choc toxique.",
+        "Les coupes, disques, serviettes lavables et culottes menstruelles réduisent les déchets et font économiser sur la durée.",
+        "Évite les produits parfumés et les douches vaginales, et consulte si les protections internes te font régulièrement mal."
+      ]
+    },
+    "tr": {
+      "title": "Regl ürünleri: Sana uygun olanı bulmak",
+      "summary": "Regl dönemini yönetmenin tek bir doğru yolu yoktur. Ped ve tamponlardan regl kabına, disklere ve regl külotlarına kadar rahat ve güvende hissettiğin her seçeneği tek başına ya da birlikte kullanabilirsin.",
+      "sections": [
+        {
+          "heading": "Dıştan kullanılan seçenekler: Pedler ve regl külotları",
+          "paragraphs": [
+            "Pedler iç çamaşırının içine yerleştirilir ve regl sıvısını vücut dışında emer. Tek kullanımlık ve yıkanabilir bez çeşitleri vardır; kanatlı veya kanatsız, farklı uzunluk ve emicilik seviyelerinde bulunurlar. Vücut içine herhangi bir şey yerleştirilmediği için alışma süreci gerektirmezler; hassas günlerde, gece boyunca ya da akışını net biçimde görmek istediğinde nazik bir tercihtir.",
+            "Regl külotları normal iç çamaşırı gibi görünür ve hissettirir, ancak içinde emici ve sızdırmaz katmanlar bulunur. Birçok kişi bunları hafif ve orta günlerde tek başına, geceleri ekstra rahatlık için ya da tampon, kap veya diskin yanında güvenilir bir destek olarak giyer. Yıkamadan önce soğuk suyla durulamak hem ferah hem de uzun ömürlü kalmalarını sağlar."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "İçten kullanılan seçenekler: Tamponlar, kaplar ve diskler",
+          "paragraphs": [
+            "Tamponlar, parmaklarınla veya bir aplikatörle vajina içine yerleştirilen küçük emici lif rulolarıdır. Yüzme, spor ve dışarıda ıslaklık hissetmek istemediğin günler için çok uygundur. Her zaman o günkü akışını karşılayacak en düşük emicilik seviyesini seç.",
+            "Regl kapları, vajina kanalında duran ve sıvıyı emmek yerine toplayan esnek, çan biçimli silikon ya da kauçuk kaplardır. Regl diskleri ise daha yukarıda, kasık kemiğinin arkasına yerleşir ve bazı kişiler için penetratif seks sırasında bile yerinde kalabilir. Hem kaplar hem diskler standart bir tampondan daha fazla sıvı tutar, markasına göre 8 ila 12 saate kadar kalabilir ve zamanla hem bütçeden hem atıktan tasarruf sağlar."
+          ],
+          "bullets": [
+            "Pedler ve regl külotları: dıştan kullanılır, başlaması kolaydır, gece veya yedek koruma için harikadır.",
+            "Tamponlar: içten kullanılır, yüzme ve hareket için pratiktir, tek kullanımlıktır.",
+            "Regl kapları ve diskleri: içten kullanılır, yeniden kullanılabilir veya tek kullanımlık çeşitleri vardır, yüksek kapasiteli ve çevre dostudur.",
+            "Tek bir regl boyunca farklı ürünleri bir arada kullanmak tamamen normaldir ve çoğu zaman en rahat yöntemdir."
+          ]
+        },
+        {
+          "heading": "Güvenlik ve hijyen temelleri",
+          "paragraphs": [
+            "Herhangi bir regl ürününü güvenle kullanmak, değiştirmeden önce ve sonra ellerini temizce yıkamakla başlar. Tamponları her 4 ila 8 saatte bir değiştir ve hiçbir zaman 8 saatten uzun süre içeride bırakma. Yüksek emicilikli tamponları çok uzun süre bırakmak, nadir ama ciddi bir bakteriyel enfeksiyon olan toksik şok sendromu (TSS) riskini hafifçe artırır.",
+            "Yeniden kullanılabilir kap ve diskleri düzenli olarak boşaltıp durulamalı, kokusuz hafif bir sabunla yıkamalı ve döngüler arasında üretici talimatlarına göre kaynatarak veya buharla sterilize etmelisin. Kokulu pedlerden, spreylerden veya vajinal duşlardan uzak dur; çünkü parfümler hassas vulva cildini tahriş edebilir ve vajinanın doğal dengesini bozabilir."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Bedenine ve bütçene göre seçim yapmak",
+          "paragraphs": [
+            "Bir arkadaşın için harika olan bir ürün sende rahatsız hissettirebilir ve tercihlerin döngün boyunca ya da hayatının farklı dönemlerinde değişebilir. Kap ve diskleri katlayıp yerleştirmeye alışmak iki üç döngü sürebilir, bu yüzden denemek istersen kendine biraz sabır tanı. Doğru boyutu seçmek çoğu zaman rahim ağzı yüksekliğine, pelvik taban gücüne ve doğum yapıp yapmadığına bağlıdır.",
+            "Maliyet ve erişilebilirlik de önemlidir. Bez ped, kap ve regl külotu gibi yeniden kullanılabilir ürünler başlangıçta daha pahalıdır ama yıllarca dayanır. Tek kullanımlık ürünler ise seyahat ederken veya çamaşır yıkama imkânı kısıtlıyken daha pratik olabilir. Ayrıca okullarda, üniversitelerde, iş yerlerinde ve toplum kliniklerinde ücretsiz regl ürünlerine erişim de giderek yaygınlaşıyor."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Rahatlığını ve uyarı işaretlerini dinlemek",
+          "paragraphs": [
+            "Doğru yerleştirilmiş bir iç ürün ağrı yapmamalıdır. Bir tampon, kap veya disk acıtıyor, kuruluk yapıyor ya da sıkışmış gibi hissettiriyorsa dur, derin bir nefes al ve kendini rahat hissedene kadar dıştan kullanılan bir seçeneğe geç. Bir tamponun ipini bulamıyorsan veya geçmeyen bir rahatsızlık hissediyorsan bir sağlık uzmanı sakin ve hızlı biçimde yardımcı olabilir.",
+            "Tampon ya da içten kullanılan bir ürün kullanırken aniden yüksek ateş, kusma, ishal, baş dönmesi veya güneş yanığına benzer bir döküntü gelişirse acil tıbbi yardım al; bunlar TSS uyarı işaretleridir. Günlük basit tahrişlerde ise kokusuz ve nefes alan malzemelere geçmek sorunu çoğu zaman çözer."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Tek bir en iyi regl ürünü yoktur; ped, tampon, kap, disk ve regl külotları dilediğin gibi bir arada kullanılabilir.",
+        "Nadir görülen toksik şok sendromu riskini azaltmak için tamponları 4 ila 8 saatte bir değiştir ve ihtiyacın olan en düşük emiciliği kullan.",
+        "Yeniden kullanılabilir kaplar, diskler, bez pedler ve regl külotları zamanla atığı azaltır ve para tasarrufu sağlar.",
+        "Kokulu ürünlerden ve vajinal duşlardan kaçın; iç ürünler düzenli olarak ağrı yapıyorsa bir sağlık uzmanına danış."
+      ]
+    },
+    "ru": {
+      "title": "Средства гигиены при менструации: как выбрать свои",
+      "summary": "Не существует единственно правильного способа справляться с менструацией. Ты можешь выбирать и сочетать прокладки, тампоны, менструальные чаши, диски и менструальное бельё так, как удобно и безопасно именно тебе.",
+      "sections": [
+        {
+          "heading": "Наружные варианты: прокладки и менструальное бельё",
+          "paragraphs": [
+            "Прокладки крепятся внутри нижнего белья и впитывают менструальную жидкость снаружи тела. Они бывают одноразовыми и многоразовыми тканевыми, разной длины и степени впитываемости, с крылышками и без. Поскольку ничего не нужно вводить внутрь, к прокладкам не требуется привыкать. Это часто самый бережный выбор для чувствительных дней, на ночь или когда хочется наглядно видеть объём выделений.",
+            "Менструальное бельё выглядит и ощущается как обычные трусы, но внутри вшиты впитывающие и защищающие от протеканий слои. Многие носят его самостоятельно в скудные и умеренные дни, на ночь для большего комфорта или как надёжную подстраховку к тампону, чаше или диску. Промывание в холодной воде перед стиркой помогает сохранить его свежим и долговечным."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Внутренние варианты: тампоны, чаши и диски",
+          "paragraphs": [
+            "Тампоны делают в виде небольших валиков из впитывающего волокна, которые вводят во влагалище пальцами или с помощью аппликатора. Они удобны для плавания, спорта и дней, когда не хочется ощущать влажность снаружи. Всегда выбирай минимальную впитываемость, которой хватает для твоих выделений в конкретный день.",
+            "Менструальные чаши выглядят как гибкие колпачки из медицинского силикона или резины, которые располагаются во влагалище и собирают жидкость, а не впитывают её. Менструальные диски сидят выше, за лобковой костью, и у некоторых людей могут оставаться на месте даже во время проникающего секса. И чаши, и диски вмещают больше стандартного тампона, могут находиться внутри до 8, а у некоторых марок до 12 часов, и со временем экономят деньги и сокращают количество отходов."
+          ],
+          "bullets": [
+            "Прокладки и менструальное бельё: наружные, просты с первого раза, отлично подходят на ночь или для подстраховки.",
+            "Тампоны: внутренние, удобны для плавания и движения, одноразовые.",
+            "Менструальные чаши и диски: внутренние, многоразовые или одноразовые, вместительные и экологичные.",
+            "Комбинировать разные средства в течение одних месячных совершенно нормально и часто удобнее всего."
+          ]
+        },
+        {
+          "heading": "Основы безопасности и гигиены",
+          "paragraphs": [
+            "Безопасное использование любых средств при менструации начинается с чистых рук до и после смены. Тампоны нужно менять с интервалом от 4 до 8 часов и никогда не оставлять внутри дольше 8 часов. Слишком долгое ношение тампонов высокой впитываемости немного повышает риск синдрома токсического шока (СТШ). Это редкая, но серьёзная бактериальная инфекция.",
+            "Многоразовые чаши и диски нужно регулярно опорожнять и промывать водой, мыть мягким мылом без отдушек и дезинфицировать кипячением или паром между циклами по инструкции производителя. Старайся избегать ароматизированных прокладок, интимных спреев и спринцеваний: отдушки могут раздражать чувствительную кожу вульвы и нарушать естественную микрофлору влагалища."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Выбор под особенности тела и бюджет",
+          "paragraphs": [
+            "То, что идеально подходит подруге, может оказаться неудобным для тебя, и твои предпочтения могут меняться в течение цикла или на разных этапах жизни. Чтобы освоить складывание и введение чаши или диска, часто требуется два-три цикла, поэтому дай себе время и терпение. Выбор размера обычно зависит от высоты шейки матки, тонуса мышц тазового дна и того, были ли у тебя роды.",
+            "Цена и доступность тоже имеют значение. Многоразовые средства, такие как тканевые прокладки, чаши и менструальное бельё, требуют больших вложений вначале, но служат годами. Одноразовые средства могут быть удобнее в поездках или когда нет доступа к стирке. Кроме того, бесплатные средства гигиены всё чаще доступны в школах, университетах, на рабочих местах и в общественных клиниках."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Прислушивайся к комфорту и тревожным сигналам",
+          "paragraphs": [
+            "Правильно установленное внутреннее средство не должно причинять боль. Если тампон, чаша или диск вызывают боль, сухость или ощущение, что они застряли, остановись, спокойно вдохни и переключись на наружное средство, пока не почувствуешь комфорт. Если ты не можешь найти ниточку тампона или дискомфорт не проходит, врач поможет спокойно и быстро.",
+            "Немедленно обратись за неотложной медицинской помощью, если при использовании тампона или другого внутреннего средства внезапно поднялась высокая температура, появились рвота, диарея, головокружение или сыпь, похожая на солнечный ожог. Это тревожные признаки СТШ. При обычном раздражении кожи часто достаточно перейти на дышащие материалы без отдушек."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Универсально лучшего средства нет: прокладки, тампоны, чаши, диски и менструальное бельё можно свободно сочетать.",
+        "Меняй тампоны с интервалом от 4 до 8 часов и выбирай минимальную нужную впитываемость, чтобы снизить редкий риск синдрома токсического шока.",
+        "Многоразовые чаши, диски, тканевые прокладки и менструальное бельё уменьшают количество отходов и экономят бюджет со временем.",
+        "Откажись от ароматизированных средств и спринцеваний и обратись к врачу, если внутренние средства постоянно вызывают боль."
+      ]
+    }
+  }
+}

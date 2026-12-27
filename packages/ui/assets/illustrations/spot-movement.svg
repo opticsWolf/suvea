@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path fill="var(--il-bg-1)" d="M22 86C16 44 56 12 104 14C154 16 188 48 184 90C180 130 144 150 98 148C52 146 26 126 22 86Z"/><circle cx="150" cy="42" r="17" fill="var(--il-sun)"/>
+  <g transform="translate(28 142) rotate(-18) scale(0.6)"><path fill="var(--il-c)" d="M0 0C-30-18-34-62-6-100C22-78 28-30 0 0Z"/><path fill="var(--il-c-s)" d="M0 0C-2-34-10-70-6-100C22-78 28-30 0 0Z"/></g>
+  <path fill="var(--il-a)" d="M54 62H160Q166 62 166 68V90Q166 96 160 96H54Q48 96 48 90V68Q48 62 54 62Z"/>
+  <path fill="var(--il-a-s)" d="M66 62H166V72H66Z" opacity="0"/>
+  <circle cx="62" cy="79" r="21" fill="var(--il-a-s)"/>
+  <circle cx="62" cy="79" r="15" fill="var(--il-a)"/>
+  <circle cx="62" cy="79" r="9" fill="var(--il-a-s)"/>
+  <circle cx="62" cy="79" r="4" fill="var(--il-a)"/>
+  <path stroke="var(--il-red-l)" stroke-width="7" d="M100 62V96M138 62V96"/>
+  <g transform="translate(118 122)"><path fill="var(--il-c)" d="M-44-18C-36-14-28-16-22-24C-12-18-2-12 14-8C34-6 44 0 44 12H-46C-48 2-48-8-44-18Z"/><path fill="var(--il-c-s)" d="M14-8C34-6 44 0 44 12H18C22 4 20-2 14-8Z"/><path fill="var(--il-sun)" d="M-47 10H45Q48 20 40 20H-42Q-49 20-47 10Z"/><path stroke="var(--il-sun)" stroke-width="3.6" d="M-14-12L-6-18M-4-7L4-13M6-4L13-9"/></g>
+</svg>

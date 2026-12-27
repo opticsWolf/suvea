@@ -1,0 +1,434 @@
+{
+  "id": "a03-normal-cycle",
+  "section": "menstruation",
+  "icon": "arrows-exchange",
+  "triggers": [
+    "calendar"
+  ],
+  "disclaimer": "health_facts",
+  "sources": [
+    "who",
+    "acog",
+    "nhs"
+  ],
+  "art": "scene-normal-cycle",
+  "section_art": [
+    "spot-beads",
+    "spot-suitcase",
+    "spot-flowers",
+    "spot-journal",
+    "spot-stethoscope"
+  ],
+  "color": "p",
+  "locales": {
+    "en": {
+      "title": "What is a normal cycle?",
+      "summary": "A normal menstrual cycle is a wide range rather than one exact number. Anything from 21 to 35 days is typical for adults, and small month-to-month shifts are completely human.",
+      "sections": [
+        {
+          "heading": "Normal is a range, not 28 days",
+          "paragraphs": [
+            "Many people grow up hearing that a normal cycle is 28 days, which can make a 24-day or 33-day cycle feel wrong. In reality, 28 is only a population average, not a rule your body has to follow. For adults, a typical menstrual cycle runs anywhere from 21 to 35 days, counted from Day 1 of one period to Day 1 of the next.",
+            "For teens and people in the first few years after their first period, cycles are often wider still, sometimes ranging from 21 to 45 days while hormone rhythms mature. Comparing your calendar to a friend's rarely helps because your body has its own baseline."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Why cycles shift from month to month",
+          "paragraphs": [
+            "Even people with steady cycles rarely have the exact same length every single month. A variation of a few days, such as 27 days one month and 31 the next, is completely normal. Your reproductive hormones are closely linked to the parts of your brain that respond to everyday life.",
+            "Because ovulation is sensitive to changes in your environment and routine, the first half of your cycle can easily pause or speed up for a few days when life gets busy. Your body is not broken when that happens; it is adapting."
+          ],
+          "bullets": [
+            "Emotional stress, exams, grief, or major life transitions.",
+            "Illness, fever, or recovering from an infection.",
+            "Travel across time zones, shift work, or disrupted sleep.",
+            "Sudden changes in exercise load, nutrition, or body weight."
+          ]
+        },
+        {
+          "heading": "Other parts of a healthy baseline",
+          "paragraphs": [
+            "Cycle length is only one piece of the picture. Most typical periods last 3 to 8 days, with flow that feels manageable using your preferred products. Mild cramping, temporary fatigue, or gentle mood dips before bleeding are also common parts of a typical cycle.",
+            "If you use hormonal contraception such as the pill, patch, ring, implant, or hormonal IUD, your bleeding pattern follows the method rather than an unmedicated cycle. Withdrawal bleeds or lighter, absent bleeding on those methods are expected and different from a spontaneous period."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Learning your own pattern",
+          "paragraphs": [
+            "The best way to know what is normal for you is to track several cycles in a row without judging them. After three to six cycles, you will usually see your own typical range, your usual bleed length, and the recurring symptoms that show up before your period arrives.",
+            "Having that personal baseline makes it much easier to spot a real change later on. Instead of guessing whether last month was late, you can look back at calm, concrete dates."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "When to talk with a doctor or midwife",
+          "paragraphs": [
+            "An occasional odd cycle is usually nothing to worry about, especially if you have been sick or stressed. However, it is worth checking in with a doctor or midwife if your cycles are consistently shorter than 21 days or longer than 35 days, if the length swings dramatically every month, or if your period stops for three months when you are not pregnant.",
+            "Bring your tracked dates with you to the appointment. Remember that this article offers general information and not a personal diagnosis, and getting checked is always a good idea if something feels off for you."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "A typical adult cycle is anywhere from 21 to 35 days; 28 days is only an average, not a target.",
+        "Shifting by a few days from month to month is normal and often tied to stress, sleep, travel, or illness.",
+        "Avoid comparing your cycle to someone else's; tracking 3 to 6 cycles reveals your own normal baseline.",
+        "Cycles that stay outside 21 to 35 days or suddenly change a lot are worth discussing with a doctor or midwife."
+      ],
+      "daily": [
+        { "section": 0, "text": "28 days is only a population average, not a rule. Typical adult cycles run anywhere from 21 to 35 days, and teen cycles often 21 to 45." },
+        { "section": 1, "text": "It is normal for your cycle to shift by a few days, such as 27 days one month and 31 the next. Travel, illness, exams, or poor sleep easily nudge it." },
+        { "section": 3, "text": "Logging three to six cycles in a row usually reveals your own baseline, making it much easier to tell normal shifts from a real change." }
+      ]
+    },
+    "de": {
+      "title": "Was ist ein normaler Zyklus?",
+      "summary": "Ein normaler Menstruationszyklus ist eine breite Spanne und keine einzelne Zahl. Bei Erwachsenen sind 21 bis 35 Tage typisch, und kleine Schwankungen von Monat zu Monat sind völlig menschlich.",
+      "sections": [
+        {
+          "heading": "Normal ist eine Spanne, nicht genau 28 Tage",
+          "paragraphs": [
+            "Viele Menschen hören schon früh, ein normaler Zyklus dauere 28 Tage. Dadurch wirkt ein 24-Tage- oder 33-Tage-Zyklus schnell falsch. Tatsächlich sind 28 Tage nur ein rechnerischer Durchschnitt und keine Vorgabe für deinen Körper. Bei Erwachsenen liegt ein typischer Zyklus zwischen 21 und 35 Tagen, gezählt von Tag 1 einer Periode bis zu Tag 1 der nächsten.",
+            "Bei Jugendlichen und in den ersten Jahren nach der allerersten Periode ist die Spanne oft noch größer, manchmal zwischen 21 und 45 Tagen, weil sich der Hormonrhythmus erst einspielt. Deinen Kalender mit dem von Freundinnen oder Freunden zu vergleichen hilft selten, weil jeder Körper seinen eigenen Takt hat."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Warum Zyklen von Monat zu Monat schwanken",
+          "paragraphs": [
+            "Selbst Menschen mit sehr gleichmäßigen Zyklen haben selten jeden Monat exakt dieselbe Tageszahl. Eine Abweichung von einigen Tagen, etwa 27 Tage in einem Monat und 31 im nächsten, ist vollkommen normal. Deine Zyklushormone hängen eng mit den Bereichen im Gehirn zusammen, die auf deinen Alltag reagieren.",
+            "Da der Eisprung sensibel auf Veränderungen reagiert, kann sich die erste Zyklushälfte leicht um ein paar Tage verzögern oder verkürzen, wenn viel los ist. Dein Körper funktioniert dann nicht fehlerhaft, sondern passt sich an deine Lebenssituation an."
+          ],
+          "bullets": [
+            "Emotionaler Stress, Prüfungen, Trauer oder große Veränderungen im Alltag.",
+            "Krankheit, Fieber oder die Erholung nach einem Infekt.",
+            "Reisen über Zeitzonen, Schichtarbeit oder gestörter Schlaf.",
+            "Plötzliche Veränderungen bei Sportpensum, Ernährung oder Körpergewicht."
+          ]
+        },
+        {
+          "heading": "Was noch zu einem typischen Zyklus gehört",
+          "paragraphs": [
+            "Die Zykluslänge ist nur ein Teil des Gesamtbildes. Typische Perioden dauern meist 3 bis 8 Tage, mit einer Blutungsstärke, die sich mit deinen bevorzugten Produkten gut handhaben lässt. Leichte Krämpfe, vorübergehende Müdigkeit oder eine etwas dünnere Haut kurz vor der Blutung gehören für viele ebenfalls dazu.",
+            "Wenn du hormonell verhütest, etwa mit Pille, Pflaster, Ring, Implantat oder Hormonspirale, folgt dein Blutungsmuster der jeweiligen Methode und nicht einem natürlichen Zyklus. Abbruchblutungen oder sehr leichte bis ausbleibende Blutungen sind dabei zu erwarten und etwas anderes als eine spontane Periode."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Dein eigenes Muster kennenlernen",
+          "paragraphs": [
+            "Am besten findest du heraus, was für dich normal ist, indem du mehrere Zyklen hintereinander beobachtest, ohne sie zu bewerten. Nach drei bis sechs Zyklen erkennst du meist deine typische Spanne, deine gewohnte Blutungsdauer und wiederkehrende Anzeichen vor der Periode.",
+            "Diese persönliche Basis macht es später viel leichter, echte Veränderungen zu bemerken. Statt zu raten, ob der letzte Monat zu spät war, hast du ruhige, verlässliche Daten vor dir."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Wann ein Gespräch mit Ärztin, Arzt oder Hebamme hilft",
+          "paragraphs": [
+            "Ein einzelner ungewöhnlicher Zyklus ist meist harmlos, besonders nach Stress oder Krankheit. Sinnvoll ist eine Abklärung, wenn deine Zyklen dauerhaft kürzer als 21 Tage oder länger als 35 Tage sind, die Länge jeden Monat extrem schwankt oder deine Periode ohne Schwangerschaft drei Monate lang ausbleibt.",
+            "Nimm deine Zyklusdaten ruhig mit zum Termin. Diese Informationen bieten allgemeine Orientierung und ersetzen keine persönliche Diagnose. Wenn dir etwas komisch vorkommt, darfst du es immer abklären lassen."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Ein typischer Zyklus bei Erwachsenen dauert 21 bis 35 Tage; 28 Tage sind nur ein Mittelwert, kein Ziel.",
+        "Schwankungen von einigen Tagen pro Monat sind normal und hängen oft mit Stress, Schlaf, Reisen oder Krankheit zusammen.",
+        "Vergleiche deinen Zyklus nicht mit anderen; nach 3 bis 6 getrackten Zyklen kennst du dein eigenes Muster.",
+        "Zyklen, die dauerhaft außerhalb von 21 bis 35 Tagen liegen oder sich plötzlich stark verändern, solltest du ärztlich besprechen."
+      ],
+      "daily": [
+        { "section": 0, "text": "28 Tage sind nur ein Durchschnitt, keine Pflicht. Bei Erwachsenen sind 21 bis 35 Tage typisch, in den ersten Jahren nach der ersten Periode oft 21 bis 45." },
+        { "section": 1, "text": "Schwankungen von ein paar Tagen im Monat, etwa 27 und dann 31 Tage, sind ganz normal. Reisen, Infekte, Prüfungen oder wenig Schlaf wirken leicht mit." },
+        { "section": 3, "text": "Nach drei bis sechs eingetragenen Zyklen kennst du meist deinen eigenen Grundrhythmus und erkennst echte Veränderungen viel entspannter." }
+      ]
+    },
+    "it": {
+      "title": "Cos'è un ciclo normale?",
+      "summary": "Un ciclo mestruale normale è un intervallo ampio e non un singolo numero esatto. Per chi è adulto è tipica qualsiasi durata tra 21 e 35 giorni, e piccoli spostamenti di mese in mese sono del tutto naturali.",
+      "sections": [
+        {
+          "heading": "Normale è un intervallo, non 28 giorni",
+          "paragraphs": [
+            "Molte persone crescono sentendo dire che un ciclo normale dura 28 giorni, e così un ciclo di 24 o 33 giorni può sembrare sbagliato. In realtà, 28 è solo una media statistica, non una regola che il tuo corpo debba seguire. Negli adulti un ciclo mestruale tipico dura dai 21 ai 35 giorni, contati dal Giorno 1 di una mestruazione al Giorno 1 di quella successiva.",
+            "Negli adolescenti e nei primi anni dopo le prime mestruazioni l'intervallo è spesso ancora più ampio, a volte tra 21 e 45 giorni, mentre i ritmi ormonali maturano. Confrontare il tuo calendario con quello di un'amica raramente aiuta, perché ogni corpo ha la propria base naturale."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Perché i cicli cambiano di mese in mese",
+          "paragraphs": [
+            "Anche chi ha cicli molto regolari raramente ha esattamente la stessa lunghezza ogni singolo mese. Una variazione di qualche giorno, come 27 giorni un mese e 31 quello successivo, è completamente normale. I tuoi ormoni riproduttivi sono strettamente collegati alle aree del cervello che reagiscono alla vita di tutti i giorni.",
+            "Poiché l'ovulazione è sensibile ai cambiamenti dell'ambiente e della routine, la prima metà del ciclo può facilmente rallentare o accelerare di qualche giorno quando la vita si fa intensa. Quando succede, il tuo corpo non è rotto: si sta semplicemente adattando."
+          ],
+          "bullets": [
+            "Stress emotivo, esami, lutti o grandi cambiamenti di vita.",
+            "Malattie, febbre o il recupero dopo un'infezione.",
+            "Viaggi tra fusi orari diversi, lavoro su turni o sonno disturbato.",
+            "Cambiamenti improvvisi nell'intensità dell'allenamento, nell'alimentazione o nel peso corporeo."
+          ]
+        },
+        {
+          "heading": "Altri aspetti di un ritmo sano",
+          "paragraphs": [
+            "La durata del ciclo è solo un tassello del quadro. La maggior parte delle mestruazioni dura dai 3 agli 8 giorni, con un flusso gestibile usando i prodotti che preferisci. Anche crampi lievi, stanchezza temporanea o lievi cali d'umore prima del flusso sono parti comuni di un ciclo tipico.",
+            "Se usi contraccezione ormonale come pillola, cerotto, anello, impianto o spirale ormonale, il tuo andamento di sanguinamento segue il metodo usato e non un ciclo spontaneo. Le emorragie da sospensione o flussi molto leggeri o assenti con questi metodi sono attesi e diversi da una mestruazione naturale."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Imparare a conoscere il tuo schema",
+          "paragraphs": [
+            "Il modo migliore per scoprire cosa è normale per te è seguire diversi cicli di fila senza giudicarli. Dopo tre-sei cicli riuscirai di solito a vedere il tuo intervallo tipico, la durata abituale del flusso e i sintomi ricorrenti che si presentano prima delle mestruazioni.",
+            "Avere questo riferimento personale rende molto più semplice accorgersi in futuro di un vero cambiamento. Invece di tirare a indovinare se il mese scorso era in ritardo, puoi consultare date chiare e concrete."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Quando parlare con un medico o un'ostetrica",
+          "paragraphs": [
+            "Un singolo ciclo insolito di solito non è motivo di preoccupazione, soprattutto se hai avuto stress o una malattia. Vale però la pena confrontarsi con un medico o un'ostetrica se i tuoi cicli sono costantemente più brevi di 21 giorni o più lunghi di 35, se la durata oscilla drasticamente ogni mese o se le mestruazioni si interrompono per tre mesi senza una gravidanza.",
+            "Porta con te le date che hai registrato all'appuntamento. Ricorda che questo articolo offre informazioni generali e non una diagnosi personale, e fare un controllo è sempre una buona idea se qualcosa non ti convince."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Un ciclo adulto tipico dura tra 21 e 35 giorni; 28 giorni è solo una media, non un obiettivo.",
+        "Spostarsi di qualche giorno da un mese all'altro è normale e spesso legato a stress, sonno, viaggi o malattie.",
+        "Evita di confrontare il tuo ciclo con quello di altre persone; seguire da 3 a 6 cicli rivela la tua normalità personale.",
+        "Cicli stabilmente fuori dall'intervallo da 21 a 35 giorni o cambi improvvisi meritano un confronto con un medico o un'ostetrica."
+      ]
+    },
+    "es": {
+      "title": "¿Qué es un ciclo normal?",
+      "summary": "Un ciclo menstrual normal es un rango amplio y no un número exacto. Cualquier duración entre 21 y 35 días es típica en personas adultas, y los pequeños cambios de un mes a otro son completamente humanos.",
+      "sections": [
+        {
+          "heading": "Lo normal es un rango, no 28 días",
+          "paragraphs": [
+            "Muchas personas crecen escuchando que un ciclo normal dura 28 días, lo que puede hacer que un ciclo de 24 o de 33 días parezca incorrecto. En realidad, 28 es solo un promedio poblacional, no una regla que tu cuerpo deba cumplir. En personas adultas, un ciclo menstrual típico dura entre 21 y 35 días, contados desde el Día 1 de un periodo hasta el Día 1 del siguiente.",
+            "En adolescentes y personas en los primeros años tras su primera menstruación, el rango suele ser todavía más amplio, a veces de 21 a 45 días mientras maduran los ritmos hormonales. Comparar tu calendario con el de una amistad rara vez ayuda porque tu cuerpo tiene su propia línea de base."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Por qué los ciclos cambian de un mes a otro",
+          "paragraphs": [
+            "Incluso las personas con ciclos muy estables rara vez tienen exactamente la misma duración todos los meses. Una variación de unos pocos días, como 27 días un mes y 31 al siguiente, es completamente normal. Tus hormonas reproductivas están estrechamente conectadas con las áreas del cerebro que responden a la vida cotidiana.",
+            "Como la ovulación es sensible a los cambios en tu entorno y tu rutina, la primera mitad de tu ciclo puede pausarse o acelerarse fácilmente unos días cuando la vida se vuelve intensa. Tu cuerpo no está roto cuando eso ocurre; se está adaptando."
+          ],
+          "bullets": [
+            "Estrés emocional, exámenes, duelos o grandes cambios de vida.",
+            "Enfermedad, fiebre o recuperación de una infección.",
+            "Viajes con cambio de huso horario, trabajo por turnos o sueño alterado.",
+            "Cambios repentinos en el nivel de ejercicio, la alimentación o el peso corporal."
+          ]
+        },
+        {
+          "heading": "Otras partes de una base saludable",
+          "paragraphs": [
+            "La duración del ciclo es solo una parte del panorama. La mayoría de los periodos típicos duran entre 3 y 8 días, con un flujo que resulta manejable usando tus productos preferidos. Los cólicos leves, el cansancio temporal o bajones suaves de ánimo antes del sangrado también forman parte habitual de un ciclo típico.",
+            "Si utilizas anticoncepción hormonal como la píldora, el parche, el anillo, el implante o el DIU hormonal, tu patrón de sangrado sigue al método y no a un ciclo sin medicación. Los sangrados por deprivación o los sangrados más ligeros o ausentes con estos métodos son esperables y distintos de un periodo espontáneo."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Conocer tu propio patrón",
+          "paragraphs": [
+            "La mejor manera de saber qué es normal para ti es registrar varios ciclos seguidos sin juzgarlos. Después de tres a seis ciclos, normalmente verás tu propio rango habitual, tu duración de sangrado usual y los síntomas recurrentes que aparecen antes de que llegue tu periodo.",
+            "Contar con esa referencia personal hace mucho más fácil detectar un cambio real más adelante. En lugar de adivinar si el mes pasado se retrasó, puedes mirar fechas concretas y con tranquilidad."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Cuándo hablar con un profesional médico o una matrona",
+          "paragraphs": [
+            "Un ciclo inusual de vez en cuando no suele ser motivo de preocupación, sobre todo si has pasado por una enfermedad o estrés. Sin embargo, vale la pena consultar con un profesional médico o una matrona si tus ciclos son constantemente más cortos de 21 días o más largos de 35 días, si la duración cambia drásticamente cada mes o si tu periodo se detiene durante tres meses sin que haya embarazo.",
+            "Lleva tus fechas registradas a la consulta. Recuerda que este artículo ofrece información general y no un diagnóstico personal, y hacerse una revisión es siempre una buena idea si sientes que algo no encaja contigo."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Un ciclo típico en personas adultas dura entre 21 y 35 días; 28 días es solo un promedio, no una meta.",
+        "Variar unos días de un mes a otro es normal y suele relacionarse con el estrés, el sueño, los viajes o las enfermedades.",
+        "Evita comparar tu ciclo con el de otras personas; registrar de 3 a 6 ciclos revela tu propia normalidad.",
+        "Los ciclos que se mantienen fuera de 21 a 35 días o cambian mucho de repente merecen consultarse con un profesional médico o una matrona."
+      ]
+    },
+    "fr": {
+      "title": "Qu’est-ce qu’un cycle normal ?",
+      "summary": "Un cycle menstruel normal correspond à une large fourchette plutôt qu’à un chiffre unique. Entre 21 et 35 jours, c’est tout à fait typique chez les adultes, et de petits décalages d’un mois à l’autre sont parfaitement humains.",
+      "sections": [
+        {
+          "heading": "La norme est une fourchette, pas 28 jours",
+          "paragraphs": [
+            "Beaucoup de personnes grandissent en entendant qu’un cycle normal dure 28 jours, ce qui peut vite faire paraître un cycle de 24 ou de 33 jours anormal. En réalité, 28 n’est qu’une moyenne statistique, pas une règle que ton corps doit suivre. Chez les adultes, un cycle menstruel typique s’étend de 21 à 35 jours, comptés du jour 1 d’un épisode de règles au jour 1 du suivant.",
+            "À l’adolescence et durant les premières années suivant les premières règles, la fourchette est souvent encore plus large, parfois entre 21 et 45 jours, le temps que le rythme hormonal arrive à maturité. Comparer ton calendrier à celui d’un proche aide rarement, car chaque corps a son propre point de référence."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Pourquoi les cycles varient d’un mois à l’autre",
+          "paragraphs": [
+            "Même chez les personnes aux cycles réguliers, il est rare d’avoir exactement le même nombre de jours tous les mois. Un écart de quelques jours, comme 27 jours un mois et 31 le suivant, est tout à fait normal. Tes hormones reproductives sont étroitement liées aux zones du cerveau qui réagissent à la vie quotidienne.",
+            "Comme l’ovulation est sensible aux changements d’environnement et de rythme, la première moitié du cycle peut facilement ralentir ou accélérer de quelques jours lorsque le quotidien s’emballe. Quand cela arrive, ton corps n’est pas déréglé : il s’adapte."
+          ],
+          "bullets": [
+            "Le stress émotionnel, les examens, un deuil ou de grands changements de vie.",
+            "Une maladie, de la fièvre ou la récupération après une infection.",
+            "Les voyages avec décalage horaire, le travail posté ou un sommeil perturbé.",
+            "Des changements brusques d’activité physique, d’alimentation ou de poids."
+          ]
+        },
+        {
+          "heading": "Les autres repères d’un cycle en bonne santé",
+          "paragraphs": [
+            "La durée du cycle n’est qu’une pièce du puzzle. La plupart des règles typiques durent entre 3 et 8 jours, avec un flux gérable grâce aux protections que tu préfères. De légères crampes, une fatigue passagère ou une petite baisse de moral avant les saignements font aussi souvent partie d’un cycle ordinaire.",
+            "Si tu utilises une contraception hormonale comme la pilule, le patch, l’anneau, l’implant ou le stérilet hormonal, ton schéma de saignements dépend de la méthode plutôt que d’un cycle spontané. Des saignements de privation, ou des règles plus légères voire absentes, sont attendus avec ces méthodes et différents de règles naturelles."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Apprendre à connaître ton propre rythme",
+          "paragraphs": [
+            "La meilleure façon de savoir ce qui est normal pour toi consiste à suivre plusieurs cycles d’affilée sans les juger. Après trois à six cycles, tu verras généralement apparaître ta fourchette habituelle, la durée ordinaire de tes saignements et les symptômes récurrents qui annoncent tes règles.",
+            "Disposer de cette base personnelle rend beaucoup plus simple le fait de repérer un vrai changement par la suite. Plutôt que de te demander si le mois dernier avait du retard, tu peux consulter des dates claires et rassurantes."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Quand en parler à un médecin ou une sage-femme",
+          "paragraphs": [
+            "Un cycle inhabituel de temps en temps n’a généralement rien d’inquiétant, surtout après une maladie ou une période de stress. En revanche, il vaut la peine de consulter un médecin ou une sage-femme si tes cycles sont régulièrement inférieurs à 21 jours ou supérieurs à 35 jours, si leur durée fait de grands écarts chaque mois, ou si tes règles s’arrêtent pendant trois mois sans grossesse.",
+            "Apporte tes dates notées au rendez-vous. Garde à l’esprit que cet article propose des informations générales et non un diagnostic personnel, et qu’il est toujours légitime de vérifier lorsque quelque chose te semble inhabituel."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Un cycle adulte typique dure entre 21 et 35 jours ; 28 jours est seulement une moyenne, pas un objectif.",
+        "Un décalage de quelques jours d’un mois à l’autre est normal et souvent lié au stress, au sommeil, aux voyages ou à une maladie.",
+        "Évite de comparer ton cycle à celui d’une autre personne ; suivre 3 à 6 cycles révèle ta propre norme.",
+        "Des cycles durablement hors de la fourchette 21 à 35 jours ou qui changent brusquement méritent d’être discutés avec un médecin ou une sage-femme."
+      ]
+    },
+    "tr": {
+      "title": "Normal bir döngü nasıldır?",
+      "summary": "Normal bir adet döngüsü tek bir kesin sayı değil, geniş bir aralıktır. Yetişkinler için 21 ila 35 gün arası her süre olağandır ve aydan aya küçük kaymalar tamamen insanidir.",
+      "sections": [
+        {
+          "heading": "Normal 28 gün değil, bir aralıktır",
+          "paragraphs": [
+            "Birçok kişi normal bir döngünün 28 gün olduğunu duyarak büyür; bu da 24 günlük ya da 33 günlük bir döngüyü yanlışmış gibi hissettirebilir. Gerçekte 28 yalnızca bir toplum ortalamasıdır, vücudunun uyması gereken bir kural değildir. Yetişkinler için tipik bir adet döngüsü, bir reglin 1. gününden bir sonraki reglin 1. gününe kadar 21 ila 35 gün arasında değişir.",
+            "Ergenlerde ve ilk reglden sonraki ilk birkaç yılda hormon ritimleri henüz olgunlaştığı için bu aralık daha da geniş olabilir ve bazen 21 ila 45 gün arasında değişebilir. Takvimini bir arkadaşınınkiyle karşılaştırmak nadiren işe yarar, çünkü her bedenin kendi temel düzeni vardır."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Döngüler neden aydan aya kayar",
+          "paragraphs": [
+            "Düzenli döngülere sahip kişilerde bile her ay tam olarak aynı gün sayısı görülmez. Bir ay 27 gün, sonraki ay 31 gün gibi birkaç günlük oynamalar tamamen normaldir. Üreme hormonların, beyninin günlük hayata yanıt veren bölgeleriyle yakından bağlantılıdır.",
+            "Yumurtlama çevrendeki ve rutinindeki değişimlere duyarlı olduğu için, hayat yoğunlaştığında döngünün ilk yarısı birkaç gün yavaşlayabilir veya hızlanabilir. Böyle olduğunda vücudun bozulmuş değildir; sadece duruma uyum sağlıyordur."
+          ],
+          "bullets": [
+            "Duygusal stres, sınavlar, yas veya büyük yaşam değişimleri.",
+            "Hastalık, ateş ya da bir enfeksiyondan iyileşme süreci.",
+            "Farklı saat dilimlerine seyahat, vardiyalı çalışma veya bozulmuş uyku düzeni.",
+            "Egzersiz yoğunluğunda, beslenmede veya vücut ağırlığında ani değişiklikler."
+          ]
+        },
+        {
+          "heading": "Sağlıklı bir temel düzenin diğer parçaları",
+          "paragraphs": [
+            "Döngü uzunluğu resmin yalnızca bir parçasıdır. Tipik regllerin çoğu 3 ila 8 gün sürer ve tercih ettiğin ürünlerle yönetilebilen bir kanama yoğunluğuna sahiptir. Kanama öncesinde hafif kramplar, geçici yorgunluk ya da hafif ruh hâli düşüşleri de olağan bir döngünün yaygın parçalarıdır.",
+            "Hap, bant, halka, implant veya hormonlu spiral gibi hormonal korunma yöntemleri kullanıyorsan kanama düzenin doğal bir döngüden çok kullandığın yöntemi izler. Bu yöntemlerde görülen çekilme kanamaları ya da daha hafif, hatta hiç olmayan kanamalar beklenen durumlardır ve kendiliğinden oluşan bir reglden farklıdır."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Kendi örüntünü tanımak",
+          "paragraphs": [
+            "Senin için neyin normal olduğunu anlamanın en iyi yolu, yargılamadan birkaç döngüyü üst üste takip etmektir. Üç ila altı döngünün ardından genellikle kendi olağan aralığını, alışıldık kanama süreni ve reglin gelmeden önce tekrar eden belirtileri net biçimde görmeye başlarsın.",
+            "Bu kişisel referansa sahip olmak, ileride gerçek bir değişimi fark etmeni çok kolaylaştırır. Geçen ay gecikip gecikmediğini tahmin etmeye çalışmak yerine sakin ve somut tarihlere geri dönüp bakabilirsin."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Ne zaman bir doktor veya ebe ile konuşmalısın",
+          "paragraphs": [
+            "Ara sıra alışılmadık bir döngü yaşamak, özellikle hasta veya stresli olduysan genellikle endişe verici değildir. Ancak döngülerin sürekli 21 günden kısa ya da 35 günden uzun sürüyorsa, uzunluğu her ay çok keskin biçimde oynuyorsa veya hamile olmadığın hâlde reglin üç ay boyunca gelmediyse bir doktor ya da ebe ile görüşmeye değer.",
+            "Randevuya giderken kaydettiğin tarihleri de yanında götür. Bu yazının kişisel bir tanı değil genel bilgilendirme sunduğunu unutma; içine sinmeyen bir durum olduğunda kontrol ettirmek her zaman iyi bir fikirdir."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Tipik bir yetişkin döngüsü 21 ila 35 gün arasındadır; 28 gün bir hedef değil, yalnızca bir ortalamadır.",
+        "Aydan aya birkaç günlük oynamalar normaldir ve çoğunlukla stres, uyku, seyahat veya hastalıkla bağlantılıdır.",
+        "Döngünü başkalarınınkiyle karşılaştırma; 3 ila 6 döngüyü takip etmek senin kendi normal düzenini ortaya çıkarır.",
+        "Sürekli 21 ila 35 gün aralığının dışında kalan veya aniden çok değişen döngüleri bir doktor ya da ebeyle konuşmaya değer."
+      ]
+    },
+    "ru": {
+      "title": "Какой цикл считается нормальным?",
+      "summary": "Нормальный менструальный цикл охватывает широкий диапазон, а не сводится к одному конкретному числу. Для взрослых типична длина от 21 до 35 дней, а небольшие сдвиги от месяца к месяцу совершенно естественны.",
+      "sections": [
+        {
+          "heading": "Нормой считается диапазон, а не ровно 28 дней",
+          "paragraphs": [
+            "Многие с детства слышат, что нормальный цикл длится 28 дней, из-за чего цикл в 24 или 33 дня может казаться неправильным. На самом деле эти 28 дней показывают лишь среднее значение по населению, а не правило, которому обязано следовать твоё тело. У взрослых обычный менструальный цикл длится от 21 до 35 дней, считая от 1-го дня одной менструации до 1-го дня следующей.",
+            "У подростков и в первые несколько лет после начала месячных диапазон нередко ещё шире: иногда от 21 до 45 дней, пока гормональный ритм только устанавливается. Сравнивать свой календарь с циклом подруги или знакомых почти никогда не помогает, потому что у каждого организма своя точка отсчёта."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Почему длина цикла меняется от месяца к месяцу",
+          "paragraphs": [
+            "Даже у людей с очень ровным циклом он редко длится абсолютно одинаковое число дней каждый месяц. Колебания в несколько дней абсолютно нормальны: например, 27 дней в одном месяце и 31 в следующем. Репродуктивные гормоны тесно связаны с теми отделами мозга, которые реагируют на события повседневной жизни.",
+            "Поскольку овуляция чувствительна к переменам в обстановке и режиме, первая половина цикла может легко притормозить или ускориться на несколько дней в напряжённый период. Это не значит, что организм сломался: он просто подстраивается."
+          ],
+          "bullets": [
+            "Эмоциональный стресс, экзамены, переживание утраты или серьёзные перемены в жизни.",
+            "Болезнь, высокая температура или восстановление после инфекции.",
+            "Перелёты со сменой часовых поясов, сменная работа или сбитый режим сна.",
+            "Резкие изменения в физической нагрузке, питании или весе тела."
+          ]
+        },
+        {
+          "heading": "Другие признаки здорового цикла",
+          "paragraphs": [
+            "Длина цикла показывает лишь одну часть картины. Большинство обычных менструаций длится от 3 до 8 дней, причём с обильностью выделений удаётся спокойно справляться выбранными средствами гигиены. Лёгкие спазмы, временная усталость или небольшое снижение настроения перед началом месячных также часто входят в картину нормального цикла.",
+            "Если ты используешь гормональную контрацепцию, такую как таблетки, пластырь, кольцо, имплант или гормональную спираль, характер выделений определяется именно этим методом, а не естественным циклом. Кровотечения отмены, более скудные или полностью отсутствующие выделения при таких методах ожидаемы и отличаются от спонтанной менструации."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Как узнать свой личный ритм",
+          "paragraphs": [
+            "Лучший способ понять, что нормально именно для тебя, прост: проследи за несколькими циклами подряд без оценок и тревоги. От трёх до шести циклов обычно достаточно, чтобы увидеть свой привычный диапазон, обычную длительность месячных и повторяющиеся симптомы, которые появляются перед их началом.",
+            "Такая личная база намного упрощает задачу, если позже нужно заметить настоящие перемены. Вместо того чтобы гадать, была ли задержка в прошлом месяце, ты сможешь спокойно взглянуть на конкретные даты."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Когда стоит поговорить с врачом или акушеркой",
+          "paragraphs": [
+            "Единичный необычный цикл обычно не повод для беспокойства, особенно после болезни или стресса. Однако стоит обратиться к врачу или акушерке, если твои циклы постоянно короче 21 дня или длиннее 35 дней, если их длина резко скачет каждый месяц или если месячные отсутствуют три месяца подряд при отсутствии беременности.",
+            "Возьми свои записи о цикле с собой на приём. Помни, что эта статья даёт общую информацию и не заменяет индивидуальный диагноз, а проверить состояние у специалиста всегда хорошая идея, если что-то кажется тебе нетипичным."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Обычный цикл у взрослых длится от 21 до 35 дней; 28 дней означают всего лишь среднее значение, а не цель.",
+        "Отклонения на несколько дней от месяца к месяцу нормальны и часто связаны со стрессом, сном, поездками или болезнью.",
+        "Не сравнивай свой цикл с чужим: отслеживание от 3 до 6 циклов покажет твою собственную норму.",
+        "Циклы, которые постоянно выходят за пределы диапазона от 21 до 35 дней или резко меняются, стоит обсудить с врачом или акушеркой."
+      ]
+    }
+  }
+}

@@ -1,0 +1,428 @@
+{
+  "id": "a02-cycle-phases",
+  "section": "menstruation",
+  "icon": "cycle",
+  "triggers": [
+    "calendar",
+    "insights"
+  ],
+  "disclaimer": "health_facts",
+  "sources": [
+    "who",
+    "acog",
+    "nhs"
+  ],
+  "art": "scene-phases",
+  "section_art": [
+    "spot-hormones",
+    "spot-sprout",
+    "spot-egg",
+    "spot-moon",
+    "spot-wave"
+  ],
+  "color": "f",
+  "locales": {
+    "en": {
+      "title": "Your cycle in four phases",
+      "summary": "Each menstrual cycle moves through four overlapping hormone-driven phases: menstrual, follicular, ovulation, and luteal. Knowing them helps you understand changes in energy, discharge, and mood.",
+      "sections": [
+        {
+          "heading": "How hormones guide the cycle",
+          "paragraphs": [
+            "Your menstrual cycle is a continuous loop coordinated by conversations between your brain and your ovaries. Two main ovarian hormones, estrogen and progesterone, rise and fall in a rhythmic pattern, supported by brain hormones that tell the ovaries when to mature and release an egg.",
+            "Thinking of your cycle in four phases gives you a simple map for what is happening inside. These phases do not switch on like a light at midnight; instead, they flow smoothly from one to the next, and their exact timing varies from person to person and from month to month."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Phase 1 and Phase 2: Menstrual and follicular",
+          "paragraphs": [
+            "The menstrual phase begins on Day 1 of full bleeding. Estrogen and progesterone are low, and your uterus sheds the lining it built in the previous cycle. For many people, energy starts out lower in the first few days and lifts as bleeding slows.",
+            "The follicular phase actually begins on Day 1 too and continues until ovulation. During this time, your brain signals the ovaries to grow tiny fluid-filled sacs called follicles, each holding an immature egg. Usually one follicle takes the lead while estrogen steadily rises, rebuilding a fresh uterine lining and making cervical mucus clearer and more fluid."
+          ],
+          "bullets": [
+            "Menstrual phase: Day 1 until bleeding stops, usually 3 to 8 days.",
+            "Follicular phase: Day 1 until ovulation; this is the part of the cycle that varies most in length.",
+            "Rising estrogen often brings clearer skin, higher energy, or more cervical mucus for some people."
+          ]
+        },
+        {
+          "heading": "Phase 3: Ovulation",
+          "paragraphs": [
+            "When estrogen peaks, the brain sends out a quick burst of luteinizing hormone, often called LH, which triggers the ovary to release a mature egg. This release is ovulation. It typically happens around 14 days before your next period begins, rather than always on Day 14.",
+            "The egg travels into the fallopian tube, where it stays viable for about 12 to 24 hours. Some people notice subtle signs around ovulation, such as slippery egg-white-like mucus, a brief twinge on one side of the lower belly, or a bump in desire, while many people feel nothing at all."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Phase 4: The luteal phase",
+          "paragraphs": [
+            "After the egg is released, the empty follicle transforms into a temporary gland called the corpus luteum. It produces progesterone, a warming, calming hormone that thickens and stabilizes the uterine lining so it could support a pregnancy.",
+            "If the egg is not fertilized, the corpus luteum breaks down after roughly 11 to 17 days, most often around 14 days. Progesterone and estrogen fall, triggering the uterine lining to shed and starting a new menstrual phase. This pre-period hormone drop is also behind common premenstrual symptoms like breast tenderness, bloating, or lower patience."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Why the two halves behave differently",
+          "paragraphs": [
+            "One of the most helpful things to know is that the first half of the cycle is flexible while the second half is fairly steady. Stress, illness, poor sleep, or travel can delay the follicular phase and push ovulation later, which makes the whole cycle longer that month.",
+            "Once ovulation happens, the luteal phase usually stays close to your personal average length. That is why cycle tracking estimates look backward from your expected period rather than assuming everyone ovulates on the same calendar day. If your phases seem unpredictable or absent, a doctor or midwife can help you check in. This is general information, not a personal diagnosis."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Your cycle has four phases: menstrual, follicular, ovulation, and luteal, driven by estrogen and progesterone.",
+        "Most cycle-to-cycle length variation happens in the follicular phase before ovulation.",
+        "The luteal phase after ovulation is usually steadier, lasting roughly two weeks for many people.",
+        "Hormone shifts explain normal changes in discharge, energy, and premenstrual symptoms."
+      ],
+      "daily": [
+        { "section": 1, "text": "Your follicular phase actually starts on Day 1 of your period, not after bleeding stops, and it is the half of the cycle that varies most in length." },
+        { "section": 2, "text": "Once an ovary releases a mature egg, it stays viable in the fallopian tube for only about 12 to 24 hours." },
+        { "section": 4, "text": "Stress, poor sleep, illness, or travel can delay ovulation and lengthen the first half of your cycle, while the luteal phase after it usually stays steadier." }
+      ]
+    },
+    "de": {
+      "title": "Dein Zyklus in vier Phasen",
+      "summary": "Jeder Menstruationszyklus durchläuft vier ineinander übergehende, hormonell gesteuerte Phasen: Menstruation, Follikelphase, Eisprung und Lutealphase. Sie erklären viele Veränderungen bei Energie, Ausfluss und Stimmung.",
+      "sections": [
+        {
+          "heading": "Wie Hormone deinen Zyklus steuern",
+          "paragraphs": [
+            "Dein Menstruationszyklus ist ein fortlaufender Kreislauf, bei dem Gehirn und Eierstöcke ständig Signale austauschen. Die beiden wichtigsten Eierstockhormone, Östrogen und Progesteron, steigen und fallen in einem rhythmischen Muster. Hormone aus dem Gehirn geben dabei das Signal, wann eine Eizelle heranreift und freigesetzt wird.",
+            "Den Zyklus in vier Phasen einzuteilen, gibt dir eine einfache Landkarte für das, was in deinem Körper passiert. Die Phasen schalten nicht abrupt um Mitternacht um, sondern gehen fließend ineinander über. Ihre genaue Dauer ist bei jedem Menschen anders und kann sich auch von Monat zu Monat verschieben."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Phase 1 und Phase 2: Menstruation und Follikelphase",
+          "paragraphs": [
+            "Die Menstruationsphase beginnt an Tag 1 mit der vollen Blutung. Östrogen und Progesteron sind niedrig, und die Gebärmutter stößt die Schleimhaut aus dem vorherigen Zyklus ab. Viele Menschen fühlen sich in den ersten Tagen etwas ruhiger oder müder und spüren mehr Energie, sobald die Blutung nachlässt.",
+            "Die Follikelphase startet eigentlich schon am selben ersten Tag und dauert bis zum Eisprung. In dieser Zeit regt das Gehirn die Eierstöcke an, kleine flüssigkeitsgefüllte Bläschen namens Follikel reifen zu lassen, in denen jeweils eine unreife Eizelle liegt. Meist setzt sich ein Follikel durch, während Östrogen ansteigt, eine frische Gebärmutterschleimhaut aufbaut und den Zervixschleim klarer und feuchter macht."
+          ],
+          "bullets": [
+            "Menstruationsphase: von Tag 1 bis zum Ende der Blutung, meist 3 bis 8 Tage.",
+            "Follikelphase: von Tag 1 bis zum Eisprung; dieser Abschnitt schwankt in der Länge am stärksten.",
+            "Steigendes Östrogen geht bei manchen Menschen mit mehr Energie oder deutlicherem Ausfluss einher."
+          ]
+        },
+        {
+          "heading": "Phase 3: Der Eisprung",
+          "paragraphs": [
+            "Wenn das Östrogen seinen Höhepunkt erreicht, schüttet das Gehirn einen kurzen Schub des luteinisierenden Hormons, kurz LH, aus. Das gibt dem Eierstock das Signal, eine reife Eizelle freizusetzen. Diesen Vorgang nennt man Eisprung oder Ovulation. Er findet meistens etwa 14 Tage vor der nächsten Periode statt und nicht immer an Zyklustag 14.",
+            "Die Eizelle wandert in den Eileiter und bleibt dort ungefähr 12 bis 24 Stunden befruchtungsfähig. Manche Menschen bemerken um den Eisprung herum subtile Zeichen wie spinnbar-klaren Zervixschleim, ein kurzes Ziehen auf einer Seite des Unterbauchs oder mehr Lust, während viele gar nichts spüren."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Phase 4: Die Lutealphase",
+          "paragraphs": [
+            "Nach dem Eisprung verwandelt sich der leere Follikel in eine vorübergehende Drüse namens Gelbkörper. Er bildet Progesteron, ein Hormon, das die Gebärmutterschleimhaut stabilisiert und auf eine mögliche Schwangerschaft vorbereitet.",
+            "Wird die Eizelle nicht befruchtet, bildet sich der Gelbkörper nach etwa 11 bis 17 Tagen, häufig rund 14 Tagen, wieder zurück. Progesteron und Östrogen fallen ab, die Schleimhaut löst sich, und eine neue Menstruation beginnt. Dieser Hormonabfall erklärt auch typische Beschwerden kurz vor der Periode, etwa spannende Brüste, Blähungen oder dünnere Nerven."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Warum sich die beiden Zyklushälften unterscheiden",
+          "paragraphs": [
+            "Besonders hilfreich zu wissen ist, dass die erste Zyklushälfte flexibel ist, während die zweite meist ziemlich konstant bleibt. Stress, Krankheit, wenig Schlaf oder Reisen können die Follikelphase verlängern und den Eisprung verschieben, wodurch der gesamte Zyklus in diesem Monat länger wird.",
+            "Sobald der Eisprung stattgefunden hat, bleibt die Lutealphase in der Regel nah an deinem persönlichen Durchschnitt. Deshalb rechnen Zyklusprognosen eher von der erwarteten nächsten Periode zurück, statt einfach für alle denselben Kalendertag anzunehmen. Wenn deine Phasen sehr unberechenbar wirken oder ganz ausbleiben, sprich gerne mit einer Ärztin, einem Arzt oder einer Hebamme. Diese Texte sind allgemeine Informationen und ersetzen keine Diagnose."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Dein Zyklus umfasst vier Phasen: Menstruation, Follikelphase, Eisprung und Lutealphase, gesteuert von Östrogen und Progesteron.",
+        "Schwankungen der Zykluslänge entstehen meist in der Follikelphase vor dem Eisprung.",
+        "Die Lutealphase nach dem Eisprung ist deutlich stabiler und dauert oft rund zwei Wochen.",
+        "Hormonveränderungen erklären normale Schwankungen bei Zervixschleim, Energie und prämenstruellen Beschwerden."
+      ],
+      "daily": [
+        { "section": 1, "text": "Die Follikelphase beginnt schon an Tag 1 deiner Periode, nicht erst danach. Sie ist die Zyklushälfte, die in der Länge am stärksten schwankt." },
+        { "section": 2, "text": "Sobald ein Eierstock eine reife Eizelle freisetzt, bleibt sie im Eileiter nur ungefähr 12 bis 24 Stunden befruchtungsfähig." },
+        { "section": 4, "text": "Stress, wenig Schlaf, Krankheit oder Reisen verschieben oft die erste Zyklushälfte, während die Lutealphase nach dem Eisprung meist stabiler bleibt." }
+      ]
+    },
+    "it": {
+      "title": "Il tuo ciclo in quattro fasi",
+      "summary": "Ogni ciclo mestruale attraversa quattro fasi guidate dagli ormoni che si intrecciano tra loro: mestruale, follicolare, ovulazione e luteale. Conoscerle ti aiuta a capire i cambiamenti di energia, secrezioni e umore.",
+      "sections": [
+        {
+          "heading": "Come gli ormoni guidano il ciclo",
+          "paragraphs": [
+            "Il tuo ciclo mestruale è un circuito continuo coordinato dal dialogo costante tra cervello e ovaie. Due ormoni ovarici principali, estrogeni e progesterone, salgono e scendono secondo un ritmo preciso, sostenuti dagli ormoni cerebrali che indicano alle ovaie quando far maturare e rilasciare un ovulo.",
+            "Pensare al tuo ciclo in quattro fasi ti offre una mappa semplice di ciò che accade dentro di te. Queste fasi non si accendono come un interruttore allo scoccare della mezzanotte: scivolano dolcemente l'una nell'altra, e i loro tempi esatti variano da persona a persona e di mese in mese."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Fase 1 e Fase 2: mestruale e follicolare",
+          "paragraphs": [
+            "La fase mestruale inizia il Giorno 1 del flusso vero e proprio. Estrogeni e progesterone sono bassi e l'utero elimina il rivestimento costruito nel ciclo precedente. Per molte persone l'energia parte più bassa nei primi giorni e risale man mano che il sanguinamento si attenua.",
+            "Anche la fase follicolare inizia in realtà il Giorno 1 e prosegue fino all'ovulazione. In questo periodo il cervello segnala alle ovaie di far crescere piccole sacche piene di liquido chiamate follicoli, ciascuna contenente un ovulo immaturo. Di solito un follicolo prende il comando mentre gli estrogeni salgono in modo costante, ricostruendo un nuovo rivestimento uterino e rendendo il muco cervicale più chiaro e fluido."
+          ],
+          "bullets": [
+            "Fase mestruale: dal Giorno 1 fino alla fine del sanguinamento, di solito tra 3 e 8 giorni.",
+            "Fase follicolare: dal Giorno 1 fino all'ovulazione; è la parte del ciclo che varia di più in durata.",
+            "Gli estrogeni in aumento portano spesso pelle più luminosa, più energia o muco cervicale più abbondante in alcune persone."
+          ]
+        },
+        {
+          "heading": "Fase 3: l'ovulazione",
+          "paragraphs": [
+            "Quando gli estrogeni raggiungono il picco, il cervello invia un rapido rilascio di ormone luteinizzante, spesso chiamato LH, che spinge l'ovaio a liberare un ovulo maturo. Questo rilascio è l'ovulazione. Di solito avviene circa 14 giorni prima dell'inizio delle mestruazioni successive, e non necessariamente al Giorno 14.",
+            "L'ovulo entra nella tuba di Falloppio, dove resta vitale da 12 a 24 ore circa. Alcune persone notano segnali sottili attorno all'ovulazione, come muco scivoloso simile all'albume d'uovo, una breve fitta su un lato del basso ventre o un aumento del desiderio, mentre molte altre non avvertono nulla."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Fase 4: la fase luteale",
+          "paragraphs": [
+            "Dopo il rilascio dell'ovulo, il follicolo vuoto si trasforma in una ghiandola temporanea chiamata corpo luteo. Produce progesterone, un ormone che riscalda leggermente il corpo e ispessisce e stabilizza il rivestimento uterino per poter accogliere un'eventuale gravidanza.",
+            "Se l'ovulo non viene fecondato, il corpo luteo si riassorbe dopo un periodo da 11 a 17 giorni circa, più spesso intorno ai 14 giorni. Progesterone ed estrogeni calano, innescando lo sfaldamento del rivestimento uterino e l'inizio di una nuova fase mestruale. Questo calo ormonale premestruale è anche alla base di sintomi comuni come tensione al seno, gonfiore o minor pazienza."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Perché le due metà si comportano diversamente",
+          "paragraphs": [
+            "Una delle cose più utili da sapere è che la prima metà del ciclo è flessibile, mentre la seconda è piuttosto costante. Stress, malattie, sonno scarso o viaggi possono rallentare la fase follicolare e spostare più avanti l'ovulazione, rendendo l'intero ciclo più lungo in quel mese.",
+            "Una volta avvenuta l'ovulazione, la fase luteale tende a restare vicina alla tua durata media personale. Ecco perché le stime sul ciclo guardano a ritroso dalle mestruazioni previste anziché presumere che chiunque ovuli lo stesso giorno del calendario. Se le tue fasi sembrano imprevedibili o assenti, un medico o un'ostetrica possono aiutarti a fare chiarezza. Queste sono informazioni generali, non una diagnosi personale."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Il tuo ciclo ha quattro fasi: mestruale, follicolare, ovulazione e luteale, guidate da estrogeni e progesterone.",
+        "La maggior parte delle variazioni di lunghezza da un ciclo all'altro avviene nella fase follicolare prima dell'ovulazione.",
+        "La fase luteale dopo l'ovulazione è di solito più stabile e dura circa due settimane per molte persone.",
+        "I cambiamenti ormonali spiegano le normali variazioni di secrezioni, energia e sintomi premestruali."
+      ]
+    },
+    "es": {
+      "title": "Tu ciclo en cuatro fases",
+      "summary": "Cada ciclo menstrual atraviesa cuatro fases superpuestas guiadas por hormonas: menstrual, folicular, ovulación y lútea. Conocerlas te ayuda a entender los cambios en tu energía, flujo vaginal y estado de ánimo.",
+      "sections": [
+        {
+          "heading": "Cómo las hormonas guían el ciclo",
+          "paragraphs": [
+            "Tu ciclo menstrual es un circuito continuo coordinado mediante conversaciones entre tu cerebro y tus ovarios. Dos hormonas ováricas principales, el estrógeno y la progesterona, suben y bajan siguiendo un patrón rítmico, con el apoyo de hormonas cerebrales que les indican a los ovarios cuándo madurar y liberar un óvulo.",
+            "Pensar en tu ciclo en cuatro fases te da un mapa sencillo de lo que pasa por dentro. Estas fases no se encienden como un interruptor a medianoche; en realidad, fluyen con suavidad de una a otra, y su duración exacta varía de una persona a otra y de un mes a otro."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Fase 1 y Fase 2: menstrual y folicular",
+          "paragraphs": [
+            "La fase menstrual comienza el Día 1 de sangrado completo. El estrógeno y la progesterona están bajos, y el útero desprende el revestimiento que construyó en el ciclo anterior. Para muchas personas, la energía empieza más baja en los primeros días y va subiendo a medida que el sangrado disminuye.",
+            "La fase folicular en realidad también comienza el Día 1 y continúa hasta la ovulación. Durante este tiempo, el cerebro le indica a los ovarios que hagan crecer pequeños sacos llenos de líquido llamados folículos, cada uno con un óvulo inmaduro. Por lo general, un folículo toma la delantera mientras el estrógeno sube de forma constante, reconstruyendo un nuevo revestimiento uterino y haciendo que el moco cervical sea más claro y fluido."
+          ],
+          "bullets": [
+            "Fase menstrual: desde el Día 1 hasta que termina el sangrado, normalmente de 3 a 8 días.",
+            "Fase folicular: desde el Día 1 hasta la ovulación; esta es la parte del ciclo cuya duración varía más.",
+            "El aumento del estrógeno suele traer piel más despejada, más energía o más moco cervical en algunas personas."
+          ]
+        },
+        {
+          "heading": "Fase 3: ovulación",
+          "paragraphs": [
+            "Cuando el estrógeno alcanza su pico, el cerebro envía un impulso rápido de hormona luteinizante, conocida como LH, que activa al ovario para liberar un óvulo maduro. Esa liberación es la ovulación. Suele ocurrir alrededor de 14 días antes de que empiece tu próximo periodo, y no siempre en el Día 14.",
+            "El óvulo viaja hacia la trompa de Falopio, donde permanece viable durante unas 12 a 24 horas. Algunas personas notan señales sutiles alrededor de la ovulación, como un moco resbaladizo parecido a la clara de huevo, un breve pinchazo en un lado del bajo vientre o un aumento del deseo sexual, mientras que muchas personas no sienten nada en absoluto."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Fase 4: la fase lútea",
+          "paragraphs": [
+            "Después de liberarse el óvulo, el folículo vacío se transforma en una glándula temporal llamada cuerpo lúteo. Esta produce progesterona, una hormona cálida y calmante que engrosa y estabiliza el revestimiento del útero para que pueda sostener un posible embarazo.",
+            "Si el óvulo no es fecundado, el cuerpo lúteo se descompone al cabo de unos 11 a 17 días, casi siempre alrededor de 14 días. La progesterona y el estrógeno caen, lo que hace que el revestimiento uterino se desprenda y comience una nueva fase menstrual. Esta bajada hormonal previa al periodo también está detrás de síntomas premenstruales comunes como sensibilidad en los pechos, hinchazón o menor paciencia."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Por qué las dos mitades se comportan distinto",
+          "paragraphs": [
+            "Una de las cosas más útiles de saber es que la primera mitad del ciclo es flexible mientras que la segunda es bastante estable. El estrés, una enfermedad, dormir mal o un viaje pueden retrasar la fase folicular y desplazar la ovulación más tarde, lo que hace que todo el ciclo sea más largo ese mes.",
+            "Una vez que ocurre la ovulación, la fase lútea suele mantenerse cerca de tu promedio personal. Por eso las estimaciones de seguimiento del ciclo miran hacia atrás desde tu periodo esperado en lugar de asumir que todas las personas ovulan el mismo día del calendario. Si tus fases parecen impredecibles o ausentes, un profesional médico o una matrona puede ayudarte a revisarlo. Esta es información general, no un diagnóstico personal."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Tu ciclo tiene cuatro fases: menstrual, folicular, ovulación y lútea, impulsadas por el estrógeno y la progesterona.",
+        "La mayor parte de la variación de duración entre ciclos ocurre en la fase folicular antes de la ovulación.",
+        "La fase lútea después de la ovulación suele ser más estable y dura aproximadamente dos semanas para muchas personas.",
+        "Los cambios hormonales explican las variaciones normales en el flujo vaginal, la energía y los síntomas premenstruales."
+      ]
+    },
+    "fr": {
+      "title": "Ton cycle en quatre phases",
+      "summary": "Chaque cycle menstruel traverse quatre phases hormonales qui se chevauchent : menstruelle, folliculaire, ovulatoire et lutéale. Les connaître aide à mieux comprendre les variations d’énergie, de pertes et d’humeur.",
+      "sections": [
+        {
+          "heading": "Comment les hormones guident le cycle",
+          "paragraphs": [
+            "Ton cycle menstruel est une boucle continue orchestrée par un dialogue permanent entre ton cerveau et tes ovaires. Deux hormones ovariennes principales, les œstrogènes et la progestérone, montent et descendent selon un rythme précis, guidées par des hormones cérébrales qui indiquent aux ovaires quand faire mûrir et libérer un ovule.",
+            "Découper ton cycle en quatre phases offre une carte simple de ce qui se joue à l’intérieur. Ces phases ne s’allument pas d’un coup à minuit comme un interrupteur ; elles s’enchaînent en douceur, et leur calendrier exact varie d’une personne à l’autre comme d’un mois à l’autre."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Phases 1 et 2 : menstruelle et folliculaire",
+          "paragraphs": [
+            "La phase menstruelle commence au jour 1 des véritables saignements. Les taux d’œstrogènes et de progestérone sont bas, et ton utérus évacue la muqueuse construite au cycle précédent. Chez beaucoup de personnes, l’énergie démarre plus bas durant les premiers jours puis remonte à mesure que le flux ralentit.",
+            "La phase folliculaire démarre en réalité elle aussi au jour 1 et se poursuit jusqu’à l’ovulation. Pendant ce temps, ton cerveau envoie un signal aux ovaires pour faire grandir de petits sacs remplis de liquide appelés follicules, chacun contenant un ovule immature. En général, un follicule prend l’avantage tandis que les œstrogènes grimpent régulièrement, reconstruisant une nouvelle muqueuse utérine et rendant la glaire cervicale plus claire et fluide."
+          ],
+          "bullets": [
+            "Phase menstruelle : du jour 1 jusqu’à la fin des saignements, généralement de 3 à 8 jours.",
+            "Phase folliculaire : du jour 1 jusqu’à l’ovulation ; c’est la partie du cycle dont la durée varie le plus.",
+            "La hausse des œstrogènes s’accompagne souvent chez certaines personnes d’une peau plus nette, d’un regain d’énergie ou de pertes cervicales plus abondantes."
+          ]
+        },
+        {
+          "heading": "Phase 3 : l’ovulation",
+          "paragraphs": [
+            "Lorsque les œstrogènes atteignent leur pic, le cerveau libère une poussée rapide d’hormone lutéinisante, souvent appelée LH, qui déclenche la libération d’un ovule mature par l’ovaire. C’est l’ovulation. Elle survient typiquement environ 14 jours avant le début de tes prochaines règles, plutôt que systématiquement au jour 14.",
+            "L’ovule descend dans la trompe de Fallope, où il reste viable environ 12 à 24 heures. Certaines personnes remarquent des signes discrets autour de l’ovulation, comme une glaire glissante rappelant le blanc d’œuf, un bref tiraillement d’un côté du bas-ventre ou un pic de désir, tandis que beaucoup ne ressentent rien du tout."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Phase 4 : la phase lutéale",
+          "paragraphs": [
+            "Après la libération de l’ovule, le follicule vide se transforme en une glande temporaire appelée corps jaune. Il produit de la progestérone, une hormone réchauffante et apaisante qui épaissit et stabilise la muqueuse utérine afin qu’elle puisse accueillir une éventuelle grossesse.",
+            "Si l’ovule n’est pas fécondé, le corps jaune se résorbe au bout d’environ 11 à 17 jours, le plus souvent autour de 14 jours. La progestérone et les œstrogènes chutent, ce qui déclenche l’évacuation de la muqueuse utérine et ouvre une nouvelle phase menstruelle. Cette baisse hormonale d’avant-règles explique aussi des symptômes prémenstruels courants comme les seins sensibles, les ballonnements ou une patience plus courte."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Pourquoi les deux moitiés se comportent différemment",
+          "paragraphs": [
+            "L’une des choses les plus utiles à savoir est que la première moitié du cycle est souple alors que la seconde reste assez stable. Le stress, une maladie, un manque de sommeil ou un voyage peuvent allonger la phase folliculaire et décaler l’ovulation, ce qui rend l’ensemble du cycle plus long ce mois-là.",
+            "Une fois l’ovulation passée, la phase lutéale reste généralement proche de ta durée moyenne personnelle. C’est pourquoi les estimations de suivi de cycle remontent à partir de la date attendue des règles plutôt que de supposer que tout le monde ovule le même jour du calendrier. Si tes phases te semblent imprévisibles ou absentes, un médecin ou une sage-femme peut faire le point avec toi. Ces informations sont générales et ne remplacent pas un diagnostic personnel."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Ton cycle compte quatre phases : menstruelle, folliculaire, ovulatoire et lutéale, rythmées par les œstrogènes et la progestérone.",
+        "La plupart des variations de durée d’un cycle à l’autre se produisent dans la phase folliculaire, avant l’ovulation.",
+        "La phase lutéale, après l’ovulation, est généralement plus constante et dure environ deux semaines chez beaucoup de personnes.",
+        "Les variations hormonales expliquent les changements normaux de pertes, d’énergie et de symptômes prémenstruels."
+      ]
+    },
+    "tr": {
+      "title": "Dört fazda döngün",
+      "summary": "Her adet döngüsü hormonların yönettiği ve birbiriyle örtüşen dört fazdan geçer: regl, foliküler faz, yumurtlama ve luteal faz. Bunları tanımak enerji, akıntı ve ruh hâlindeki değişimleri anlamana yardımcı olur.",
+      "sections": [
+        {
+          "heading": "Hormonlar döngüyü nasıl yönlendirir",
+          "paragraphs": [
+            "Adet döngün, beynin ile yumurtalıkların arasındaki sürekli iletişimle yönetilen kesintisiz bir çevrimdir. İki ana yumurtalık hormonu olan östrojen ve progesteron ritmik bir düzen içinde yükselip alçalır; beyinden gelen hormonlar da yumurtalıklara bir yumurtayı ne zaman olgunlaştırıp bırakacaklarını söyler.",
+            "Döngünü dört faz hâlinde düşünmek içeride neler olup bittiğini gösteren sade bir harita sunar. Bu fazlar gece yarısı ışık açılır gibi aniden değişmez; birinden diğerine akıcı şekilde geçer ve kesin zamanlamaları kişiden kişiye, hatta aydan aya farklılık gösterir."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "1. ve 2. faz: Regl ve foliküler faz",
+          "paragraphs": [
+            "Regl fazı, tam kanamanın 1. günüyle başlar. Östrojen ve progesteron düşüktür ve rahmin bir önceki döngüde hazırladığı iç tabakayı döker. Birçok kişide ilk birkaç gün enerji daha düşük seyreder, kanama hafifledikçe yeniden yükselir.",
+            "Foliküler faz aslında yine 1. günde başlar ve yumurtlamaya kadar sürer. Bu dönemde beynin yumurtalıklara, her biri olgunlaşmamış bir yumurta taşıyan folikül adlı küçük sıvı dolu kesecikleri büyütmesi için sinyal gönderir. Genellikle tek bir folikül öne geçerken östrojen düzenli biçimde yükselir, taze bir rahim iç tabakası oluşturur ve rahim ağzı akıntısını daha berrak ve akışkan hâle getirir."
+          ],
+          "bullets": [
+            "Regl fazı: 1. günden kanama bitene kadar, genellikle 3 ila 8 gün sürer.",
+            "Foliküler faz: 1. günden yumurtlamaya kadar sürer; döngünün uzunluğu en çok değişen bölümüdür.",
+            "Yükselen östrojen bazı kişilerde daha duru bir cilt, daha yüksek enerji veya daha belirgin rahim ağzı akıntısı getirebilir."
+          ]
+        },
+        {
+          "heading": "3. faz: Yumurtlama (ovülasyon)",
+          "paragraphs": [
+            "Östrojen zirveye ulaştığında beyin, kısaca LH olarak bilinen luteinizan hormondan hızlı bir dalga salgılar ve bu dalga yumurtalığın olgun bir yumurta bırakmasını tetikler. Bu salınıma yumurtlama ya da ovülasyon denir. Her zaman 14. günde değil, genellikle bir sonraki reglin başlamasından yaklaşık 14 gün önce gerçekleşir.",
+            "Yumurta fallop tüpüne geçer ve burada yaklaşık 12 ila 24 saat boyunca döllenmeye elverişli kalır. Bazı kişiler yumurtlama civarında çiğ yumurta akını andıran kaygan akıntı, alt karında tek taraflı kısa bir sızı ya da istek artışı gibi ince ipuçları fark ederken, birçok kişi hiçbir şey hissetmez."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "4. faz: Luteal faz",
+          "paragraphs": [
+            "Yumurta serbest bırakıldıktan sonra boşalan folikül, korpus luteum adı verilen geçici bir beze dönüşür. Bu yapı, rahim iç tabakasını kalınlaştırıp sabitleyerek olası bir gebeliği destekleyebilecek hâle getiren, vücudu hafifçe ısıtan ve sakinleştirici etkili progesteron hormonunu üretir.",
+            "Yumurta döllenmezse korpus luteum yaklaşık 11 ila 17 gün, çoğunlukla da 14 gün civarında gerileyip çözülür. Progesteron ve östrojen düşer; bu da rahim iç tabakasının dökülmesini tetikleyerek yeni bir regl fazı başlatır. Regl öncesi göğüs hassasiyeti, şişkinlik veya tahammülün azalması gibi yaygın belirtilerin arkasında da bu hormon düşüşü vardır."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "İki yarının neden farklı davrandığı",
+          "paragraphs": [
+            "Bilinmesi gereken en yararlı şeylerden biri, döngünün ilk yarısının esnek, ikinci yarısının ise oldukça sabit olmasıdır. Stres, hastalık, kötü uyku veya seyahat foliküler fazı geciktirip yumurtlamayı ileri atabilir; bu da o ay tüm döngünün uzamasına yol açar.",
+            "Yumurtlama bir kez gerçekleştiğinde luteal faz genellikle kendi kişisel ortalamana yakın bir sürede tamamlanır. Bu yüzden döngü takip tahminleri herkesin aynı takvim gününde yumurtladığını varsaymak yerine beklenen regl gününden geriye doğru hesaplama yapar. Fazların öngörülemez görünüyorsa veya hiç gerçekleşmiyorsa bir doktor ya da ebe ile görüşmek iyi bir adımdır. Bu yazı genel bilgilendirme amaçlıdır, kişisel bir tanı değildir."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Döngün östrojen ve progesteronun yönettiği dört fazdan oluşur: regl, foliküler faz, yumurtlama ve luteal faz.",
+        "Döngüden döngüye uzunluk farklarının çoğu yumurtlama öncesindeki foliküler fazda ortaya çıkar.",
+        "Yumurtlama sonrasındaki luteal faz genellikle daha sabittir ve birçok kişi için yaklaşık iki hafta sürer.",
+        "Hormon değişimleri akıntı, enerji ve regl öncesi belirtilerdeki normal dalgalanmaları açıklar."
+      ]
+    },
+    "ru": {
+      "title": "Четыре фазы твоего цикла",
+      "summary": "Каждый менструальный цикл проходит через четыре плавно сменяющие друг друга гормональные фазы: менструальную, фолликулярную, овуляцию и лютеиновую. Знание этих фаз помогает понять изменения в уровне энергии, выделениях и настроении.",
+      "sections": [
+        {
+          "heading": "Как гормоны управляют циклом",
+          "paragraphs": [
+            "Твой менструальный цикл идёт по непрерывному кругу, которым управляет постоянный обмен сигналами между мозгом и яичниками. Два главных гормона яичников, эстроген и прогестерон, ритмично повышаются и снижаются, а гормоны мозга подсказывают яичникам, когда созревать и выпускать яйцеклетку.",
+            "Представлять цикл в виде четырёх фаз удобно: это простая карта того, что происходит внутри. Фазы не переключаются резко в полночь, как выключатель. Они плавно перетекают одна в другую, а их точные сроки различаются у разных людей и могут меняться от месяца к месяцу."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Фаза 1 и фаза 2: менструальная и фолликулярная",
+          "paragraphs": [
+            "Менструальная фаза начинается в 1-й день полноценного кровотечения. Уровни эстрогена и прогестерона в этот момент низкие, и матка отторгает слизистую оболочку, сформированную в прошлом цикле. Многие люди замечают, что в первые дни энергии меньше, но она постепенно возвращается, когда выделения ослабевают.",
+            "Фолликулярная фаза фактически тоже стартует в 1-й день и продолжается до самой овуляции. В это время мозг подаёт яичникам сигнал растить крошечные пузырьки с жидкостью (фолликулы), в каждом из которых находится незрелая яйцеклетка. Обычно один фолликул вырывается вперёд, пока уровень эстрогена стабильно растёт, восстанавливая свежий слой эндометрия и делая цервикальную слизь более прозрачной и жидкой."
+          ],
+          "bullets": [
+            "Менструальная фаза: с 1-го дня до окончания кровотечения, обычно от 3 до 8 дней.",
+            "Фолликулярная фаза: с 1-го дня до овуляции; именно эта часть цикла сильнее всего меняется по длительности.",
+            "Рост эстрогена у некоторых людей сопровождается более чистой кожей, приливом энергии или увеличением цервикальной слизи."
+          ]
+        },
+        {
+          "heading": "Фаза 3: овуляция",
+          "paragraphs": [
+            "Когда уровень эстрогена достигает пика, мозг делает резкий выброс лютеинизирующего гормона (сокращённо ЛГ), который запускает выход зрелой яйцеклетки из яичника. Этот момент и называется овуляцией. Чаще всего она происходит примерно за 14 дней до начала следующей менструации, а вовсе не обязательно на 14-й день цикла.",
+            "Яйцеклетка попадает в фаллопиеву трубу, где остаётся жизнеспособной примерно от 12 до 24 часов. Некоторые люди замечают тонкие признаки овуляции: скользкую слизь, похожую на яичный белок, лёгкое покалывание с одной стороны внизу живота или усиление сексуального желания. Однако многие не ощущают вообще ничего."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Фаза 4: лютеиновая фаза",
+          "paragraphs": [
+            "После выхода яйцеклетки опустевший фолликул превращается во временную железу, называемую жёлтым телом. Оно вырабатывает гормон прогестерон, который слегка повышает температуру тела, утолщает и стабилизирует эндометрий, чтобы он мог поддержать возможную беременность.",
+            "Если яйцеклетка не оплодотворяется, жёлтое тело постепенно исчезает: обычно это занимает от 11 до 17 дней, чаще всего около 14 дней. Уровни прогестерона и эстрогена падают, запускается отслоение эндометрия, и начинается новая менструальная фаза. Именно этим предменструальным снижением гормонов объясняются частые симптомы перед месячными: чувствительность груди, вздутие или повышенная раздражительность."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Почему две половины цикла ведут себя по-разному",
+          "paragraphs": [
+            "Одна из самых полезных вещей, которые стоит знать о цикле: его первая половина гибкая, а вторая обычно довольно постоянная. Стресс, болезнь, недосып или перелёты способны замедлить фолликулярную фазу и сдвинуть овуляцию на более поздний срок, из-за чего весь цикл в этом месяце станет длиннее.",
+            "Как только овуляция произошла, лютеиновая фаза, как правило, остаётся близкой к твоей личной средней длине. Поэтому расчёты прогнозов цикла отталкиваются назад от ожидаемой менструации, а не исходят из того, что овуляция у всех наступает в один и тот же календарный день. Если фазы кажутся совсем непредсказуемыми или отсутствуют, обратись к врачу или акушерке. Это общая информация, а не индивидуальный диагноз."
+          ],
+          "bullets": []
+        }
+      ],
+      "key_points": [
+        "Цикл включает четыре фазы: менструальную, фолликулярную, овуляцию и лютеиновую. Ими управляют эстроген и прогестерон.",
+        "Основные колебания длины цикла от месяца к месяцу происходят именно в фолликулярной фазе до овуляции.",
+        "Лютеиновая фаза после овуляции обычно стабильнее и у многих людей длится около двух недель.",
+        "Гормональные сдвиги объясняют естественные изменения выделений, уровня энергии и предменструальных симптомов."
+      ]
+    }
+  }
+}
