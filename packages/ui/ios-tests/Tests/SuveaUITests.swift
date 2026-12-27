@@ -66,6 +66,19 @@ final class SuveaUITests: XCTestCase {
         if !file.waitForExistence(timeout: 10), menu.exists {
             press(menu)
         }
+        // The window opens with the files used last, which can be empty.
+        if !file.waitForExistence(timeout: 5) {
+            picture("last files")
+            let here = app.cells
+                .matching(NSPredicate(format: "label BEGINSWITH 'On My i'")).firstMatch
+            let browse = app.buttons["Browse"].firstMatch
+            if !here.waitForExistence(timeout: 5), browse.exists {
+                press(browse)
+            }
+            if !file.waitForExistence(timeout: 5) {
+                press(here)
+            }
+        }
         picture("choose file")
         press(file)
         let open = app.buttons["Open"].firstMatch

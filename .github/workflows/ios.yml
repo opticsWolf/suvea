@@ -140,25 +140,25 @@ jobs:
       # A simulator that was just started is busy for minutes. Taps get lost then
       # and pictures time out, so wait until it is calm.
       - name: Let the simulator settle
-        timeout-minutes: 12
+        timeout-minutes: 20
         run: |
           set -uo pipefail
           xcrun simctl launch "$DEVICE_ID" dev.suvea.app
           CALM=0
-          for TURN in $(seq 1 30); do
-            sleep 15
+          while [ "$SECONDS" -lt 600 ]; do
+            sleep 10
             BEGIN=$SECONDS
             xcrun simctl io "$DEVICE_ID" screenshot "$RUNNER_TEMP/settle.png" > /dev/null 2>&1 && SHOT=yes || SHOT=no
             TOOK=$((SECONDS - BEGIN))
-            LOAD="$(sysctl -n vm.loadavg | awk '{print $2}')"
-            echo "turn $TURN: load $LOAD, picture $SHOT after $TOOK s"
-            if [ "$SHOT" = yes ] && [ "$TOOK" -le 3 ] && awk "BEGIN{exit !($LOAD < 5)}"; then
+            echo "after $SECONDS s: picture $SHOT in $TOOK s, idle $(top -l 2 -n 0 -s 2 | grep 'CPU usage' | tail -1 | awk '{print $7}')"
+            if [ "$SHOT" = yes ] && [ "$TOOK" -le 3 ]; then
               CALM=$((CALM + 1))
             else
               CALM=0
             fi
-            [ "$CALM" -ge 3 ] && break
+            [ "$CALM" -ge 4 ] && break
           done
+          ps -Aro pcpu,comm | head -12
           xcrun simctl terminate "$DEVICE_ID" dev.suvea.app || true
 
       # Every test has its own limit, and the messages are written at once, so
