@@ -1083,10 +1083,15 @@ fn MainApp(store_handle: StoreHandle, on_recover: Callback<OpenFailure>) -> Elem
     let theme = use_signal(Theme::default);
     let appearance = use_signal(Appearance::default);
     // Android system bars follow the theme (see system_bars_android): paint
-    // once at startup and again on every switch. Desktop/iOS ignore this.
+    // once at startup and again on every switch. iOS only needs to know
+    // whether its clock has to be dark or light.
     #[cfg(target_os = "android")]
     use_effect(move || {
         crate::system_bars_android::apply(theme());
+    });
+    #[cfg(target_os = "ios")]
+    use_effect(move || {
+        crate::system_bars_ios::apply(appearance());
     });
     let mut locale = use_signal(|| "en".to_string());
     // Active tab in the prototype v3 bottom bar (defaults to Today).

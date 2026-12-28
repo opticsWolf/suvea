@@ -64,7 +64,7 @@ final class SuveaUITests: XCTestCase {
         press(button("Import"))
         press(button("Choose file"))
         let menu = app.buttons["Choose File"].firstMatch
-        let file = any("vea_export", "vea export", "vea-export")
+        let file = any("Suvea export 20")
         if !file.waitForExistence(timeout: 10), menu.exists {
             press(menu)
         }
@@ -105,6 +105,12 @@ final class SuveaUITests: XCTestCase {
         XCTAssertTrue(
             any("The camera is not available").waitForExistence(timeout: patience), "no camera")
         picture("no camera")
+        let code = app.textFields.firstMatch
+        if code.exists, code.isHittable {
+            code.tap()
+            sleep(2)
+            picture("keyboard")
+        }
     }
 
     /// Phones stay upright, tablets turn.
@@ -120,6 +126,27 @@ final class SuveaUITests: XCTestCase {
         } else {
             XCTAssertGreaterThan(size.width, size.height)
         }
+    }
+
+    /// The clock lies on top of the page and has to stay readable.
+    func test4DarkStyle() {
+        openSettings()
+        let midnight = any("Midnight")
+        press(midnight)
+        sleep(2)
+        picture("midnight")
+        press(any("Aurora"))
+        sleep(2)
+        picture("aurora")
+    }
+
+    /// Run by itself after the app was installed a second time.
+    func testEntryIsThereAfterUpdate() throws {
+        try XCTSkipUnless(ProcessInfo.processInfo.environment["AFTER_UPDATE"] == "1")
+        openData()
+        XCTAssertTrue(any("1 day").waitForExistence(timeout: patience), "the entry")
+        XCTAssertTrue(any("Logged so far").exists)
+        picture("after the update")
     }
 
     /// Run by itself on a phone set to German.

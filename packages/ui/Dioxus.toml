@@ -7,9 +7,8 @@
 # data. Kept next to the binary crate's Cargo.toml (dx reads it from cwd).
 
 [application]
-# Display name (used by desktop bundling; the Android launcher label is
-# currently hardcoded by dx to the PascalCase exe name, i.e. "MenstrualUi"
-# — no Dioxus.toml override exists in dx 0.7.10).
+# Display name (used by desktop bundling). dx leaves out the ü on phones, so
+# Android has it in android/AndroidManifest.xml and iOS in ios/finish-app.sh.
 name = "Süvea"
 # dx 0.7.10 does not render raw.application / a single `<application>` attr
 # injection; the supported project-config route is a full custom manifest
@@ -62,7 +61,7 @@ notifications = { description = "Reminders about upcoming periods and fertile da
 biometrics = { description = "Süvea uses Face ID only to unlock the app and never receives any face data. Your passphrase always works." }
 
 # iOS shows this text when it asks for the camera, and the one for biometrics
-# above when it asks for Face ID. dx cannot translate them:
-# ios/<language>.lproj has to be copied into the finished app, before signing.
+# above when it asks for Face ID. dx cannot translate them, so
+# ios/finish-app.sh has to be run on the finished app, before signing.
 [ios.plist]
 NSCameraUsageDescription = "Süvea uses the camera only to scan the pairing QR code when connecting two of your devices, and never saves or sends photos."

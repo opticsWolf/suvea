@@ -68,7 +68,11 @@ pub async fn pick_export() -> Option<PickedFile> {
     let script = PICK_JS
         .replace("__ACCEPT__", ACCEPT)
         .replace("__MAX__", &MAX_BYTES.to_string());
-    let picked = dioxus::document::eval(&script).recv::<PickMsg>().await.ok()?;
+    let picked = dioxus::document::eval(&script).recv::<PickMsg>().await;
+    // iOS gave the page a copy, which is not needed any more.
+    #[cfg(target_os = "ios")]
+    crate::share::cleanup_picked_files(&std::env::temp_dir());
+    let picked = picked.ok()?;
     let bytes = picked
         .data
         .and_then(|data| base64::engine::general_purpose::STANDARD.decode(data).ok());

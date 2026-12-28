@@ -112,13 +112,11 @@ fn run_real_export_to(
     sharer: &crate::share::FileSharer,
 ) -> Result<String, String> {
     let bytes = export_bytes(locale, store, logs, format)?;
-    match sharer.share_to_file(EXPORT_TITLE, &bytes, format.mime()) {
+    match sharer.share_to_file(&bytes, format.mime()) {
         Ok(path) => Ok(t(locale, "export.saved").replace("{path}", &path.display().to_string())),
         Err(e) => Err(crate::share::export_error_text(locale, &e)),
     }
 }
-
-const EXPORT_TITLE: &str = "Süvea export";
 
 /// Export and say how it went. `None` when the user closed the share window of
 /// iOS without choosing anything.
@@ -133,7 +131,7 @@ async fn run_real_export(
     {
         let _ = sharer;
         let bytes = export_bytes(locale, &store, &logs, format)?;
-        let filename = crate::share::export_filename_now(EXPORT_TITLE, format.mime());
+        let filename = crate::share::export_filename_now(format.mime());
         match crate::share_ios::share(&filename, &bytes).await {
             Ok(true) => Ok(Some(t(locale, "export.shared"))),
             Ok(false) => Ok(None),

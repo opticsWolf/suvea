@@ -16,10 +16,12 @@ use std::path::{Path, PathBuf};
 #[cfg(any(target_os = "macos", target_os = "linux"))]
 use std::process::Command;
 
+use chrono::NaiveDate;
 use menstrual_core::traits::{Sharer, SharerError};
 
-/// Filename prefix for temporary/exported files written by [`FileSharer`].
-pub const EXPORT_FILE_PREFIX: &str = "svea_export_";
+/// Every export starts with this. Without the "ü", so that every system and
+/// mail program keeps the name.
+pub const EXPORT_FILE_PREFIX: &str = "Suvea export ";
 
 /// Which export format the UI should produce.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Default)]
@@ -101,8 +103,8 @@ fn home_dir() -> Option<PathBuf> {
     }
 }
 
-/// Build the sanitized export filename `<prefix><timestamp>_<safe>.<ext>`.
-pub fn export_filename(title: &str, mime: &str, timestamp_nanos: u128) -> (String, &'static str) {
+/// Name and ending of an export: `Suvea export 2026-12-27` and `json`.
+pub fn export_filename(mime: &str, day: NaiveDate) -> (String, &'static str) {
     let ext = if mime.starts_with("application/json") {
         "json"
     } else if mime.starts_with("application/vnd.ms-excel")
@@ -112,31 +114,40 @@ pub fn export_filename(title: &str, mime: &str, timestamp_nanos: u128) -> (Strin
     } else {
         "bin"
     };
-    let safe: String = title
-        .chars()
-        .map(|c| if c.is_alphanumeric() { c } else { '_' })
-        .collect();
-    (format!("{EXPORT_FILE_PREFIX}{timestamp_nanos}_{safe}"), ext)
+    (format!("{EXPORT_FILE_PREFIX}{}", day.format("%Y-%m-%d")), ext)
 }
 
-fn now_nanos() -> u128 {
-    std::time::SystemTime::now()
-        .duration_since(std::time::UNIX_EPOCH)
-        .map(|d| d.as_nanos())
-        .unwrap_or(0)
+fn today() -> NaiveDate {
+    chrono::Local::now().date_naive()
 }
 
 /// Filename with extension for an export made now.
 #[cfg(target_os = "ios")]
-pub fn export_filename_now(title: &str, mime: &str) -> String {
-    let (base, ext) = export_filename(title, mime, now_nanos());
+pub fn export_filename_now(mime: &str) -> String {
+    let (base, ext) = export_filename(mime, today());
     format!("{base}.{ext}")
 }
 
-/// Remove any leftover `svea_export_*` files from an app-private folder.
-/// Called on mobile startup so unencrypted exports from older versions or
-/// interrupted runs never linger in the app data directory. Never touches
-/// non-export app files.
+/// Remove the copies that iOS makes of files chosen for the import. It never
+/// removes them itself, and they are not encrypted. Each lies in a folder of
+/// its own in `temp`, under the name the file had.
+#[cfg_attr(not(target_os = "ios"), allow(dead_code))]
+pub fn cleanup_picked_files(temp: &Path) {
+    let Ok(entries) = std::fs::read_dir(temp) else {
+        return;
+    };
+    for entry in entries.flatten() {
+        if entry.file_name().to_string_lossy().starts_with("WKFileUploadPanel") {
+            if let Err(e) = std::fs::remove_dir_all(entry.path()) {
+                tracing::warn!(error = %e, "could not remove the copy of a chosen file");
+            }
+        }
+    }
+}
+
+/// Remove any leftover exports from an app-private folder. Called on mobile
+/// startup so unencrypted exports from interrupted runs never linger there.
+/// Never touches non-export app files.
 #[cfg_attr(not(any(target_os = "android", target_os = "ios")), allow(dead_code))]
 pub fn cleanup_app_exports(dir: &Path) -> usize {
     let Ok(entries) = std::fs::read_dir(dir) else {
@@ -183,11 +194,10 @@ impl FileSharer {
     /// Never reports success when the export could not actually be delivered.
     pub fn share_to_file(
         &self,
-        title: &str,
         bytes: &[u8],
         mime: &str,
     ) -> Result<PathBuf, SharerError> {
-        let (base, ext) = export_filename(title, mime, now_nanos());
+        let (base, ext) = export_filename(mime, today());
 
         #[cfg(target_os = "android")]
         {
@@ -206,9 +216,9 @@ impl FileSharer {
             std::fs::create_dir_all(&self.dir).map_err(|_| SharerError::Failed)?;
             // Never overwrite or delete an older export: pick the next free name.
             let mut path = self.dir.join(format!("{base}.{ext}"));
-            let mut n = 1u32;
+            let mut n = 2u32;
             while path.exists() {
-                path = self.dir.join(format!("{base}_{n}.{ext}"));
+                path = self.dir.join(format!("{base} ({n}).{ext}"));
                 n += 1;
             }
             std::fs::write(&path, bytes).map_err(|_| SharerError::Failed)?;
@@ -234,8 +244,8 @@ pub fn export_error_text(locale: &str, err: &SharerError) -> String {
 }
 
 impl Sharer for FileSharer {
-    fn share(&self, title: &str, bytes: &[u8], mime: &str) -> Result<(), SharerError> {
-        self.share_to_file(title, bytes, mime).map(|_| ())
+    fn share(&self, _title: &str, bytes: &[u8], mime: &str) -> Result<(), SharerError> {
+        self.share_to_file(bytes, mime).map(|_| ())
     }
 }
 
@@ -347,18 +357,16 @@ mod tests {
         assert_eq!(files.len(), 1, "expected one export file, got {files:?}");
         let written = std::fs::read(files[0].clone()).unwrap();
         assert_eq!(written, payload);
-        // The filename is derived from the (sanitized) title + a timestamp,
-        // with the extension chosen from the MIME type (JSON → .json).
         let name = files[0].file_name().unwrap().to_string_lossy().to_string();
-        assert!(name.starts_with("svea_export_"));
-        assert!(name.contains("Süvea_export"));
+        assert!(name.starts_with("Suvea export 20"));
         assert!(name.ends_with(".json"));
 
         // A second export reports its path and never deletes the first one.
         let second = sharer
-            .share_to_file("Second export", b"second payload", "application/json")
+            .share_to_file(b"second payload", "application/json")
             .unwrap();
         assert!(second.exists());
+        assert!(second.to_string_lossy().ends_with(" (2).json"));
         assert_ne!(second, files[0]);
         assert!(files[0].exists(), "old export must be kept");
         assert_eq!(std::fs::read(&second).unwrap(), b"second payload");
@@ -392,8 +400,8 @@ mod tests {
         std::fs::create_dir_all(&dir).unwrap();
 
         // Simulate leftovers from a previous run + normal app files.
-        let leftover1 = dir.join("svea_export_123_Süvea_export.json");
-        let leftover2 = dir.join("svea_export_456_Süvea_export.xlsx");
+        let leftover1 = dir.join("Suvea export 2026-12-27.json");
+        let leftover2 = dir.join("Suvea export 2026-12-27 (2).xlsx");
         let keep = dir.join("svea.loro");
         std::fs::write(&leftover1, b"old json").unwrap();
         std::fs::write(&leftover2, b"old xlsx").unwrap();
@@ -405,10 +413,22 @@ mod tests {
         assert!(!leftover2.exists());
         assert!(keep.exists(), "cleanup must never touch non-export store files");
 
-        // Filename builder sanitizes title and chooses extension from MIME.
-        let (base, ext) = export_filename("Süvea export!", "application/json", 42);
-        assert_eq!(base, "svea_export_42_Süvea_export_");
-        assert_eq!(ext, "json");
+        // The copy of a chosen file goes with its folder, whatever its name.
+        let picked = dir.join("WKFileUploadPanel-Ab12");
+        std::fs::create_dir_all(&picked).unwrap();
+        std::fs::write(picked.join("my cycle.json"), b"chosen").unwrap();
+        let other = dir.join("WebKit");
+        std::fs::create_dir_all(&other).unwrap();
+        cleanup_picked_files(&dir);
+        assert!(!picked.exists());
+        assert!(other.exists() && keep.exists());
+
+        let day = NaiveDate::from_ymd_opt(2026, 12, 7).unwrap();
+        assert_eq!(
+            export_filename("application/json", day),
+            ("Suvea export 2026-12-07".to_string(), "json")
+        );
+        assert_eq!(export_filename(ExportFormat::Excel.mime(), day).1, "xlsx");
 
         // Unavailable export reports an honest localized message, never success.
         let en = export_error_text("en", &SharerError::NotSupported);
