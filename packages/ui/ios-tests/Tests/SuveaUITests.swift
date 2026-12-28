@@ -5,6 +5,8 @@ import XCTest
 final class SuveaUITests: XCTestCase {
     private let app = XCUIApplication(bundleIdentifier: "dev.suvea.app")
     private let system = XCUIApplication(bundleIdentifier: "com.apple.springboard")
+    /// Windows of iOS can take half a minute to open in a busy simulator.
+    private let patience: TimeInterval = 60
 
     override func setUp() {
         continueAfterFailure = false
@@ -49,13 +51,13 @@ final class SuveaUITests: XCTestCase {
         press(save)
 
         let saveHere = app.buttons["Save"].firstMatch
-        XCTAssertTrue(saveHere.waitForExistence(timeout: 20), "saving in Files")
+        XCTAssertTrue(saveHere.waitForExistence(timeout: patience), "saving in Files")
         if !saveHere.isEnabled {
             press(any("On My i"))
         }
         picture("save to files")
         press(saveHere)
-        XCTAssertTrue(any("File exported.").waitForExistence(timeout: 20), "message after the export")
+        XCTAssertTrue(any("File exported.").waitForExistence(timeout: patience), "message after the export")
         picture("exported")
         press(button("Close"))
 
@@ -86,8 +88,12 @@ final class SuveaUITests: XCTestCase {
             open.tap()
         }
         XCTAssertTrue(
-            any("Ready to import 1 day (0 new)").waitForExistence(timeout: 20), "preview")
+            any("Ready to import 1 day (0 new)").waitForExistence(timeout: patience), "preview")
         picture("preview")
+        press(button("Import"))
+        XCTAssertTrue(
+            any("Imported 1 day (0 new)").waitForExistence(timeout: patience), "message after the import")
+        picture("imported")
     }
 
     /// The question for the camera, and what follows without one.
@@ -97,7 +103,7 @@ final class SuveaUITests: XCTestCase {
             .matching(NSPredicate(format: "label == 'Allow' OR label == 'OK'")).firstMatch
         press(allow)
         XCTAssertTrue(
-            any("The camera is not available").waitForExistence(timeout: 20), "no camera")
+            any("The camera is not available").waitForExistence(timeout: patience), "no camera")
         picture("no camera")
     }
 
@@ -132,7 +138,7 @@ final class SuveaUITests: XCTestCase {
         press(button("Scan QR code"))
         let reason = system.descendants(matching: .any)
             .matching(NSPredicate(format: "label CONTAINS %@", expected)).firstMatch
-        XCTAssertTrue(reason.waitForExistence(timeout: 20), "question for the camera")
+        XCTAssertTrue(reason.waitForExistence(timeout: patience), "question for the camera")
         picture("camera question")
     }
 
@@ -163,7 +169,7 @@ final class SuveaUITests: XCTestCase {
     }
 
     private func press(_ element: XCUIElement, line: UInt = #line) {
-        XCTAssertTrue(element.waitForExistence(timeout: 20), "\(element)", line: line)
+        XCTAssertTrue(element.waitForExistence(timeout: patience), "\(element)", line: line)
         for _ in 0..<4 where !element.isHittable {
             app.swipeUp()
         }

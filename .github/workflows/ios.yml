@@ -173,8 +173,8 @@ jobs:
             -destination-timeout 180 \
             -parallel-testing-enabled NO \
             -test-timeouts-enabled YES \
-            -default-test-execution-time-allowance 360 \
-            -maximum-test-execution-time-allowance 360 \
+            -default-test-execution-time-allowance 600 \
+            -maximum-test-execution-time-allowance 600 \
             -derivedDataPath "$RUNNER_TEMP/derived" \
             -resultBundlePath "$RUNNER_TEMP/result.xcresult" 2>&1 | tee "$RUNNER_TEMP/out/test.log"
 
