@@ -5,10 +5,12 @@
 ## Platform and hardware coverage
 
 - **Untested platforms:** Süvea has been tested on Windows and Android only.
-  The iOS code (Keychain device key, Face ID / Touch ID, QR scanner,
-  notifications, sharing, and permission strings) is written and type-checked
-  but has never run on a Mac or an iPhone. macOS and Linux have not been tested
-  yet.
+  iPhone and iPad require iOS 16.2; the app has been built and used by
+  automated tests in the iPhone and iPad simulator (entries, export, import,
+  update, camera question), and has never run on a real iPhone. macOS and Linux
+  are built and their tests run on GitHub, and nobody has used the app there
+  yet. The doctor's report PDF and medical contacts have not been tried on
+  phones yet.
   - *Mitigation:* state platform status plainly everywhere; test every target
     on real hardware before any store release.
 - **WebView differences:** Dioxus renders in the system WebView (`wry`/`tao`).
@@ -24,12 +26,11 @@
   authenticated in AEAD AAD (see [Security](09-security.md#11-what-the-app-does-today)).
   - *Mitigation:* authenticate header, version, KDF parameters, salt, and slot
     ID in AAD when moving to the v2 envelope (`SVEA`).
-- **Mobile backup and temp-store hardening (open):** Android sets
-  `allowBackup="false"` but does not yet include `dataExtractionRules` for
-  Android 12+;
-  `Cache::open` does not yet set `PRAGMA temp_store = MEMORY;`.
-  - *Mitigation:* track in [Security](09-security.md#11-what-the-app-does-today)
-    and close before store release.
+- **Mobile backup and temp-store hardening (closed in 0.9.2):** Android sets
+  `allowBackup="false"` and `dataExtractionRules` that exclude everything from
+  cloud backup and device transfer (Android 12+); `Cache::open` sets
+  `PRAGMA temp_store = MEMORY;`. A transfer to a new phone has not been tried on
+  a real device yet.
 - **Desktop without a passphrase:** entries on computers are stored unencrypted
   until a passphrase is set, and computers have no hardware device binding.
   - *Mitigation:* state this clearly on First Start and in Lock settings,
@@ -47,6 +48,22 @@
   - *Mitigation:* round-trip tests for JSON and Excel in
     `packages/core/src/export.rs`, rejecting unknown cells rather than dropping
     data silently.
+
+## Dependencies
+
+- **`chrono` unmaintained (`RUSTSEC-2026-0543`):** `chrono 0.4.46` is marked
+  unmaintained with no fixed release available. No known vulnerability affects
+  Süvea today.
+  - *Mitigation:* keep for now; plan a separate migration to `jiff` or `time`.
+- **Transitive `dioxus 0.7.10` advisories:** `cargo audit` flags three
+  transitive warnings that cannot be resolved until `dioxus` ships a stable
+  `0.8.0` release (matching `DX_VERSION` in `.github/workflows/`):
+  `tao 0.34.8` (`RUSTSEC-2026-0717`, Linux/X11 null-pointer deref when no
+  display can be opened), `glib 0.18.5` (`RUSTSEC-2024-0429`,
+  `VariantStrIter`, not called directly), and build-dependency `rand 0.7.3`
+  (`RUSTSEC-2026-0097`, compile-time only).
+  - *Mitigation:* stay on `dioxus 0.7.10` until stable `0.8.0` and matching
+    `dx` are available, then upgrade both together.
 
 ## Medical and legal
 

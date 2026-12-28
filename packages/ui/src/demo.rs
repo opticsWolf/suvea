@@ -5,12 +5,10 @@
 use std::collections::BTreeMap;
 
 use chrono::{Duration, NaiveDate};
-use menstrual_core::model::{DayLog, Flow, Symptom};
+use menstrual_core::model::{DayLog, Flow};
 use menstrual_core::pregnancy::Pregnancy;
-use menstrual_core::purpose::{
-    Aim, Method, Prevention, Purpose, MUCUS, NEGATIVE, OVULATION_TEST, PILL, POSITIVE, PREGNANCY_TEST,
-    SEX, TEMPERATURE,
-};
+use menstrual_core::purpose::{Aim, Method, Prevention, Purpose, TEMPERATURE};
+use menstrual_core::symptom::{Group, Severity, Symptom};
 
 use Symptom::*;
 
@@ -73,11 +71,18 @@ impl Diary {
         self.on(date, |log| log.set_attr(key, value.into()));
     }
 
+    fn add(&mut self, date: NaiveDate, symptoms: &[Symptom]) {
+        self.on(date, |log| log.symptoms.extend_from_slice(symptoms));
+    }
+
+    fn strength(&mut self, date: NaiveDate, group: Group, severity: Severity) {
+        self.on(date, |log| log.set_severity(group, Some(severity)));
+    }
+
     fn bleed(&mut self, start: NaiveDate, flows: &[Flow]) {
         for (date, flow) in start.iter_days().zip(flows) {
             self.on(date, |log| {
-                log.bleeding = true;
-                log.flow = *flow;
+                log.set_flow(*flow);
             });
         }
     }
@@ -107,16 +112,22 @@ fn first_half(diary: &mut Diary, n: usize, start: NaiveDate, length: i64) {
     let at = |day: i64| start + Duration::days(day);
     let ovulation = length - 14;
     diary.bleed(start, PERIODS[n % PERIODS.len()]);
-    diary.feel(at(0), OKAY, &[Cramps]);
-    diary.feel(at(1), LOW, if n % 2 == 0 { &[Cramps, Fatigue, Headache] } else { &[Cramps, Fatigue] });
-    diary.feel(at(2), if n % 3 == 0 { LOW } else { NEUTRAL }, &[Cramps, Fatigue]);
+    diary.feel(at(0), OKAY, &[Cramps, PelvicCramps]);
+    diary.feel(at(1), LOW, if n % 2 == 0 {
+        &[Cramps, LowerBackPain, ClotsSmall, LowEnergy, Headache]
+    } else {
+        &[Cramps, PelvicCramps, ClotsSmall, LowEnergy]
+    });
+    diary.strength(at(0), Group::Cramps, Severity::Mild);
+    diary.strength(at(1), Group::Cramps, Severity::Moderate);
+    diary.feel(at(2), if n % 3 == 0 { LOW } else { NEUTRAL }, &[Cramps, LowEnergy]);
     diary.feel(at(3), OKAY, if n % 2 == 0 { &[Cramps] } else { &[] });
     diary.feel(at(4), OKAY, &[]);
     for day in (6 + n as i64 % 2..ovulation - 2).step_by(2) {
-        diary.feel(at(day), if day % 3 == 0 { OKAY } else { GOOD }, &[]);
+        diary.feel(at(day), if day % 3 == 0 { OKAY } else { GOOD }, if day % 2 == 0 { &[Calm] } else { &[] });
     }
     for day in ovulation - 2..=ovulation {
-        diary.feel(at(day), GOOD, &[Libido]);
+        diary.feel(at(day), GOOD, &[LibidoHigh, Calm]);
     }
 }
 
@@ -127,13 +138,13 @@ fn second_half(diary: &mut Diary, n: usize, start: NaiveDate, length: i64) {
         diary.feel(at(day), if n % 2 == 0 { OKAY } else { GOOD }, &[]);
     }
     let build_up: [(&str, &[Symptom]); 7] = [
-        (OKAY, &[Bloating]),
-        (NEUTRAL, &[Bloating, Acne]),
-        (OKAY, &[Bloating, Cravings]),
-        (NEUTRAL, &[BreastsTenderness, Bloating]),
-        (LOW, &[BreastsTenderness, MoodSwings, Headache]),
-        (if n % 3 == 1 { SAD } else { LOW }, &[MoodSwings, Fatigue, Cravings]),
-        (NEUTRAL, &[Fatigue, Cramps]),
+        (OKAY, &[Digestion, Bloating]),
+        (NEUTRAL, &[Digestion, Bloating, Skin, Acne]),
+        (OKAY, &[Digestion, Bloating, Cravings, CravingSweet]),
+        (NEUTRAL, &[Breasts, BreastSoreness, Digestion, Bloating, Irritable]),
+        (LOW, &[Breasts, MoodSwings, Irritable, Headache, TensionHeadache]),
+        (if n % 3 == 1 { SAD } else { LOW }, &[MoodSwings, Exhausted, PoorSleep, Cravings, CravingSweet]),
+        (NEUTRAL, &[LowEnergy, Cramps]),
     ];
     for (i, (mood, symptoms)) in build_up.into_iter().enumerate() {
         // Nobody enters something every single day.
@@ -147,7 +158,7 @@ fn second_half(diary: &mut Diary, n: usize, start: NaiveDate, length: i64) {
 /// much as they can while the cycle still counts as regular.
 fn cycle(today: NaiveDate) -> Demo {
     let mut diary = Diary::new(today);
-    for (n, (start, length)) in cycles(today, 21, &[27, 31, 25, 29, 32, 26, 28]).into_iter().enumerate() {
+    for (n, (start, length)) in cycles(today, 21, &[27, 32, 25, 31, 28, 29, 28]).into_iter().enumerate() {
         first_half(&mut diary, n, start, length);
         second_half(&mut diary, n, start, length);
     }
@@ -175,24 +186,25 @@ fn conceive(today: NaiveDate) -> Demo {
                 diary.attr(at(day), TEMPERATURE, hundredths as f64 / 100.0);
             }
             let mucus = match day - ovulation {
-                d if day >= 6 && d < -7 => "dry",
-                -7 | -6 | 1 => "sticky",
-                -5 | -4 => "creamy",
-                -3..=0 => "stretchy",
-                3 | 6 => "dry",
+                d if day >= 6 && d < -7 => MucusDry,
+                -7 | -6 | 1 => MucusSticky,
+                -5 | -4 => MucusCreamy,
+                -3 => MucusWatery,
+                -2..=0 => MucusStretchy,
+                3 | 6 => MucusDry,
                 _ => continue,
             };
-            diary.attr(at(day), MUCUS, mucus);
+            diary.add(at(day), &[mucus]);
         }
         for before in 1..=4 {
-            let result = if before == 1 { POSITIVE } else { NEGATIVE };
-            diary.attr(at(ovulation - before), OVULATION_TEST, result);
+            let result = if before == 1 { OvulationPositive } else { OvulationNegative };
+            diary.add(at(ovulation - before), &[result]);
         }
         for day in [ovulation - 5, ovulation - 3, ovulation - 1, ovulation + 5] {
-            diary.attr(at(day), SEX, true);
+            diary.add(at(day), &[Sex]);
         }
         if length >= 29 {
-            diary.attr(at(length - 1), PREGNANCY_TEST, NEGATIVE);
+            diary.add(at(length - 1), &[PregnancyNegative]);
         }
     }
     diary.demo(Aim { purpose: Purpose::Conceive, since: Some(since), ..Aim::default() })
@@ -212,11 +224,11 @@ fn prevent(today: NaiveDate) -> Demo {
         for day in (5 + n as i64 % 3..length - 3).step_by(3) {
             diary.feel(at(day), if day % 2 == 0 { GOOD } else { OKAY }, &[]);
         }
-        diary.feel(at(length - 2), NEUTRAL, if n % 3 == 0 { &[Headache, Fatigue] } else { &[Fatigue] });
+        diary.feel(at(length - 2), NEUTRAL, if n % 3 == 0 { &[Headache, LowEnergy] } else { &[LowEnergy] });
         // Bleeding starts in the week without pills.
         for day in 4..length - 3 {
             if at(day) < today {
-                diary.attr(at(day), PILL, true);
+                diary.add(at(day), &[PillOnTime]);
             }
         }
     }
@@ -237,22 +249,22 @@ fn pregnant(today: NaiveDate) -> Demo {
     }
     let at = |day: i64| last + Duration::days(day);
     let tested = at(30);
-    diary.feel(at(26), OKAY, &[BreastsTenderness]);
-    diary.feel(at(28), NEUTRAL, &[BreastsTenderness, Fatigue]);
-    diary.feel(tested, GOOD, &[BreastsTenderness, Fatigue]);
-    diary.attr(tested, PREGNANCY_TEST, POSITIVE);
+    diary.feel(at(26), OKAY, &[Breasts]);
+    diary.feel(at(28), NEUTRAL, &[Breasts, Exhausted]);
+    diary.feel(tested, GOOD, &[Breasts, Exhausted]);
+    diary.add(tested, &[PregnancyPositive]);
     // Nausea and tiredness are strongest up to week 12 and then fade.
     for day in (32..=14 * 7 + 1).step_by(2) {
         let (mood, symptoms): (_, &[Symptom]) = match (day / 7, day % 3) {
-            (..=5, 0) => (OKAY, &[Fatigue, BreastsTenderness]),
-            (..=5, _) => (NEUTRAL, &[Fatigue, Nausea]),
-            (6..=9, 0) => (LOW, &[Nausea, Fatigue, MoodSwings]),
-            (6..=9, 1) => (NEUTRAL, &[Nausea, Fatigue]),
-            (6..=9, _) => (OKAY, &[Nausea, BreastsTenderness]),
-            (10..=11, 0) => (OKAY, &[Nausea, Fatigue]),
-            (10..=11, _) => (OKAY, &[Fatigue, Cravings]),
-            (_, 0) => (OKAY, &[Cravings]),
-            _ => (GOOD, &[]),
+            (..=5, 0) => (OKAY, &[Exhausted, Breasts, Hopeful]),
+            (..=5, _) => (NEUTRAL, &[Exhausted, Nausea]),
+            (6..=9, 0) => (LOW, &[Nausea, FoodAversion, Exhausted, MoodSwings]),
+            (6..=9, 1) => (NEUTRAL, &[Nausea, LowEnergy, Anxious]),
+            (6..=9, _) => (OKAY, &[Nausea, Breasts, Sensitive]),
+            (10..=11, 0) => (OKAY, &[Nausea, LowEnergy]),
+            (10..=11, _) => (OKAY, &[Exhausted, Cravings, CravingSour, Hopeful]),
+            (_, 0) => (OKAY, &[Digestion, Heartburn, Cravings, CravingSour, Calm]),
+            _ => (GOOD, &[Hopeful]),
         };
         diary.feel(at(day), mood, symptoms);
     }
@@ -263,6 +275,7 @@ fn pregnant(today: NaiveDate) -> Demo {
 #[cfg(test)]
 mod tests {
     use super::*;
+    use menstrual_core::patterns::{pregnancy_insights, symptom_forecast, test_to_period};
     use menstrual_core::predictions::{period_starts, predict_forecast, Confidence, Typical};
     use menstrual_core::pregnancy::{bled_lately, mark_runs, Progress};
     use menstrual_core::purpose::conceiving;
@@ -301,6 +314,7 @@ mod tests {
         let forecast = predict_forecast(&logs, &Typical::default(), today).unwrap();
         assert_eq!(forecast.confidence, Confidence::High);
         assert!((5..=9).contains(&(forecast.next_period - today).num_days()));
+        assert!(symptom_forecast(&logs, &Typical::default(), today).len() >= 2);
     }
 
     #[test]
@@ -312,9 +326,11 @@ mod tests {
             assert!(today <= forecast.fertile_window_end.unwrap());
             let now = conceiving(&logs, Some(&forecast), aim.since, today);
             assert_eq!((now.advice, now.test), (None, None));
-            for key in [TEMPERATURE, MUCUS, OVULATION_TEST, PREGNANCY_TEST, SEX] {
-                assert!(logs.iter().any(|l| l.extra.contains_key(key)), "{key}");
+            assert!(logs.iter().any(|l| l.extra.contains_key(TEMPERATURE)));
+            for entry in [MucusStretchy, OvulationPositive, PregnancyNegative, Sex] {
+                assert!(logs.iter().any(|l| l.has(entry)), "{entry:?}");
             }
+            assert_eq!(test_to_period(&logs, today), [15; 5], "shown in Insights");
         }
     }
 
@@ -340,5 +356,7 @@ mod tests {
         assert_eq!(period_starts(&logs).len(), 4);
         assert!(logs.iter().all(|l| l.run.is_some() || !l.bleeding));
         assert!(!bled_lately(&logs, today, Flow::None));
+        let ins = pregnancy_insights(&logs, pregnancy, today);
+        assert!(ins.enough_mood() && ins.recent.len() == 4 && !ins.feelings.is_empty());
     }
 }

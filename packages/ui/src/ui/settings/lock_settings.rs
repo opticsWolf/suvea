@@ -10,17 +10,16 @@ use zeroize::Zeroizing;
 
 use menstrual_core::model::DayLog;
 use menstrual_core::security::{
-    generate_biometric_id, validate_new_passphrase, BiometricAvailability, BiometricError,
-    BiometricKind, SecurityError,
+    validate_new_passphrase, BiometricAvailability, BiometricKind, SecurityError,
 };
 
 use crate::i18n::t;
 use crate::lock::{
-    back_in_front, biometric_kind_name, biometric_prompt_texts, lock_clock_secs, lock_error_text,
-    zeroize_string_signal, AutoLockEvent, AutoLockHandle,
+    biometric_kind_name, lock_error_text, zeroize_string_signal, AutoLockHandle,
 };
 use crate::store::Store;
 use crate::ui::actions::{lock_now_action, start_lock_setup_action, SyncHandleWrapper};
+use crate::ui::biometric_switch::BiometricSwitch;
 use crate::ui::busy::{painted, Busy, BusyScreen};
 use crate::ui::icons::{ProtoIcon, ProtoIconSvg};
 use crate::ui::settings::SubScreenHeader;
@@ -67,9 +66,6 @@ pub fn LockSettingsScreen(
     };
 
     let mut bio_enabled = use_signal(move || bio_initial_enabled);
-    let mut bio_busy = use_signal(bool::default);
-    let mut bio_status = use_signal(String::new);
-    let mut bio_is_err = use_signal(bool::default);
     let mut show_change = use_signal(bool::default);
     let mut show_rotate = use_signal(bool::default);
     let mut old_pw = use_signal(String::new);
@@ -235,145 +231,8 @@ pub fn LockSettingsScreen(
         });
     });
 
-    // Biometrics toggle handler (phones only, when a passphrase lock exists).
-    let loc_bio = loc.clone();
-    let sync_bio = sync.clone();
-    let auto_lock_bio = auto_lock.clone();
-    let mut bio_reenroll_clear = biometric_reenroll;
-    let toggle_biometrics = Callback::new(move |kind: BiometricKind| {
-        if *bio_busy.peek() {
-            return;
-        }
-        let name = biometric_kind_name(&loc_bio, kind);
-        if bio_enabled() {
-            let res = store().lock().unwrap().disable_biometrics();
-            match res {
-                Ok(()) => {
-                    bio_enabled.set(false);
-                    bio_reenroll_clear.set(None);
-                    bio_is_err.set(false);
-                    bio_status.set(t(&loc_bio, "lock.bio_disabled").replace("{name}", &name));
-                }
-                Err(e) => {
-                    tracing::error!(error = %e, "disabling biometrics failed");
-                    bio_is_err.set(true);
-                    bio_status.set(lock_error_text(&loc_bio, &e));
-                }
-            }
-            return;
-        }
-
-        let prep = store().lock().unwrap().biometric_enable_prep();
-        let (backend, mek, old_id) = match prep {
-            Ok(parts) => parts,
-            Err(e) => {
-                bio_is_err.set(true);
-                bio_status.set(lock_error_text(&loc_bio, &e));
-                return;
-            }
-        };
-        bio_busy.set(true);
-        bio_status.set(String::new());
-        let id = generate_biometric_id();
-        let prompt = biometric_prompt_texts(&loc_bio, kind, true);
-        if let Ok(mut st) = auto_lock_bio.0.lock() {
-            let _ = st.step(
-                AutoLockEvent::BiometricPrompt(true),
-                lock_clock_secs(),
-                true,
-                false,
-            );
-        }
-        let loc_done = loc_bio.clone();
-        let sync_done = sync_bio.clone();
-        let auto_lock_done = auto_lock_bio.clone();
-        spawn(async move {
-            let id_wrap = id.clone();
-            let backend_wrap = backend.clone();
-            let wrapped = tokio::task::spawn_blocking(move || {
-                let res = backend_wrap.wrap(&id_wrap, &mek, &prompt);
-                (res, mek)
-            })
-            .await;
-
-            let in_front = back_in_front(page_hidden, app_paused).await;
-            let must_lock = auto_lock_done
-                .0
-                .lock()
-                .map(|mut st| {
-                    st.step(
-                        AutoLockEvent::BiometricPrompt(false),
-                        lock_clock_secs(),
-                        true,
-                        locked(),
-                    )
-                })
-                .unwrap_or(false)
-                || !in_front;
-            bio_busy.set(false);
-
-            if must_lock {
-                backend.delete(&id);
-                lock_now_action(
-                    store,
-                    logs,
-                    selected,
-                    draft,
-                    pending_draft,
-                    locked,
-                    demo_mode,
-                    toast,
-                    &sync_done.0,
-                );
-                return;
-            }
-
-            let name_done = biometric_kind_name(&loc_done, kind);
-            match wrapped {
-                Ok((Ok(sealed), mek)) => {
-                    let res = store()
-                        .lock()
-                        .unwrap()
-                        .biometric_enable_commit(id, sealed, &mek, old_id);
-                    drop(mek);
-                    match res {
-                        Ok(()) => {
-                            bio_enabled.set(true);
-                            bio_reenroll_clear.set(None);
-                            bio_is_err.set(false);
-                            bio_status.set(
-                                t(&loc_done, "lock.bio_enabled").replace("{name}", &name_done),
-                            );
-                        }
-                        Err(e) => {
-                            tracing::error!(error = %e, "committing biometrics failed");
-                            bio_enabled.set(false);
-                            bio_is_err.set(true);
-                            bio_status.set(
-                                t(&loc_done, "lock.bio_failed").replace("{name}", &name_done),
-                            );
-                        }
-                    }
-                }
-                Ok((Err(BiometricError::Cancelled), _)) => {
-                    bio_enabled.set(false);
-                    bio_is_err.set(false);
-                    bio_status.set(String::new());
-                }
-                Ok((Err(_), _)) | Err(_) => {
-                    bio_enabled.set(false);
-                    bio_is_err.set(true);
-                    bio_status
-                        .set(t(&loc_done, "lock.bio_failed").replace("{name}", &name_done));
-                }
-            }
-        });
-    });
-
     let pw_msg = pw_status();
     let pw_err = pw_is_err();
-    let bio_msg = bio_status();
-    let bio_err = bio_is_err();
 
     rsx! {
         BusyScreen { locale: loc.clone(), busy: busy() }
@@ -414,50 +273,16 @@ pub fn LockSettingsScreen(
             }
 
             if has_lock {
-                if let Some(avail) = bio_availability {
-                    match avail {
-                        BiometricAvailability::Available(kind) => {
-                            let label = t(&loc, "lock.bio_switch")
-                                .replace("{name}", &biometric_kind_name(&loc, kind));
-                            rsx! {
-                                div { class: "card",
-                                    button {
-                                        class: "row",
-                                        role: "switch",
-                                        "data-testid": "lock-bio-switch",
-                                        aria_checked: bio_enabled(),
-                                        disabled: bio_busy(),
-                                        onclick: move |_| toggle_biometrics.call(kind),
-                                        div {
-                                            b { "{label}" }
-                                            div { class: "mu sm", "{t(&loc, \"lock.bio_hint\")}" }
-                                        }
-                                        span { class: "sw", aria_hidden: "true" }
-                                    }
-                                    if !bio_msg.is_empty() {
-                                        p {
-                                            class: if bio_err { "err-text" } else { "mu sm" },
-                                            role: "status",
-                                            "data-testid": "lock-bio-status",
-                                            style: "margin:8px 0 0;",
-                                            "{bio_msg}"
-                                        }
-                                    }
-                                }
-                            }
-                        }
-                        BiometricAvailability::NotEnrolled(_) => rsx! {
-                            div { class: "card",
-                                p {
-                                    class: "mu",
-                                    "data-testid": "lock-bio-not-enrolled",
-                                    style: "margin:0;",
-                                    "{t(&loc, \"lock.bio_not_enrolled\")}"
-                                }
-                            }
-                        },
-                        BiometricAvailability::Unavailable => rsx! {},
-                    }
+                BiometricSwitch {
+                    locale: loc.clone(),
+                    store: store,
+                    enabled: bio_enabled,
+                    locked: locked,
+                    auto_lock: auto_lock,
+                    page_hidden: page_hidden,
+                    app_paused: app_paused,
+                    reenroll: biometric_reenroll,
+                    on_lock: lock_now_cb,
                 }
 
                 div { class: "card",

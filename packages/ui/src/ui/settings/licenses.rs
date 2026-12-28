@@ -11,6 +11,7 @@ use dioxus::prelude::*;
 
 use super::SubScreenHeader;
 use crate::i18n::t;
+use crate::ui::icons::LeafMark;
 
 const OWN: &str = include_str!(concat!(env!("CARGO_MANIFEST_DIR"), "/../../LICENSE.md"));
 const OTHERS: &str =
@@ -167,7 +168,10 @@ pub fn LicensesScreen(
                 on_back: on_back,
             }
             div { class: "card",
-                div { class: "h", "Süvea" }
+                div { class: "h lic-brand",
+                    LeafMark {}
+                    "Süvea"
+                }
                 p { class: "mu", style: "margin:6px 0 12px;", "{t(&loc, \"licenses.suvea\")}" }
                 button {
                     class: "btn-proto g",

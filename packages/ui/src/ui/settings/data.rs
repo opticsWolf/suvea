@@ -88,12 +88,12 @@ fn export_bytes(
     logs: &[DayLog],
     format: ExportFormat,
 ) -> Result<Vec<u8>, String> {
-    let (demo_now, typical, aim, pauses) =
-        store.lock().map(|g| (g.is_demo(), g.typical(), g.aim(), g.pauses())).unwrap_or_default();
+    let (demo_now, typical, aim, pauses, contacts) =
+        store.lock().map(|g| (g.is_demo(), g.typical(), g.aim(), g.pauses(), g.contacts())).unwrap_or_default();
     if demo_now {
         return Err(t(locale, "demo.blocked"));
     }
-    let bundle = ExportBundle::new(logs.to_vec(), typical, aim, pauses);
+    let bundle = ExportBundle::new(logs.to_vec(), typical, aim, pauses, contacts);
     match format {
         ExportFormat::Json => bundle.to_json().map(String::into_bytes),
         ExportFormat::Excel => bundle.to_excel_bytes(),
@@ -161,6 +161,7 @@ pub fn DataScreen(
     #[props(default = true)] show_back: bool,
     on_back: Callback<()>,
     on_deleted_all: Callback<()>,
+    on_report: Callback<()>,
 ) -> Element {
     let mut data_sheet = data_sheet;
     let mut export_format = export_format;
@@ -243,6 +244,7 @@ pub fn DataScreen(
         }));
         data_sheet.set(DataSheet::None);
     });
+    let pregnant = store().lock().is_ok_and(|g| g.aim().pregnant().is_some());
     let demo_purpose = demo_now
         .then(|| store().lock().map(|g| g.aim().purpose).unwrap_or_default());
 
@@ -438,6 +440,17 @@ pub fn DataScreen(
                     span {
                         b { "{days_label}" }
                         span { class: "mu sm", "{t(&loc, \"set.data.logged_so_far\")}" }
+                    }
+                }
+                button {
+                    class: "tile-wide",
+                    "data-testid": "report-open",
+                    aria_haspopup: "dialog",
+                    onclick: move |_| on_report.call(()),
+                    Illustration { art: Art::TileReport, class: "tile-art" }
+                    span {
+                        b { "{t(&loc, crate::ui::report::title_key(pregnant))}" }
+                        span { class: "mu sm", "{t(&loc, \"report.tile_sub\")}" }
                     }
                 }
             }

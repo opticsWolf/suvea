@@ -103,7 +103,7 @@ struct Margins {
 }
 
 #[link(name = "user32")]
-extern "system" {
+unsafe extern "system" {
     fn SetWindowLongPtrW(hwnd: isize, n_index: i32, dw_new_long: isize) -> isize;
     fn CallWindowProcW(
         lp_prev_wnd_func: isize,
@@ -144,7 +144,7 @@ extern "system" {
 }
 
 #[link(name = "dwmapi")]
-extern "system" {
+unsafe extern "system" {
     fn DwmSetWindowAttribute(
         hwnd: isize,
         dw_attribute: u32,
@@ -174,14 +174,33 @@ unsafe extern "system" fn frameless_wnd_proc(
     l_param: isize,
 ) -> isize {
     let prev = PREV_WNDPROC.load(Ordering::Acquire);
-    match msg {
-        WM_NCCALCSIZE if w_param != 0 => {
-            // Collapse the standard Windows title bar and frame. When maximized,
-            // clamp to the monitor work area so the taskbar stays visible and
-            // nothing is clipped at any edge.
-            if IsZoomed(hwnd) != 0 {
+    unsafe {
+        match msg {
+            WM_NCCALCSIZE if w_param != 0 => {
+                // Collapse the standard Windows title bar and frame. When maximized,
+                // clamp to the monitor work area so the taskbar stays visible and
+                // nothing is clipped at any edge.
+                if IsZoomed(hwnd) != 0 {
+                    let hmon = MonitorFromWindow(hwnd, MONITOR_DEFAULTTONEAREST);
+                    if hmon != 0 {
+                        let mut info = MonitorInfo {
+                            cb_size: std::mem::size_of::<MonitorInfo>() as u32,
+                            rc_monitor: empty_rect(),
+                            rc_work: empty_rect(),
+                            dw_flags: 0,
+                        };
+                        if GetMonitorInfoW(hmon, &mut info) != 0 {
+                            let params = &mut *(l_param as *mut NcCalcSizeParams);
+                            params.rgrc[0] = info.rc_work;
+                        }
+                    }
+                }
+                0
+            }
+            WM_GETMINMAXINFO => {
+                let res = CallWindowProcW(prev, hwnd, msg, w_param, l_param);
                 let hmon = MonitorFromWindow(hwnd, MONITOR_DEFAULTTONEAREST);
-                if hmon != 0 {
+                if hmon != 0 && l_param != 0 {
                     let mut info = MonitorInfo {
                         cb_size: std::mem::size_of::<MonitorInfo>() as u32,
                         rc_monitor: empty_rect(),
@@ -189,79 +208,62 @@ unsafe extern "system" fn frameless_wnd_proc(
                         dw_flags: 0,
                     };
                     if GetMonitorInfoW(hmon, &mut info) != 0 {
-                        let params = &mut *(l_param as *mut NcCalcSizeParams);
-                        params.rgrc[0] = info.rc_work;
+                        let mmi = &mut *(l_param as *mut MinMaxInfo);
+                        mmi.pt_max_position.x = info.rc_work.left - info.rc_monitor.left;
+                        mmi.pt_max_position.y = info.rc_work.top - info.rc_monitor.top;
+                        mmi.pt_max_size.x = info.rc_work.right - info.rc_work.left;
+                        mmi.pt_max_size.y = info.rc_work.bottom - info.rc_work.top;
                     }
                 }
+                res
             }
-            0
-        }
-        WM_GETMINMAXINFO => {
-            let res = CallWindowProcW(prev, hwnd, msg, w_param, l_param);
-            let hmon = MonitorFromWindow(hwnd, MONITOR_DEFAULTTONEAREST);
-            if hmon != 0 && l_param != 0 {
-                let mut info = MonitorInfo {
-                    cb_size: std::mem::size_of::<MonitorInfo>() as u32,
-                    rc_monitor: empty_rect(),
-                    rc_work: empty_rect(),
-                    dw_flags: 0,
-                };
-                if GetMonitorInfoW(hmon, &mut info) != 0 {
-                    let mmi = &mut *(l_param as *mut MinMaxInfo);
-                    mmi.pt_max_position.x = info.rc_work.left - info.rc_monitor.left;
-                    mmi.pt_max_position.y = info.rc_work.top - info.rc_monitor.top;
-                    mmi.pt_max_size.x = info.rc_work.right - info.rc_work.left;
-                    mmi.pt_max_size.y = info.rc_work.bottom - info.rc_work.top;
+            WM_ERASEBKGND => 1,
+            WM_NCHITTEST => {
+                let hit = CallWindowProcW(prev, hwnd, msg, w_param, l_param);
+                if IsZoomed(hwnd) != 0 {
+                    return hit;
                 }
-            }
-            res
-        }
-        WM_ERASEBKGND => 1,
-        WM_NCHITTEST => {
-            let hit = CallWindowProcW(prev, hwnd, msg, w_param, l_param);
-            if IsZoomed(hwnd) != 0 {
-                return hit;
-            }
-            // Also provide native resize hit-testing on the outer edge in case
-            // a pointer event lands outside the WebView surface.
-            let x = (l_param as u32 & 0xFFFF) as i16 as i32;
-            let y = ((l_param as u32 >> 16) & 0xFFFF) as i16 as i32;
-            let mut wr = empty_rect();
-            if GetWindowRect(hwnd, &mut wr) != 0 {
-                let dpi = GetDpiForWindow(hwnd).max(96);
-                let border_x =
-                    (GetSystemMetricsForDpi(SM_CXSIZEFRAME, dpi)
-                        + GetSystemMetricsForDpi(SM_CXPADDEDBORDER, dpi))
-                    .max(6);
-                let border_y =
-                    (GetSystemMetricsForDpi(SM_CYSIZEFRAME, dpi)
-                        + GetSystemMetricsForDpi(SM_CXPADDEDBORDER, dpi))
-                    .max(6);
-                let left = x < wr.left + border_x;
-                let right = x >= wr.right - border_x;
-                let top = y < wr.top + border_y;
-                let bottom = y >= wr.bottom - border_y;
-                if top && left {
-                    return HTTOPLEFT;
-                } else if top && right {
-                    return HTTOPRIGHT;
-                } else if bottom && left {
-                    return HTBOTTOMLEFT;
-                } else if bottom && right {
-                    return HTBOTTOMRIGHT;
-                } else if left {
-                    return HTLEFT;
-                } else if right {
-                    return HTRIGHT;
-                } else if top {
-                    return HTTOP;
-                } else if bottom {
-                    return HTBOTTOM;
+                // Also provide native resize hit-testing on the outer edge in case
+                // a pointer event lands outside the WebView surface.
+                let x = (l_param as u32 & 0xFFFF) as i16 as i32;
+                let y = ((l_param as u32 >> 16) & 0xFFFF) as i16 as i32;
+                let mut wr = empty_rect();
+                if GetWindowRect(hwnd, &mut wr) != 0 {
+                    let dpi = GetDpiForWindow(hwnd).max(96);
+                    let border_x =
+                        (GetSystemMetricsForDpi(SM_CXSIZEFRAME, dpi)
+                            + GetSystemMetricsForDpi(SM_CXPADDEDBORDER, dpi))
+                        .max(6);
+                    let border_y =
+                        (GetSystemMetricsForDpi(SM_CYSIZEFRAME, dpi)
+                            + GetSystemMetricsForDpi(SM_CXPADDEDBORDER, dpi))
+                        .max(6);
+                    let left = x < wr.left + border_x;
+                    let right = x >= wr.right - border_x;
+                    let top = y < wr.top + border_y;
+                    let bottom = y >= wr.bottom - border_y;
+                    if top && left {
+                        return HTTOPLEFT;
+                    } else if top && right {
+                        return HTTOPRIGHT;
+                    } else if bottom && left {
+                        return HTBOTTOMLEFT;
+                    } else if bottom && right {
+                        return HTBOTTOMRIGHT;
+                    } else if left {
+                        return HTLEFT;
+                    } else if right {
+                        return HTRIGHT;
+                    } else if top {
+                        return HTTOP;
+                    } else if bottom {
+                        return HTBOTTOM;
+                    }
                 }
+                hit
             }
-            hit
+            _ => CallWindowProcW(prev, hwnd, msg, w_param, l_param),
         }
-        _ => CallWindowProcW(prev, hwnd, msg, w_param, l_param),
     }
 }
 

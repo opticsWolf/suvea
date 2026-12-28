@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path fill="var(--il-c-s)" d="M12 1C15 3.2 18.5 4 22 4C22.3 13 19 20 12 23C5 20 1.7 13 2 4C5.5 4 9 3.2 12 1Z"/>
+  <g transform="translate(12 11.5) scale(0.75)"><path fill="var(--il-sun)" d="M0 8C-10 2-9-6-4.5-6.5C-2-6.8-.5-5 0-3.5C.5-5 2-6.8 4.5-6.5C9-6 10 2 0 8Z"/></g>
+</svg>

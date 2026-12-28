@@ -1,6 +1,6 @@
 //! M1 key hierarchy and encryption-at-rest for Süvea. See `docs/09-security.md`.
 //!
-//! - Random 256-bit **MEK** ([`Mek`]) from `OsRng` — the *only* snapshot/DB key.
+//! - Random 256-bit **MEK** ([`Mek`]) from `SysRng` — the *only* snapshot/DB key.
 //!   The passphrase never touches the database directly.
 //! - **Dual wrap**: [`PinWrap`] (`W_pin`: Argon2id(PIN) → AES-256-GCM) plus
 //!   [`BiometricWrapStore`] (`W_bio`: a platform keystore). **Either** path
@@ -18,9 +18,9 @@
 use argon2::{Algorithm, Argon2, Params, Version};
 use aes_gcm::aead::{Aead, KeyInit};
 use aes_gcm::Aes256Gcm;
-use rand::rngs::OsRng;
+use rand::rngs::SysRng;
 use secrecy::ExposeSecret;
-use rand::RngCore;
+use rand::TryRng;
 use secrecy::SecretBox;
 use serde::{Deserialize, Serialize};
 use std::fs::File;
@@ -64,7 +64,9 @@ pub type Mek = SecretBox<[u8; MEK_LEN]>;
 /// Generate a fresh random MEK from the OS CSPRNG directly inside heap
 /// memory owned by [`SecretBox`], avoiding any unzeroized stack copy.
 pub fn generate_mek() -> Mek {
-    SecretBox::init_with_mut(|key: &mut [u8; MEK_LEN]| OsRng.fill_bytes(key))
+    SecretBox::init_with_mut(|key: &mut [u8; MEK_LEN]| {
+        SysRng.try_fill_bytes(key).expect("OS RNG failed")
+    })
 }
 
 /// Constant-time equality check between two [`Mek`] values without exposing
@@ -248,7 +250,7 @@ pub struct BiometricRecord {
 /// Generate a fresh random identifier for a biometric key/item.
 pub fn generate_biometric_id() -> String {
     let mut raw = [0u8; 8];
-    OsRng.fill_bytes(&mut raw);
+    SysRng.try_fill_bytes(&mut raw).expect("OS RNG failed");
     raw.iter().map(|b| format!("{b:02x}")).collect()
 }
 
@@ -877,17 +879,24 @@ impl Drop for Session {
     }
 }
 
+/// Random bytes from the system, for keys outside of this module.
+pub fn random_bytes<const N: usize>() -> [u8; N] {
+    let mut bytes = [0u8; N];
+    SysRng.try_fill_bytes(&mut bytes).expect("OS RNG failed");
+    bytes
+}
+
 /// Generate a random `SALT_LEN`-byte salt (PIN setup + tests).
 fn random_salt() -> [u8; SALT_LEN] {
     let mut s = [0u8; SALT_LEN];
-    OsRng.fill_bytes(&mut s);
+    SysRng.try_fill_bytes(&mut s).expect("OS RNG failed");
     s
 }
 
 /// Generate a random `NONCE_LEN`-byte nonce.
 fn random_nonce() -> [u8; NONCE_LEN] {
     let mut n = [0u8; NONCE_LEN];
-    OsRng.fill_bytes(&mut n);
+    SysRng.try_fill_bytes(&mut n).expect("OS RNG failed");
     n
 }
 
@@ -901,7 +910,7 @@ pub fn replace_file_atomic<P: AsRef<Path>, Q: AsRef<Path>>(from: P, to: Q) -> st
         use std::os::windows::ffi::OsStrExt;
         const MOVEFILE_REPLACE_EXISTING: u32 = 0x0000_0001;
         const MOVEFILE_WRITE_THROUGH: u32 = 0x0000_0008;
-        extern "system" {
+        unsafe extern "system" {
             fn MoveFileExW(
                 lpExistingFileName: *const u16,
                 lpNewFileName: *const u16,
@@ -1019,7 +1028,7 @@ pub struct BioTestDouble {
 impl BioTestDouble {
     pub fn new() -> Self {
         let mut seal_key = [0u8; MEK_LEN];
-        OsRng.fill_bytes(&mut seal_key);
+        SysRng.try_fill_bytes(&mut seal_key).expect("OS RNG failed");
         Self {
             seal_key,
             sealed: std::rc::Rc::new(std::cell::RefCell::new(None)),

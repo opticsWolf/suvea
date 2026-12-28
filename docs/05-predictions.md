@@ -38,6 +38,28 @@ medical or contraceptive claims:
 - **Ovulation and fertile window:** ovulation is estimated at 14 days before
   the expected next period; fertile window is 5 days before ovulation through
   ovulation day (or `shortest - 18` to `longest - 11` for irregular cycles).
+- **Positive ovulation test:** replaces the calendar in the cycle it was taken
+  in, and in finished cycles on Insights. It counts from cycle day 7.
+  - Ovulation is expected the day after the first positive test of a surge. The
+    FDA names 1 to 1.5 days, and Leiva et al. (2017) found the best prediction
+    within 24 hours.
+  - The fertile days run from 4 days before the test to 2 days after it: the 6
+    days ending on ovulation, which can come at any time within 2 days (ASRM
+    2021).
+  - The next period is expected 15 days after the test, plus or minus 2. The time
+    after ovulation is 12.4 days with a standard deviation of 2.4 (Bull et al.
+    2019, 612,613 cycles), or 14 to 15 days counted from the surge (Guermandi et
+    al. 2001). After 3 tested cycles the user's own average is used.
+  - Positive tests up to 3 days apart are one surge. After a longer break a new
+    one begins, because the first may not have led to ovulation.
+  - A positive ovulation test can also react to a pregnancy. So one taken after
+    the period was due, or at least 10 days after an earlier one, does not put
+    off the day from which a pregnancy test is suggested. After a positive
+    pregnancy test, ovulation tests are left out.
+  - About 7% of cycles have a false positive test (ASRM 2021), so the dates stay
+    estimates and the confidence level does not rise.
+  - In Not getting pregnant, tests are left out: a test must never take a fertile
+    day away.
 - **Late periods and pause:** a passed expected period stays late
   (`days_late > 0`) and is never quietly moved forward; while late, ovulation
   and fertile estimates are hidden. Once more than one typical cycle late
@@ -52,9 +74,9 @@ medical or contraceptive claims:
 
 ## 6.2 Target engine (symptothermal and Bayesian, planned for M2 to M4)
 
-Calendar estimates alone have wide uncertainty. Logged fertility signs
-(temperature, mucus, ovulation tests) are already collected in Getting pregnant
-mode, and a future engine will combine them in two layers:
+Calendar estimates alone have wide uncertainty. Ovulation tests are already used
+(6.1). Temperature and mucus are collected in Getting pregnant mode, and a future
+engine will combine all signs in two layers:
 
 **Deterministic rules (Sensiplan family, planned M2):**
 

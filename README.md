@@ -19,7 +19,7 @@ All screenshots below show Süvea with built-in demo data.
       <sub><b>Calendar &amp; forecast</b><br>Logged periods and confidence details</sub>
     </td>
     <td align="center" valign="top">
-      <img src="site/img/screenshots/en/log.webp" width="200" alt="Daily entry sheet with bleeding levels, five moods, symptom chips, and notes"><br>
+      <img src="site/img/screenshots/en/log.webp" width="200" alt="Daily entry sheet with bleeding levels, five moods, and symptom tiles showing Headache with Tension headache and Mild strength, plus Energy with Low energy"><br>
       <sub><b>Daily entry</b><br>Bleeding, mood, symptoms, and notes</sub>
     </td>
   </tr>
@@ -54,16 +54,16 @@ All screenshots below show Süvea with built-in demo data.
 </table>
 
 <details>
-<summary>More screenshots: pregnancy, reminders, insights, articles, and app lock</summary>
+<summary>More screenshots: pregnancy, reports, contacts, reminders, insights, articles, and app lock</summary>
 
 <table>
   <tr>
     <td align="center" valign="top">
-      <img src="site/img/screenshots/en/insights.webp" width="200" alt="Insights screen comparing past cycles as color-coded phase bars"><br>
+      <img src="site/img/screenshots/en/insights.webp" width="200" alt="Insights screen with recurring symptom patterns under Often around this time and past cycles as color-coded phase bars"><br>
       <sub><b>Cycle history</b><br>Past cycles compared side by side</sub>
     </td>
     <td align="center" valign="top">
-      <img src="site/img/screenshots/en/patterns.webp" width="200" alt="Top five symptoms with a 28-day cycle strip and a table of symptoms by cycle phase"><br>
+      <img src="site/img/screenshots/en/patterns.webp" width="200" alt="Top five symptoms with a 29-day cycle strip and a table of symptoms by cycle phase"><br>
       <sub><b>Symptom patterns</b><br>When frequent symptoms show up</sub>
     </td>
     <td align="center" valign="top">
@@ -77,8 +77,8 @@ All screenshots below show Süvea with built-in demo data.
       <sub><b>Neutral reminders</b><br>Notifications never name the topic</sub>
     </td>
     <td align="center" valign="top">
-      <img src="site/img/screenshots/en/conceive-log.webp" width="200" alt="Daily entry scrolled to sex, insemination, ovulation test, cervical mucus, pregnancy test, and temperature"><br>
-      <sub><b>Fertility signs</b><br>Tests, mucus, and temperature</sub>
+      <img src="site/img/screenshots/en/conceive-log.webp" width="200" alt="Daily entry showing mood, tiles for sex, positive ovulation test, pregnancy test, symptoms, and clear, stretchy discharge, plus temperature and notes"><br>
+      <sub><b>Fertility signs</b><br>Tests, discharge, and temperature</sub>
     </td>
     <td align="center" valign="top">
       <img src="site/img/screenshots/en/conceive-reminders.webp" width="200" alt="Goal settings with Getting pregnant selected, fertile-day reminder switch, and folic acid card"><br>
@@ -99,6 +99,20 @@ All screenshots below show Süvea with built-in demo data.
       <sub><b>App lock</b><br>Passphrase plus phone biometrics</sub>
     </td>
   </tr>
+  <tr>
+    <td align="center" valign="top">
+      <img src="site/img/screenshots/en/report.webp" width="200" alt="Doctor's report sheet with 6 months selected, switches on for Bleeding and Symptoms and strength and off for Mood and feelings and Sex, a report language selector, and an optional name field"><br>
+      <sub><b>Doctor's report</b><br>Choose time span, topics, and language</sub>
+    </td>
+    <td align="center" valign="top">
+      <img src="site/img/screenshots/en/report-preview.webp" width="200" alt="Preview of a one-page Cycle report PDF with overview figures, a six-cycle bleeding grid, and a symptoms table, above Save and Email to Park Street Practice buttons"><br>
+      <sub><b>PDF preview</b><br>Check before saving, sharing, or emailing</sub>
+    </td>
+    <td align="center" valign="top">
+      <img src="site/img/screenshots/en/contacts.webp" width="200" alt="Medical contacts screen with a privacy note, three saved contacts for a clinic, midwife, and practice, and an Add contact button"><br>
+      <sub><b>Medical contacts</b><br>Practice, midwife, or clinic at hand</sub>
+    </td>
+  </tr>
 </table>
 
 </details>
@@ -111,7 +125,11 @@ Switch between **Following my cycle**, **Not getting pregnant**, **Getting pregn
 
 ### Forecasts and insights
 
-Every forecast is clearly marked as an estimate and explains its confidence level. Whenever your past cycle lengths differ, Süvea shows a date range instead of a single day. Late periods stay late rather than quietly moving forward, and forecasts pause after a longer break. Insights show your past cycles, length trends next to common adult ranges, daily bleeding patterns, frequent symptoms, and mood across your cycle.
+Every forecast is clearly marked as an estimate and explains its confidence level. Whenever your past cycle lengths differ, Süvea shows a date range instead of a single day. Logging a positive ovulation test adjusts the current cycle's estimates while following your cycle or getting pregnant, though they stay estimates rather than proof of ovulation; tests are excluded when your goal is not getting pregnant. Late periods stay late rather than quietly moving forward, and forecasts pause after a longer break. Insights show recurring symptom patterns under Often around this time, your past cycles, length trends next to common adult ranges, daily bleeding patterns, frequent symptoms, and mood across your cycle.
+
+### Reports and medical contacts
+
+Create a clear PDF **Doctor's report** from 3, 6, or 12 months of entries, or from your current pregnancy, in any of Süvea's seven languages. Personal topics such as mood, sex, and notes stay off until you turn them on, and an optional name is never saved. You can protect the PDF with a password before you save, share, or email it yourself; the report leaves out forecasts and is not a diagnosis. You can also save a practice, midwife, or clinic as a medical contact, protected like your entries. Where a note advises getting in touch soon, Süvea shows a button to call a saved contact with a phone number, and never sends anything or places a call on its own.
 
 ### Offline guides and quiet reminders
 
@@ -123,14 +141,15 @@ Süvea uses calm, gender-neutral language with no assumptions about gender, rela
 
 ## Privacy
 
-Süvea has no account, no cloud storage, no ads, and no analytics: your entries stay on your own devices. On phones, entries are always encrypted automatically from the first start. On computers, entries are stored unencrypted until you set an optional passphrase, which also locks the app on any device and cannot be reset if forgotten. Optional sync runs encrypted and directly between devices you pair by QR code or one-time code, falling back to a relay that cannot read your data. JSON and Excel exports are not encrypted, and the app warns before saving them.
+Süvea has no account, no cloud storage, no ads, and no analytics: your entries stay on your own devices. On phones, entries are always encrypted automatically from the first start. On computers, entries are stored unencrypted until you set an optional passphrase, which also locks the app on any device and cannot be reset if forgotten. Optional sync runs encrypted and directly between devices you pair by QR code or one-time code, falling back to a relay that cannot read your data. Medical contacts are stored, protected, synced, and exported just like entries. JSON and Excel exports, as well as PDF reports without a password, are not encrypted, and the app warns before saving them.
 
 <details>
 <summary>Technical security details</summary>
 
 - **Phone encryption without a passphrase:** Entries are encrypted with AES-256-GCM under a random 256-bit key protected by the phone's secure key storage: Android Keystore TEE, or iOS Keychain `AfterFirstUnlockThisDeviceOnly`, which does not transfer to another phone via backup. On Android, cloud backup is disabled (`allowBackup="false"`) and `FLAG_SECURE` blocks screenshots and app-switcher previews. The SQLite read cache stays in memory only.
-- **Passphrase lock and biometrics:** A passphrase of at least 6 characters derives its wrapping key with Argon2id, encrypts entries on computers too, keeps the read cache in memory only, and slows down wrong guesses up to 15 minutes. Phones lock automatically when sent to the background; computers lock after 5 minutes without input, and on Windows also when the system locks or sleeps. Once a passphrase is set on a phone, you can optionally turn on strong biometric unlock (fingerprint on Android API 28+, Face ID or Touch ID on iOS); computers use the passphrase only.
+- **Passphrase lock and biometrics:** A passphrase of at least 6 characters derives its wrapping key with Argon2id, encrypts entries on computers too, keeps the read cache in memory only, and slows down wrong guesses up to 15 minutes. Phones lock automatically when sent to the background; computers lock after 5 minutes without input, and on Windows also when the system locks or sleeps. On a phone, you can turn on strong biometric unlock (fingerprint on Android API 28+, Face ID or Touch ID on iOS) right during setup after setting a passphrase, or later in Settings; computers use the passphrase only.
 - **Peer-to-peer sync:** Sync runs over Iroh (QUIC) between explicitly paired devices using a separate key per pair. Pairing uses a single-use QR code or 12-character code, valid for 5 minutes and cancelled after 5 wrong proofs. Without a paired device and without the pairing screen open, Süvea opens no network connection. Note that entries can also pass through a paired device to other devices that device is paired with.
+- **PDF doctor's reports:** Reports can optionally be protected with a password of at least 8 characters using AES-256 encryption; without a password, the PDF is not encrypted. Passwords and optional names are never saved. Ordinary email is not encrypted, and Süvea never sends reports or places calls on its own.
 - **Full specification:** See [docs/09-security.md](docs/09-security.md) for the security model and what is currently implemented versus planned.
 
 </details>
@@ -139,9 +158,9 @@ Süvea has no account, no cloud storage, no ads, and no analytics: your entries 
 
 Süvea is built from one Rust codebase for phones and computers, using [Dioxus](https://dioxus.com) rendered in the system WebView.
 
-- **Windows and Android:** Built and tested on real devices.
-- **iPhone (iOS):** Written and type-checked, including Keychain encryption, Face ID or Touch ID, QR code scanning, notifications, and sharing, but **never tested on a real iPhone**.
-- **macOS and Linux:** Not tested yet.
+- **Windows and Android:** Built and used on real devices.
+- **iPhone and iPad:** Requires iOS 16.2 or later. Built and exercised by automated tests in the simulator, covering entries, export, import, and updates, but **never tried on a real iPhone**.
+- **macOS and Linux:** Built and tested automatically on GitHub, though nobody has used the app interactively there yet.
 - **App stores:** There is no download in any app store yet.
 
 ## Build and test

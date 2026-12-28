@@ -22,6 +22,8 @@ use menstrual_core::traits::{Sharer, SharerError};
 /// Every export starts with this. Without the "ü", so that every system and
 /// mail program keeps the name.
 pub const EXPORT_FILE_PREFIX: &str = "Suvea export ";
+/// Every doctor's report starts with this.
+pub const REPORT_FILE_PREFIX: &str = "Suvea report ";
 
 /// Which export format the UI should produce.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Default)]
@@ -159,7 +161,7 @@ pub fn cleanup_app_exports(dir: &Path) -> usize {
         let Some(name) = path.file_name().and_then(|n| n.to_str()) else {
             continue;
         };
-        if !name.starts_with(EXPORT_FILE_PREFIX) {
+        if ![EXPORT_FILE_PREFIX, REPORT_FILE_PREFIX].iter().any(|prefix| name.starts_with(prefix)) {
             continue;
         }
         if path.is_file() && std::fs::remove_file(&path).is_ok() {
@@ -213,18 +215,10 @@ impl FileSharer {
 
         #[cfg(not(any(target_os = "android", target_os = "ios")))]
         {
-            std::fs::create_dir_all(&self.dir).map_err(|_| SharerError::Failed)?;
-            // Never overwrite or delete an older export: pick the next free name.
-            let mut path = self.dir.join(format!("{base}.{ext}"));
-            let mut n = 2u32;
-            while path.exists() {
-                path = self.dir.join(format!("{base} ({n}).{ext}"));
-                n += 1;
-            }
-            std::fs::write(&path, bytes).map_err(|_| SharerError::Failed)?;
+            let path = write_new(&self.dir, &format!("{base}.{ext}"), bytes)?;
 
             #[cfg(not(test))]
-            if let Err(e) = open_default(&path) {
+            if let Err(e) = open_default(path.as_os_str()) {
                 // The export is still on disk in Downloads; no handler just
                 // means the user can open it manually. Log, don't fail.
                 tracing::warn!(error = %e, "export written but could not open it");
@@ -232,6 +226,22 @@ impl FileSharer {
             Ok(path)
         }
     }
+}
+
+/// Write a file into `dir`. Never overwrites an older one: picks the next free
+/// name, `… (2).pdf`.
+#[cfg(not(any(target_os = "android", target_os = "ios")))]
+pub fn write_new(dir: &Path, filename: &str, bytes: &[u8]) -> Result<PathBuf, SharerError> {
+    std::fs::create_dir_all(dir).map_err(|_| SharerError::Failed)?;
+    let (base, ext) = filename.rsplit_once('.').unwrap_or((filename, "bin"));
+    let mut path = dir.join(filename);
+    let mut n = 2u32;
+    while path.exists() {
+        path = dir.join(format!("{base} ({n}).{ext}"));
+        n += 1;
+    }
+    std::fs::write(&path, bytes).map_err(|_| SharerError::Failed)?;
+    Ok(path)
 }
 
 /// User-facing status text for an export failure (honest unavailable message
@@ -249,16 +259,16 @@ impl Sharer for FileSharer {
     }
 }
 
-/// Open `path` with the platform's default handler (directly via Win32
-/// `ShellExecuteW` on Windows — never invoking `cmd`).
+/// Open a file or a link such as `mailto:` with the platform's default handler
+/// (directly via Win32 `ShellExecuteW` on Windows, never invoking `cmd`).
 #[cfg(not(any(target_os = "android", target_os = "ios")))]
-fn open_default(path: &Path) -> std::io::Result<()> {
+pub fn open_default(path: &std::ffi::OsStr) -> std::io::Result<()> {
     #[cfg(target_os = "windows")]
     {
         use std::os::windows::ffi::OsStrExt;
         const SW_SHOWNORMAL: i32 = 1;
         #[link(name = "shell32")]
-        extern "system" {
+        unsafe extern "system" {
             fn ShellExecuteW(
                 hwnd: *mut std::ffi::c_void,
                 lpOperation: *const u16,
@@ -270,7 +280,6 @@ fn open_default(path: &Path) -> std::io::Result<()> {
         }
         let verb: Vec<u16> = "open\0".encode_utf16().collect();
         let file: Vec<u16> = path
-            .as_os_str()
             .encode_wide()
             .chain(std::iter::once(0))
             .collect();
@@ -402,13 +411,16 @@ mod tests {
         // Simulate leftovers from a previous run + normal app files.
         let leftover1 = dir.join("Suvea export 2026-12-27.json");
         let leftover2 = dir.join("Suvea export 2026-12-27 (2).xlsx");
+        let leftover3 = dir.join("Suvea report 2026-12-28.pdf");
         let keep = dir.join("svea.loro");
+        std::fs::write(&leftover3, b"old report").unwrap();
         std::fs::write(&leftover1, b"old json").unwrap();
         std::fs::write(&leftover2, b"old xlsx").unwrap();
         std::fs::write(&keep, b"real store").unwrap();
 
         let removed = cleanup_app_exports(&dir);
-        assert_eq!(removed, 2);
+        assert_eq!(removed, 3);
+        assert!(!leftover3.exists());
         assert!(!leftover1.exists());
         assert!(!leftover2.exists());
         assert!(keep.exists(), "cleanup must never touch non-export store files");
@@ -448,7 +460,7 @@ mod tests {
             "suvea-nonexistent-{}-&echo-nope.json",
             std::process::id()
         ));
-        let err = open_default(&missing).unwrap_err();
+        let err = open_default(missing.as_os_str()).unwrap_err();
         assert!(
             err.to_string().contains("ShellExecuteW"),
             "expected ShellExecuteW error, got: {err}"

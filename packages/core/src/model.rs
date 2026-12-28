@@ -8,6 +8,8 @@ use std::collections::BTreeMap;
 use chrono::{NaiveDate, NaiveDateTime};
 use serde::{Deserialize, Serialize};
 
+use crate::symptom::Symptom::{self, *};
+
 /// Bleeding intensity for a day. `None` means no bleeding logged.
 ///
 /// Discriminants are explicit so the `i64` codes stored in the CRDT (and used
@@ -35,46 +37,10 @@ impl Flow {
             _ => Flow::None,
         }
     }
-}
 
-/// A logged symptom / tracked attribute. Extra custom attributes live in
-/// [`DayLog::extra`] so the schema can grow without a migration.
-///
-/// Discriminants are explicit so the `i64` codes stored in the CRDT stay stable
-/// regardless of source ordering.
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize, Default)]
-pub enum Symptom {
-    Cramps = 0,
-    Headache = 1,
-    BreastsTenderness = 2,
-    Nausea = 3,
-    Fatigue = 4,
-    Cravings = 5,
-    Acne = 6,
-    Bloating = 7,
-    MoodSwings = 8,
-    Libido = 9,
-    #[default]
-    Other = 10,
-}
-
-impl Symptom {
-    /// Reverse of `self as i64`. Unknown codes fall back to [`Symptom::Other`].
-    pub fn from_i64(i: i64) -> Self {
-        match i {
-            0 => Symptom::Cramps,
-            1 => Symptom::Headache,
-            2 => Symptom::BreastsTenderness,
-            3 => Symptom::Nausea,
-            4 => Symptom::Fatigue,
-            5 => Symptom::Cravings,
-            6 => Symptom::Acne,
-            7 => Symptom::Bloating,
-            8 => Symptom::MoodSwings,
-            9 => Symptom::Libido,
-            10 => Symptom::Other,
-            _ => Symptom::Other,
-        }
+    /// Clots are asked for from a moderate flow on.
+    pub fn may_have_clots(self) -> bool {
+        self as i64 >= Flow::Moderate as i64
     }
 }
 
@@ -88,13 +54,13 @@ pub struct DayLog {
     pub bleeding: bool,
     /// Bleeding intensity (only meaningful if `bleeding`).
     pub flow: Flow,
-    /// Logged symptoms.
+    /// Everything logged under "Symptoms", in the order it was entered.
     pub symptoms: Vec<Symptom>,
     /// Free-text mood.
     pub mood: String,
     /// Free-text notes.
     pub notes: String,
-    /// Extra custom attributes (e.g. "libido", "bbt", "lh_strip").
+    /// Extra custom attributes (temperature, how strong a symptom was).
     pub extra: BTreeMap<String, serde_json::Value>,
     /// `true` if this day was filled in from predictions, not user input.
     pub predicted: bool,
@@ -141,20 +107,22 @@ impl DayLog {
     }
 
     /// Register/replace a custom attribute. Used by the UI when the user logs
-    /// something not covered by the fixed [`Symptom`] set.
+    /// something that has a value.
     pub fn set_attr(&mut self, key: impl Into<String>, value: serde_json::Value) {
         self.extra.insert(key.into(), value);
     }
 
     /// Whether the pill was entered as taken.
     pub fn pill_taken(&self) -> bool {
-        self.extra.contains_key(crate::purpose::PILL)
+        self.has_any(&[PillOnTime, PillLate])
     }
 
     /// Enter the pill as taken, or take that back.
     pub fn toggle_pill(&mut self) {
-        if self.extra.remove(crate::purpose::PILL).is_none() {
-            self.set_attr(crate::purpose::PILL, true.into());
+        if self.pill_taken() {
+            self.symptoms.retain(|s| !matches!(s, PillOnTime | PillLate));
+        } else {
+            self.toggle(PillOnTime);
         }
     }
 

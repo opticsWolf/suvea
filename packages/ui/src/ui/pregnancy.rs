@@ -18,8 +18,9 @@ use crate::ui::today::{ring_arc_path, short_day_month};
 const ARTICLE: &str = "c06-pregnancy";
 
 /// Each of these alone needs help right away.
-const URGENT_SIGNS: [&str; 4] = [
+const URGENT_SIGNS: [&str; 5] = [
     "pregnant.bleeding_sign_heavy",
+    "pregnant.bleeding_sign_clots",
     "pregnant.bleeding_sign_belly",
     "pregnant.bleeding_sign_shoulder",
     "pregnant.bleeding_sign_faint",
@@ -128,24 +129,32 @@ pub fn PausedRing(
 /// Only when bleeding was entered that somebody should look at.
 #[component]
 pub fn BleedingNotice(logs: Vec<DayLog>, aim: Aim, today: NaiveDate, locale: String) -> Element {
-    let (title, note, signs, from) = if aim.pregnant().is_some() {
-        ("pregnant.bleeding_title", "pregnant.bleeding_note", &URGENT_SIGNS[..], Flow::None)
-    } else {
-        ("pregnant.ended_bleeding_title", "pregnant.ended_bleeding_note", &[][..], Flow::Heavy)
-    };
+    let pregnant = aim.pregnant().is_some();
+    let from = if pregnant { Flow::None } else { Flow::Heavy };
     if !aim.paused() || !bled_lately(&logs, today, from) {
         return rsx! {};
     }
     rsx! {
         div { class: "card bleeding-notice", role: "status", "data-testid": "bleeding-notice",
-            div { class: "h", "{t(&locale, title)}" }
-            p { class: "purpose-text", "{t(&locale, note)}" }
-            if !signs.is_empty() {
-                ul {
-                    for sign in signs {
-                        li { key: "{sign}", "{t(&locale, sign)}" }
-                    }
-                }
+            if pregnant {
+                BleedingText { locale: locale.clone() }
+            } else {
+                div { class: "h", "{t(&locale, \"pregnant.ended_bleeding_title\")}" }
+                p { class: "purpose-text", "{t(&locale, \"pregnant.ended_bleeding_note\")}" }
+            }
+        }
+    }
+}
+
+/// What to do about bleeding in a pregnancy.
+#[component]
+pub fn BleedingText(locale: String) -> Element {
+    rsx! {
+        b { class: "h", "{t(&locale, \"pregnant.bleeding_title\")}" }
+        p { class: "purpose-text", "{t(&locale, \"pregnant.bleeding_note\")}" }
+        ul {
+            for sign in URGENT_SIGNS {
+                li { key: "{sign}", "{t(&locale, sign)}" }
             }
         }
     }

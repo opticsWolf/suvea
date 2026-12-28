@@ -25,6 +25,8 @@ pub enum ProtoIcon {
     Sparkle,
     Sprout,
     Search,
+    Contacts,
+    Licenses,
 }
 
 /// Render an inline outline SVG icon matching `.app svg.i` from prototype v3.
@@ -131,6 +133,19 @@ pub fn ProtoIconSvg(
         ProtoIcon::Sprout => rsx! {
             svg { class: "{cls}", style: style_attr, view_box: "0 0 24 24", width: w_attr, height: h_attr, "aria-hidden": "true",
                 path { d: "M12 21v-9M12 12c0-4.5 3-7 8-7 0 5-3 7.5-8 7M12 15c0-3.5-2.5-5.5-7.5-5.5 0 4 2.5 6 7.5 5.5" }
+            }
+        },
+        ProtoIcon::Contacts => rsx! {
+            svg { class: "{cls}", style: style_attr, view_box: "0 0 24 24", width: w_attr, height: h_attr, "aria-hidden": "true",
+                path { d: "M6.5 4H4v5a5 5 0 0010 0V4h-2.5M9 14v1.5a5 5 0 0010 0V13" }
+                circle { cx: "19", cy: "10.5", r: "2.5" }
+            }
+        },
+        ProtoIcon::Licenses => rsx! {
+            svg { class: "{cls}", style: style_attr, view_box: "0 0 24 24", width: w_attr, height: h_attr, "aria-hidden": "true",
+                path { d: "M10 20.5H7a3 3 0 01-3-3V6a3 3 0 013-3h7a3 3 0 013 3v1.5M8 7.5h5M8 11.5h1.5" }
+                circle { cx: "16", cy: "13.5", r: "3.5" }
+                path { d: "M13.5 16.5V21l2.5-1.5 2.5 1.5v-4.5" }
             }
         },
         ProtoIcon::Search => rsx! {

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="1" y="3" width="22" height="18" rx="4" fill="var(--il-a)"/>
+  <circle cx="6" cy="8.7" r="2.2" fill="var(--il-red)"/>
+  <circle cx="6" cy="15.3" r="2.2" fill="var(--il-sun)"/>
+  <circle cx="12" cy="8.7" r="2.2" fill="var(--il-sun)"/>
+  <circle cx="12" cy="15.3" r="2.2" fill="var(--il-sun)"/>
+  <circle cx="18" cy="8.7" r="2.2" fill="var(--il-sun)"/>
+  <circle cx="18" cy="15.3" r="2.2" fill="var(--il-sun)"/>
+</svg>

@@ -208,7 +208,7 @@ mod tests {
             days.extend(bleeding(start, 4, Flow::Moderate));
         }
         let mut sick = DayLog::new(day(3, 20), day(3, 20).and_hms_opt(12, 0, 0).unwrap());
-        sick.symptoms = vec![crate::model::Symptom::Nausea];
+        sick.symptoms = vec![crate::symptom::Symptom::Nausea];
         days.push(sick);
         let open = Pregnancy::new(day(3, 28), Some(day(2, 26))).paused_from();
         mark_runs(&mut days, &[], Some(open));

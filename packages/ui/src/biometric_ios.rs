@@ -29,7 +29,7 @@ use security_framework::passwords::{
 use zeroize::Zeroizing;
 
 #[link(name = "LocalAuthentication", kind = "framework")]
-extern "C" {}
+unsafe extern "C" {}
 
 const SERVICE: &str = "dev.suvea.app.biometric-key";
 

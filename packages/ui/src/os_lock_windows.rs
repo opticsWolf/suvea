@@ -55,7 +55,7 @@ struct Msg {
 }
 
 #[link(name = "user32")]
-extern "system" {
+unsafe extern "system" {
     fn RegisterClassExW(lpwcx: *const WndClassExW) -> u16;
     fn CreateWindowExW(
         dw_ex_style: u32,
@@ -90,12 +90,12 @@ extern "system" {
 }
 
 #[link(name = "kernel32")]
-extern "system" {
+unsafe extern "system" {
     fn GetModuleHandleW(lp_module_name: *const u16) -> isize;
 }
 
 #[link(name = "wtsapi32")]
-extern "system" {
+unsafe extern "system" {
     fn WTSRegisterSessionNotification(hwnd: isize, dw_flags: u32) -> i32;
     fn WTSUnRegisterSessionNotification(hwnd: isize) -> i32;
 }
@@ -117,31 +117,33 @@ unsafe extern "system" fn wnd_proc(
     w_param: usize,
     l_param: isize,
 ) -> isize {
-    if is_lock_or_sleep_message(msg, w_param) {
-        let ptr = GetWindowLongPtrW(hwnd, GWLP_USERDATA) as *const WindowState;
-        if !ptr.is_null() {
-            let _ = (&*ptr).tx.send(());
-        }
-        return 0;
-    }
-    match msg {
-        WM_CLOSE => {
-            let _ = DestroyWindow(hwnd);
-            0
-        }
-        WM_DESTROY => {
-            let _ = WTSUnRegisterSessionNotification(hwnd);
-            let ptr = SetWindowLongPtrW(hwnd, GWLP_USERDATA, 0) as *mut WindowState;
+    unsafe {
+        if is_lock_or_sleep_message(msg, w_param) {
+            let ptr = GetWindowLongPtrW(hwnd, GWLP_USERDATA) as *const WindowState;
             if !ptr.is_null() {
-                let state = Box::from_raw(ptr);
-                if state.power_notify != 0 {
-                    let _ = UnregisterSuspendResumeNotification(state.power_notify);
-                }
+                let _ = (&*ptr).tx.send(());
             }
-            PostQuitMessage(0);
-            0
+            return 0;
         }
-        _ => DefWindowProcW(hwnd, msg, w_param, l_param),
+        match msg {
+            WM_CLOSE => {
+                let _ = DestroyWindow(hwnd);
+                0
+            }
+            WM_DESTROY => {
+                let _ = WTSUnRegisterSessionNotification(hwnd);
+                let ptr = SetWindowLongPtrW(hwnd, GWLP_USERDATA, 0) as *mut WindowState;
+                if !ptr.is_null() {
+                    let state = Box::from_raw(ptr);
+                    if state.power_notify != 0 {
+                        let _ = UnregisterSuspendResumeNotification(state.power_notify);
+                    }
+                }
+                PostQuitMessage(0);
+                0
+            }
+            _ => DefWindowProcW(hwnd, msg, w_param, l_param),
+        }
     }
 }
 
@@ -250,7 +252,7 @@ mod tests {
     #[tokio::test]
     async fn hidden_top_level_window_receives_sleep_and_session_lock_messages() {
         #[link(name = "user32")]
-        extern "system" {
+        unsafe extern "system" {
             fn GetParent(hwnd: isize) -> isize;
             fn IsWindowVisible(hwnd: isize) -> i32;
         }

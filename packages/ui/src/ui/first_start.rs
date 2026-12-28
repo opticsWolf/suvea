@@ -22,12 +22,15 @@ use dioxus::prelude::*;
 use menstrual_core::model::{DayLog, Flow};
 use menstrual_core::predictions::{Typical, DEFAULT_CYCLE_LENGTH_DAYS, DEFAULT_PERIOD_LENGTH_DAYS};
 use menstrual_core::purpose::{Aim, Purpose};
+use menstrual_core::security::{BiometricAvailability, BiometricKind};
 
 use crate::calendar::reseed;
 use crate::i18n::{format_date, locale_info, t, SUPPORTED_LOCALES};
+use crate::lock::AutoLockHandle;
 use crate::store::Store;
 use crate::theme::Appearance;
 use crate::ui::art::{Art, Illustration};
+use crate::ui::biometric_switch::BiometricSwitch;
 use crate::ui::date_picker::DatePicker;
 use crate::ui::icons::{ProtoIcon, ProtoIconSvg};
 use crate::ui::purpose::PurposeChoice;
@@ -43,6 +46,14 @@ pub(crate) fn should_show_first_start(
     dismissed: bool,
 ) -> bool {
     !locked && !demo_mode && logs_empty && paired_devices_empty && !dismissed
+}
+
+/// Whether to stay on the privacy step after a passphrase was set or entered,
+/// because fingerprint or face can still be turned on there.
+pub(crate) fn offers_biometrics(store: &Store) -> bool {
+    store.has_lock()
+        && !store.biometrics_enabled()
+        && matches!(store.biometric_availability(), Some(BiometricAvailability::Available(_)))
 }
 
 /// Validate the optional last-period start date chosen on step 2.
@@ -79,11 +90,17 @@ pub fn FirstStartScreen(
     logs: Signal<Vec<DayLog>, SyncStorage>,
     step: Signal<u8>,
     just_locked: Signal<bool>,
+    locked: Signal<bool>,
+    auto_lock: AutoLockHandle,
+    page_hidden: Signal<bool>,
+    app_paused: Signal<bool>,
+    biometric_reenroll: Signal<Option<BiometricKind>>,
     /// The calendar for the date is open.
     date_open: Signal<bool>,
     on_skip: Callback<()>,
     on_connect_device: Callback<()>,
     on_setup_lock: Callback<()>,
+    on_lock: Callback<()>,
     on_done: Callback<()>,
 ) -> Element {
     let mut locale_sig = locale;
@@ -99,10 +116,15 @@ pub fn FirstStartScreen(
     let mut lang_open = use_signal(|| false);
     let prefs_msg = use_signal(String::new);
 
-    let (has_lock, device_encrypted) = store()
+    let (has_lock, device_encrypted, has_biometrics) = store()
         .lock()
-        .map(|g| (g.has_lock(), g.is_device_encrypted()))
-        .unwrap_or((false, false));
+        .map(|g| {
+            let available =
+                matches!(g.biometric_availability(), Some(BiometricAvailability::Available(_)));
+            (g.has_lock(), g.is_device_encrypted(), available)
+        })
+        .unwrap_or_default();
+    let biometrics_on = use_signal(|| store().lock().is_ok_and(|g| g.biometrics_enabled()));
     let privacy_body = if device_encrypted {
         t(&locale, "start.s2.body_phone")
     } else {
@@ -308,6 +330,21 @@ pub fn FirstStartScreen(
                         p { class: "mu ob-copy", "{privacy_body}" }
                         if has_lock {
                             LockedNote { locale: locale.clone() }
+                            if has_biometrics {
+                                div { class: "ob-typical",
+                                    BiometricSwitch {
+                                        locale: locale.clone(),
+                                        store: store,
+                                        enabled: biometrics_on,
+                                        locked: locked,
+                                        auto_lock: auto_lock,
+                                        page_hidden: page_hidden,
+                                        app_paused: app_paused,
+                                        reenroll: biometric_reenroll,
+                                        on_lock: on_lock,
+                                    }
+                                }
+                            }
                         } else {
                             button {
                                 class: "btn-proto g",

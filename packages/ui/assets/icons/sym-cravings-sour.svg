@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="12" cy="12" r="11" fill="var(--il-c-s)"/>
+  <circle cx="12" cy="12" r="8.6" fill="var(--il-sun)"/>
+  <path fill="var(--il-c-s)" d="M12 10.3L8.8 5Q12 3.6 15.2 5ZM12 13.7L8.8 19Q12 20.4 15.2 19ZM10.5 11.2L4.4 11.4Q4.6 8.2 7.2 6.3ZM13.5 11.2L19.6 11.4Q19.4 8.2 16.8 6.3ZM10.5 12.8L4.4 12.9Q4.8 16 7.2 17.7ZM13.5 12.8L19.6 12.9Q19.2 16 16.8 17.7Z"/>
+</svg>

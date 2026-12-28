@@ -6,12 +6,12 @@
 //! normalized code with Argon2id using fixed parameters and a protocol salt.
 
 use argon2::{Algorithm, Argon2, Params, Version};
-use rand::rngs::OsRng;
-use rand::RngCore;
+use rand::rngs::SysRng;
+use rand::TryRng;
 use sha2::Sha256;
 use zeroize::Zeroizing;
 
-use hmac::{Hmac, Mac};
+use hmac::{Hmac, KeyInit, Mac};
 use iroh::{EndpointId, SecretKey};
 
 use crate::PairingError;
@@ -34,7 +34,7 @@ const CODE_CHARS: usize = 12;
 /// Generate a fresh one-time pairing code as `XXXX-XXXX-XXXX`.
 pub fn generate_code() -> String {
     let mut bytes = Zeroizing::new([0u8; 8]);
-    OsRng.fill_bytes(&mut *bytes);
+    SysRng.try_fill_bytes(&mut *bytes).expect("OS RNG failed");
     let value = u64::from_le_bytes(*bytes) & ((1u64 << 60) - 1);
     let encoded = Zeroizing::new(encode_60(value));
     format_code(&encoded)
@@ -236,7 +236,7 @@ pub fn endpoint_id_from_secret(secret: &[u8; 32]) -> EndpointId {
 
 /// HMAC-SHA256 over the concatenation of `parts` with `key`.
 pub(crate) fn hmac_sha256(key: &[u8], parts: &[&[u8]]) -> [u8; 32] {
-    let mut mac = <Hmac<Sha256> as Mac>::new_from_slice(key).expect("HMAC accepts any key length");
+    let mut mac = <Hmac<Sha256> as KeyInit>::new_from_slice(key).expect("HMAC accepts any key length");
     for part in parts {
         mac.update(part);
     }
@@ -255,7 +255,7 @@ pub(crate) fn verify_mac(expected: &[u8; 32], actual: &[u8]) -> bool {
 /// Fresh 32 random bytes from the OS CSPRNG.
 pub(crate) fn random_32() -> [u8; 32] {
     let mut out = [0u8; 32];
-    OsRng.fill_bytes(&mut out);
+    SysRng.try_fill_bytes(&mut out).expect("OS RNG failed");
     out
 }
 

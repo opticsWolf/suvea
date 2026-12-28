@@ -9,24 +9,10 @@ use serde::{Deserialize, Serialize};
 use crate::model::{DayLog, Flow};
 use crate::predictions::Forecast;
 use crate::pregnancy::{Pause, Pregnancy};
+use crate::symptom::Symptom;
 
-/// Keys in [`DayLog::extra`] for entries about getting pregnant.
-pub const SEX: &str = "sex";
-pub const INSEMINATION: &str = "insemination";
-pub const OVULATION_TEST: &str = "ovulation_test";
-pub const PREGNANCY_TEST: &str = "pregnancy_test";
-pub const MUCUS: &str = "mucus";
+/// Key in [`DayLog::extra`] of the body temperature in the morning.
 pub const TEMPERATURE: &str = "temperature";
-
-/// Key in [`DayLog::extra`] of a day on which the pill was taken.
-pub const PILL: &str = "pill";
-
-/// Values of the two tests.
-pub const POSITIVE: &str = "positive";
-pub const NEGATIVE: &str = "negative";
-
-/// Values of [`MUCUS`], from least to most fertile.
-pub const MUCUS_KINDS: [&str; 4] = ["dry", "sticky", "creamy", "stretchy"];
 
 #[derive(Debug, Clone, Copy, Default, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(rename_all = "lowercase")]
@@ -133,6 +119,8 @@ pub struct Prevention {
     pub time: NaiveTime,
     /// Next date of a method that is [renewed](Method::renewed).
     pub due: Option<NaiveDate>,
+    /// The day the method was chosen.
+    pub since: Option<NaiveDate>,
 }
 
 impl Default for Prevention {
@@ -142,17 +130,18 @@ impl Default for Prevention {
             remind: true,
             time: NaiveTime::from_hms_opt(20, 0, 0).unwrap_or_default(),
             due: None,
+            since: None,
         }
     }
 }
 
 impl Prevention {
-    /// Choose `method`. The date belongs to the old one.
-    pub fn with_method(self, method: Method) -> Self {
+    /// Choose `method` on `today`. The next date belongs to the old one.
+    pub fn with_method(self, method: Method, today: NaiveDate) -> Self {
         if self.method == Some(method) {
             return self;
         }
-        Self { method: Some(method), due: None, ..self }
+        Self { method: Some(method), due: None, since: Some(today), ..self }
     }
 
     /// Whether yesterday's pill was not entered, though the one before was. Only
@@ -311,8 +300,7 @@ pub enum Advice {
 /// What the Today screen says while the user wants to get pregnant.
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct Conceiving {
-    /// First day on which a pregnancy test is reliable: the day the period is
-    /// missed. With an expected range that is its last day.
+    /// See [`Forecast::pregnancy_test_from`].
     pub test_from: Option<NaiveDate>,
     /// The latest pregnancy test since the last period, and whether it was
     /// positive.
@@ -338,8 +326,9 @@ pub fn conceiving(
         .iter()
         .filter(|l| l.date <= today && last_period_day.map_or(true, |bled| l.date > bled))
         .filter_map(|l| {
-            let result = l.extra.get(PREGNANCY_TEST)?.as_str()?;
-            Some((l.date, result == POSITIVE))
+            // A faint line is neither, so an earlier result stays.
+            let positive = l.has(Symptom::PregnancyPositive);
+            (positive || l.has(Symptom::PregnancyNegative)).then_some((l.date, positive))
         })
         .max()
         .filter(|(date, positive)| *positive || (today - *date).num_days() <= NEGATIVE_TEST_DAYS);
@@ -358,7 +347,7 @@ pub fn conceiving(
     Conceiving {
         test_from: forecast
             .filter(|f| !f.stale)
-            .map(|f| f.next_period_range.map_or(f.next_period, |(_, last)| last)),
+            .map(|f| f.pregnancy_test_from),
         test,
         advice,
     }
@@ -400,9 +389,9 @@ mod tests {
             .collect()
     }
 
-    fn test_on(date: NaiveDate, result: &str) -> DayLog {
+    fn test_on(date: NaiveDate, result: Symptom) -> DayLog {
         let mut log = DayLog::new(date, date.and_hms_opt(12, 0, 0).unwrap());
-        log.set_attr(PREGNANCY_TEST, result.into());
+        log.symptoms.push(result);
         log
     }
 
@@ -412,22 +401,25 @@ mod tests {
         let forecast = predict_forecast(&logs, &Typical::default(), day(9, 10)).unwrap();
         let got = conceiving(&logs, Some(&forecast), None, day(9, 10));
         assert_eq!(got.test_from, Some(day(9, 29)));
-        let mut wide = forecast.clone();
-        wide.next_period_range = Some((day(9, 26), day(10, 3)));
-        assert_eq!(conceiving(&logs, Some(&wide), None, day(9, 10)).test_from, Some(day(10, 3)));
-        wide.stale = true;
-        assert_eq!(conceiving(&logs, Some(&wide), None, day(9, 10)).test_from, None);
+        // With an expected range it is the last day.
+        let mut varied = logs.clone();
+        varied.extend([period(day(6, 30)), period(day(7, 30))].concat());
+        let wide = predict_forecast(&varied, &Typical::default(), day(9, 10)).unwrap();
+        let (_, last) = wide.next_period_range.unwrap();
+        assert_eq!(conceiving(&varied, Some(&wide), None, day(9, 10)).test_from, Some(last));
+        let paused = Forecast { stale: true, ..forecast };
+        assert_eq!(conceiving(&logs, Some(&paused), None, day(9, 10)).test_from, None);
     }
 
     #[test]
     fn a_result_counts_until_the_next_period_and_a_negative_one_fades() {
         let mut logs = period(day(9, 1));
-        logs.push(test_on(day(9, 28), NEGATIVE));
+        logs.push(test_on(day(9, 28), Symptom::PregnancyNegative));
         let test = |logs: &[DayLog], today| conceiving(logs, None, None, today).test;
         assert_eq!(test(&logs, day(9, 27)), None, "not yet");
         assert_eq!(test(&logs, day(9, 30)), Some((day(9, 28), false)));
         assert_eq!(test(&logs, day(10, 13)), None, "too long ago");
-        logs.push(test_on(day(10, 2), POSITIVE));
+        logs.push(test_on(day(10, 2), Symptom::PregnancyPositive));
         assert_eq!(test(&logs, day(11, 20)), Some((day(10, 2), true)));
         logs.extend(period(day(12, 1)));
         assert_eq!(test(&logs, day(12, 2)), None, "a period came");
@@ -479,7 +471,7 @@ mod tests {
     }
 
     fn prevention(method: Method) -> Prevention {
-        Prevention::default().with_method(method)
+        Prevention::default().with_method(method, day(1, 1))
     }
 
     fn times(p: &Prevention, now: NaiveDateTime) -> Vec<String> {
@@ -528,7 +520,7 @@ mod tests {
         let logs: Vec<DayLog> = [4, 5]
             .map(|d| {
                 let mut log = DayLog::new(day(9, d), day(9, d).and_hms_opt(12, 0, 0).unwrap());
-                log.set_attr(PILL, true.into());
+                log.toggle_pill();
                 log
             })
             .into();
@@ -554,8 +546,8 @@ mod tests {
     #[test]
     fn another_method_starts_without_the_old_date() {
         let p = Prevention { due: Some(day(10, 5)), remind: false, ..prevention(Method::Patch) };
-        assert_eq!(p.with_method(Method::Patch), p);
-        let ring = p.with_method(Method::Ring);
+        assert_eq!(p.with_method(Method::Patch, day(1, 1)), p);
+        let ring = p.with_method(Method::Ring, day(1, 1));
         assert_eq!((ring.due, ring.remind), (None, false));
     }
 

@@ -232,7 +232,7 @@ fn windows_app_id_registered(app_id: &str) -> bool {
     const KEY_READ: u32 = 0x20019;
 
     #[link(name = "advapi32")]
-    extern "system" {
+    unsafe extern "system" {
         fn RegOpenKeyExW(
             h_key: isize,
             lp_sub_key: *const u16,
@@ -454,7 +454,7 @@ mod tests {
         // The pill: every evening, with the same text and no more than fit.
         Prefs { rem_fertile: true, ..Prefs::default() }.save(&dir).unwrap();
         let mut aim = Aim::default().switched(Purpose::Prevent, today, None);
-        aim.prevention = aim.prevention.with_method(Method::Pill);
+        aim.prevention = aim.prevention.with_method(Method::Pill, today);
         store.set_aim(aim).unwrap();
         let got = schedule_at(&store, at(today, 12)).unwrap();
         assert_eq!(got.times.len(), MOST);

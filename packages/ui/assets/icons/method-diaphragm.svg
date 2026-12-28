@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="rotate(-20 12 12)"><path fill="var(--il-e)" d="M1.5 9C1.5 17 6 21 12 21S22.5 17 22.5 9Z"/>
+  <ellipse cx="12" cy="8.8" rx="11.2" ry="5" fill="var(--il-e-s)"/>
+  <ellipse cx="12" cy="9.2" rx="8.2" ry="2.6" fill="var(--il-e)"/>
+  <path stroke="var(--il-sun)" stroke-width="1.7" d="M6 16.2Q7.4 18 9.4 18.6"/></g>
+</svg>

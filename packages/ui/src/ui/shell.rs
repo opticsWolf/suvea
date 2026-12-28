@@ -606,7 +606,8 @@ pub fn ToastBanner(
 mod tests {
     use super::*;
     use chrono::Utc;
-    use menstrual_core::model::{Flow, Symptom};
+    use menstrual_core::model::Flow;
+    use menstrual_core::symptom::Symptom;
     use menstrual_core::purpose::Purpose;
 
     fn tmp_dir(tag: &str) -> std::path::PathBuf {

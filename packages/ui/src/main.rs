@@ -59,6 +59,9 @@ mod titlebar_windows;
 mod prefs;
 mod qr;
 mod qr_scan;
+mod report;
+mod report_pdf;
+mod send;
 mod share;
 mod store;
 mod sync;
@@ -213,7 +216,7 @@ fn primary_work_area_and_frame_logical() -> Option<(f64, f64, f64, f64, f64, f64
     }
 
     #[link(name = "user32")]
-    extern "system" {
+    unsafe extern "system" {
         fn MonitorFromPoint(pt: Point, dw_flags: u32) -> isize;
         fn GetMonitorInfoW(h_monitor: isize, lpmi: *mut MonitorInfo) -> i32;
         fn SetThreadDpiAwarenessContext(dpi_context: isize) -> isize;
@@ -226,7 +229,7 @@ fn primary_work_area_and_frame_logical() -> Option<(f64, f64, f64, f64, f64, f64
         ) -> i32;
     }
     #[link(name = "shcore")]
-    extern "system" {
+    unsafe extern "system" {
         fn GetDpiForMonitor(
             h_monitor: isize,
             dpi_type: i32,

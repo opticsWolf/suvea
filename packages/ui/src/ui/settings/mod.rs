@@ -1,8 +1,9 @@
-//! Prototype v3 Settings screen and its four sub-screens:
+//! Prototype v3 Settings screen and its sub-screens:
 //! - [`devices::DevicesScreen`] (real Batch 5 P2P pairing & sync)
 //! - [`reminders::RemindersScreen`] (notification switches, lead days & preview)
 //! - [`lock_settings::LockSettingsScreen`] (passphrase lock, change & key renew)
 //! - [`data::DataScreen`] (Export, Import with preview, Demo & Delete-all sheet)
+//! - [`crate::ui::contacts::ContactsScreen`] (practice, midwife or clinic)
 //! - [`licenses::LicensesScreen`] (license of Süvea, its fonts and libraries)
 
 pub mod data;
@@ -23,6 +24,7 @@ use crate::i18n::{t, t_plural_count, t_plural_small, LocaleInfo, PLANNED_LOCALES
 use crate::store::Store;
 use crate::theme::{Appearance, Theme};
 use crate::ui::art::{Art, Illustration};
+use crate::ui::contacts::{contacts_summary, use_contacts};
 use crate::ui::icons::{ProtoIcon, ProtoIconSvg};
 use crate::ui::purpose::purpose_name;
 use text_size::TextSizeCard;
@@ -36,6 +38,7 @@ pub enum SettingsRoute {
     Reminders,
     Lock,
     Data,
+    Contacts,
     Licenses,
 }
 
@@ -136,16 +139,33 @@ const FIRST_LANGUAGES: usize = 7;
 
 /// One language by its own name, with its decorative flower picture.
 #[component]
-fn LanguageButton(info: LocaleInfo, active: bool, on_pick: Callback<String>) -> Element {
+pub fn LanguageButton(info: LocaleInfo, active: bool, testid: String, on_pick: Callback<String>) -> Element {
     let code = info.code;
     rsx! {
         button {
             class: if active { "btn-proto lang-btn" } else { "btn-proto g lang-btn" },
-            "data-testid": "lang-{code}",
+            "data-testid": "{testid}",
             aria_pressed: active,
             onclick: move |_| on_pick.call(code.to_string()),
             Illustration { art: Art::for_locale(code), class: "lang-pic" }
             span { lang: "{code}", "{info.native_name}" }
+        }
+    }
+}
+
+/// "More" among the languages: unfolds the others.
+#[component]
+pub fn LanguageMore(locale: String, testid: &'static str, open: Signal<bool>) -> Element {
+    let mut open = open;
+    rsx! {
+        button {
+            class: "btn-proto g lang-btn lang-more",
+            "data-testid": testid,
+            aria_expanded: open(),
+            onclick: move |_| open.toggle(),
+            Illustration { art: Art::LangMore, class: "lang-pic" }
+            span { {t(&locale, "menu.language_more")} }
+            ProtoIconSvg { icon: ProtoIcon::Next }
         }
     }
 }
@@ -161,24 +181,16 @@ pub fn LanguageGrid(
     let (first, others) = SUPPORTED_LOCALES.split_at(FIRST_LANGUAGES.min(SUPPORTED_LOCALES.len()));
     // Starts open if the language in use is one of the others.
     let start_open = others.iter().any(|info| info.code == current);
-    let mut open = use_signal(|| start_open);
+    let open = use_signal(|| start_open);
     rsx! {
         div { class: "lang-grid", role: "group", aria_label: "{group_label}",
             for info in first {
-                LanguageButton { key: "{info.code}", info: *info, active: current == info.code, on_pick: on_pick }
+                LanguageButton { key: "{info.code}", info: *info, active: current == info.code, testid: "lang-{info.code}", on_pick: on_pick }
             }
-            button {
-                class: "btn-proto g lang-btn lang-more",
-                "data-testid": "lang-more",
-                aria_expanded: open(),
-                onclick: move |_| open.toggle(),
-                Illustration { art: Art::LangMore, class: "lang-pic" }
-                span { {t(&current, "menu.language_more")} }
-                ProtoIconSvg { icon: ProtoIcon::Next }
-            }
+            LanguageMore { locale: current.clone(), testid: "lang-more", open: open }
             if open() {
                 for info in others {
-                    LanguageButton { key: "{info.code}", info: *info, active: current == info.code, on_pick: on_pick }
+                    LanguageButton { key: "{info.code}", info: *info, active: current == info.code, testid: "lang-{info.code}", on_pick: on_pick }
                 }
             }
         }
@@ -220,6 +232,7 @@ pub fn SettingsHomeScreen(
     let prefs_msg = use_signal(String::new);
     // Counted here because phones do not report double clicks reliably.
     let mut last_tap = use_signal(|| None::<(Theme, Instant)>);
+    let contacts = use_contacts();
 
     let loc = locale();
     let _pv = peers_version();
@@ -466,9 +479,26 @@ pub fn SettingsHomeScreen(
             div { class: "tile set-licenses",
                 button {
                     class: "tile-wide",
+                    "data-testid": "set-contacts",
+                    aria_current: (active_pane == Some(SettingsRoute::Contacts)).then_some("page"),
+                    onclick: move |_| on_open.call(SettingsRoute::Contacts),
+                    span { class: "ico", style: "--c:var(--f-text);",
+                        ProtoIconSvg { icon: ProtoIcon::Contacts }
+                    }
+                    span { class: "row-body",
+                        b { "{t(&loc, \"contact.title\")}" }
+                        span { class: "mu sm", "{contacts_summary(&loc, &contacts.read())}" }
+                    }
+                    ProtoIconSvg { icon: ProtoIcon::Next }
+                }
+                button {
+                    class: "tile-wide",
                     "data-testid": "set-licenses",
                     aria_current: (active_pane == Some(SettingsRoute::Licenses)).then_some("page"),
                     onclick: move |_| on_open.call(SettingsRoute::Licenses),
+                    span { class: "ico", style: "--c:var(--l-text);",
+                        ProtoIconSvg { icon: ProtoIcon::Licenses }
+                    }
                     span { class: "row-body",
                         b { "{t(&loc, \"set.licenses.title\")}" }
                         span { class: "mu sm", "{t(&loc, \"set.licenses.sub\")}" }

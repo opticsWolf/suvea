@@ -37,7 +37,7 @@ use crate::ui::prevent::{PlanField, PlanPicker, PreventCard};
 use crate::ui::pregnancy::{BleedingNotice, PausedCard, PausedRing, PeriodBackPicker};
 use crate::ui::shell::{is_log_empty, LayoutSize, PageHeader};
 use crate::views::{
-    based_display, fertile_display, fertile_missing_note, forecast_for, late_text, outlook_for,
+    based_display, fertile_display, fertile_missing_note, forecast_for, from_test_display, late_text, outlook_for,
     ovulation_display, ovulation_missing_note, period_length_display, ring_for, ConfidenceTag,
 };
 
@@ -1148,7 +1148,8 @@ fn ComingUpCard(
         Advice::HalfYear => t(&locale, "conceive.half_year"),
         Advice::Year => t(&locale, "conceive.year"),
     });
-    let basis = based_display(&locale, f.period_starts_analyzed);
+    let from_test = from_test_display(&locale, f).filter(|_| aim.shows_fertile());
+    let basis = from_test.is_none().then(|| format!("{} · ", based_display(&locale, f.period_starts_analyzed)));
     rsx! {
         div { class: "card", "data-testid": "coming-up",
             div { class: "h", "{heading}" }
@@ -1167,8 +1168,11 @@ fn ComingUpCard(
                     p { class: "mu sm purpose-text", "{t(&locale, \"prevent.warning\")}" }
                 }
             }
+            if let Some(from_test) = from_test {
+                p { class: "mu sm purpose-text", "data-testid": "from-test", "{from_test}" }
+            }
             div { class: "mu sm", style: "margin-top:8px;",
-                "{basis} · "
+                {basis}
                 ConfidenceTag { locale: locale.clone(), confidence: f.confidence }
             }
         }

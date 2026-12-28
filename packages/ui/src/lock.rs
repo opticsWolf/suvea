@@ -62,7 +62,7 @@ pub(crate) fn lock_clock_secs() -> u64 {
     #[cfg(target_os = "windows")]
     {
         #[link(name = "kernel32")]
-        extern "system" {
+        unsafe extern "system" {
             fn GetTickCount64() -> u64;
         }
         // SAFETY: `GetTickCount64` takes no parameters and is always safe.
@@ -76,7 +76,7 @@ pub(crate) fn lock_clock_secs() -> u64 {
             tv_sec: isize,
             tv_nsec: isize,
         }
-        extern "C" {
+        unsafe extern "C" {
             fn clock_gettime(clk_id: i32, tp: *mut Timespec) -> i32;
         }
         let mut ts = Timespec {

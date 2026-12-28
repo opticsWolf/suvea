@@ -1,4 +1,4 @@
-//! Shared cycle log data helpers: mood & symptom option lists, view reseed,
+//! Shared cycle log data helpers: mood options, view reseed,
 //! and opening a day in the editor.
 //!
 //! The interactive Calendar UI now lives in [`crate::ui::calendar`] and the
@@ -9,26 +9,10 @@ use std::sync::{Arc, Mutex};
 use chrono::NaiveDate;
 use dioxus::prelude::*;
 
-use menstrual_core::model::{DayLog, Symptom};
+use menstrual_core::model::DayLog;
 
 use crate::ui::art::Art;
 use crate::store::Store;
-
-/// Symptom options shown in the log sheet and insights view.
-pub(crate) fn symptom_options() -> [(Symptom, &'static str); 10] {
-    [
-        (Symptom::Cramps, "symptom.cramps"),
-        (Symptom::Headache, "symptom.headache"),
-        (Symptom::BreastsTenderness, "symptom.breasts"),
-        (Symptom::Nausea, "symptom.nausea"),
-        (Symptom::Fatigue, "symptom.fatigue"),
-        (Symptom::Cravings, "symptom.cravings"),
-        (Symptom::Acne, "symptom.acne"),
-        (Symptom::Bloating, "symptom.bloating"),
-        (Symptom::MoodSwings, "symptom.mood_swings"),
-        (Symptom::Libido, "symptom.libido"),
-    ]
-}
 
 /// Mood options shown in the log sheet, Today quick mood row, and insights view.
 pub(crate) fn mood_options() -> [(Art, &'static str); 5] {

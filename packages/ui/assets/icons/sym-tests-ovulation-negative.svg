@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="2.5" y="1" width="9" height="22" rx="2" fill="var(--il-a-s)"/>
+  <rect x="4.2" y="7" width="5.6" height="14.2" rx="1" fill="var(--il-sun)"/>
+  <path stroke="var(--il-red)" stroke-width="2" d="M5.5 11.5H8.5"/>
+  <circle cx="18" cy="12" r="4" stroke="var(--il-a-s)" stroke-width="1.8"/>
+</svg>

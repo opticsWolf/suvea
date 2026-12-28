@@ -22,9 +22,10 @@ use crate::i18n::{format_date, t};
 use crate::ui::icons::{ProtoIcon, ProtoIconSvg};
 use crate::ui::shell::{is_log_empty, PageHeader};
 use crate::ui::typical::TypicalFields;
-use menstrual_core::purpose::{Aim, PILL};
+use menstrual_core::purpose::Aim;
+use menstrual_core::symptom::Symptom;
 use crate::views::{
-    confidence_reason, fertile_display, fertile_missing_note, forecast_for, mean_cycle_display,
+    confidence_reason, fertile_display, fertile_missing_note, forecast_for, from_test_display, mean_cycle_display,
     next_period_display, outlook_for, ovulation_display, ovulation_missing_note,
     period_length_display, ring_for, ConfidenceTag,
 };
@@ -313,7 +314,7 @@ pub(crate) struct DayCellModel {
 /// hollow and the days with other entries still stand out.
 fn only_pill(log: &DayLog) -> bool {
     let mut rest = log.clone();
-    rest.extra.remove(PILL);
+    rest.symptoms.retain(|s| !matches!(s, Symptom::PillOnTime | Symptom::PillLate));
     log.pill_taken() && is_log_empty(&rest)
 }
 
@@ -725,7 +726,7 @@ pub fn CalendarScreen(
                                 div { class: "card",
                                     div { class: "h", "{t(&locale, \"forecast.details\")}" }
                                     div { class: "mu", style: "margin-top:6px;",
-                                        "{t(&locale, method_key)}"
+                                        {from_test_display(&locale, f).unwrap_or_else(|| t(&locale, method_key))}
                                     }
                                     div { style: "margin-top:8px;font-size:.86rem;",
                                         ConfidenceTag { locale: locale.clone(), confidence: f.confidence }
@@ -946,9 +947,18 @@ mod tests {
                 logs.push(l);
             }
         }
+        agree_on_every_day(&logs);
+        // The same with a positive ovulation test on day 20.
+        let mut test = DayLog::new(base + Duration::days(56 + 19), chrono::Utc::now().naive_utc());
+        test.toggle(menstrual_core::symptom::Symptom::OvulationPositive);
+        logs.push(test);
+        agree_on_every_day(&logs);
+    }
+
+    fn agree_on_every_day(logs: &[DayLog]) {
         let today = NaiveDate::from_ymd_opt(2026, 12, 25).unwrap(); // day 25 of Dec cycle
-        let outlook = predict_forecast(&logs, &Typical::default(), today).unwrap().outlook(today);
-        let ring = cycle_ring_state(&logs, &Typical::default(), today);
+        let outlook = predict_forecast(logs, &Typical::default(), today).unwrap().outlook(today);
+        let ring = cycle_ring_state(logs, &Typical::default(), today);
         let CycleRingState::Active(active) = &ring else {
             panic!("expected active cycle");
         };

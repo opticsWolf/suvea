@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(2.3 2.6) scale(.86)"><path stroke="var(--il-skin-2)" stroke-width="5" d="M8 11V5M13.2 11V3.8M18.2 11V6"/>
+  <path fill="var(--il-skin-2)" d="M5.5 9H20.7V16C20.7 20.5 18 23 13.5 23C9 23 7.5 20.5 5.5 18L1.5 13.8C.5 12 2.8 10.3 4.3 11.7L5.5 12.8Z"/>
+  <path stroke="var(--il-skin-2-s)" stroke-width="1.8" d="M10.6 6.5V11M15.7 6.5V11"/></g><path stroke="var(--il-red)" stroke-width="2" d="M5 3Q2.5 5.5 3 9M20.5 2.8Q22.8 4 22.8 8M22.5 14.5Q22.8 18.5 20 21.5"/>
+</svg>

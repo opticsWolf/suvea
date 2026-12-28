@@ -15,17 +15,17 @@
 +---------------------+           +---------------------+
 | packages/core       |           | packages/sync       |
 | (menstrual-core)    |           | (menstrual-sync)    |
-|  model, purpose,    |           |  Iroh 0.98 QUIC     |
+|  model, purpose,    |           |  Iroh 1.7 QUIC      |
 |  pregnancy,         |           |  one-time pairing   |
 |  predictions,       |           |  K_pair HMAC auth   |
-|  reminders,         |           |  snapshot exchange  |
-|  export (JSON/XLSX),|           +----------+----------+
-|  EntryDoc,          |                      |
-|  rusqlite cache,    |                      | Iroh QUIC
-|  security,          |                      | (direct or
-|  device_key, traits |                      |  relay)
-+---------------------+                      v
-                                  [ Other paired device ]
+|  patterns, symptom, |           |  snapshot exchange  |
+|  contact, report,   |           +----------+----------+
+|  reminders,         |                      |
+|  export (JSON/XLSX),|                      | Iroh QUIC
+|  EntryDoc,          |                      | (direct or
+|  rusqlite cache,    |                      |  relay)
+|  security,          |                      v
+|  device_key, traits |           [ Other paired device ]
 ```
 
 ## Workspace layout
@@ -33,39 +33,51 @@
 The Cargo workspace (`Cargo.toml`) has three crates:
 
 - **`packages/core` (`menstrual-core`):** pure Rust, no GUI and no platform
-  I/O. Holds the data model (`model`, `purpose`, `pregnancy`), forecasting
-  (`predictions`), reminder scheduling math (`reminders`), JSON and Excel
+  I/O. Holds the data model (`model`, `purpose`, `pregnancy`, `symptom`,
+  `contact`), forecasting (`predictions`, `patterns`), doctor's report data
+  (`report`), reminder scheduling math (`reminders`), JSON and Excel
   export/import (`export`), the entries document (`sync::EntryDoc`), the
   `rusqlite` read cache (`cache`), encryption and passphrase helpers
   (`security`, `device_key`, `strength`), and platform traits (`traits`).
-- **`packages/sync` (`menstrual-sync`):** peer-to-peer transport over Iroh 0.98
+- **`packages/sync` (`menstrual-sync`):** peer-to-peer transport over Iroh 1.7
   (QUIC). Handles one-time code / QR pairing (`code`, `pairing`), per-pair HMAC
   authentication (`protocol`), and symmetric snapshot exchange (`node`).
 - **`packages/ui` (`menstrual-ui`, binary `suvea`):** Dioxus 0.7 app, CSS
   themes, 7 locale JSON files (`packages/ui/i18n/`), 31 Learn articles
   (`packages/ui/content/learn/`), the `Store` composition layer (`src/store.rs`),
-  the background sync worker (`src/sync.rs`), and thin per-platform shims:
+  the background sync worker (`src/sync.rs`), doctor's report layout and PDF
+  output (`report.rs`, `report_pdf.rs`, `ui/report.rs`), medical contacts UI
+  (`ui/contacts.rs`), report delivery and phone dialing (`send.rs`), shared
+  biometric switch (`ui/biometric_switch.rs`), and thin per-platform shims:
   - **Windows:** Win32 `ShellExecuteW` (`share.rs`), OS lock/sleep listener
     (`os_lock_windows.rs`), single-instance guard (`single_instance_windows.rs`),
     custom titlebar (`titlebar_windows.rs`), `notify-rust`, `arboard`.
+  - **Linux:** notifications over D-Bus (`notify-rust` with feature `z`),
+    `xdg-open` (`share.rs`), `arboard`.
   - **Android:** JNI calls (`jni` + `ndk-context`) and `packages/ui/android/MainActivity.kt`
     for Keystore device keys (`device_key_android.rs`), `BiometricPrompt`
     (`biometric_android.rs`), alarms (`notify_android.rs`), `MediaStore.Downloads`
-    export (`export_android.rs`), camera QR scanning (`qr_scan.rs`), clipboard,
-    data directory, and `FLAG_SECURE` (`system_bars_android.rs`).
-  - **iOS (written and type-checked, not tested on hardware):** `objc2` and
-    `security-framework` for Keychain device keys (`device_key_ios.rs`),
-    Face ID / Touch ID (`biometric_ios.rs`), `UNUserNotificationCenter`
-    (`notify_ios.rs`), `UIActivityViewController` (`share_ios.rs`),
-    `AVFoundation` QR scanning (`qr_scan_ios.rs`), data folder without backups
-    (`data_dir_ios.rs`), clock colour (`system_bars_ios.rs`), and clipboard.
+    export (`export_android.rs`), `FileProvider` sharing and dialing (`Passing`
+    in `MainActivity.kt`), camera QR scanning (`qr_scan.rs`), clipboard, data
+    directory, and `FLAG_SECURE` (`system_bars_android.rs`).
+  - **iOS (needs iOS 16.2; built and exercised in simulators, never run on a
+    real iPhone):** `objc2` and `security-framework` for Keychain device keys
+    (`device_key_ios.rs`), Face ID / Touch ID (`biometric_ios.rs`),
+    `UNUserNotificationCenter` (`notify_ios.rs`), `UIActivityViewController` and
+    `objc2-message-ui` mail window (`share_ios.rs`), `AVFoundation` QR scanning
+    (`qr_scan_ios.rs`), data folder without backups (`data_dir_ios.rs`), clock
+    colour (`system_bars_ios.rs`), and clipboard.
 - **Folder of the entries** (`default_data_dirs` in `store.rs`), always
-  `dev.suvea.app/svea_data` inside:
-  - Windows: `%LOCALAPPDATA%`
+  `dev.suvea.app/svea_data` inside (never the program folder, so updates and
+  uninstalls leave entries alone):
+  - Windows: `%LOCALAPPDATA%` (plus `%LOCALAPPDATA%\dev.suvea.app\webview`)
   - macOS: `~/Library/Application Support`
-  - iOS: `Library/Application Support` in the app's own folder
+  - iOS: `Library/Application Support` in the app's own folder (excluded from
+    backups by `data_dir_ios.rs`)
   - Linux: `$XDG_DATA_HOME`, by default `~/.local/share`
   - Android: the app's private files folder, directly as `svea_data`
+  No copies are left behind after import or export (see
+  [Sharing](08-sharing.md) and [Security](09-security.md)).
 
 ## Storage and sync decision
 
@@ -87,8 +99,11 @@ See [Database](10-database.md) and [Security](09-security.md) for full details.
 ## Platform status
 
 - **Windows and Android:** built and tested on real devices.
-- **iPhone (iOS):** written and type-checked, never run on a Mac or an iPhone.
-- **macOS and Linux:** not tested yet.
+- **iPhone and iPad (iOS):** needs iOS 16.2. The app has been built and used by
+  automated tests in the iPhone and iPad simulator (entries, export, import,
+  update, camera question). It has never run on a real iPhone.
+- **macOS and Linux:** built and their tests run on GitHub. Nobody has used the
+  app there yet. Linux sends notifications over D-Bus.
 
 ---
 

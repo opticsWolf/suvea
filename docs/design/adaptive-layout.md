@@ -137,8 +137,8 @@ Compact                    Medium (820×1180)                 Wide (1440×900) w
 
 | Content width | Arrangement |
 |---|---|
-| Below `42rem` in `.view` | At a glance, Your cycles, Length over time, Your bleeding day by day, symptom circles, symptoms by phase, then mood. Cards appear when there is data for them. |
-| From `42rem` in `.view` | At a glance spans the top. Your cycles, bleeding and symptom circles stack on the left. Length over time, symptoms by phase and mood stack on the right, each at its natural height. Without a length chart, Your cycles spans both columns above symptoms and mood. |
+| Below `42rem` in `.view` | At a glance, situational notes, Often around this time, Your cycles, Length over time, Your bleeding day by day, After a positive ovulation test (Getting pregnant), symptom circles, symptoms by phase, Feelings and energy, mood, then the doctor's report card. Cards appear when there is data for them. A pregnancy puts its own cards first. |
+| From `42rem` in `.view` | At a glance spans the top. Your cycles, bleeding and symptom circles stack on the left. Often around this time, Length over time, symptoms by phase, feelings and mood stack on the right, each at its natural height. Without a length chart, Your cycles spans both columns above symptoms and mood. |
 | From `48rem` in `.view` | The columns become equal in width. |
 
 The same container query controls a small layout probe, so the DOM reading order
@@ -176,8 +176,8 @@ Compact & 640–735 px       Medium (>= 46rem / 736 px) & Wide
 | Settings      |          | N  | Privacy card  | Devices (default) |
 | Privacy card  |  tap ->  | a  | Appearance    | / Reminders /     |
 | Appearance    |  sub-    | v  | Language      | Lock / Your data  |
-| Language      |  page    |    | [Tiles: active| (no duplicate <)  |
-| [2×2 tiles]   |          |    |  highlighted] |                   |
+| Language      |  page    |    | [Tiles: active| / Medical contacts|
+| [2×2 tiles]   |          |    |  highlighted] | / Licenses        |
 +---------------+          +----+---------------+-------------------+
 ```
 

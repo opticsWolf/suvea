@@ -12,6 +12,7 @@ use std::sync::{Arc, Mutex};
 use chrono::NaiveDate;
 use dioxus::prelude::*;
 
+use menstrual_core::contact::Contact;
 use menstrual_core::local_today;
 use menstrual_core::purpose::{Aim, Purpose};
 use menstrual_core::export::ExportBundle;
@@ -66,6 +67,7 @@ pub struct ImportPreview {
     pub typical: Typical,
     pub aim: Aim,
     pub pauses: Vec<Pause>,
+    pub contacts: Vec<Contact>,
 }
 
 /// Compute the field-wise merge preview without touching the store.
@@ -97,6 +99,7 @@ pub(crate) fn preview_import(bundle: ExportBundle, existing_logs: &[DayLog]) -> 
         typical,
         aim: bundle.aim,
         pauses: bundle.pauses,
+        contacts: bundle.contacts,
     }
 }
 
@@ -243,6 +246,17 @@ pub(crate) fn import_action(
             .and_then(|()| if typical == own { Ok(()) } else { guard.set_typical(typical) })
             .and_then(|()| if new_aim { guard.set_aim(preview.aim) } else { Ok(()) })
             .and_then(|()| if preview.pauses.is_empty() { Ok(()) } else { guard.add_pauses(&preview.pauses) })
+            .and_then(|()| {
+                // And so do contacts that were changed here since the export.
+                let own = guard.contacts();
+                let new: Vec<_> = preview
+                    .contacts
+                    .into_iter()
+                    .filter(|contact| own.iter().all(|c| c.id != contact.id))
+                    .filter_map(|contact| contact.checked().ok())
+                    .collect();
+                if new.is_empty() { Ok(()) } else { guard.set_contacts(&new) }
+            })
     };
     match res {
         Ok(()) => {
@@ -329,7 +343,7 @@ mod tests {
         let mut imp2 = DayLog::new(d2, Utc::now().naive_utc());
         imp2.mood = "mood.good".into();
 
-        let bundle = ExportBundle::new(vec![imp1, imp2], Typical { cycle_days: Some(31), period_days: Some(99) }, Aim::default(), Vec::new());
+        let bundle = ExportBundle::new(vec![imp1, imp2], Typical { cycle_days: Some(31), period_days: Some(99) }, Aim::default(), Vec::new(), Vec::new());
         let preview = preview_import(bundle, &[existing]);
         assert_eq!(preview.total, 2);
         assert_eq!(preview.fresh, 1);

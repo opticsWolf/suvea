@@ -12,8 +12,8 @@
 use std::path::{Path, PathBuf};
 use std::sync::Mutex;
 
-use rand::rngs::OsRng;
-use rand::RngCore;
+use rand::rngs::SysRng;
+use rand::TryRng;
 use secrecy::{ExposeSecret, SecretBox};
 use serde::{Deserialize, Serialize};
 use zeroize::Zeroizing;
@@ -95,7 +95,7 @@ pub fn load_or_create(
     }
 
     let mut raw_id = [0u8; 8];
-    OsRng.fill_bytes(&mut raw_id);
+    SysRng.try_fill_bytes(&mut raw_id).expect("OS RNG failed");
     let id: String = raw_id.iter().map(|b| format!("{b:02x}")).collect();
     let mek = generate_mek();
     let sealed = keys.protect(&id, mek.expose_secret())?;
@@ -166,7 +166,7 @@ mod tests {
         let dir = std::env::temp_dir().join(format!(
             "suvea-devicekey-{name}-{}-{}",
             std::process::id(),
-            OsRng.next_u64()
+            SysRng.try_next_u64().expect("OS RNG failed")
         ));
         std::fs::create_dir_all(&dir).unwrap();
         dir

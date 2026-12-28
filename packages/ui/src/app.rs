@@ -24,7 +24,7 @@ use dioxus::prelude::*;
 
 use menstrual_core::local_today;
 use menstrual_core::model::DayLog;
-use menstrual_core::purpose::{Aim, Method, Purpose};
+use menstrual_core::purpose::{Aim, Purpose};
 use menstrual_core::predictions::{period_starts, Typical};
 use menstrual_core::reminders::{reminders_due, Reminder, ReminderKind, ReminderSettings};
 
@@ -41,9 +41,10 @@ use crate::ui::actions::{
     SyncHandleWrapper,
 };
 use crate::ui::calendar::CalendarScreen;
-use crate::ui::first_start::{should_show_first_start, FirstStartScreen};
+use crate::ui::first_start::{offers_biometrics, should_show_first_start, FirstStartScreen};
 use crate::ui::fonts::font_face_css;
 use crate::ui::icons::{ProtoIcon, ProtoIconSvg};
+use crate::ui::contacts::{Contacts, ContactsScreen};
 use crate::ui::insights::InsightsScreen;
 use crate::ui::learn::{ArticleLink, LearnScreen, StoryViewer};
 use crate::ui::log_sheet::LogSheet;
@@ -55,6 +56,7 @@ use crate::ui::settings::lock_settings::LockSettingsScreen;
 use crate::ui::settings::reminders::RemindersScreen;
 use crate::ui::settings::text_size::{use_text_size, TextSize};
 use crate::views::forecast_for;
+use crate::ui::report::{DoctorReport, ReportStep};
 use crate::ui::settings::{SettingsHomeScreen, SettingsRoute};
 use crate::ui::shell::{
     apply_undo, save_day_with_undo, trigger_save_burst, BottomNav, LayoutSize, LayoutTracker, Tab,
@@ -62,6 +64,7 @@ use crate::ui::shell::{
 };
 use crate::ui::today::TodayView;
 use crate::ui::APP_CSS;
+use menstrual_core::contact::Contact;
 
 /// Resolve the persisted appearance setting into the runtime state.
 fn appearance_from_prefs(prefs: &crate::prefs::Prefs) -> Appearance {
@@ -1061,6 +1064,7 @@ pub(crate) fn decide_back_action(
             | SettingsRoute::Reminders
             | SettingsRoute::Lock
             | SettingsRoute::Data
+            | SettingsRoute::Contacts
             | SettingsRoute::Licenses,
         ) => {
             return BackAction::SettingsHome;
@@ -1118,6 +1122,9 @@ fn MainApp(store_handle: StoreHandle, on_recover: Callback<OpenFailure>) -> Elem
     let mut first_start_locked = use_signal(bool::default);
     // The calendar for the date in First Start is open.
     let mut start_date_open = use_signal(bool::default);
+    // The doctor's report, and the medical contact being edited.
+    let mut report_step = use_signal(ReportStep::default);
+    let mut edited_contact: Signal<Option<Contact>> = use_signal(|| None);
     // Whether the document is hidden/backgrounded (pauses all CSS animations).
     let page_hidden = use_signal(bool::default);
     // Floating toast with optional Undo + auto-dismiss sequence counter.
@@ -1550,8 +1557,13 @@ fn MainApp(store_handle: StoreHandle, on_recover: Callback<OpenFailure>) -> Elem
         let _ = logs.read();
         store().lock().map(|g| (g.typical(), g.aim())).unwrap_or_default()
     };
+    let contacts_version = use_signal(|| 0u32);
+    let contacts_list = use_memo(move || {
+        let _ = (logs.read(), contacts_version());
+        store().lock().map(|g| g.contacts()).unwrap_or_default()
+    });
+    use_context_provider(|| Contacts { list: contacts_list, version: contacts_version });
     let conceive_now = aim_now.purpose == Purpose::Conceive;
-    let pill_now = aim_now.preventing().and_then(|p| p.method).is_some_and(Method::daily);
     let shows_fertile = aim_now.shows_fertile();
     let forecast = forecast_for(&logs.read(), &typical_now, today_now, &aim_now);
     // Due reminders: same core decision fn as the OS-toast checker thread.
@@ -1753,7 +1765,15 @@ fn MainApp(store_handle: StoreHandle, on_recover: Callback<OpenFailure>) -> Elem
         let mut eval = dioxus::document::eval(script);
         spawn(async move {
             while let Ok(_kind) = eval.recv::<String>().await {
+                if !back_locked() && report_step() != ReportStep::Closed {
+                    report_step.set(report_step().back());
+                    continue;
+                }
                 if back_locked() || back_selected().is_some() {
+                    continue;
+                }
+                if edited_contact.read().is_some() {
+                    edited_contact.set(None);
                     continue;
                 }
                 if start_date_open() {
@@ -1833,6 +1853,8 @@ fn MainApp(store_handle: StoreHandle, on_recover: Callback<OpenFailure>) -> Elem
     // Android back button triggers `popstate` instead of closing the app.
     let can_go_back = !locked()
         && (selected().is_some()
+            || report_step() != ReportStep::Closed
+            || edited_contact.read().is_some()
             || decide_back_action(
                 pair_sheet(),
                 data_sheet(),
@@ -1861,6 +1883,8 @@ fn MainApp(store_handle: StoreHandle, on_recover: Callback<OpenFailure>) -> Elem
             pair_sheet.set(PairSheet::None);
             data_sheet.set(DataSheet::None);
             start_date_open.set(false);
+            report_step.set(ReportStep::Closed);
+            edited_contact.set(None);
         }
     });
 
@@ -2007,6 +2031,20 @@ fn MainApp(store_handle: StoreHandle, on_recover: Callback<OpenFailure>) -> Elem
             &mut toast_fs_lock,
             &mut locked_fs_lock,
             sync_fs_lock.as_ref(),
+        );
+    });
+    let sync_fs_relock = sync.clone();
+    let on_first_start_relock = Callback::new(move |_| {
+        crate::ui::actions::lock_now_action(
+            store_handler,
+            logs,
+            selected,
+            draft,
+            pending_draft,
+            locked,
+            demo_mode,
+            toast_sig,
+            sync_fs_relock.as_ref(),
         );
     });
     let on_deleted_all = Callback::new(move |_| {
@@ -2187,8 +2225,11 @@ fn MainApp(store_handle: StoreHandle, on_recover: Callback<OpenFailure>) -> Elem
             selected_unlock.set(Some(date));
             notice_unlock.set(true);
         }
-        // A passphrase set on the privacy step of First Start: go on from there.
-        if *first_start_step.peek() == 1 {
+        // A passphrase set on the privacy step of First Start: go on from there,
+        // unless that step still has fingerprint or face to offer.
+        if *first_start_step.peek() == 1
+            && !store_unlock().lock().is_ok_and(|guard| offers_biometrics(&guard))
+        {
             first_start_locked.set(true);
             first_start_step.set(2);
         }
@@ -2201,7 +2242,9 @@ fn MainApp(store_handle: StoreHandle, on_recover: Callback<OpenFailure>) -> Elem
     let selected_date_now = selected();
     let settings_now = settings_route();
     let story_now = open_story();
-    let story_open = story_now.is_some();
+    let on_report = Callback::new(move |_| report_step.set(ReportStep::Choices));
+    // Something covers the whole window.
+    let story_open = story_now.is_some() || report_step() == ReportStep::Preview;
     let shell_style = if locked() || show_first_start || settings_now.is_some() {
         format!("{theme_css}--ph:var(--l);--ph-text:var(--l-text);")
     } else {
@@ -2251,10 +2294,16 @@ fn MainApp(store_handle: StoreHandle, on_recover: Callback<OpenFailure>) -> Elem
                     logs: logs_handler,
                     step: first_start_step,
                     just_locked: first_start_locked,
+                    locked: locked,
+                    auto_lock: AutoLockHandle(auto_lock.clone()),
+                    page_hidden: page_hidden,
+                    app_paused: app_paused,
+                    biometric_reenroll: biometric_reenroll,
                     date_open: start_date_open,
                     on_skip: on_first_start_skip,
                     on_connect_device: on_first_start_connect,
                     on_setup_lock: on_first_start_lock,
+                    on_lock: on_first_start_relock,
                     on_done: on_first_start_done,
                 }
             } else {
@@ -2491,6 +2540,15 @@ fn MainApp(store_handle: StoreHandle, on_recover: Callback<OpenFailure>) -> Elem
                                                             on_back: sub_on_back,
                                                         }
                                                     },
+                                                    SettingsRoute::Contacts => rsx! {
+                                                        ContactsScreen {
+                                                            locale: locale,
+                                                            store: store_handler,
+                                                            editing: edited_contact,
+                                                            show_back: sub_show_back,
+                                                            on_back: sub_on_back,
+                                                        }
+                                                    },
                                                     SettingsRoute::Licenses => rsx! {
                                                         LicensesScreen {
                                                             locale: locale,
@@ -2516,6 +2574,7 @@ fn MainApp(store_handle: StoreHandle, on_recover: Callback<OpenFailure>) -> Elem
                                                             show_back: sub_show_back,
                                                             on_back: sub_on_back,
                                                             on_deleted_all: on_deleted_all,
+                                                            on_report: on_report,
                                                         }
                                                     },
                                                 }
@@ -2574,6 +2633,7 @@ fn MainApp(store_handle: StoreHandle, on_recover: Callback<OpenFailure>) -> Elem
                                         locale: locale_str.clone(),
                                         on_settings: on_open_settings,
                                         on_open_story: on_open_story,
+                                        on_report: on_report,
                                     }
                                 },
                                 Tab::Learn => rsx! {
@@ -2600,8 +2660,7 @@ fn MainApp(store_handle: StoreHandle, on_recover: Callback<OpenFailure>) -> Elem
                         logs: logs_handler,
                         locale: locale,
                         draft: draft,
-                        conceive: conceive_now,
-                        pill: pill_now,
+                        aim: aim_now,
                         docked: layout_now.is_wide() && settings_now.is_none(),
                         pending_switch: pending_day_switch,
                         on_saved: on_sheet_saved,
@@ -2614,6 +2673,17 @@ fn MainApp(store_handle: StoreHandle, on_recover: Callback<OpenFailure>) -> Elem
                     toast: toast_sig(),
                     locale: locale_str.clone(),
                     on_undo: on_toast_undo,
+                }
+
+                if report_step() != ReportStep::Closed {
+                    DoctorReport {
+                        locale: locale_str.clone(),
+                        logs: logs_snapshot.clone(),
+                        aim: aim_now,
+                        today: today_now,
+                        store: store_handler,
+                        step: report_step,
+                    }
                 }
 
                 if let Some(article) = story_now {

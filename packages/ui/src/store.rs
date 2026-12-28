@@ -27,6 +27,7 @@ use menstrual_core::purpose::Aim;
 use menstrual_core::cache::{Cache, CacheError};
 use menstrual_core::device_key::{self, DeviceKeyStore, DEVICE_KEY_FILE};
 use menstrual_core::model::{DayLog, Flow};
+use menstrual_core::contact::Contact;
 use menstrual_core::pregnancy::{mark_runs, Pause};
 use menstrual_core::predictions::Typical;
 use menstrual_core::security::{
@@ -37,7 +38,7 @@ use menstrual_core::security::{
 };
 use menstrual_core::sync::{
     add_pauses, aim_from_doc, delete_log, load_snapshot, logs_from_doc, merge, set_aim, set_typical, snapshot,
-    pauses_from_doc, typical_from_doc,
+    contacts_from_doc, delete_contact, pauses_from_doc, set_contact, typical_from_doc,
     upsert_log, EntryDoc, SyncError,
 };
 use menstrual_sync::{DeviceIdentity, EndpointId, PairedDeviceRecord};
@@ -1496,6 +1497,34 @@ impl Store {
         self.commit_candidate(candidate, true)
     }
 
+    /// Medical contacts by name; none while locked.
+    pub fn contacts(&self) -> Vec<Contact> {
+        if self.is_locked() {
+            return Vec::new();
+        }
+        contacts_from_doc(&self.doc)
+    }
+
+    /// Store medical contacts with the entries, like
+    /// [`set_typical`](Self::set_typical).
+    pub fn set_contacts(&mut self, contacts: &[Contact]) -> Result<(), StoreError> {
+        if self.is_locked() {
+            return Err(StoreError::Locked);
+        }
+        let mut candidate = self.doc.clone();
+        contacts.iter().for_each(|contact| set_contact(&mut candidate, contact));
+        self.commit_candidate(candidate, true)
+    }
+
+    pub fn delete_contact(&mut self, id: &str) -> Result<(), StoreError> {
+        if self.is_locked() {
+            return Err(StoreError::Locked);
+        }
+        let mut candidate = self.doc.clone();
+        delete_contact(&mut candidate, id);
+        self.commit_candidate(candidate, true)
+    }
+
     /// After a pregnancy a period began on `first_day`: cycles run again from
     /// there. Enters bleeding on that day if there is none yet.
     pub fn period_back(&mut self, first_day: NaiveDate) -> Result<(), StoreError> {
@@ -2650,7 +2679,7 @@ fn default_data_dirs() -> Vec<PathBuf> {
 mod tests {
     use super::*;
     use chrono::NaiveDate;
-    use menstrual_core::model::Symptom;
+    use menstrual_core::symptom::Symptom;
     use menstrual_core::purpose::Purpose;
     use menstrual_core::sync::logs_from_doc;
     use std::time::{SystemTime, UNIX_EPOCH};
@@ -3136,6 +3165,7 @@ mod tests {
 
             let mut recovered = Store::open(&dir).unwrap();
             assert!(recovered.is_locked(), "step {crash_step}: not locked after restart");
+            expire_retry(&dir);
             recovered
                 .unlock(pass)
                 .unwrap_or_else(|e| panic!("step {crash_step}: unlock failed: {e}"));
@@ -4761,6 +4791,7 @@ mod tests {
         reopened.setup_lock(b"another horse").unwrap();
         reopened.lock().unwrap();
         assert!(reopened.unlock(pass).is_err());
+        expire_retry(&dir);
         reopened.unlock(b"another horse").unwrap();
         let _ = std::fs::remove_dir_all(&dir);
     }
@@ -5741,8 +5772,12 @@ mod tests {
         };
         let mut store = open();
         store.upsert(noted_on(ymd(2026, 12, 1), "gone")).unwrap();
+        // First Start waits on the privacy step while there is something to turn on.
+        assert!(!crate::ui::first_start::offers_biometrics(&store));
         store.setup_lock(b"first horse").unwrap();
+        assert!(crate::ui::first_start::offers_biometrics(&store));
         enable_bio_on(&mut store).unwrap();
+        assert!(!crate::ui::first_start::offers_biometrics(&store));
         assert!(phone.0.lock().unwrap().is_empty() && bio.key_count() == 1);
 
         store.delete_all_data().unwrap();
@@ -5859,6 +5894,7 @@ mod tests {
             }
 
             // Passphrase ALWAYS recovers at every crash step and cleans up any old bio key.
+            expire_retry(&dir);
             reopened.unlock(pass).unwrap();
             assert_eq!(reopened.all_days().unwrap()[0].notes, "rotate me");
             if crash_step >= 3 || crash_step == 0 {

@@ -1,7 +1,7 @@
 [package]
 name = "menstrual-ui"
 version.workspace = true
-edition = "2021"
+edition = "2024"
 license-file = "../../LICENSE.md"
 publish = false
 description = "Süvea"
@@ -37,13 +37,21 @@ serde_json = "1"
 # Derive for the versioned `svea.loro` container state (see src/device.rs).
 serde = { version = "1", features = ["derive"] }
 subtle = "2"
-zeroize = "1.8"
+zeroize = "1.9"
 
 # QR code rendering (pairing code / payload) and camera frame QR decoding.
 # Pure Rust, no system deps. See `src/qr.rs` and `src/qr_scan.rs`.
-qrcode = "0.14"
+qrcode = "0.15"
 rqrr = { version = "0.11", default-features = false }
-base64 = "0.22"
+base64 = "0.23"
+
+# The doctor's report as a PDF (src/report.rs, src/report_pdf.rs): krilla writes
+# it, skrifa measures the letters, lopdf encrypts it if a password was chosen.
+# Without pictures and dates, which nothing here needs. skrifa has to be the
+# version that krilla uses.
+krilla = { version = "0.8.2", default-features = false, features = ["simple-text"] }
+skrifa = { version = "0.42", default-features = false, features = ["std"] }
+lopdf = { version = "0.48", default-features = false }
 
 
 # Structured logging. The app logs key events at `info`; the P2P/sync crates
@@ -83,6 +91,8 @@ libc = "0.2"
 objc2 = "0.6"
 objc2-foundation = { version = "0.3", features = ["NSCalendar", "NSError", "NSString"] }
 objc2-user-notifications = "0.3"
+# Mail window with the doctor's report attached (see src/share_ios.rs).
+objc2-message-ui = "0.3"
 objc2-ui-kit = { version = "0.3", features = ["UIActivity", "UIActivityViewController", "UIDevice", "UIOrientation", "UIPasteboard"] }
 block2 = "0.6"
 # Camera view for the pairing QR code (see src/qr_scan_ios.rs).

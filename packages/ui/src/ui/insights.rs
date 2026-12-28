@@ -3,37 +3,26 @@
 use chrono::NaiveDate;
 use dioxus::prelude::*;
 
-use menstrual_core::model::{DayLog, Symptom};
+use menstrual_core::model::DayLog;
+use menstrual_core::patterns::{
+    fertile_days, heavy_with_clots, may_be_side_effects, pregnancy_insights, short_after_test,
+    symptom_forecast, test_to_period, PregnancyInsights,
+};
 use menstrual_core::predictions::{
     cycle_insights, CycleArc, CycleBar, CyclePhase, MoodDayPoint, Typical,
 };
-use menstrual_core::purpose::{Aim, Purpose};
+use menstrual_core::purpose::{Aim, Method, Purpose};
+use menstrual_core::symptom::Symptom;
 
 use crate::i18n::{day_unit, t, t_plural_count};
 use crate::ui::art::{Art, Illustration};
 use crate::ui::learn::ArticleLink;
-use crate::ui::log_sheet::symptom_art;
+use crate::ui::report::ReportCard;
 use crate::ui::shell::PageHeader;
+use crate::ui::symptoms::{symptom_art, symptom_name};
 use crate::ui::today::short_day_month;
 
 mod cards;
-
-fn symptom_label(locale: &str, sym: Symptom) -> String {
-    let key = match sym {
-        Symptom::Cramps => "symptom.cramps",
-        Symptom::Headache => "symptom.headache",
-        Symptom::BreastsTenderness => "symptom.breasts",
-        Symptom::Nausea => "symptom.nausea",
-        Symptom::Fatigue => "symptom.fatigue",
-        Symptom::Cravings => "symptom.cravings",
-        Symptom::Acne => "symptom.acne",
-        Symptom::Bloating => "symptom.bloating",
-        Symptom::MoodSwings => "symptom.mood_swings",
-        Symptom::Libido => "symptom.libido",
-        Symptom::Other => "symptom.other",
-    };
-    t(locale, key)
-}
 
 /// Days in the colour of the period on which nothing was logged: still
 /// expected, or overdue.
@@ -121,9 +110,9 @@ pub(crate) fn cycle_bar_aria(locale: &str, bar: &CycleBar) -> String {
 }
 
 /// Build smooth cubic SVG path `(line_path, fill_path, dots)` from real logged
-/// mood points across `1..=strip_days`.
+/// mood points `(day, score)` across `1..=strip_days`.
 pub(crate) fn mood_wave_geometry(
-    points: &[MoodDayPoint],
+    points: &[(u32, f64)],
     strip_days: u32,
 ) -> (String, String, Vec<(f64, f64)>) {
     if points.is_empty() {
@@ -132,10 +121,10 @@ pub(crate) fn mood_wave_geometry(
     let denom = (strip_days.saturating_sub(1).max(1)) as f64;
     let coords: Vec<(f64, f64)> = points
         .iter()
-        .map(|p| {
-            let x = 8.0 + ((p.cycle_day.saturating_sub(1)) as f64 / denom) * 284.0;
+        .map(|&(day, score)| {
+            let x = 8.0 + (day.saturating_sub(1) as f64 / denom) * 284.0;
             // score 5.0 (good) -> y=16, score 1.0 (sad) -> y=94
-            let y = 94.0 - ((p.mean_score - 1.0) / 4.0).clamp(0.0, 1.0) * 78.0;
+            let y = 94.0 - ((score - 1.0) / 4.0).clamp(0.0, 1.0) * 78.0;
             ((x * 10.0).round() / 10.0, (y * 10.0).round() / 10.0)
         })
         .collect();
@@ -178,6 +167,109 @@ pub(crate) fn mood_wave_summary(locale: &str, points: &[MoodDayPoint], entries: 
         .replace("{n}", &entries.to_string())
 }
 
+/// The mood curve, or in `text` what it still needs.
+fn mood_card(
+    title: String,
+    curve: Option<(String, String, Vec<(f64, f64)>)>,
+    text: String,
+    ends: [String; 2],
+) -> Element {
+    rsx! {
+        div { class: "card", "data-testid": "ins-mood",
+            div { class: "h", "{title}" }
+            if let Some((line, fill, dots)) = curve {
+                div { class: "wave-stage",
+                    div { class: "wave-moods", aria_hidden: "true",
+                        Illustration { art: Art::MoodGood, class: "mood-art" }
+                        Illustration { art: Art::MoodSad, class: "mood-art" }
+                    }
+                    div { class: "wave-box", role: "img", "aria-label": "{text}",
+                        svg {
+                            class: "wave",
+                            view_box: "0 0 300 110",
+                            preserve_aspect_ratio: "none",
+                            "aria-hidden": "true",
+                            path { d: "{fill}", fill: "var(--ac)", opacity: "0.14" }
+                            path { class: "ln", d: "{line}", "vector-effect": "non-scaling-stroke" }
+                        }
+                        svg { class: "wave-dots", "aria-hidden": "true",
+                            for (i, (cx, cy)) in dots.iter().enumerate() {
+                                circle {
+                                    key: "{i}",
+                                    cx: "{cx / 300.0 * 100.0:.3}%",
+                                    cy: "{cy / 110.0 * 100.0:.3}%",
+                                    r: "3.5",
+                                    fill: "var(--solid)",
+                                    stroke: "var(--ac)",
+                                    stroke_width: "2.2",
+                                }
+                            }
+                        }
+                    }
+                    div { class: "ins-axis mu sm",
+                        span { "{ends[0]}" }
+                        span { "{ends[1]}" }
+                    }
+                }
+                p { class: "mu sm", style: "margin:6px 0 0;", "{text}" }
+            } else {
+                p { class: "mu", style: "margin:8px 0 0;", "{text}" }
+            }
+        }
+    }
+}
+
+/// What was logged since the pregnancy began.
+fn pregnancy_cards(ins: &PregnancyInsights, locale: &str, two_columns: bool) -> Element {
+    if ins.is_empty() {
+        return rsx! {
+            div { class: "card", "data-testid": "ins-pregnancy-empty",
+                p { class: "mu", style: "margin:0;", "{t(locale, \"insights.pregnant.empty\")}" }
+            }
+        };
+    }
+    let recent = cards::recent("insights.pregnant.recent_title", "ins-recent", &ins.recent, ins.days, locale);
+    let trimesters = cards::trimesters(&ins.trimesters, locale);
+    let feelings = cards::recent("insights.feelings.title", "ins-recent-feelings", &ins.feelings, ins.days, locale);
+    let (first, last) = (ins.mood.first().map_or(0, |m| m.0), ins.mood.last().map_or(0, |m| m.0));
+    let points: Vec<(u32, f64)> = ins
+        .mood
+        .iter()
+        .map(|(week, mean_score)| (week - first + 1, *mean_score))
+        .collect();
+    let week = |n: u32| t(locale, "insights.pregnant.week_n").replace("{n}", &n.to_string());
+    let text = if ins.enough_mood() {
+        let by_score = |a: &&(u32, f64), b: &&(u32, f64)| a.1.total_cmp(&b.1);
+        let low = ins.mood.iter().min_by(by_score).map_or(0, |m| m.0);
+        let high = ins.mood.iter().max_by(by_score).map_or(0, |m| m.0);
+        t(locale, "insights.pregnant.mood_summary")
+            .replace("{low}", &low.to_string())
+            .replace("{high}", &high.to_string())
+            .replace("{n}", &ins.mood_entries.to_string())
+    } else {
+        t(locale, "insights.pregnant.mood_too_few")
+    };
+    let mood = mood_card(
+        t(locale, "insights.pregnant.mood_title"),
+        ins.enough_mood().then(|| mood_wave_geometry(&points, last - first + 1)),
+        text,
+        [week(first), week(last)],
+    );
+    rsx! {
+        if two_columns {
+            div { class: "ins-grid",
+                div { {recent} {trimesters} }
+                div { {feelings} {mood} }
+            }
+        } else {
+            {recent}
+            {trimesters}
+            {feelings}
+            {mood}
+        }
+    }
+}
+
 /// Insights screen component.
 #[component]
 pub fn InsightsScreen(
@@ -188,13 +280,23 @@ pub fn InsightsScreen(
     locale: String,
     on_settings: Callback<()>,
     on_open_story: Callback<ArticleLink>,
+    on_report: Callback<()>,
 ) -> Element {
     let show_fertile = aim.shows_fertile();
     let compare_lengths = aim.compares_lengths();
-    let ins = cycle_insights(&logs, &typical, today);
+    // A pregnancy has cards of its own, the cycles before it stay as they were.
+    let pregnancy = aim.pregnant().map(|pregnancy| {
+        (pregnancy.paused_from(), pregnancy_insights(&logs, pregnancy, today))
+    });
+    let logs: Vec<DayLog> = match &pregnancy {
+        Some((from, _)) => logs.into_iter().filter(|l| l.date < *from).collect(),
+        None => logs,
+    };
+    let ins = cycle_insights(&crate::views::estimate_from(&logs, &aim), &typical, today);
     let ins = if aim.paused() { ins.without_current() } else { ins };
     let ins = if show_fertile { ins } else { ins.without_fertile() };
     let subtitle = match (aim.paused(), ins.full_cycles) {
+        (true, _) if pregnancy.is_some() => String::new(),
         (true, 0) => String::new(),
         (true, _) => t(&locale, "insights.sub.pregnant"),
         (false, n) => insights_subtitle(&locale, n),
@@ -219,7 +321,7 @@ pub fn InsightsScreen(
     let most = ins.symptoms.first().map_or(0, |s| s.total_count);
     let least = ins.symptoms.last().map_or(0, |s| s.total_count);
     let not_shown = |s: &Symptom| ins.symptoms.iter().all(|p| p.symptom != *s);
-    let more = logs.iter().any(|l| l.date <= today && l.symptoms.iter().any(not_shown));
+    let more = logs.iter().any(|l| l.date <= today && l.counted().iter().any(not_shown));
     let tap_hint = if more {
         "insights.symptoms.top"
     } else {
@@ -227,13 +329,6 @@ pub fn InsightsScreen(
     };
 
     let show_mood_wave = ins.enough_for_patterns() && ins.mood_points.len() >= 3;
-    let (wave_line, wave_fill, wave_dots) = if show_mood_wave {
-        mood_wave_geometry(&ins.mood_points, ins.strip_days)
-    } else {
-        (String::new(), String::new(), Vec::new())
-    };
-    let mood_alt = mood_wave_summary(&locale, &ins.mood_points, ins.mood_log_days);
-
     let too_early_sym_msg = t(&locale, "insights.symptoms.too_early")
         .replace("{n}", &ins.full_cycles.to_string());
     let day_n_label = t(&locale, "insights.day_n")
@@ -332,14 +427,14 @@ pub fn InsightsScreen(
                     div { class: "chips",
                         for sym in &ins.symptoms {
                             span { key: "{sym.symptom:?}", class: "ins-pill",
-                                "{symptom_label(&locale, sym.symptom)} · {sym.total_count}"
+                                "{symptom_name(&locale, sym.symptom)} · {sym.total_count}"
                             }
                         }
                     }
                 } else {
                     {
                         let chosen = &ins.symptoms[active_idx];
-                        let chosen_name = symptom_label(&locale, chosen.symptom);
+                        let chosen_name = symptom_name(&locale, chosen.symptom);
                         let days_joined: String = chosen
                             .cycle_days
                             .iter()
@@ -360,7 +455,7 @@ pub fn InsightsScreen(
                                     {
                                         let size_px = circle_px(pat.total_count, most, least);
                                         let pressed = si == active_idx;
-                                        let label = symptom_label(&locale, pat.symptom);
+                                        let label = symptom_name(&locale, pat.symptom);
                                         rsx! {
                                             button {
                                                 key: "{pat.symptom:?}",
@@ -370,9 +465,7 @@ pub fn InsightsScreen(
                                                 style: "--d:{size_px}px;",
                                                 onclick: move |_| selected_sym_idx.set(si),
                                                 span { class: "bub",
-                                                    if let Some(art) = symptom_art(pat.symptom) {
-                                                        Illustration { art, class: "bub-art" }
-                                                    }
+                                                    Illustration { art: symptom_art(pat.symptom), class: "bub-art" }
                                                 }
                                                 span { class: "bub-name", "{label}" }
                                                 span { class: "bub-cnt", "{pat.total_count}×" }
@@ -410,67 +503,17 @@ pub fn InsightsScreen(
                 }
             }
     };
-    let mood = rsx! {
-        div { class: "card", "data-testid": "ins-mood",
-                div { class: "h", "{t(&locale, \"insights.mood_wave\")}" }
-                if !show_mood_wave {
-                    p { class: "mu", style: "margin:8px 0 0;",
-                        "{t(&locale, \"insights.mood.too_few\")}"
-                    }
-                } else {
-                    div {
-                        class: "wave-stage",
-                        div { class: "wave-moods", aria_hidden: "true",
-                            Illustration { art: Art::MoodGood, class: "mood-art" }
-                            Illustration { art: Art::MoodSad, class: "mood-art" }
-                        }
-                        div {
-                            class: "wave-box",
-                            role: "img",
-                            "aria-label": "{mood_alt}",
-                            svg {
-                                class: "wave",
-                                view_box: "0 0 300 110",
-                                preserve_aspect_ratio: "none",
-                                "aria-hidden": "true",
-                                path { d: "{wave_fill}", fill: "var(--ac)", opacity: "0.14" }
-                                path {
-                                    class: "ln",
-                                    d: "{wave_line}",
-                                    "vector-effect": "non-scaling-stroke",
-                                }
-                            }
-                            svg {
-                                class: "wave-dots",
-                                "aria-hidden": "true",
-                                for (di, (cx, cy)) in wave_dots.iter().enumerate() {
-                                    {
-                                        let left_pct = cx / 300.0 * 100.0;
-                                        let top_pct = cy / 110.0 * 100.0;
-                                        rsx! {
-                                            circle {
-                                                key: "{di}",
-                                                cx: "{left_pct:.3}%",
-                                                cy: "{top_pct:.3}%",
-                                                r: "3.5",
-                                                fill: "var(--solid)",
-                                                stroke: "var(--ac)",
-                                                stroke_width: "2.2",
-                                            }
-                                        }
-                                    }
-                                }
-                            }
-                        }
-                        div { class: "ins-axis mu sm",
-                            span { "{t(&locale, \"insights.day_one\")}" }
-                            span { "{day_n_label}" }
-                        }
-                    }
-                    p { class: "mu sm", style: "margin:6px 0 0;", "{mood_alt}" }
-                }
-            }
-    };
+    let mood_points: Vec<(u32, f64)> = ins.mood_points.iter().map(|p| (p.cycle_day, p.mean_score)).collect();
+    let mood = mood_card(
+        t(&locale, "insights.mood_wave"),
+        show_mood_wave.then(|| mood_wave_geometry(&mood_points, ins.strip_days)),
+        if show_mood_wave {
+            mood_wave_summary(&locale, &ins.mood_points, ins.mood_log_days)
+        } else {
+            t(&locale, "insights.mood.too_few")
+        },
+        [t(&locale, "insights.day_one"), day_n_label.clone()],
+    );
     let lengths = cards::lengths(&ins, &locale, compare_lengths, show_period, on_open_story);
     let bleeding = cards::bleeding(ins.bleeding_profile.as_ref(), &locale);
     // To get pregnant, the symptoms around ovulation come before the bleeding.
@@ -480,6 +523,29 @@ pub fn InsightsScreen(
         (bleeding, VNode::empty())
     };
     let phases = cards::phases(&ins.symptom_phases, &locale);
+    let feelings = cards::feelings(&ins.feeling_phases, &locale);
+    let trying = aim.purpose == Purpose::Conceive;
+    let after_test = if trying { test_to_period(&logs, today) } else { Vec::new() };
+    let timing = if trying { fertile_days(&logs, &ins.ring_state, today) } else { None };
+    let conceive = cards::after_test(&after_test, timing, &locale);
+    let ahead = if aim.paused() { Vec::new() } else { symptom_forecast(&logs, &typical, today) };
+    let ahead = cards::forecast(&ahead, &ins.ring_state, &locale);
+    let hormonal_since = aim
+        .preventing()
+        .filter(|plan| plan.method.is_some_and(Method::hormonal))
+        .and_then(|plan| plan.since);
+    let notice = |id, urgent, article| cards::notice(&locale, id, urgent, article, on_open_story);
+    let notices = rsx! {
+        if !aim.paused() && heavy_with_clots(&logs, today) {
+            {notice("heavy_bleeding", None, "a04-flow-clots")}
+        }
+        if short_after_test(&after_test) {
+            {notice("short_luteal", None, "b04-trying-to-conceive")}
+        }
+        if hormonal_since.is_some_and(|since| may_be_side_effects(&logs, since, today)) {
+            {notice("hormonal_side_effects", Some("urgent"), "d03-contraception")}
+        }
+    };
     let has_trend = ins.cycle_trend.is_some() || ins.period_trend.is_some();
 
     rsx! {
@@ -514,27 +580,43 @@ pub fn InsightsScreen(
                     });
                 },
             }
-            {cards::glance(&ins, &locale)}
-            if two_columns() {
+            if let Some((_, pregnant)) = &pregnancy {
+                {pregnancy_cards(pregnant, &locale, two_columns())}
+                if !ins.bars.is_empty() {
+                    h2 { class: "ins-before", "data-testid": "ins-before", "{t(&locale, \"insights.sub.pregnant\")}" }
+                }
+            }
+            if pregnancy.is_some() && ins.bars.is_empty() {
+                // Nothing from before.
+            } else if two_columns() {
+                {cards::glance(&ins, &locale)}
+                {notices}
                 if !has_trend { {cycles.clone()} }
                 div { class: "ins-grid",
                     div {
                         if has_trend { {cycles} }
                         {bleeding}
+                        {conceive}
                         {symptoms}
                         {bleeding_last}
                     }
-                    div { {lengths} {phases} {mood} }
+                    div { {ahead} {lengths} {phases} {feelings} {mood} }
                 }
             } else {
+                {cards::glance(&ins, &locale)}
+                {notices}
+                {ahead}
                 {cycles}
                 {lengths}
                 {bleeding}
+                {conceive}
                 {symptoms}
                 {phases}
+                {feelings}
                 {mood}
                 {bleeding_last}
             }
+            ReportCard { locale: locale.clone(), pregnant: aim.pregnant().is_some(), on_open: on_report }
         }
     }
 }
@@ -582,12 +664,12 @@ mod tests {
 
     #[test]
     fn mood_wave_geometry_and_summary_use_real_logged_points() {
-        let pts = vec![
+        let pts = [
             MoodDayPoint { cycle_day: 2, mean_score: 2.0, count: 2 },
             MoodDayPoint { cycle_day: 14, mean_score: 5.0, count: 2 },
             MoodDayPoint { cycle_day: 25, mean_score: 3.0, count: 1 },
         ];
-        let (line, fill, dots) = mood_wave_geometry(&pts, 28);
+        let (line, fill, dots) = mood_wave_geometry(&pts.each_ref().map(|p| (p.cycle_day, p.mean_score)), 28);
         assert!(line.starts_with('M'));
         assert!(fill.ends_with('Z'));
         assert_eq!(dots.len(), 3);

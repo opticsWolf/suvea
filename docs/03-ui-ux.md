@@ -25,26 +25,43 @@ handling, and focus rules.
 Main screens:
 
 - **First Start** (`ui/first_start.rs`): four optional steps (welcome with
-  health note / connect device, privacy and optional passphrase, goal choice, last period start and
-  usual lengths).
+  health note / connect device, privacy and optional passphrase, on phones
+  followed on the same step by fingerprint or face unlock via
+  `ui/biometric_switch.rs`, which is shared with Lock settings, goal choice,
+  last period start and usual lengths).
 - **Today** (`ui/today.rs`): interactive cycle ring (drag to inspect cycle
-  days), quick mood buttons, upcoming estimates, and goal-specific cards
-  (contraception card for Not getting pregnant, pregnancy week counter and
-  estimated due date for I am pregnant).
+  days), quick mood buttons, upcoming estimates (noting when dates follow a
+  positive ovulation test), and goal-specific cards (contraception card for Not
+  getting pregnant, pregnancy week counter and estimated due date for I am
+  pregnant).
 - **Calendar** (`ui/calendar.rs`): custom RSX + CSS month grid with swipe
-  navigation, tap to log, forecast details, confidence explanation, and past
-  periods. Future days cannot be logged.
+  navigation, tap to log, forecast details (noting when dates follow a positive
+  ovulation test), confidence explanation, and past periods. Future days cannot
+  be logged.
 - **Log Sheet** (`ui/log_sheet.rs`): bottom sheet on phones, modal on medium
   widths, docked side panel on wide screens. Covers bleeding, mood, symptoms,
-  notes, and goal-specific fertility/contraception fields, with undo support.
+  and notes, with undo support. Symptoms are tiles (`ui/symptoms.rs`): a tap
+  logs the symptom and opens optional details and strength (mild, moderate,
+  severe), and a second tap takes it back. Fatigue is shown as the Energy tile,
+  Ovulation test is offered in Following my cycle as well as Getting pregnant,
+  and the Nausea tile notes that morning sickness belongs there. Tiles that say
+  nothing without a detail (Feelings, Discharge, Libido, Baby, Contraception,
+  tests) count only once one is chosen. In a pregnancy a Bleeding tile replaces
+  the bleeding bar. Entries that need attention soon (such as less movement or
+  leaking fluid) bring up a note right there, with a call button for saved
+  medical contacts (`ui/contacts.rs`).
 - **Insights** (`ui/insights.rs`): past cycle bars, cycle and period length
   trends next to common adult ranges, day-by-day bleeding, top symptoms,
-  symptoms by cycle phase, and mood curve.
+  symptoms that often begin soon, symptoms and feelings by cycle phase, mood
+  curve, and a card at the end to create the doctor's report (`ui/report.rs`;
+  see [Sharing](08-sharing.md#the-doctors-report)). In a pregnancy its own
+  cards come first, then the cycles before.
 - **Learn** (`ui/learn.rs`): topic search, illustrated Topic of the day, Info
   of the day, and 31 offline articles across six categories.
 - **Settings** (`ui/settings/`): Your goal, Appearance, Text size, Language,
-  Devices (pairing and sync), Reminders, Lock, Your data (export, import, demo
-  mode, delete all), and Licenses.
+  Devices (pairing and sync), Reminders, Lock (shares `ui/biometric_switch.rs`
+  with First Start), Your data (doctor's report, export, import, demo mode,
+  delete all), Medical contacts (`ui/contacts.rs`), and Licenses.
 - **Lock and Recovery** (`lock.rs`, `app.rs`): fullscreen lock overlay hiding
   all data, plus a non-destructive recovery screen if encrypted data or keys
   cannot be opened.

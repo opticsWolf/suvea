@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="rotate(20 8 12)"><rect x="3.2" y="0.8" width="9.6" height="22.4" rx="3" fill="var(--il-a)"/>
+  <circle cx="8" cy="5.6" r="1.9" fill="var(--il-sun)"/>
+  <circle cx="8" cy="12" r="1.9" fill="var(--il-sun)"/>
+  <circle cx="8" cy="18.4" r="1.9" fill="var(--il-sun)"/></g><circle cx="18.8" cy="17.8" r="4.2" fill="var(--il-b-s)"/>
+  <path stroke="var(--il-sun)" stroke-width="1.6" d="M17.4 19.2L20.2 16.4"/>
+</svg>

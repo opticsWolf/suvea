@@ -21,7 +21,7 @@ pub struct DayLog {
     pub date: NaiveDate,
     pub bleeding: bool,
     pub flow: Flow, // None, Spotting, Light, Moderate, Heavy, VeryHeavy
-    pub symptoms: Vec<Symptom>, // 10 named symptoms + Other
+    pub symptoms: Vec<Symptom>, // see 5.2
     pub mood: String, // "good", "okay", "neutral", "low", "sad", or ""
     pub notes: String,
     pub extra: BTreeMap<String, serde_json::Value>,
@@ -44,22 +44,30 @@ synced, and exported alongside `DayLog` (never in `svea_prefs.json`):
 - **`Vec<Pause>`** (`pregnancy.rs`): date ranges (`from` to `until`) where
   bleeding is not counted as a period and cycle forecasts pause. Nothing is
   stored about how or why a pregnancy ended.
+- **`Vec<Contact>`** (`contact.rs`): medical contacts (random `id`, `kind`:
+  `practice`, `midwife`, or `clinic`, `name`, optional `email`, optional
+  `phone`), stored, encrypted, synced, and exported alongside entries. See
+  [Sharing](08-sharing.md#medical-contacts).
+
+The doctor's report (`core::report::Report`) is computed on read from `DayLog`
+and `Aim` and is never stored. The optional name printed on it and its PDF
+password are never stored either.
 
 ## 5.2 Fertility and contraception inputs
 
-Goal-specific daily inputs live in `DayLog::extra` so calendar-only users do
-not carry unused columns.
+Everything that is simply there or not is a `Symptom` (`packages/core/src/symptom.rs`):
+symptoms and their details, feelings, discharge, sex, tests, contraception,
+movements, and clots. Entries are stored by name (`"migraine"`), so their order
+in the code does not matter. A `Group` is a tile; `tiles()` decides which ones a
+day shows for a goal and always includes what was logged under another goal.
+Insights count kinds as what they are a kind of (`DayLog::counted()`: a migraine
+counts as a headache, dizziness does not).
 
-**Built today** (keys in `packages/core/src/purpose.rs`):
+Entries with a value live in `DayLog::extra`:
 
 | Key in `extra` | Value | Used when |
 |---|---|---|
-| `pill` | `true` | Not getting pregnant (daily pill taken) |
-| `sex` | `true` | Getting pregnant |
-| `insemination` | `true` | Getting pregnant |
-| `ovulation_test` | `"positive"` or `"negative"` | Getting pregnant |
-| `pregnancy_test` | `"positive"` or `"negative"` | Getting pregnant |
-| `mucus` | `"dry"`, `"sticky"`, `"creamy"`, or `"stretchy"` | Getting pregnant |
+| `severity_<group>` | `"mild"`, `"moderate"`, or `"severe"` | Cramps, headache, aches and pains, nausea, ovulation pain |
 | `temperature` | number (°C) | Getting pregnant |
 
 **Planned (not built yet, M2 to M5):** structured BBT validity and disturbance
@@ -97,9 +105,11 @@ built.
 
 ## 5.4 Data minimization
 
-No personally identifying columns (name, email, date of birth) exist in the
-schema. Free-text `notes` is the only place a user can enter identifying text,
-and logs never print user entries or notes.
+No profile fields for the user (name, email, date of birth) exist in the
+schema. Free-text `notes` is the only place inside daily entries where a user
+can enter identifying text. Saved medical contacts (`Contact`) hold only the
+practice, midwife, or clinic details the user adds, encrypted and synced with
+entries. Logs never print user entries, notes, or contact details.
 
 ---
 

@@ -6,6 +6,8 @@
 //! - [`model`] — the [`model::DayLog`] record and its enums.
 //! - [`predictions`] — period / ovulation / fertile-window math (regular,
 //!   irregular/Knaus–Ogino, and cold-start).
+//! - [`contact`] — medical contacts, stored with the entries.
+//! - [`report`] — what the doctor's report says, worked out from the entries.
 //! - [`export`] — JSON and Excel (`rust_xlsxwriter`, zero native deps) export.
 //! - [`sync`] — the entries document (the source of truth): maps it to and from
 //!   [`model::DayLog`], merges two devices, and gives the bytes to save and sync.
@@ -27,24 +29,29 @@
 
 pub mod cache;
 pub mod device_key;
+pub mod contact;
 pub mod export;
 pub mod model;
+pub mod patterns;
 pub mod predictions;
 pub mod pregnancy;
 pub mod purpose;
+pub mod report;
 pub mod reminders;
 pub mod security;
 pub mod strength;
+pub mod symptom;
 pub mod sync;
 pub mod traits;
 
 pub use export::{ExportBundle, ExportError};
-pub use model::{DayLog, Flow, Symptom};
+pub use model::{DayLog, Flow};
 pub use predictions::{
     Confidence, DEFAULT_CYCLE_LENGTH_DAYS, DEFAULT_PERIOD_LENGTH_DAYS, Forecast, ForecastMethod, ForecastSpan, HIGH_CONFIDENCE_MIN_CYCLES, SpanKind,
     REGULAR_CYCLE_MAX_SPREAD_DAYS, STALE_AFTER_LATE_CYCLES, Typical, average_period_length_days,
     cycle_lengths, period_starts, predict_forecast,
 };
+pub use symptom::Symptom;
 pub use sync::{EntryDoc, SyncError, logs_from_doc, upsert_log};
 
 /// The calendar date for a UTC instant in the user's local timezone.

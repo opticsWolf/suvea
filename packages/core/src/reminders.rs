@@ -143,6 +143,9 @@ mod tests {
             stale: false,
             confidence: Confidence::Medium,
             method: crate::predictions::ForecastMethod::RegularMean,
+            irregular: None,
+            ovulation_test: None,
+            pregnancy_test_from: next_period,
         }
     }
 

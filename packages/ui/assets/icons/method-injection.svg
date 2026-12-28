@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(.9 1.7) scale(.88) rotate(45 12 12)"><path stroke="var(--il-a-s)" stroke-width="2.2" d="M12-2.2V3M8.8-2.6H15.2"/>
+  <path stroke="var(--il-hair-3-s)" stroke-width="1.7" d="M12 18V26"/>
+  <path fill="var(--il-a)" d="M7.8 3.5H16.2V15.5L13 19H11L7.8 15.5Z"/>
+  <path fill="var(--il-sun)" d="M9.8 9H14.2V14.7L12.4 16.7H11.6L9.8 14.7Z"/>
+  <path stroke="var(--il-a-s)" stroke-width="2.2" d="M6.3 3.5H17.7"/></g>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="var(--il-c-s)" stroke-width="2.2" d="M12 20V10"/>
+  <path fill="var(--il-c)" d="M12 12C5 12.5 2 9 2 3.5C8 3 12 5.5 12 12Z"/>
+  <path fill="var(--il-c-s)" d="M12 9.5C12 4 15.5 1 22 1.5C22 7 19 10.5 12 9.5Z"/>
+  <path fill="var(--il-skin-3)" d="M3 23C4 19.5 8 18.5 12 18.5S20 19.5 21 23Z"/>
+</svg>

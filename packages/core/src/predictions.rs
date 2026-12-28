@@ -16,13 +16,16 @@
 //!   day only marks the start and does not measure a length.
 //! - A gap that looks like one or more whole missed cycles is left out of the
 //!   average instead of counting as one very long cycle; no data is invented.
+//! - A **positive ovulation test** replaces the calendar in its own cycle:
+//!   ovulation is expected the day after it, see [`FERTILE_AFTER_TEST`].
 //! - A passed expected period start is reported as late, never moved; while
 //!   late, ovulation/fertile estimates are not shown.
 
 use chrono::{Duration, NaiveDate};
 use serde::{Deserialize, Serialize};
 
-use crate::model::{DayLog, Flow, Symptom};
+use crate::model::{DayLog, Flow};
+use crate::symptom::Symptom;
 
 /// How much we trust a forecast.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
@@ -143,6 +146,14 @@ pub struct Forecast {
     pub confidence: Confidence,
     /// Which method produced this forecast.
     pub method: ForecastMethod,
+    /// Shortest and longest cycle, if they vary too much for the mean.
+    pub irregular: Option<(i64, i64)>,
+    /// The positive ovulation test that this cycle's dates follow.
+    pub ovulation_test: Option<NaiveDate>,
+    /// First day on which a pregnancy test is reliable: the last day on which
+    /// the period can be expected. An ovulation test can also react to a
+    /// pregnancy, so one that comes late does not move this day.
+    pub pregnancy_test_from: NaiveDate,
 }
 
 /// What a [`ForecastSpan`] stands for.
@@ -190,14 +201,9 @@ impl Forecast {
             ((months - ahead) / (months - 1.0)).clamp(0.0, 1.0)
         };
         let mean = self.mean_cycle_length_days.max(1.0);
-        let last_start = self.next_period - Duration::days(mean.round() as i64);
-        let range = self
-            .next_period_range
-            .filter(|_| self.method == ForecastMethod::KnausOgino)
-            .map(|(a, b)| ((a - last_start).num_days(), (b - last_start).num_days()));
         let mut spans = Vec::new();
         for n in 0.. {
-            let cycle = estimated_cycle(last_start, mean, range, n);
+            let cycle = estimated_cycle(self.next_period, mean, self.irregular, self.ovulation_test, n);
             if strength(cycle.next_start) < MIN_STRENGTH && strength(cycle.fertile_start) < MIN_STRENGTH {
                 break;
             }
@@ -231,15 +237,26 @@ struct EstimatedCycle {
     next_start: NaiveDate,
 }
 
-/// The cycle `n` cycles after the one that began on `last_start`. Counts with
+/// The cycle `n` cycles after the one that ends with `next_period`. Counts with
 /// the exact mean, because a rounded one drifts by days over some months.
 /// `shortest_longest` is given for irregular cycles, which have a wider window.
+/// A positive ovulation `test` only says something about its own cycle.
 fn estimated_cycle(
-    last_start: NaiveDate,
+    next_period: NaiveDate,
     mean: f64,
     shortest_longest: Option<(i64, i64)>,
+    test: Option<NaiveDate>,
     n: i64,
 ) -> EstimatedCycle {
+    if let Some(test) = test.filter(|_| n == 0) {
+        return EstimatedCycle {
+            fertile_start: test - Duration::days(FERTILE_BEFORE_TEST),
+            fertile_end: test + Duration::days(FERTILE_AFTER_TEST),
+            ovulation: test + Duration::days(TEST_TO_OVULATION_DAYS),
+            next_start: next_period,
+        };
+    }
+    let last_start = next_period - Duration::days(mean.round() as i64);
     let start = |n: i64| last_start + Duration::days((mean * n as f64).round() as i64);
     let next_start = start(n + 1);
     let ovulation = next_start - Duration::days(LUTEAL_PHASE_DAYS);
@@ -264,19 +281,120 @@ const FERTILE_DAYS_BEFORE_OVULATION: i64 = 5;
 /// Minimum period starts before a personal cycle length is estimated.
 const MIN_PERIOD_STARTS_FOR_PERSONAL: usize = 3;
 
+/// Ovulation is expected the day after the first positive test. FDA: "1 to 1½
+/// days"; best predicted within 24 hours (Leiva et al. 2017).
+const TEST_TO_OVULATION_DAYS: i64 = 1;
+/// The fertile days end two days after the test: ovulation "may occur any time
+/// within the 2 days thereafter" (ASRM 2021).
+const FERTILE_AFTER_TEST: i64 = 2;
+/// They begin five days before the expected ovulation.
+const FERTILE_BEFORE_TEST: i64 = FERTILE_DAYS_BEFORE_OVULATION - TEST_TO_OVULATION_DAYS;
+/// Earlier tests in a cycle are left out. The surge begins between day 9 and 26
+/// (Park et al. 2007), and testing makes sense from day 7 (Leiva et al. 2017).
+const FIRST_TEST_DAY: i64 = 7;
+/// Positive tests up to so many days apart belong to one surge, which lasts for
+/// days and can dip in between (Park et al. 2007).
+const SAME_SURGE_DAYS: i64 = 3;
+/// Days from the test to the next period, until enough were measured. The time
+/// after ovulation is 12.4 ± 2.4 days (Bull et al. 2019), 14 to 15 days counted
+/// from the surge (Guermandi et al. 2001).
+const TEST_TO_PERIOD_DAYS: i64 = TEST_TO_OVULATION_DAYS + LUTEAL_PHASE_DAYS;
+/// So many days earlier or later are ordinary, about one standard deviation.
+const TEST_TO_PERIOD_SPREAD: i64 = 2;
+/// Measured times outside of this are not used: 95% of luteal phases last 7 to
+/// 17 days (Bull et al. 2019).
+const USUAL_TEST_TO_PERIOD: std::ops::RangeInclusive<i64> = 8..=18;
+const MIN_TESTED_CYCLES: usize = 3;
+/// So long after a test, another positive one can also mean a pregnancy.
+const MAY_BE_PREGNANT_DAYS: i64 = 10;
+/// A positive ovulation test comes at most so long before the next period.
+/// Otherwise ovulation did not follow it.
+const LONGEST_AFTER_TEST: i64 = 20;
+
+/// The first positive test of each surge from `start` until before `end`.
+fn surges(history: &[DayLog], start: NaiveDate, end: NaiveDate) -> Vec<NaiveDate> {
+    let mut days: Vec<NaiveDate> = history
+        .iter()
+        .filter(|l| l.date < end && (l.date - start).num_days() + 1 >= FIRST_TEST_DAY)
+        .filter(|l| l.has(Symptom::OvulationPositive))
+        .map(|l| l.date)
+        .collect();
+    days.sort_unstable();
+    let mut last = None;
+    days.retain(|day| {
+        let same = last.is_some_and(|last: NaiveDate| (*day - last).num_days() <= SAME_SURGE_DAYS);
+        last = Some(*day);
+        !same
+    });
+    days
+}
+
+/// The test that ovulation followed in the finished cycle from `start` to `end`.
+/// After several surges it is the last one, except right before the period.
+pub(crate) fn test_of_cycle(history: &[DayLog], start: NaiveDate, end: NaiveDate) -> Option<NaiveDate> {
+    let surges = surges(history, start, end);
+    surges
+        .iter()
+        .rfind(|test| (end - **test).num_days() >= *USUAL_TEST_TO_PERIOD.start())
+        .or(surges.last())
+        .copied()
+        .filter(|test| (end - *test).num_days() <= LONGEST_AFTER_TEST)
+}
+
+/// What the tests of the running cycle say.
+struct Tests {
+    /// The first positive test of each surge, never empty.
+    surges: Vec<NaiveDate>,
+    /// Usual, shortest and longest time until the period.
+    to_period: i64,
+    shortest: i64,
+    longest: i64,
+}
+
+fn tests_of_running_cycle(history: &[DayLog], clusters: &[PeriodCluster], today: NaiveDate) -> Option<Tests> {
+    let start = clusters.last()?.start;
+    // After a positive pregnancy test, an ovulation test only reacts to that.
+    let pregnant = history
+        .iter()
+        .filter(|l| l.date >= start && l.has(Symptom::PregnancyPositive))
+        .map(|l| l.date)
+        .min();
+    let end = pregnant.into_iter().chain([today + Duration::days(1)]).min()?;
+    let surges = surges(history, start, end);
+    if surges.is_empty() {
+        return None;
+    }
+    let own: Vec<i64> = completed_cycle_spans(clusters)
+        .filter_map(|(start, end)| Some((end - test_of_cycle(history, start, end)?).num_days()))
+        .filter(|days| USUAL_TEST_TO_PERIOD.contains(days))
+        .collect();
+    let to_period = if own.len() >= MIN_TESTED_CYCLES {
+        (own.iter().sum::<i64>() as f64 / own.len() as f64).round() as i64
+    } else {
+        TEST_TO_PERIOD_DAYS
+    };
+    let (shortest, longest) = (to_period - TEST_TO_PERIOD_SPREAD, to_period + TEST_TO_PERIOD_SPREAD);
+    Some(Tests {
+        surges,
+        to_period,
+        shortest: own.iter().copied().min().map_or(shortest, |own| own.min(shortest)),
+        longest: own.iter().copied().max().map_or(longest, |own| own.max(longest)),
+    })
+}
+
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
-struct PeriodCluster {
+pub(crate) struct PeriodCluster {
     /// Day 1: first full-flow day (or first bleeding day for spotting-only).
-    start: NaiveDate,
-    first_bleed: NaiveDate,
-    last_bleed: NaiveDate,
+    pub start: NaiveDate,
+    pub first_bleed: NaiveDate,
+    pub last_bleed: NaiveDate,
     /// See [`DayLog::run`].
-    run: u32,
+    pub run: u32,
 }
 
 impl PeriodCluster {
     /// Bleeding length in days, inclusive of the first and last bleeding day.
-    fn bleeding_length_days(&self) -> u32 {
+    pub(crate) fn bleeding_length_days(&self) -> u32 {
         ((self.last_bleed - self.first_bleed).num_days().max(0) as u32) + 1
     }
 
@@ -288,7 +406,7 @@ impl PeriodCluster {
 
 /// Group bleeding days into periods (clusters separated by more than
 /// [`NEW_PERIOD_GAP_DAYS`] days). Bleeding in and after a pregnancy is none.
-fn period_clusters(history: &[DayLog]) -> Vec<PeriodCluster> {
+pub(crate) fn period_clusters(history: &[DayLog]) -> Vec<PeriodCluster> {
     period_clusters_from_logs(history.iter())
 }
 
@@ -376,7 +494,7 @@ fn looks_like_missed_gap(gap_days: i64, typical_cycle_days: i64) -> bool {
 }
 
 /// The cycles between the periods, except across a pregnancy.
-fn completed_cycle_spans(periods: &[PeriodCluster]) -> impl Iterator<Item = (NaiveDate, NaiveDate)> + '_ {
+pub(crate) fn completed_cycle_spans(periods: &[PeriodCluster]) -> impl Iterator<Item = (NaiveDate, NaiveDate)> + '_ {
     let pairs = || periods.windows(2).filter(|w| w[0].run == w[1].run).map(|w| (w[0].start, w[1].start));
     let mut gaps: Vec<i64> = pairs()
         .map(|(start, end)| (end - start).num_days())
@@ -420,7 +538,7 @@ fn finished_lengths(clusters: &[PeriodCluster], today: NaiveDate) -> Vec<u32> {
         .collect()
 }
 
-fn finished_periods(
+pub(crate) fn finished_periods(
     clusters: &[PeriodCluster],
     today: NaiveDate,
 ) -> impl DoubleEndedIterator<Item = &PeriodCluster> {
@@ -467,12 +585,12 @@ fn build_forecast(
     last_start: NaiveDate,
     confidence: Confidence,
     method: ForecastMethod,
+    tests: Option<&Tests>,
     today: NaiveDate,
 ) -> Forecast {
     let cycle_days = cycle_days.max(1);
-    let next_period = last_start + Duration::days(cycle_days);
-    let next_period_end = next_period + Duration::days(period_length_days.max(1) as i64 - 1);
-    let raw_next_period_range = shortest_longest.and_then(|(shortest, longest)| {
+    let mut next_period = last_start + Duration::days(cycle_days);
+    let mut raw_next_period_range = shortest_longest.and_then(|(shortest, longest)| {
         if shortest == longest {
             None
         } else {
@@ -484,9 +602,26 @@ fn build_forecast(
     });
     // Once cycles vary, wait until the latest date of the range before
     // calling the period late; otherwise use the single expected date.
-    let due_date = raw_next_period_range
+    let mut due_date = raw_next_period_range
         .map(|(_, latest)| latest)
         .unwrap_or(next_period);
+    let mut pregnancy_test_from = None;
+    let mut ovulation_test = None;
+    if let Some(tests) = tests {
+        for &test in &tests.surges {
+            let late = ovulation_test.is_some_and(|last: NaiveDate| (test - last).num_days() >= MAY_BE_PREGNANT_DAYS);
+            if late || test > due_date {
+                pregnancy_test_from.get_or_insert(due_date);
+            }
+            let after = |days| test + Duration::days(days);
+            next_period = after(tests.to_period);
+            raw_next_period_range = Some((after(tests.shortest), after(tests.longest)));
+            due_date = after(tests.longest);
+            ovulation_test = Some(test);
+        }
+    }
+    let next_period_end = next_period + Duration::days(period_length_days.max(1) as i64 - 1);
+    let irregular = shortest_longest.filter(|_| method == ForecastMethod::KnausOgino);
     let raw_days_late = if today > due_date {
         (today - due_date).num_days().max(0) as u32
     } else {
@@ -506,9 +641,9 @@ fn build_forecast(
             // same cycle: the first one whose window has not finished. If its
             // estimated ovulation day has already passed (irregular cycles),
             // show the window and no ovulation date.
-            let range = shortest_longest.filter(|_| method == ForecastMethod::KnausOgino);
+            let mean = mean_cycle_length_days.max(1.0);
             let cycle = (0..)
-                .map(|n| estimated_cycle(last_start, mean_cycle_length_days.max(1.0), range, n))
+                .map(|n| estimated_cycle(next_period, mean, irregular, ovulation_test, n))
                 .find(|c| c.fertile_end >= today)
                 .expect("later cycles always reach today");
             (
@@ -532,6 +667,9 @@ fn build_forecast(
         stale,
         confidence,
         method,
+        irregular,
+        ovulation_test,
+        pregnancy_test_from: pregnancy_test_from.unwrap_or(due_date),
     }
 }
 
@@ -548,6 +686,7 @@ pub fn predict_forecast(history: &[DayLog], typical: &Typical, today: NaiveDate)
     let starts: Vec<NaiveDate> = clusters.iter().map(|c| c.start).collect();
     let period_length = period_length_for_clusters(&clusters, typical, today);
     let last = *starts.last()?;
+    let tests = tests_of_running_cycle(history, &clusters, today);
     let (cold_days, cold_method) = match typical.cycle_days {
         Some(days) => (days, ForecastMethod::StatedCycle),
         None => (DEFAULT_CYCLE_LENGTH_DAYS, ForecastMethod::ColdStart28Day),
@@ -565,6 +704,7 @@ pub fn predict_forecast(history: &[DayLog], typical: &Typical, today: NaiveDate)
             last,
             Confidence::Low,
             cold_method,
+            tests.as_ref(),
             today,
         ));
     }
@@ -582,6 +722,7 @@ pub fn predict_forecast(history: &[DayLog], typical: &Typical, today: NaiveDate)
             last,
             Confidence::Low,
             cold_method,
+            tests.as_ref(),
             today,
         ));
     }
@@ -611,6 +752,7 @@ pub fn predict_forecast(history: &[DayLog], typical: &Typical, today: NaiveDate)
         last,
         confidence,
         method,
+        tests.as_ref(),
         today,
     ))
 }
@@ -885,29 +1027,16 @@ pub fn cycle_ring_state(history: &[DayLog], typical: &Typical, today: NaiveDate)
     // Place this cycle's fertile window & ovulation in 1-indexed cycle days.
     // Ovulation ≈ next_period - 14 => day = expected_cycle_days - 14 + 1.
     let ov_day_raw = expected_cycle_days as i64 - LUTEAL_PHASE_DAYS + 1;
-    let (raw_fert_start, raw_fert_end, ovulation_day) =
-        if forecast.method == ForecastMethod::KnausOgino {
-            let lengths = cycle_lengths_between(&clusters);
-            let shortest = lengths.iter().copied().min().unwrap_or(expected_cycle_days as i64);
-            let longest = lengths.iter().copied().max().unwrap_or(expected_cycle_days as i64);
-            let fs = (shortest - 18) + 1;
-            let fe = (longest - 11) + 1;
-            let ov = if ov_day_raw > period_arc_end as i64 && ov_day_raw <= ring_days as i64 {
-                Some(ov_day_raw as u32)
-            } else {
-                None
-            };
-            (fs, fe, ov)
-        } else {
-            let fs = ov_day_raw - FERTILE_DAYS_BEFORE_OVULATION;
-            let fe = ov_day_raw;
-            let ov = if ov_day_raw > period_arc_end as i64 && ov_day_raw <= ring_days as i64 {
-                Some(ov_day_raw as u32)
-            } else {
-                None
-            };
-            (fs, fe, ov)
-        };
+    let (raw_fert_start, raw_fert_end, raw_ov_day) = if let Some(test) = forecast.ovulation_test {
+        let test_day = (test - cycle_start).num_days() + 1;
+        (test_day - FERTILE_BEFORE_TEST, test_day + FERTILE_AFTER_TEST, test_day + TEST_TO_OVULATION_DAYS)
+    } else if let Some((shortest, longest)) = forecast.irregular {
+        ((shortest - 18) + 1, (longest - 11) + 1, ov_day_raw)
+    } else {
+        (ov_day_raw - FERTILE_DAYS_BEFORE_OVULATION, ov_day_raw, ov_day_raw)
+    };
+    let ovulation_day =
+        (raw_ov_day > period_arc_end as i64 && raw_ov_day <= ring_days as i64).then_some(raw_ov_day as u32);
 
     let after_period = period_arc_end + 1;
     if after_period <= ring_days {
@@ -1163,6 +1292,18 @@ pub struct SymptomPhaseCounts {
     pub counts: [usize; 4],
 }
 
+impl SymptomPhaseCounts {
+    /// The phase with the most logged days, if there are enough and one leads.
+    pub fn most_often(&self) -> Option<usize> {
+        let most = *self.counts.iter().max()?;
+        let mut leading = (0..4).filter(|i| self.counts[*i] == most);
+        let first = leading.next()?;
+        (leading.next().is_none() && self.counts.iter().sum::<usize>() >= 3).then_some(first)
+    }
+}
+
+const FEELING_ROWS: usize = 4;
+
 fn symptom_phase_index(phase: (CyclePhase, bool)) -> Option<usize> {
     match phase {
         (CyclePhase::Period, false) => Some(0),
@@ -1181,6 +1322,8 @@ pub struct CycleInsights {
     pub period_trend: Option<LengthTrend>,
     pub bleeding_profile: Option<BleedingProfile>,
     pub symptom_phases: Vec<SymptomPhaseCounts>,
+    /// The same for feelings and energy, most frequent first.
+    pub feeling_phases: Vec<SymptomPhaseCounts>,
     /// Completed usable cycles observed (used to state how many cycles insights
     /// are based on and avoid pattern claims when data is sparse).
     pub full_cycles: usize,
@@ -1221,6 +1364,7 @@ impl CycleInsights {
             bar.arcs = without_phases(&bar.arcs);
         }
         self.symptom_phases.clear();
+        self.feeling_phases.clear();
         self.ring_state = self.ring_state.without_fertile();
         self
     }
@@ -1241,8 +1385,9 @@ pub fn mood_score(mood_key: &str) -> Option<f64> {
 /// Build phase arcs for a completed past cycle of `length_days` whose logged
 /// bleeding lasted `observed_bleed_days`. Only observed bleeding is factual
 /// (`estimated: false`); follicular, fertile and luteal segments are all
-/// explicitly `estimated: true`.
-fn completed_cycle_arcs(length_days: u32, observed_bleed_days: u32) -> Vec<CycleArc> {
+/// explicitly `estimated: true`. `test_day` is the day of the cycle with the
+/// positive ovulation test.
+fn completed_cycle_arcs(length_days: u32, observed_bleed_days: u32, test_day: Option<u32>) -> Vec<CycleArc> {
     let mut arcs = Vec::new();
     let bleed_end = observed_bleed_days.max(1).min(length_days);
     arcs.push(CycleArc {
@@ -1256,8 +1401,12 @@ fn completed_cycle_arcs(length_days: u32, observed_bleed_days: u32) -> Vec<Cycle
         return arcs;
     }
     let ov_day = length_days as i64 - LUTEAL_PHASE_DAYS + 1;
-    let fert_start = (ov_day - FERTILE_DAYS_BEFORE_OVULATION).max(after_period as i64) as u32;
-    let fert_end = ov_day.clamp(0, length_days as i64) as u32;
+    let (fert_start, fert_end) = match test_day.map(i64::from) {
+        Some(test) => (test - FERTILE_BEFORE_TEST, test + FERTILE_AFTER_TEST),
+        None => (ov_day - FERTILE_DAYS_BEFORE_OVULATION, ov_day),
+    };
+    let fert_start = fert_start.max(after_period as i64) as u32;
+    let fert_end = fert_end.clamp(0, length_days as i64) as u32;
     if fert_start <= fert_end && fert_end >= after_period {
         if fert_start > after_period {
             arcs.push(CycleArc {
@@ -1350,11 +1499,12 @@ pub fn cycle_insights(history: &[DayLog], typical: &Typical, today: NaiveDate) -
         let period = &clusters[starts.binary_search(&start).expect("span starts at a period")];
         let len = (end - start).num_days() as u32;
         let bleed_days = ((period.last_bleed - start).num_days().max(0) as u32) + 1;
+        let test_day = test_of_cycle(&past_history, start, end).map(|test| (test - start).num_days() as u32 + 1);
         CycleBar {
                 start,
                 length_days: len,
                 is_current: false,
-                arcs: completed_cycle_arcs(len, bleed_days),
+                arcs: completed_cycle_arcs(len, bleed_days, test_day),
         }
     }).collect();
 
@@ -1417,27 +1567,11 @@ pub fn cycle_insights(history: &[DayLog], typical: &Typical, today: NaiveDate) -
     };
 
     // Aggregate symptoms & mood points from real logs only.
-    let mut sym_totals: BTreeMap<usize, (Symptom, usize, BTreeSet<u32>)> = BTreeMap::new();
-    let mut phase_days: BTreeMap<(usize, usize), BTreeSet<NaiveDate>> = BTreeMap::new();
+    let mut sym_totals: BTreeMap<Symptom, (usize, BTreeSet<u32>)> = BTreeMap::new();
+    let mut phase_days: BTreeMap<(Symptom, usize), BTreeSet<NaiveDate>> = BTreeMap::new();
     let mut symptom_log_days = 0usize;
     let mut mood_acc: BTreeMap<u32, (f64, usize)> = BTreeMap::new();
     let mut mood_log_days = 0usize;
-
-    let sym_order = |s: Symptom| -> usize {
-        match s {
-            Symptom::Cramps => 0,
-            Symptom::Headache => 1,
-            Symptom::BreastsTenderness => 2,
-            Symptom::Nausea => 3,
-            Symptom::Fatigue => 4,
-            Symptom::Cravings => 5,
-            Symptom::Acne => 6,
-            Symptom::Bloating => 7,
-            Symptom::MoodSwings => 8,
-            Symptom::Libido => 9,
-            Symptom::Other => 10,
-        }
-    };
 
     for log in past_history.iter().filter(|log| log.run.is_some()) {
         let cday = cycle_day_of(log.date);
@@ -1457,20 +1591,20 @@ pub fn cycle_insights(history: &[DayLog], typical: &Typical, today: NaiveDate) -
                     })
                 }
             };
-            if cday.is_some() {
+            let counted = log.counted();
+            if cday.is_some() && !counted.is_empty() {
                 symptom_log_days += 1;
             }
-            for &sym in &log.symptoms {
-                if let Some(phase) = phase {
-                    phase_days.entry((sym_order(sym), phase)).or_default().insert(log.date);
+            if let Some(phase) = phase {
+                let feelings = log.symptoms.iter().copied().filter(|s| s.is_feeling());
+                for sym in counted.iter().copied().chain(feelings) {
+                    phase_days.entry((sym, phase)).or_default().insert(log.date);
                 }
-                let entry = sym_totals
-                    .entry(sym_order(sym))
-                    .or_insert_with(|| (sym, 0, BTreeSet::new()));
-                entry.1 += 1;
-                if let Some(d) = cday {
-                    entry.2.insert(d);
-                }
+            }
+            for sym in counted {
+                let entry = sym_totals.entry(sym).or_default();
+                entry.0 += 1;
+                entry.1.extend(cday);
             }
         }
         if let Some(score) = mood_score(&log.mood) {
@@ -1484,8 +1618,8 @@ pub fn cycle_insights(history: &[DayLog], typical: &Typical, today: NaiveDate) -
     }
 
     let mut symptoms: Vec<SymptomPattern> = sym_totals
-        .into_values()
-        .map(|(symptom, total_count, days)| SymptomPattern {
+        .into_iter()
+        .map(|(symptom, (total_count, days))| SymptomPattern {
             symptom,
             total_count,
             cycle_days: days.into_iter().collect(),
@@ -1494,19 +1628,26 @@ pub fn cycle_insights(history: &[DayLog], typical: &Typical, today: NaiveDate) -
     symptoms.sort_by(|a, b| {
         b.total_count
             .cmp(&a.total_count)
-            .then_with(|| sym_order(a.symptom).cmp(&sym_order(b.symptom)))
+            .then_with(|| a.symptom.cmp(&b.symptom))
     });
     symptoms.truncate(5);
+    let by_phase = |symptom: Symptom| SymptomPhaseCounts {
+        symptom,
+        counts: std::array::from_fn(|phase| phase_days.get(&(symptom, phase)).map_or(0, BTreeSet::len)),
+    };
     let symptom_phases = if full_cycles >= 2 {
-        symptoms.iter().map(|pattern| SymptomPhaseCounts {
-            symptom: pattern.symptom,
-            counts: std::array::from_fn(|phase| {
-                phase_days.get(&(sym_order(pattern.symptom), phase)).map_or(0, BTreeSet::len)
-            }),
-        }).collect()
+        symptoms.iter().map(|pattern| by_phase(pattern.symptom)).collect()
     } else {
         Vec::new()
     };
+    let mut feeling_phases: Vec<SymptomPhaseCounts> = Symptom::ALL
+        .iter()
+        .filter(|s| s.is_feeling())
+        .map(|s| by_phase(*s))
+        .filter(|row| row.most_often().is_some())
+        .collect();
+    feeling_phases.sort_by_key(|row| std::cmp::Reverse(row.counts.iter().sum::<usize>()));
+    feeling_phases.truncate(FEELING_ROWS);
 
     let mood_points: Vec<MoodDayPoint> = mood_acc
         .into_iter()
@@ -1522,6 +1663,7 @@ pub fn cycle_insights(history: &[DayLog], typical: &Typical, today: NaiveDate) -
         period_trend,
         bleeding_profile,
         symptom_phases,
+        feeling_phases,
         full_cycles,
         strip_days,
         bars,
@@ -1599,7 +1741,7 @@ mod tests {
     #[test]
     fn later_cycles_do_not_drift_and_a_late_period_has_no_outlook() {
         // Mean 28.5 days: ten cycles are 285 days, not 290.
-        let cycle = estimated_cycle(day(2026, 1, 1), 28.5, None, 9);
+        let cycle = estimated_cycle(day(2026, 1, 1) + Duration::days(29), 28.5, None, None, 9);
         assert_eq!(cycle.next_start, day(2026, 1, 1) + Duration::days(285));
 
         let logs = history_apart(28, 4);
@@ -1799,6 +1941,120 @@ mod tests {
                 l
             })
             .collect()
+    }
+
+    /// Periods 28 days apart from January 1st, and positive ovulation tests on
+    /// the given days after that.
+    fn tested(periods: i64, tests: &[i64]) -> Vec<DayLog> {
+        let base = day(2026, 1, 1);
+        let mut logs: Vec<DayLog> =
+            (0..periods).flat_map(|n| bleeding_block(base + Duration::days(28 * n), 5)).collect();
+        for test in tests {
+            let mut log = DayLog::new(base + Duration::days(*test), now());
+            log.toggle(Symptom::OvulationPositive);
+            logs.push(log);
+        }
+        logs
+    }
+
+    fn at(n: i64) -> NaiveDate {
+        day(2026, 1, 1) + Duration::days(n)
+    }
+
+    #[test]
+    fn a_positive_ovulation_test_moves_the_running_cycle() {
+        // Fourth cycle, tested on its days 20 to 22.
+        let logs = tested(4, &[103, 104, 105]);
+        let calendar = predict_forecast(&logs, at(102)).unwrap();
+        assert_eq!((calendar.ovulation, calendar.next_period), (Some(at(126)), at(112)), "not known yet");
+        assert_eq!((calendar.ovulation_test, calendar.pregnancy_test_from), (None, at(112)));
+
+        for today in [103, 104, 105] {
+            let f = predict_forecast(&logs, at(today)).unwrap();
+            assert_eq!(f.ovulation_test, Some(at(103)), "the first test of the surge");
+            assert_eq!(f.ovulation, Some(at(104)).filter(|ov| *ov >= at(today)));
+            assert_eq!((f.fertile_window_start, f.fertile_window_end), (Some(at(99)), Some(at(105))));
+            assert_eq!((f.next_period, f.next_period_range), (at(118), Some((at(116), at(120)))));
+            assert_eq!(f.pregnancy_test_from, at(120));
+            let outlook = f.outlook(at(today));
+            assert_eq!((outlook[0].from, outlook[0].to), (at(99), at(105)));
+            assert_eq!(outlook[1].from, at(118));
+            // The next cycle counts from there with the usual length.
+            assert_eq!(outlook[2].ovulation, Some(at(118 + 14)));
+            assert_eq!(outlook[3].from, at(118 + 28));
+        }
+        assert_eq!(predict_forecast(&logs, at(120)).unwrap().days_late, 0);
+        assert_eq!(predict_forecast(&logs, at(121)).unwrap().days_late, 1);
+    }
+
+    #[test]
+    fn ring_follows_the_ovulation_test_on_every_day() {
+        let logs = tested(4, &[103]);
+        for today in 103..=120 {
+            let CycleRingState::Active(ring) = cycle_ring_state(&logs, at(today)) else { panic!("active") };
+            assert_eq!((ring.ovulation_day, ring.expected_cycle_days), (Some(21), 34));
+            let fertile = ring.arcs.iter().find(|a| a.phase == CyclePhase::Fertile).unwrap();
+            assert_eq!((fertile.from_day, fertile.to_day), (16, 22));
+            assert!(ring.arcs.windows(2).all(|w| w[0].to_day + 1 == w[1].from_day));
+            assert_eq!(ring.arcs.last().unwrap().to_day, ring.ring_days);
+        }
+    }
+
+    #[test]
+    fn tests_at_the_wrong_time_are_left_out() {
+        let ovulation_test = |logs: &[DayLog], today| predict_forecast(logs, at(today)).unwrap().ovulation_test;
+        assert_eq!(ovulation_test(&tested(2, &[28 + 5]), 40), None, "day 6");
+        assert_eq!(ovulation_test(&tested(2, &[28 + 6]), 40), Some(at(34)), "day 7");
+        assert_eq!(ovulation_test(&tested(2, &[14]), 40), None, "the cycle before");
+        // Dips within a surge do not begin a new one, a longer break does.
+        assert_eq!(ovulation_test(&tested(1, &[12, 15, 16]), 16), Some(at(12)));
+        assert_eq!(ovulation_test(&tested(1, &[12, 18]), 18), Some(at(18)));
+
+        // After a positive pregnancy test it only reacts to the pregnancy.
+        let mut logs = tested(1, &[13, 30]);
+        let mut positive = DayLog::new(at(29), now());
+        positive.toggle(Symptom::PregnancyPositive);
+        logs.push(positive);
+        assert_eq!(ovulation_test(&logs, 30), Some(at(13)));
+    }
+
+    #[test]
+    fn a_late_ovulation_test_does_not_put_off_the_pregnancy_test() {
+        let f = |tests: &[i64], today| predict_forecast(&tested(1, tests), at(today)).unwrap();
+        // The period was due on day 28: late ovulation, or a pregnancy.
+        let late = f(&[30], 30);
+        assert_eq!((late.days_late, late.ovulation), (0, Some(at(31))));
+        assert_eq!(late.pregnancy_test_from, at(28));
+        // A second surge soon after the first is a new try, a later one may not be.
+        assert_eq!(f(&[12, 18], 18).pregnancy_test_from, at(18 + 17));
+        assert_eq!(f(&[12, 24], 24).pregnancy_test_from, at(12 + 17));
+        // It also starts a paused forecast again.
+        assert!(f(&[], 70).stale);
+        assert!(!f(&[70], 70).stale);
+    }
+
+    #[test]
+    fn the_time_after_the_test_is_the_own_one_once_measured() {
+        let next = |tests: &[i64]| {
+            let f = predict_forecast(&tested(4, tests), at(110)).unwrap();
+            ((f.next_period - at(100)).num_days(), f.next_period_range.map(|(a, b)| (b - a).num_days()))
+        };
+        assert_eq!(next(&[17, 45, 100]), (15, Some(6)), "two cycles: 15 ± 2, and 11 was possible");
+        assert_eq!(next(&[17, 45, 73, 100]), (11, Some(4)));
+        assert_eq!(next(&[2 + 8, 28 + 27, 73, 100]).0, 15, "18, 1 and 11 days: only two can be used");
+    }
+
+    #[test]
+    fn finished_cycles_use_their_test_as_well() {
+        let logs = tested(4, &[10, 28 + 18, 28 + 26, 56 + 7]);
+        let bars = cycle_insights(&logs, &Typical::default(), at(90)).bars;
+        let fertile = |n: usize| {
+            let arc = bars[n].arcs.iter().find(|a| a.phase == CyclePhase::Fertile).unwrap();
+            (arc.from_day, arc.to_day)
+        };
+        assert_eq!(fertile(0), (7, 13));
+        assert_eq!(fertile(1), (15, 21), "not the one right before the period");
+        assert_eq!(fertile(2), (10, 15), "no period within 20 days: calendar");
     }
 
     #[test]
@@ -2444,7 +2700,7 @@ mod tests {
                 logs.push(l);
             }
             let mut mid = DayLog::new(base + Duration::days(start_off + 13), now());
-            mid.symptoms.push(Symptom::Libido);
+            mid.symptoms.extend([Symptom::LibidoHigh, Symptom::Calm]);
             mid.mood = "mood.good".into();
             logs.push(mid);
         }
@@ -2485,7 +2741,9 @@ mod tests {
 
         // Symptoms & mood curve come from real logs only.
         assert_eq!(ins.symptoms[0].symptom, Symptom::Cramps);
-        assert!(ins.symptoms.iter().any(|s| s.symptom == Symptom::Libido && s.cycle_days.contains(&14)));
+        assert!(ins.symptoms.iter().any(|s| s.symptom == Symptom::LibidoHigh && s.cycle_days.contains(&14)));
+        assert_eq!(ins.feeling_phases.len(), 1);
+        assert_eq!(ins.feeling_phases[0].most_often(), Some(2));
         assert!(ins.mood_points.iter().any(|p| p.cycle_day == 14 && (p.mean_score - 5.0).abs() < 0.01));
         assert!(ins.mood_points.iter().any(|p| p.cycle_day == 1 && (p.mean_score - 2.0).abs() < 0.01));
     }

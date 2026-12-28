@@ -15,6 +15,7 @@ use serde::de::DeserializeOwned;
 use serde_json::Value;
 use serde::{Deserialize, Serialize};
 
+use crate::contact::Contact;
 use crate::model::DayLog;
 use crate::predictions::Typical;
 use crate::pregnancy::Pause;
@@ -58,11 +59,20 @@ pub struct ExportBundle {
     /// Times without cycles, around earlier pregnancies.
     #[serde(default, skip_serializing_if = "Vec::is_empty")]
     pub pauses: Vec<Pause>,
+    /// Medical contacts.
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub contacts: Vec<Contact>,
 }
 
 impl ExportBundle {
     /// Build a bundle for the given days, stamping app + timestamp.
-    pub fn new(days: Vec<DayLog>, typical: Typical, aim: Aim, pauses: Vec<Pause>) -> Self {
+    pub fn new(
+        days: Vec<DayLog>,
+        typical: Typical,
+        aim: Aim,
+        pauses: Vec<Pause>,
+        contacts: Vec<Contact>,
+    ) -> Self {
         Self {
             app: env!("CARGO_PKG_NAME").to_string(),
             version: env!("CARGO_PKG_VERSION").to_string(),
@@ -71,6 +81,7 @@ impl ExportBundle {
             typical,
             aim,
             pauses,
+            contacts,
         }
     }
 
@@ -120,7 +131,7 @@ impl ExportBundle {
             }
         }
         for (row, day) in (1..).zip(&self.days) {
-            let symptoms: Vec<String> = day.symptoms.iter().map(|s| format!("{s:?}")).collect();
+            let symptoms: Vec<&str> = day.symptoms.iter().map(|s| s.id()).collect();
             sheet.write_string(row, 0, day.date.to_string())?;
             sheet.write_boolean(row, 1, day.bleeding)?;
             sheet.write_string(row, 2, format!("{:?}", day.flow))?;
@@ -145,6 +156,7 @@ impl ExportBundle {
             ("typical", as_json(serde_json::to_string(&self.typical))),
             ("aim", as_json(serde_json::to_string(&self.aim))),
             ("pauses", as_json(serde_json::to_string(&self.pauses))),
+            ("contacts", as_json(serde_json::to_string(&self.contacts))),
         ]) {
             sheet.write_string(row, 0, name)?;
             sheet.write_string(row, 1, value)?;
@@ -168,7 +180,7 @@ impl ExportBundle {
                 return Err(fail(name));
             }
         }
-        let mut bundle = Self::new(Vec::new(), Typical::default(), Aim::default(), Vec::new());
+        let mut bundle = Self::new(Vec::new(), Typical::default(), Aim::default(), Vec::new(), Vec::new());
         for row in rows {
             if row.iter().all(|cell| cell_text(cell).is_empty()) {
                 continue;
@@ -187,6 +199,7 @@ impl ExportBundle {
                 "typical" => bundle.typical = from_text(&value)?,
                 "aim" => bundle.aim = from_text(&value)?,
                 "pauses" => bundle.pauses = from_text(&value)?,
+                "contacts" => bundle.contacts = from_text(&value)?,
                 _ => {}
             }
         }
@@ -304,7 +317,7 @@ mod tests {
         let mut day = DayLog::new(base, Utc::now().naive_utc());
         day.bleeding = true;
         day.mood = "good".into();
-        ExportBundle::new(vec![day], Typical { cycle_days: Some(30), period_days: None }, Aim::default().switched(Purpose::Conceive, base, None), vec![Pause { from: base, until: base + chrono::Duration::days(90) }])
+        ExportBundle::new(vec![day], Typical { cycle_days: Some(30), period_days: None }, Aim::default().switched(Purpose::Conceive, base, None), vec![Pause { from: base, until: base + chrono::Duration::days(90) }], vec![Contact { name: "Praxis".into(), ..Contact::new() }])
     }
 
     #[test]
@@ -316,7 +329,7 @@ mod tests {
         assert_eq!(back.days[0].mood, "good");
         assert_eq!(back.typical.cycle_days, Some(30));
         assert_eq!(back.aim, bundle.aim);
-        assert_eq!(back.pauses, bundle.pauses);
+        assert_eq!((back.pauses, back.contacts), (bundle.pauses, bundle.contacts));
         assert_eq!(back.app, env!("CARGO_PKG_NAME"));
     }
 
@@ -328,17 +341,18 @@ mod tests {
 
     #[test]
     fn excel_brings_everything_back() {
-        use crate::model::{Flow, Symptom};
+        use crate::model::Flow;
+        use crate::symptom::{Group, Severity, Symptom};
         let mut bundle = sample();
         let first = bundle.days[0].date;
         let mut full = DayLog::new(first + chrono::Duration::days(1), Utc::now().naive_utc());
         full.bleeding = true;
         full.flow = Flow::VeryHeavy;
-        full.symptoms = vec![Symptom::MoodSwings, Symptom::BreastsTenderness];
+        full.symptoms = vec![Symptom::MoodSwings, Symptom::Headache, Symptom::PillOnTime];
         full.notes = "Zeile 1\n=1+1 \"Zitat\", später 🌙".into();
-        full.set_attr(crate::purpose::PILL, true.into());
+        full.set_severity(Group::Headache, Some(Severity::Severe));
         full.set_attr(crate::purpose::TEMPERATURE, serde_json::json!(36.65));
-        full.set_attr(crate::purpose::MUCUS, "creamy".into());
+        full.set_attr("yes", true.into());
         full.set_attr("list", serde_json::json!([1, "a"]));
         full.set_attr("mood", "called like a column".into());
         full.set_attr("number as text", "36".into());
@@ -348,6 +362,7 @@ mod tests {
         let back = ExportBundle::from_file(&bundle.to_excel_bytes().unwrap()).unwrap();
         assert_eq!(back.days, bundle.days);
         assert_eq!((back.typical, back.aim, back.pauses), (bundle.typical, bundle.aim, bundle.pauses));
+        assert_eq!(back.contacts, bundle.contacts);
         assert_eq!((back.app, back.version, back.exported_at), (bundle.app, bundle.version, bundle.exported_at));
     }
 
@@ -374,7 +389,7 @@ mod tests {
         assert_eq!(back.days.iter().map(|d| (d.date.to_string(), d.bleeding)).collect::<Vec<_>>(),
             [("2025-12-09".to_string(), true), ("2026-12-01".to_string(), false)]);
         // Never leave out silently what is not understood.
-        for (column, text) in [(0, "yesterday"), (1, "maybe"), (2, "Lots"), (3, "Cramps, Hunger")] {
+        for (column, text) in [(0, "yesterday"), (1, "maybe"), (2, "Lots"), (3, "cramps, hunger")] {
             assert!(write(&|sheet| {
                 sheet.write_string(1, 0, "2026-12-01").unwrap();
                 sheet.write_string(1, column, text).unwrap();

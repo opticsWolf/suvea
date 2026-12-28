@@ -14,6 +14,7 @@ use menstrual_core::purpose::{Aim, Method, Prevention};
 use crate::i18n::{format_date, t};
 use crate::notify::PHONE;
 use crate::store::Store;
+use crate::ui::art::{Art, Illustration};
 use crate::ui::date_picker::DatePicker;
 use crate::ui::icons::{ProtoIcon, ProtoIconSvg};
 use crate::ui::learn::ArticleLink;
@@ -110,11 +111,31 @@ pub fn PlanPicker(
     }
 }
 
+fn method_art(method: Method) -> Art {
+    match method {
+        Method::Pill => Art::MethodPill,
+        Method::Minipill => Art::MethodMinipill,
+        Method::Patch => Art::MethodPatch,
+        Method::Ring => Art::MethodRing,
+        Method::Injection => Art::MethodInjection,
+        Method::Implant => Art::MethodImplant,
+        Method::HormonalIud => Art::MethodHormonalIud,
+        Method::CopperIud => Art::MethodCopperIud,
+        Method::Sterilization => Art::MethodSterilization,
+        Method::Condom => Art::MethodCondom,
+        Method::Diaphragm => Art::MethodDiaphragm,
+        Method::Fam => Art::MethodFam,
+        Method::Other => Art::MethodOther,
+        Method::None => Art::MethodNone,
+    }
+}
+
 /// Below the purposes in Settings.
 #[component]
 pub fn PreventSettings(
     locale: String,
     aim: Aim,
+    today: NaiveDate,
     on_aim: Callback<Aim>,
     on_open_story: Callback<ArticleLink>,
 ) -> Element {
@@ -132,7 +153,8 @@ pub fn PreventSettings(
                         r#type: "button",
                         "data-testid": method_key(option),
                         aria_pressed: method == Some(option),
-                        onclick: move |_| on_aim.call(Aim { prevention: plan.with_method(option), ..aim }),
+                        onclick: move |_| on_aim.call(Aim { prevention: plan.with_method(option, today), ..aim }),
+                        Illustration { art: method_art(option), class: "sym-art" }
                         "{t(&locale, method_key(option))}"
                     }
                 }

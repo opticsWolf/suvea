@@ -7,7 +7,9 @@
 Süvea adapts to four user goals, switchable at any time without losing entries:
 
 1. **Following my cycle:** period logging (spotting, light, moderate, heavy,
-   very heavy), 5 moods, 10 symptoms plus Other, notes, forecasts with
+   very heavy), clots, 5 moods, symptom tiles with optional details and
+   strength (including the Energy tile), ovulation tests (moving the forecast
+   of that cycle; see [Predictions](05-predictions.md)), notes, forecasts with
    confidence, and Insights.
 2. **Not getting pregnant:** adds contraception tracking (14 methods), daily
    pill or renewal reminders, missed-pill/overdue guidance, and hides fertile
@@ -70,9 +72,9 @@ labels forecasts `Low` confidence.
   marked.
 - **Privacy (built):** on phones, reminders are scheduled via OS alarms
   (Android) or `UNUserNotificationCenter` (iOS) and always use neutral text
-  ("You have a reminder.") with no detail switch. On computers, reminders pause
-  while Süvea is locked or closed, and cycle details on lock screens are off by
-  default.
+  ("You have a reminder.") with no detail switch. On computers (Windows, macOS,
+  and Linux over D-Bus), reminders pause while Süvea is locked or closed, and
+  cycle details on lock screens are off by default.
 - Reminders recompute automatically whenever entries, goals, or settings
   change.
 
@@ -159,11 +161,16 @@ Implemented in `packages/core/src/pregnancy.rs`:
   date or update settings.
 - **Pause:** from early pregnancy until the user taps "My period is back", no
   bleeding counts as a period, cycle forecasts and reminders pause, and
-  symptoms and moods from that period stay out of cycle patterns.
+  symptoms and moods from that period stay out of cycle patterns. Insights
+  show them on cards of their own (`patterns::pregnancy_insights`).
 - **Afterwards:** forecasts restart from the first returned period. Earlier
   cycles stay in Insights, and no cycle is ever measured across a pregnancy.
+- **Movements:** offered from week 16, "less movement" from week 24. They are
+  never counted or compared in Insights.
 - **Bleeding guidance:** bleeding logged during a pregnancy, or heavy bleeding
-  after one, brings up guidance on when to seek medical care.
+  after one, brings up guidance on when to seek medical care, with a call
+  button for saved medical contacts (see
+  [Sharing](08-sharing.md#medical-contacts)). Süvea never calls on its own.
 - Reversing the pregnancy choice on the same day leaves no pause trace.
 
 ---

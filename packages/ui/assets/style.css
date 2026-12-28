@@ -76,6 +76,7 @@ body {
   color-scheme: light;
   /* Pictures and icons (assets/illustrations, assets/icons). -s = shade of the colour before it. */
   --il-bg-1: #f1e9ff; --il-bg-2: #ddcdfb; --il-bg-3: #fbd8e2; --il-floor: #e6d6fb;
+  --icon-tile: #fdf0f3;
   --il-sun: #fff3d9; --il-line: #8f73cf; --il-ink: #3a2960;
   --il-a: #ab90ea; --il-a-s: #8b6cd6; --il-b: #f2a7bb; --il-b-s: #dc819d;
   --il-c: #8fc9c1; --il-c-s: #62a8a1; --il-c-l: #c3e4de; --il-d: #fbe6c6; --il-d-s: #f1cb9c;
@@ -122,6 +123,7 @@ body {
   color-scheme: light;
   /* Pictures and icons (assets/illustrations, assets/icons). -s = shade of the colour before it. */
   --il-bg-1: #fdeee2; --il-bg-2: #f9d5c3; --il-bg-3: #efdfe9; --il-floor: #f6dcc6;
+  --icon-tile: #fff8e4;
   --il-sun: #fff8e4; --il-line: #c07a62; --il-ink: #4c272b;
   --il-a: #dc8d7d; --il-a-s: #c06d60; --il-b: #f5b9a8; --il-b-s: #e3978a;
   --il-c: #a3c0a0; --il-c-s: #789d7b; --il-c-l: #d2e0c9; --il-d: #fce4bb; --il-d-s: #f0c78c;
@@ -169,6 +171,7 @@ body {
   color-scheme: dark;
   /* Pictures and icons (assets/illustrations, assets/icons). -s = shade of the colour before it. */
   --il-bg-1: #2e2950; --il-bg-2: #3e3669; --il-bg-3: #57344f; --il-floor: #252043;
+  --icon-tile: #ebe4ff;
   --il-sun: #cdb999; --il-line: #a596d8; --il-ink: #1d1634;
   --il-a: #8f7bcf; --il-a-s: #705eae; --il-b: #c17d98; --il-b-s: #9d607c;
   --il-c: #579893; --il-c-s: #3d7776; --il-c-l: #315d66; --il-d: #cfae91; --il-d-s: #ad8a70;
@@ -1373,14 +1376,14 @@ body {
   border-radius: 0.3rem;
 }
 /* Small icons lie on dark violet in Midnight, where the hair of the pictures would vanish. */
-[data-s="midnight"] :is(.sym-art, .bub-art) {
+[data-s="midnight"] :is(.sym-art, .bub-art, .row > .tile-art) {
   --il-hair-1-l: #8672c0;
   --il-hair-2: #94506c;
 }
 /* A light tile keeps the icon readable on the filled chip. */
-.chips button[aria-pressed="true"] .sym-art {
-  background: var(--il-sun);
-  box-shadow: 0 0 0 3px var(--il-sun);
+:is(.chips, .sev) button[aria-pressed="true"] .sym-art {
+  background: var(--icon-tile);
+  box-shadow: 0 0 0 3px var(--icon-tile);
 }
 .chips {
   display: flex;
@@ -1412,6 +1415,140 @@ body {
 }
 @keyframes suvea-pop {
   45% { transform: scale(1.07); }
+}
+
+/* Symptoms in the daily entry: a tile each, its details across both columns. */
+.log-hint {
+  margin: -2px 0 8px;
+  font-size: 0.82rem;
+}
+.log-clots {
+  margin-top: 8px;
+}
+.log-clots + .log-hint {
+  margin: 6px 0 0;
+}
+.sym-tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.6rem), 1fr));
+  grid-auto-flow: dense;
+  gap: 8px;
+}
+.sym-tile {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+  min-height: 54px;
+  padding: 8px 11px;
+  border: 1px solid var(--ln);
+  border-radius: 17px;
+  background: var(--sf);
+  color: var(--fg);
+  font-size: 0.84rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: start;
+}
+.sym-tile > span:last-child {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+.sym-tile .sym-art {
+  flex: none;
+  width: 1.8rem;
+  height: 1.8rem;
+}
+.sym-tile small {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.72rem;
+  font-weight: 500;
+}
+.sym-tile[aria-expanded="true"] {
+  border-color: var(--ac);
+}
+.sym-tile[aria-pressed="true"] {
+  background: var(--ac-fill);
+  color: var(--on);
+  border-color: transparent;
+}
+.sym-tile[aria-pressed="true"] .sym-art {
+  background: var(--icon-tile);
+  box-shadow: 0 0 0 3px var(--icon-tile);
+}
+/* While the details of one tile are open, the others step back a little. */
+.sym-tiles:has(> .sym-panel) > .sym-tile:not([aria-expanded="true"]) {
+  color: color-mix(in srgb, var(--fg) 72%, var(--sf));
+}
+.sym-tiles:has(> .sym-panel) > .sym-tile:not([aria-expanded="true"]) .sym-art {
+  opacity: 0.65;
+}
+.sym-tiles:has(> .sym-panel) > .sym-tile[aria-pressed="true"]:not([aria-expanded="true"]) {
+  background: color-mix(in srgb, var(--ac-fill) 45%, var(--sf));
+  color: var(--fg);
+}
+.sym-panel {
+  grid-column: 1 / -1;
+  min-width: 0;
+  padding: 12px;
+  border-radius: 20px;
+  background: var(--soft);
+  animation: sym-open 0.2s;
+}
+@keyframes sym-open {
+  from { opacity: 0; transform: translateY(-5px); }
+}
+.sev {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 17px;
+  background: var(--sf);
+}
+.sev button {
+  display: inline-flex;
+  flex: 1 1 auto;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 4px 8px;
+  border-radius: 14px;
+  color: var(--fg);
+  font-size: 0.84rem;
+  font-weight: 600;
+}
+.sev button[aria-pressed="true"] {
+  background: var(--ac-fill);
+  color: var(--on);
+}
+.log-note {
+  margin-top: 10px;
+  padding: 13px 14px;
+  border: 1px solid var(--ln);
+  border-radius: 18px;
+  background: var(--solid);
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+.log-note[data-urgent="true"] {
+  border-color: var(--p);
+  background: color-mix(in srgb, var(--p) 9%, var(--solid));
+}
+.log-note b {
+  font-size: 0.92rem;
+}
+.log-note p,
+.log-note ul {
+  margin: 5px 0 0;
+  font-size: 0.84rem;
+}
+.log-note ul {
+  padding-left: 1.25rem;
+  list-style: disc;
 }
 .inp {
   width: 100%;
@@ -1587,6 +1724,9 @@ body {
 }
 .ins-added p {
   margin: 8px 0 0;
+}
+.ins-added p:only-child {
+  margin: 0;
 }
 
 .ins-length-switch {
@@ -1902,7 +2042,7 @@ body {
   min-height: 1.9rem;
   padding: 2px;
   color: var(--fg);
-  background: color-mix(in srgb, var(--ac) var(--phase-tint), var(--solid));
+  background: color-mix(in srgb, var(--phase) var(--phase-tint), var(--solid));
   border-radius: 8px;
 }
 .ins-phase-table td b.none {
@@ -1984,6 +2124,100 @@ body {
     color: var(--mu);
   }
 }
+@container (max-width: 28rem) {
+  .ins-phase-table.ins-three tr {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* Rows of an icon, a line with its explanation, and maybe small bars. */
+.ins-rows {
+  container-type: inline-size;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ins-rows li {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0 11px;
+  align-items: center;
+  margin-top: 12px;
+}
+.ins-rows-bars li {
+  grid-template-columns: auto minmax(0, 1fr) auto;
+}
+.ins-rows b,
+.ins-rows .mu {
+  display: block;
+}
+.ins-rows b {
+  font-size: 0.88rem;
+}
+.ins-row-icon {
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 13px;
+  background: color-mix(in srgb, var(--row) 20%, var(--solid));
+}
+.ins-row-art {
+  width: 1.6rem;
+  height: 1.6rem;
+}
+.ins-row-plain {
+  width: 1.8rem;
+  height: 1.8rem;
+}
+[data-s="midnight"] :is(.ins-row-art, .ins-row-plain) {
+  --il-hair-1-l: #8672c0;
+  --il-hair-2: #94506c;
+}
+.ins-bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 3px;
+  height: 30px;
+}
+.ins-bars i {
+  width: 11px;
+  min-height: 4px;
+  border-radius: 4px;
+  opacity: 0.45;
+}
+.ins-bars i[data-strong="true"] {
+  opacity: 1;
+}
+.ins-bars i[data-none="true"] {
+  min-height: 2px;
+  opacity: 0.3;
+}
+/* With large text the bars go below, so that no word has to break. */
+@container (max-width: 13rem) {
+  .ins-rows li {
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: start;
+  }
+  .ins-rows .ins-bars {
+    grid-column: 2;
+    margin-top: 4px;
+  }
+}
+.ins-big {
+  margin-top: 6px;
+  font-family: var(--disp);
+  font-size: 1.5rem;
+  font-weight: var(--w);
+  line-height: 1.2;
+}
+.ins-big + .mu {
+  margin-top: 2px;
+}
+.ins-before {
+  margin: 22px 4px 12px;
+  font-size: 1.05rem;
+}
 .ins-pill {
   display: inline-flex;
   align-items: center;
@@ -2045,16 +2279,14 @@ body {
   background: linear-gradient(140deg, var(--g1), var(--g2));
   box-shadow: 0 10px 22px -10px var(--g1);
 }
-/* A soft light behind the picture: red and hair would vanish on the gradient. */
+/* The same tile as on a chosen chip: red and hair would vanish on the gradient. */
 .bub-btn[aria-pressed="true"] .bub-art {
-  overflow: visible;
-  filter: drop-shadow(0 0 3px rgba(255, 255, 255, 0.85))
-    drop-shadow(0 0 7px rgba(255, 255, 255, 0.6));
-}
-/* The same light looks stronger on a dark page. */
-[data-s="midnight"] .bub-btn[aria-pressed="true"] .bub-art {
-  filter: drop-shadow(0 0 3px rgba(255, 255, 255, 0.68))
-    drop-shadow(0 0 7px rgba(255, 255, 255, 0.48));
+  box-sizing: border-box;
+  width: 64%;
+  height: 64%;
+  padding: 5%;
+  border-radius: 24%;
+  background: var(--icon-tile);
 }
 .bub-name {
   max-width: 100%;
@@ -2332,6 +2564,11 @@ body {
 .tile .set-purpose-now {
   font-size: 1.08rem;
   margin: 1px 0 3px;
+}
+.lic-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
 }
 .lic-head {
   display: flex;
@@ -3289,6 +3526,27 @@ body {
 .article-body > * {
   margin: 0;
 }
+/* A page of the doctor's report: paper stays white in every theme. */
+.report-page {
+  position: relative;
+  overflow-x: auto;
+  background: #fff;
+  border: 1px solid var(--ln);
+  border-radius: 18px;
+}
+.report-page button {
+  display: block;
+  width: 100%;
+  min-width: 100%;
+}
+.report-page[data-large="true"] button {
+  width: 860px;
+}
+.report-page svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
 .article-scene svg {
   height: auto;
   border-radius: var(--r);
@@ -3496,6 +3754,7 @@ body {
   .app-shell .car button:hover:not(:disabled),
   .app-shell .article-next:hover:not(:disabled),
   .app-shell .chips button:hover:not(:disabled):not([aria-pressed="true"]),
+  .app-shell .sym-tile:hover:not([aria-pressed="true"]),
   .app-shell .btn-proto.g:hover:not(:disabled) {
     border-color: var(--ac);
   }
@@ -4066,6 +4325,16 @@ body {
 }
 .app-shell[data-layout="wide"] .article-scene {
   max-width: 34rem;
+}
+
+/* The doctor's report has no list of contents beside it. */
+.app-shell .report-read .article-bar-inner,
+.app-shell .report-read .article-body {
+  width: min(42rem, 100%);
+}
+.app-shell .report-read .article-body {
+  display: flex;
+  align-items: stretch;
 }
 
 /* Learn tab adaptive grids (container-queried on .view; zero edits to learn.rs) */

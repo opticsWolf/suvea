@@ -7,7 +7,9 @@ import android.app.Notification
 import android.app.NotificationChannel
 import android.app.NotificationManager
 import android.app.PendingIntent
+import android.content.ActivityNotFoundException
 import android.content.BroadcastReceiver
+import android.content.ClipData
 import android.content.Context
 import android.content.Intent
 import android.content.pm.ActivityInfo
@@ -16,6 +18,7 @@ import android.content.res.Configuration
 import android.hardware.biometrics.BiometricManager
 import android.hardware.biometrics.BiometricPrompt
 import android.graphics.Color
+import android.net.Uri
 import android.os.Build
 import android.os.Bundle
 import android.os.CancellationSignal
@@ -29,9 +32,11 @@ import android.view.View
 import android.view.WindowManager
 import android.webkit.WebView
 import androidx.annotation.Keep
+import androidx.core.content.FileProvider
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowCompat
 import androidx.core.view.WindowInsetsCompat
+import java.io.File
 import java.security.KeyStore
 import java.security.ProviderException
 import java.security.UnrecoverableKeyException
@@ -60,6 +65,7 @@ class MainActivity : WryActivity() {
             WindowManager.LayoutParams.FLAG_SECURE,
         )
         super.onCreate(savedInstanceState)
+        Passing.clean(this)
         keepPhonesUpright(resources.configuration)
     }
 
@@ -669,6 +675,89 @@ object Reminders {
         cipher.init(Cipher.DECRYPT_MODE, key(), GCMParameterSpec(128, bytes, 0, 12))
         return String(cipher.doFinal(bytes, 12, bytes.size - 12))
     }
+}
+
+/**
+ * Hands the doctor's report to another app and opens the phone (`send.rs`).
+ * Süvea itself never sends or calls.
+ */
+@Keep
+object Passing {
+    private const val TAG = "Suvea"
+
+    /** The only folder other apps may read from, see `suvea_files.xml`. */
+    private fun folder(context: Context) = File(context.cacheDir, "passing")
+
+    /**
+     * The other app reads the file at some later time, so it stays until the
+     * next one or the next start.
+     */
+    @JvmStatic
+    fun clean(context: Context) {
+        folder(context).deleteRecursively()
+    }
+
+    /** With an address straight to the mail app, else the user picks an app. */
+    @JvmStatic
+    fun send(
+        activity: Activity,
+        bytes: ByteArray,
+        name: String,
+        to: String,
+        subject: String,
+        body: String,
+    ): Boolean =
+        try {
+            clean(activity)
+            val file = File(folder(activity).apply { mkdirs() }, name)
+            file.writeBytes(bytes)
+            val uri = FileProvider.getUriForFile(activity, "${activity.packageName}.files", file)
+            val intent = Intent(Intent.ACTION_SEND).apply {
+                type = "application/pdf"
+                putExtra(Intent.EXTRA_STREAM, uri)
+                clipData = ClipData.newRawUri(null, uri)
+                addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+            }
+            if (to.isEmpty() || !email(activity, intent, to, subject, body)) {
+                activity.startActivity(Intent.createChooser(intent, null))
+            }
+            true
+        } catch (e: Exception) {
+            Log.w(TAG, "report not passed on: ${e.javaClass.simpleName}")
+            false
+        }
+
+    /** `false` without a mail app. */
+    private fun email(
+        activity: Activity,
+        intent: Intent,
+        to: String,
+        subject: String,
+        body: String,
+    ): Boolean {
+        intent.putExtra(Intent.EXTRA_EMAIL, arrayOf(to))
+        intent.putExtra(Intent.EXTRA_SUBJECT, subject)
+        intent.putExtra(Intent.EXTRA_TEXT, body)
+        return try {
+            // The selector leaves only mail apps.
+            val mail = Intent(intent)
+            mail.selector = Intent(Intent.ACTION_SENDTO, Uri.parse("mailto:"))
+            activity.startActivity(mail)
+            true
+        } catch (_: ActivityNotFoundException) {
+            false
+        }
+    }
+
+    /** The number is typed in, the user starts the call. */
+    @JvmStatic
+    fun dial(activity: Activity, number: String): Boolean =
+        try {
+            activity.startActivity(Intent(Intent.ACTION_DIAL, Uri.fromParts("tel", number, null)))
+            true
+        } catch (_: ActivityNotFoundException) {
+            false
+        }
 }
 
 /** Woken by the alarm and by the system events in the manifest. */

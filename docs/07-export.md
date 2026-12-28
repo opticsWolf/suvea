@@ -3,7 +3,8 @@
 ← [Specification Index](README.md)
 
 Implemented in `packages/core/src/export.rs` (`ExportBundle`). Both JSON and
-Excel exports contain the full history (`days`, `typical`, `aim`, `pauses`)
+Excel exports contain the full history (`days`, `typical`, `aim`, `pauses`,
+`contacts`)
 plus `app`, `version`, and `exported_at`. Device keys and sync pairings are
 never exported.
 
@@ -22,9 +23,9 @@ is set. An encrypted export format (`SVEX`) is planned (see
 - Pure Rust with zero native dependencies, so it builds cleanly on all targets.
 - Holds the same data as the JSON export so round-trip import loses nothing.
 - Sheet `Days`: one row per logged day, with extra columns added for each key
-  present in `DayLog::extra` (pill, temperature, mucus, tests, and so on).
-- Sheet `Settings`: `app`, `version`, `exported_at`, `typical`, `aim`, and
-  `pauses`.
+  present in `DayLog::extra` (temperature, strength of symptoms).
+- Sheet `Settings`: `app`, `version`, `exported_at`, `typical`, `aim`,
+  `pauses`, and `contacts`.
 
 ## Import
 
@@ -40,6 +41,9 @@ is set. An encrypted export format (`SVEX`) is planned (see
 
 - Round-trip unit tests in `packages/core/src/export.rs` cover JSON, Excel,
   hand-edited spreadsheets, and invalid files.
+
+For the separate doctor's report PDF, see
+[9. Sharing](08-sharing.md#the-doctors-report).
 
 ---
 

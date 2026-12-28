@@ -80,7 +80,7 @@ pub fn node_identity_stale(
 struct PeerDue {
     not_before: Instant,
     attempts: u32,
-    gen: u64,
+    generation: u64,
 }
 
 /// Decides which paired devices are due for a sync at a given [`Instant`].
@@ -123,14 +123,14 @@ impl SyncScheduler {
             Some(deferred) => at.max(deferred),
             None => at,
         };
-        let gen = self.next_gen();
+        let generation = self.next_gen();
         for &id in peers {
             self.pending.insert(
                 id,
                 PeerDue {
                     not_before: target,
                     attempts: 0,
-                    gen,
+                    generation,
                 },
             );
         }
@@ -138,13 +138,13 @@ impl SyncScheduler {
 
     /// Schedule one peer (e.g. first sync right after pairing).
     pub fn schedule_peer(&mut self, id: EndpointId, at: Instant) {
-        let gen = self.next_gen();
+        let generation = self.next_gen();
         self.pending.insert(
             id,
             PeerDue {
                 not_before: at,
                 attempts: 0,
-                gen,
+                generation,
             },
         );
     }
@@ -157,13 +157,13 @@ impl SyncScheduler {
         if !node_ready {
             self.deferred_local_at = Some(target);
         }
-        let gen = self.next_gen();
+        let generation = self.next_gen();
         for &id in peers {
             match self.pending.get_mut(&id) {
                 Some(entry) if entry.attempts > 0 => {
                     // Keep existing retry backoff for an unreachable peer,
-                    // while bumping gen so a concurrent round won't drop it.
-                    entry.gen = gen;
+                    // while bumping generation so a concurrent round won't drop it.
+                    entry.generation = generation;
                 }
                 _ => {
                     self.pending.insert(
@@ -171,7 +171,7 @@ impl SyncScheduler {
                         PeerDue {
                             not_before: target,
                             attempts: 0,
-                            gen,
+                            generation,
                         },
                     );
                 }
@@ -189,14 +189,14 @@ impl SyncScheduler {
     /// `source` (A → B → C), never bouncing back to `source`.
     pub fn on_remote_import(&mut self, source: EndpointId, peers: &[EndpointId], now: Instant) {
         let target = now + INITIAL_SYNC_DELAY;
-        let gen = self.next_gen();
+        let generation = self.next_gen();
         for &id in peers {
             if id == source {
                 continue;
             }
             match self.pending.get_mut(&id) {
                 Some(entry) if entry.attempts > 0 => {
-                    entry.gen = gen;
+                    entry.generation = generation;
                 }
                 _ => {
                     self.pending.insert(
@@ -204,7 +204,7 @@ impl SyncScheduler {
                         PeerDue {
                             not_before: target,
                             attempts: 0,
-                            gen,
+                            generation,
                         },
                     );
                 }
@@ -216,14 +216,14 @@ impl SyncScheduler {
     /// backoff.
     pub fn schedule_sync_now(&mut self, peers: &[EndpointId], now: Instant) {
         self.deferred_local_at = None;
-        let gen = self.next_gen();
+        let generation = self.next_gen();
         for &id in peers {
             self.pending.insert(
                 id,
                 PeerDue {
                     not_before: now,
                     attempts: 0,
-                    gen,
+                    generation,
                 },
             );
         }
@@ -240,7 +240,7 @@ impl SyncScheduler {
             }
             if let Some(entry) = self.pending.get(&id) {
                 if now >= entry.not_before {
-                    self.in_flight.insert(id, entry.gen);
+                    self.in_flight.insert(id, entry.generation);
                     due.push(id);
                 }
             }
@@ -267,7 +267,7 @@ impl SyncScheduler {
             }
             if ok {
                 let newer_trigger = match (self.pending.get(&id), started_gen) {
-                    (Some(entry), Some(sgen)) => entry.gen != sgen,
+                    (Some(entry), Some(sgen)) => entry.generation != sgen,
                     _ => false,
                 };
                 if newer_trigger {
@@ -280,8 +280,8 @@ impl SyncScheduler {
             } else {
                 let prev_attempts = self.pending.get(&id).map_or(0, |e| e.attempts);
                 let attempts = prev_attempts.saturating_add(1);
-                let gen = match self.pending.get(&id) {
-                    Some(e) => e.gen,
+                let generation = match self.pending.get(&id) {
+                    Some(e) => e.generation,
                     None => self.next_gen(),
                 };
                 self.pending.insert(
@@ -289,7 +289,7 @@ impl SyncScheduler {
                     PeerDue {
                         not_before: now + retry_delay(attempts),
                         attempts,
-                        gen,
+                        generation,
                     },
                 );
             }

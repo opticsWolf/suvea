@@ -4,9 +4,14 @@
 
 Süvea builds and packages releases with GitHub Actions using
 [`.github/workflows/release.yml`](../.github/workflows/release.yml). Routine
-tests and Android build checks run in
-[`.github/workflows/ci.yml`](../.github/workflows/ci.yml), and iOS simulator
-tests run in [`.github/workflows/ios.yml`](../.github/workflows/ios.yml).
+tests on Linux, Windows, and macOS plus the Android build check run in
+[`.github/workflows/ci.yml`](../.github/workflows/ci.yml). Automated iPhone
+and iPad simulator tests (entries, export, import, update, camera question;
+needs iOS 16.2) run in
+[`.github/workflows/ios.yml`](../.github/workflows/ios.yml). The app has never
+run on a real iPhone, and nobody has used the macOS or Linux builds yet.
+
+There is no store release and no download yet.
 
 Release and signing jobs only run in the `opticsWolf/suvea` repository. All
 release builds run without caches so every file comes from a clean build.
@@ -23,7 +28,7 @@ release builds run without caches so every file comes from a clean build.
    workflow artifact and never create a GitHub release. If Android signing
    secrets are not set, the trial run signs the APK with a temporary key and
    adds `-test` to its file name.
-4. Create and push a Git tag named `v<version>`, for example `v0.9.1`. The tag
+4. Create and push a Git tag named `v<version>`, for example `v1.0.0`. The tag
    must match `v` plus `[workspace.package] version` in `Cargo.toml`, or the
    workflow stops early.
 5. Wait for all platform jobs to finish. After every platform succeeds, the
@@ -42,8 +47,8 @@ project, the workflow computes `versionCode` and patches `app/build.gradle.kts`
 before Gradle runs:
 
 - Final release (`MAJOR.MINOR.PATCH`):
-  `MAJOR * 1000000 + MINOR * 10000 + PATCH * 100 + 99` (for example, `0.9.1`
-  gives `90199`).
+  `MAJOR * 1000000 + MINOR * 10000 + PATCH * 100 + 99` (for example, `1.0.0`
+  gives `1000099`).
 - Release candidate (`MAJOR.MINOR.PATCH-rc.N`):
   `MAJOR * 1000000 + MINOR * 10000 + PATCH * 100 + N` (for example,
   `1.0.0-rc.1` gives `1000001`, which is lower than `1.0.0` at `1000099`).
@@ -61,9 +66,9 @@ processor. The displayed app name stays **Süvea**.
 | `Suvea-<version>-macos-arm64.zip` | macOS (Apple silicon) | Archive with `Suvea.app`, `LICENSE.md`, and `THIRD-PARTY-LICENSES.md`. |
 | `Suvea-<version>-macos-x64.dmg` | macOS (Intel) | Same disk image layout built for Intel Macs. |
 | `Suvea-<version>-macos-x64.zip` | macOS (Intel) | Same archive layout built for Intel Macs. |
-| `Suvea-<version>-linux-x64.tar.gz` | Linux x64 | Archive with the `suvea` program, `LICENSE.md`, and `THIRD-PARTY-LICENSES.md`. Built on `ubuntu-24.04`, so it needs at least the glibc version of Ubuntu 24.04 (for example Ubuntu 24.04 or newer, Debian 13 or newer, or Fedora 40 or newer) plus `libwebkit2gtk-4.1-0` (WebKitGTK 4.1) and GTK 3 (`libgtk-3-0`). |
+| `Suvea-<version>-linux-x64.tar.gz` | Linux x64 | Archive with the `suvea` program, `LICENSE.md`, and `THIRD-PARTY-LICENSES.md`. Built on `ubuntu-24.04`, so it needs at least the glibc version of Ubuntu 24.04 (for example Ubuntu 24.04 or newer, Debian 13 or newer, or Fedora 40 or newer) plus `libwebkit2gtk-4.1-0` (WebKitGTK 4.1) and GTK 3 (`libgtk-3-0`). Notifications go over D-Bus. |
 | `Suvea-<version>-android-arm64.apk` | Android (arm64) | Signed release APK (`dev.suvea.app`, not debuggable, computed `versionCode`, icon and license files included). Trial runs without secrets produce `Suvea-<version>-android-arm64-test.apk`. |
-| `Suvea-<version>-ios-arm64.ipa` | iPhone and iPad (arm64) | Device `.ipa` package (`aarch64-apple-ios`). Without Apple signing secrets, it is named `Suvea-<version>-ios-arm64-unsigned.ipa`. |
+| `Suvea-<version>-ios-arm64.ipa` | iPhone and iPad (arm64) | Device `.ipa` package (`aarch64-apple-ios`, minimum iOS `16.2` from `packages/ui/ios/finish-app.sh --min-os`). Without Apple signing secrets, it is named `Suvea-<version>-ios-arm64-unsigned.ipa`. |
 | `SHA256SUMS` | All | SHA-256 checksums for every release file. |
 
 macOS releases are built separately for Apple silicon (`arm64`) and Intel (`x64`)

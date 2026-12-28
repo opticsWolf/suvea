@@ -14,7 +14,8 @@ use std::collections::BTreeMap;
 use chrono::{DateTime, NaiveDate, NaiveDateTime};
 use rusqlite::{params, Connection};
 
-use crate::model::{DayLog, Flow, Symptom};
+use crate::model::{DayLog, Flow};
+use crate::symptom::Symptom;
 
 const SCHEMA: &str = r#"
 CREATE TABLE IF NOT EXISTS day_log (
@@ -79,7 +80,8 @@ impl Cache {
     pub fn open<P: AsRef<std::path::Path>>(path: P) -> Result<Self, CacheError> {
         let conn = Connection::open(path)?;
         // Overwrite deleted rows, so that they do not stay readable in the file.
-        conn.execute_batch("PRAGMA secure_delete = ON;")?;
+        // Keep temporary data in memory instead of in files beside the cache.
+        conn.execute_batch("PRAGMA secure_delete = ON; PRAGMA temp_store = MEMORY;")?;
         conn.execute(SCHEMA, params![])?;
         Ok(Cache { conn })
     }
@@ -98,7 +100,7 @@ impl Cache {
                     l.date.format("%Y-%m-%d").to_string(),
                     l.bleeding as i64,
                     l.flow as i64,
-                    serde_json::to_string(&symptom_codes(&l.symptoms))?,
+                    serde_json::to_string(&l.symptoms)?,
                     l.mood.clone(),
                     l.notes.clone(),
                     serde_json::to_string(&l.extra)?,
@@ -142,9 +144,6 @@ impl Cache {
     }
 }
 
-fn symptom_codes(symptoms: &[Symptom]) -> Vec<i64> {
-    symptoms.iter().map(|s| *s as i64).collect()
-}
 
 fn row_to_log(row: &rusqlite::Row) -> rusqlite::Result<DayLog> {
     let date_str: String = row.get(0)?;
@@ -175,10 +174,8 @@ fn row_to_log(row: &rusqlite::Row) -> rusqlite::Result<DayLog> {
 }
 
 fn parse_symptoms(s: &str) -> Vec<Symptom> {
-    match serde_json::from_str::<Vec<i64>>(s) {
-        Ok(codes) => codes.iter().map(|c| Symptom::from_i64(*c)).collect(),
-        Err(_) => Vec::new(),
-    }
+    let ids: Vec<String> = serde_json::from_str(s).unwrap_or_default();
+    ids.iter().filter_map(|id| Symptom::from_id(id)).collect()
 }
 
 fn parse_extra(s: &str) -> BTreeMap<String, serde_json::Value> {
@@ -223,6 +220,17 @@ mod tests {
     fn empty_cache_reads_back_empty() {
         let cache = Cache::open(":memory:").unwrap();
         assert!(cache.all_days().unwrap().is_empty());
+    }
+
+    #[test]
+    fn temporary_data_stays_in_memory() {
+        let cache = Cache::open(":memory:").unwrap();
+        let pragma = |name: &str| -> i64 {
+            cache.conn.pragma_query_value(None, name, |row| row.get(0)).unwrap()
+        };
+        // 2 is SQLite's number for MEMORY.
+        assert_eq!(pragma("temp_store"), 2);
+        assert_eq!(pragma("secure_delete"), 1);
     }
 
     #[test]

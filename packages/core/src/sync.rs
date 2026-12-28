@@ -21,7 +21,9 @@ use chrono::{DateTime, NaiveDate, NaiveDateTime, Utc};
 use serde::{Deserialize, Serialize};
 use serde_json::{json, Value};
 
-use crate::model::{DayLog, Flow, Symptom};
+use crate::contact::Contact;
+use crate::model::{DayLog, Flow};
+use crate::symptom::Symptom;
 use crate::predictions::Typical;
 use crate::pregnancy::Pause;
 use crate::purpose::{Aim, Purpose};
@@ -107,7 +109,8 @@ struct State {
     version: u32,
     clock: u64,
     days: BTreeMap<NaiveDate, Day>,
-    /// Settings that are as private as the entries: usual lengths, purpose.
+    /// Settings that are as private as the entries: usual lengths, purpose,
+    /// medical contacts.
     about: Fields,
 }
 
@@ -184,7 +187,6 @@ impl EntryDoc {
 /// Insert or replace a day's log. Only fields that change get a new stamp, so
 /// an edit on another device to a different field of the same day survives.
 pub fn upsert_log(doc: &mut EntryDoc, log: &DayLog) {
-    let symptoms: Vec<i64> = log.symptoms.iter().map(|s| *s as i64).collect();
     let at = log.updated_at.and_utc();
     let stamp = doc.stamp();
     let day = doc.state.days.entry(log.date).or_default();
@@ -195,7 +197,7 @@ pub fn upsert_log(doc: &mut EntryDoc, log: &DayLog) {
         ("mood", json!(log.mood), json!("")),
         ("notes", json!(log.notes), json!("")),
         ("predicted", json!(log.predicted), json!(false)),
-        ("symptoms", json!(symptoms), json!([])),
+        ("symptoms", json!(log.symptoms), json!([])),
         ("extra", json!(log.extra), json!({})),
         // Seconds and nanoseconds, so that the time comes back exactly.
         ("updated_at", json!([at.timestamp(), at.timestamp_subsec_nanos()]), Value::Null),
@@ -216,6 +218,8 @@ pub fn delete_log(doc: &mut EntryDoc, date: NaiveDate) {
 
 /// Key of a [`Pause`], followed by its first day.
 const PAUSE: &str = "pause:";
+/// Key of a [`Contact`], followed by its id.
+const CONTACT: &str = "contact:";
 
 /// Store the lengths the user named; `None` removes one.
 pub fn set_typical(doc: &mut EntryDoc, typical: &Typical) {
@@ -235,6 +239,17 @@ pub fn add_pauses(doc: &mut EntryDoc, pauses: &[Pause]) {
     for pause in pauses {
         set_about(doc, [(&format!("{PAUSE}{}", pause.from), json!(pause.until))]);
     }
+}
+
+/// Store a medical contact, in place of the one with the same id.
+pub fn set_contact(doc: &mut EntryDoc, contact: &Contact) {
+    set_about(doc, [(&format!("{CONTACT}{}", contact.id), json!(contact))]);
+}
+
+/// Remove a medical contact. Only its random id stays, so that another device
+/// does not bring it back.
+pub fn delete_contact(doc: &mut EntryDoc, id: &str) {
+    set_about(doc, [(&format!("{CONTACT}{id}"), Value::Null)]);
 }
 
 fn set_about<const N: usize>(doc: &mut EntryDoc, values: [(&str, Value); N]) {
@@ -279,6 +294,22 @@ pub fn pauses_from_doc(doc: &EntryDoc) -> Vec<Pause> {
         .collect()
 }
 
+/// Medical contacts by name.
+pub fn contacts_from_doc(doc: &EntryDoc) -> Vec<Contact> {
+    let mut contacts: Vec<Contact> = doc
+        .state
+        .about
+        .iter()
+        .filter(|(key, _)| key.starts_with(CONTACT))
+        .filter_map(|(key, field)| {
+            let contact = Contact::deserialize(&field.1).ok()?;
+            (key.strip_prefix(CONTACT) == Some(&contact.id)).then_some(contact)
+        })
+        .collect();
+    contacts.sort_by_cached_key(|contact| contact.name.to_lowercase());
+    contacts
+}
+
 /// All logged days, oldest first.
 pub fn logs_from_doc(doc: &EntryDoc) -> Vec<DayLog> {
     doc.state
@@ -300,8 +331,7 @@ pub fn logs_from_doc(doc: &EntryDoc) -> Vec<DayLog> {
                     .as_array()
                     .into_iter()
                     .flatten()
-                    .filter_map(Value::as_i64)
-                    .map(Symptom::from_i64)
+                    .filter_map(|id| Symptom::from_id(id.as_str()?))
                     .collect(),
                 extra: value("extra")
                     .as_object()
@@ -409,6 +439,22 @@ mod tests {
     }
 
     #[test]
+    fn contacts_sync_one_by_one_and_leave_nothing_behind() {
+        let contact = |name: &str| Contact { name: name.into(), phone: "030 1234".into(), ..Contact::new() };
+        let (mut a, mut b) = (EntryDoc::new(), EntryDoc::new());
+        let (midwife, clinic) = (contact("midwife"), contact("Clinic"));
+        set_contact(&mut a, &midwife);
+        set_contact(&mut b, &clinic);
+        send(&a, &mut b);
+        assert_eq!(contacts_from_doc(&b), [clinic.clone(), midwife.clone()]);
+        delete_contact(&mut b, &midwife.id);
+        send(&a, &mut b);
+        send(&b, &mut a);
+        assert_eq!(contacts_from_doc(&a), [clinic]);
+        assert!(!contains(&a, "midwife"));
+    }
+
+    #[test]
     fn a_blank_day_is_still_a_logged_day() {
         let log = DayLog::new(ymd(2025, 1, 10), now());
         assert_eq!(logs_from_doc(&doc_with(&[log.clone()])), [log]);
@@ -505,7 +551,7 @@ mod tests {
         let mut a = EntryDoc::new();
         assert_eq!(aim_from_doc(&a), Aim::default());
         let mut pill = Aim::default().switched(Purpose::Prevent, ymd(2026, 3, 1), None);
-        pill.prevention = pill.prevention.with_method(Method::Pill);
+        pill.prevention = pill.prevention.with_method(Method::Pill, ymd(2025, 1, 1));
         pill.prevention.remind = false;
         set_aim(&mut a, &pill);
         assert_eq!(aim_from_doc(&a), pill);

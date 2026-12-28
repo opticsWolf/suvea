@@ -6,6 +6,8 @@
   generated manifest with these changes:
 
     android:allowBackup="false"   privacy
+    android:dataExtractionRules   the same for Android 12 and newer, see
+                                  icon-res/xml/suvea_backup.xml
     android:label                 dx leaves out the ü
     android:theme                 follows the phone's dark mode, see
                                   icon-res/values/suvea_theme.xml
@@ -29,6 +31,7 @@
 
     <application
         android:allowBackup="false"
+        android:dataExtractionRules="@xml/suvea_backup"
         android:hasCode="true"
         android:icon="@mipmap/suvea_launcher"
         android:roundIcon="@mipmap/suvea_launcher_round"
@@ -62,5 +65,15 @@
                 <action android:name="android.intent.action.TIMEZONE_CHANGED" />
             </intent-filter>
         </receiver>
+        <!-- The doctor's report for the app the user picked, and only that one file. -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.files"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/suvea_files" />
+        </provider>
     </application>
 </manifest>

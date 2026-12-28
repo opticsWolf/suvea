@@ -1,4 +1,4 @@
-//! Prototype v3 slide-up Log Sheet: flow drops, moods, symptom chips, note,
+//! Prototype v3 slide-up Log Sheet: flow drops, moods, symptom tiles, note,
 //! clear day, and Save.
 //!
 //! Closes via drag handle, Escape, X button, or tapping the scrim outside.
@@ -13,44 +13,29 @@ use chrono::{Datelike, NaiveDate, Weekday};
 use dioxus::html::Key;
 use dioxus::prelude::*;
 
-use menstrual_core::model::{DayLog, Flow, Symptom};
+use menstrual_core::model::{DayLog, Flow};
+use menstrual_core::purpose::{Aim, Purpose};
 
 use crate::app::draft_has_unsaved_changes;
-use crate::calendar::{mood_options, symptom_options};
+use crate::calendar::mood_options;
 use crate::i18n::{format_date, t};
 use crate::store::Store;
 use crate::ui::art::{Art, Illustration};
 use crate::ui::icons::{ProtoIcon, ProtoIconSvg};
-use crate::ui::purpose::{temperature_wrong, ConceiveEntries};
+use crate::ui::purpose::{temperature_wrong, TemperatureEntry};
 use crate::ui::shell::{clear_day_with_undo, save_day_with_undo, UndoAction};
+use crate::ui::symptoms::{purpose_on, ClotChips, SymptomTiles};
 use crate::ui::text_field::TextField;
 
-/// Prototype v3 flow options with progressive picture sizes (`px`).
-const FLOW_DROPS: [(Flow, &'static str, u32); 6] = [
-    (Flow::None, "flow.none", 30),
-    (Flow::Spotting, "flow.spotting", 15),
-    (Flow::Light, "flow.light", 20),
-    (Flow::Moderate, "flow.moderate", 25),
-    (Flow::Heavy, "flow.heavy", 30),
-    (Flow::VeryHeavy, "flow.very_heavy", 36),
+/// Flow options, their pictures and sizes in px.
+const FLOW_DROPS: [(Flow, &'static str, Art, u32); 6] = [
+    (Flow::None, "flow.none", Art::FlowNone, 30),
+    (Flow::Spotting, "flow.spotting", Art::SymBleedingSpotting, 26),
+    (Flow::Light, "flow.light", Art::FlowDrop, 20),
+    (Flow::Moderate, "flow.moderate", Art::FlowDrop, 25),
+    (Flow::Heavy, "flow.heavy", Art::FlowDrop, 30),
+    (Flow::VeryHeavy, "flow.very_heavy", Art::FlowDrop, 36),
 ];
-
-/// Own icon of each symptom in `symptom_options()`. `Other` is not offered there.
-pub(crate) fn symptom_art(s: Symptom) -> Option<Art> {
-    Some(match s {
-        Symptom::Cramps => Art::SymCramps,
-        Symptom::Headache => Art::SymHeadache,
-        Symptom::BreastsTenderness => Art::SymBreasts,
-        Symptom::Nausea => Art::SymNausea,
-        Symptom::Fatigue => Art::SymFatigue,
-        Symptom::Cravings => Art::SymCravings,
-        Symptom::Acne => Art::SymAcne,
-        Symptom::Bloating => Art::SymBloating,
-        Symptom::MoodSwings => Art::SymMoodSwings,
-        Symptom::Libido => Art::SymLibido,
-        Symptom::Other => return None,
-    })
-}
 
 fn full_weekday_key(w: Weekday) -> &'static str {
     match w {
@@ -127,10 +112,7 @@ pub fn LogSheet(
     logs: Signal<Vec<DayLog>, SyncStorage>,
     locale: Signal<String>,
     draft: Signal<Option<DayLog>>,
-    /// Show the entries about getting pregnant.
-    conceive: bool,
-    /// Show whether the pill was taken.
-    pill: bool,
+    aim: Aim,
     #[props(default = false)] docked: bool,
     mut pending_switch: Signal<Option<NaiveDate>>,
     /// `(UndoAction, celebrate)` — `celebrate` is false when deleting/removing.
@@ -312,7 +294,12 @@ pub fn LogSheet(
     let current = draft();
     let cur_flow = current.as_ref().map(|l| l.flow).unwrap_or(Flow::None);
     let cur_mood = current.as_ref().map(|l| l.mood.clone()).unwrap_or_default();
-    let cur_syms = current.as_ref().map(|l| l.symptoms.clone()).unwrap_or_default();
+    // In a pregnancy bleeding is a tile of its own, not the start of a period.
+    let period = purpose_on(&aim, date).0 != Purpose::Pregnant;
+    let on_edit = move |_| {
+        confirm_discard.set(false);
+        error.set(String::new());
+    };
     let cur_notes =
         use_memo(move || draft.read().as_ref().map(|l| l.notes.clone()).unwrap_or_default());
 
@@ -324,18 +311,13 @@ pub fn LogSheet(
     let subdate = format_date(&loc, date, today);
     let flow_label_now = FLOW_DROPS
         .iter()
-        .find(|(f, _, _)| *f == cur_flow)
-        .map(|(_, k, _)| t(&loc, k))
+        .find(|(f, ..)| *f == cur_flow)
+        .map(|(_, k, ..)| t(&loc, k))
         .unwrap_or_default();
     let mood_label_now = if cur_mood.is_empty() {
         String::new()
     } else {
         t(&loc, &cur_mood)
-    };
-    let sym_count_str = if cur_syms.is_empty() {
-        String::new()
-    } else {
-        cur_syms.len().to_string()
     };
     let error_text = error();
 
@@ -421,34 +403,32 @@ pub fn LogSheet(
                 }
 
                 // Bleeding / Flow drops
-                div { class: "lab",
-                    "{t(&loc, \"day.detail.bleeding\")}"
-                    span { "{flow_label_now}" }
-                }
-                div { class: "flow", role: "group", aria_label: "{t(&loc, \"day.detail.bleeding\")}",
-                    for (idx, (flow_val, fkey, drop_px)) in FLOW_DROPS.into_iter().enumerate() {
-                        button {
-                            key: "{idx}",
-                            "data-testid": "flow-{idx}",
-                            aria_label: "{t(&loc, fkey)}",
-                            title: "{t(&loc, fkey)}",
-                            aria_pressed: cur_flow == flow_val,
-                            onclick: move |_| {
-                                confirm_discard.set(false);
-                                let mut g = draft.write();
-                                if let Some(l) = g.as_mut() {
-                                    l.flow = flow_val;
-                                    l.bleeding = flow_val != Flow::None;
-                                }
-                            },
-                            span { style: "width:{drop_px}px;height:{drop_px}px;",
-                                Illustration {
-                                    art: if flow_val == Flow::None { Art::FlowNone } else { Art::FlowDrop },
-                                    class: "flow-art",
+                if period {
+                    div { class: "lab",
+                        "{t(&loc, \"day.detail.bleeding\")}"
+                        span { "{flow_label_now}" }
+                    }
+                    div { class: "flow", role: "group", aria_label: "{t(&loc, \"day.detail.bleeding\")}",
+                        for (idx, (flow_val, fkey, art, px)) in FLOW_DROPS.into_iter().enumerate() {
+                            button {
+                                key: "{idx}",
+                                "data-testid": "flow-{idx}",
+                                aria_label: "{t(&loc, fkey)}",
+                                title: "{t(&loc, fkey)}",
+                                aria_pressed: cur_flow == flow_val,
+                                onclick: move |_| {
+                                    confirm_discard.set(false);
+                                    if let Some(l) = draft.write().as_mut() {
+                                        l.set_flow(flow_val);
+                                    }
+                                },
+                                span { style: "width:{px}px;height:{px}px;",
+                                    Illustration { art, class: "flow-art" }
                                 }
                             }
                         }
                     }
+                    ClotChips { locale: loc.clone(), draft, on_edit }
                 }
 
                 // Mood
@@ -480,63 +460,15 @@ pub fn LogSheet(
                     }
                 }
 
-                // Symptoms
-                div { class: "lab",
-                    "{t(&loc, \"day.detail.symptoms\")}"
-                    span { "{sym_count_str}" }
-                }
-                div { class: "chips", role: "group", aria_label: "{t(&loc, \"day.detail.symptoms\")}",
-                    for (idx, (sym, skey)) in symptom_options().into_iter().enumerate() {
-                        button {
-                            key: "{skey}",
-                            "data-testid": "symptom-{idx}",
-                            aria_pressed: cur_syms.contains(&sym),
-                            onclick: move |_| {
-                                confirm_discard.set(false);
-                                let mut g = draft.write();
-                                if let Some(l) = g.as_mut() {
-                                    if let Some(pos) = l.symptoms.iter().position(|s| *s == sym) {
-                                        l.symptoms.remove(pos);
-                                    } else {
-                                        l.symptoms.push(sym);
-                                    }
-                                }
-                            },
-                            if let Some(art) = symptom_art(sym) {
-                                Illustration { art, class: "sym-art" }
-                            }
-                            "{t(&loc, skey)}"
-                        }
-                    }
-                }
+                SymptomTiles { locale: loc.clone(), date, today, aim, logs, draft, on_edit }
 
-                if pill {
-                    div { class: "lab", "{t(&loc, \"prevent.method\")}" }
-                    div { class: "chips",
-                        button {
-                            "data-testid": "log-pill",
-                            aria_pressed: current.as_ref().is_some_and(DayLog::pill_taken),
-                            onclick: move |_| {
-                                confirm_discard.set(false);
-                                if let Some(log) = draft.write().as_mut() {
-                                    log.toggle_pill();
-                                }
-                            },
-                            "{t(&loc, \"prevent.taken\")}"
-                        }
-                    }
-                }
-
-                if conceive {
-                    ConceiveEntries {
+                if aim.purpose == Purpose::Conceive {
+                    TemperatureEntry {
                         locale: loc.clone(),
                         date: date,
                         draft: draft,
                         typed: temperature_typed,
-                        on_edit: move |_| {
-                            confirm_discard.set(false);
-                            error.set(String::new());
-                        },
+                        on_edit,
                     }
                 }
 

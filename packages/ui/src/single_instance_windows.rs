@@ -21,7 +21,7 @@ const GW_OWNER: u32 = 4;
 const SW_RESTORE: i32 = 9;
 
 #[link(name = "kernel32")]
-extern "system" {
+unsafe extern "system" {
     fn CreateMutexW(
         lp_mutex_attributes: *const c_void,
         b_initial_owner: i32,
@@ -53,7 +53,7 @@ extern "system" {
 }
 
 #[link(name = "user32")]
-extern "system" {
+unsafe extern "system" {
     fn EnumWindows(
         lp_enum_func: unsafe extern "system" fn(isize, isize) -> i32,
         l_param: isize,
@@ -169,25 +169,27 @@ pub(crate) fn acquire(data_dir: &Path) -> Option<SingleInstanceGuard> {
 }
 
 unsafe fn read_owner_pid(mapping_name: &[u16]) -> Option<u32> {
-    let mapping = OpenFileMappingW(FILE_MAP_READ, 0, mapping_name.as_ptr());
-    if mapping == 0 {
-        return None;
+    unsafe {
+        let mapping = OpenFileMappingW(FILE_MAP_READ, 0, mapping_name.as_ptr());
+        if mapping == 0 {
+            return None;
+        }
+        let view = MapViewOfFile(mapping, FILE_MAP_READ, 0, 0, std::mem::size_of::<u32>());
+        let pid = if view.is_null() {
+            None
+        } else {
+            let mut raw = 0u32;
+            std::ptr::copy_nonoverlapping(
+                view as *const u8,
+                &mut raw as *mut u32 as *mut u8,
+                std::mem::size_of::<u32>(),
+            );
+            let _ = UnmapViewOfFile(view);
+            (raw != 0).then_some(raw)
+        };
+        let _ = CloseHandle(mapping);
+        pid
     }
-    let view = MapViewOfFile(mapping, FILE_MAP_READ, 0, 0, std::mem::size_of::<u32>());
-    let pid = if view.is_null() {
-        None
-    } else {
-        let mut raw = 0u32;
-        std::ptr::copy_nonoverlapping(
-            view as *const u8,
-            &mut raw as *mut u32 as *mut u8,
-            std::mem::size_of::<u32>(),
-        );
-        let _ = UnmapViewOfFile(view);
-        (raw != 0).then_some(raw)
-    };
-    let _ = CloseHandle(mapping);
-    pid
 }
 
 struct EnumState {
@@ -196,39 +198,43 @@ struct EnumState {
 }
 
 unsafe extern "system" fn enum_window_proc(hwnd: isize, l_param: isize) -> i32 {
-    let state = &mut *(l_param as *mut EnumState);
-    let mut pid = 0u32;
-    GetWindowThreadProcessId(hwnd, &mut pid);
-    if pid != state.target_pid {
-        return 1;
+    unsafe {
+        let state = &mut *(l_param as *mut EnumState);
+        let mut pid = 0u32;
+        GetWindowThreadProcessId(hwnd, &mut pid);
+        if pid != state.target_pid {
+            return 1;
+        }
+        if IsWindowVisible(hwnd) == 0 || GetWindow(hwnd, GW_OWNER) != 0 {
+            return 1;
+        }
+        let mut buf = [0u16; 64];
+        let len = GetWindowTextW(hwnd, buf.as_mut_ptr(), buf.len() as i32);
+        if len <= 0 {
+            return 1;
+        }
+        let title = String::from_utf16_lossy(&buf[..len as usize]);
+        if title == "Süvea" {
+            state.found = hwnd;
+            return 0;
+        }
+        1
     }
-    if IsWindowVisible(hwnd) == 0 || GetWindow(hwnd, GW_OWNER) != 0 {
-        return 1;
-    }
-    let mut buf = [0u16; 64];
-    let len = GetWindowTextW(hwnd, buf.as_mut_ptr(), buf.len() as i32);
-    if len <= 0 {
-        return 1;
-    }
-    let title = String::from_utf16_lossy(&buf[..len as usize]);
-    if title == "Süvea" {
-        state.found = hwnd;
-        return 0;
-    }
-    1
 }
 
 unsafe fn focus_instance_window(target_pid: u32) {
-    let mut state = EnumState {
-        target_pid,
-        found: 0,
-    };
-    let _ = EnumWindows(enum_window_proc, &mut state as *mut EnumState as isize);
-    if state.found != 0 {
-        if IsIconic(state.found) != 0 {
-            let _ = ShowWindow(state.found, SW_RESTORE);
+    unsafe {
+        let mut state = EnumState {
+            target_pid,
+            found: 0,
+        };
+        let _ = EnumWindows(enum_window_proc, &mut state as *mut EnumState as isize);
+        if state.found != 0 {
+            if IsIconic(state.found) != 0 {
+                let _ = ShowWindow(state.found, SW_RESTORE);
+            }
+            let _ = SetForegroundWindow(state.found);
         }
-        let _ = SetForegroundWindow(state.found);
     }
 }
 

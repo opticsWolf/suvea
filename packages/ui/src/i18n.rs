@@ -238,6 +238,14 @@ pub fn format_date(locale: &str, date: NaiveDate, today: NaiveDate) -> String {
     }
 }
 
+/// Date with its year and without the weekday, for paper: `30 Dec 2026` /
+/// `30. Dez. 2026`.
+pub fn format_day(locale: &str, date: NaiveDate) -> String {
+    let info = locale_info(locale).unwrap_or(&SUPPORTED_LOCALES[0]);
+    let dot = if info.day_dot { "." } else { "" };
+    format!("{}{dot} {} {}", date.day(), t(info.code, short_month_key(date.month())), date.year())
+}
+
 /// Localized decimal number (comma in de/it/es/fr/tr/ru): `28.5` / `28,5`.
 pub fn format_decimal(locale: &str, value: f64, decimals: usize) -> String {
     let text = format!("{value:.decimals$}");
@@ -549,9 +557,9 @@ mod tests {
             }
         }
         assert_eq!(t("de", "confidence"), "Zuverlässigkeit");
-        assert_eq!(t("de", "confidence.high"), "Hoch");
-        assert_eq!(t("de", "confidence.medium"), "Mittel");
-        assert_eq!(t("de", "confidence.low"), "Gering");
+        assert_eq!(t("de", "confidence.high"), "Hohe Zuverlässigkeit");
+        assert_eq!(t("de", "confidence.medium"), "Mittlere Zuverlässigkeit");
+        assert_eq!(t("de", "confidence.low"), "Geringe Zuverlässigkeit");
         assert_eq!(t("de", "ovulation"), "Eisprung");
         assert_eq!(t("de", "add.day"), "Heute eintragen");
         assert!(t("de", "forecast.why.medium").contains("Zuverlässigkeit"));

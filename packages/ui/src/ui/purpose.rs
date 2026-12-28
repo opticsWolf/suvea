@@ -1,5 +1,5 @@
-//! Choosing what the app is used for (First Start and Settings) and the entries
-//! about getting pregnant. What belongs to not getting pregnant is in
+//! Choosing what the app is used for (First Start and Settings) and the
+//! temperature in the daily entry. What belongs to not getting pregnant is in
 //! [`crate::ui::prevent`].
 
 use std::sync::{Arc, Mutex};
@@ -9,8 +9,7 @@ use dioxus::prelude::*;
 
 use menstrual_core::model::DayLog;
 use menstrual_core::purpose::{
-    parse_temperature, Aim, Purpose, MUCUS, MUCUS_KINDS, NEGATIVE,
-    INSEMINATION, OVULATION_TEST, POSITIVE, PREGNANCY_TEST, SEX, TEMPERATURE,
+    parse_temperature, Aim, Purpose, TEMPERATURE,
 };
 
 use crate::i18n::{format_date, t};
@@ -183,6 +182,7 @@ pub fn PurposeScreen(
                 PreventSettings {
                     locale: loc.clone(),
                     aim: aim,
+                    today: today,
                     on_aim: on_aim,
                     on_open_story: on_open_story,
                 }
@@ -244,14 +244,11 @@ fn ArticleButton(locale: String, on_open_story: Callback<ArticleLink>) -> Elemen
     }
 }
 
-fn text_of(log: Option<&DayLog>, key: &str) -> String {
-    log.and_then(|l| l.extra.get(key)?.as_str().map(String::from)).unwrap_or_default()
-}
-
-/// The entries about getting pregnant, below the symptoms in the daily entry.
+/// The temperature, below the symptoms in the daily entry while trying to get
+/// pregnant.
 /// `typed` holds the temperature as typed, for the day it belongs to.
 #[component]
-pub fn ConceiveEntries(
+pub fn TemperatureEntry(
     locale: String,
     date: NaiveDate,
     draft: Signal<Option<DayLog>>,
@@ -260,18 +257,6 @@ pub fn ConceiveEntries(
 ) -> Element {
     let mut draft = draft;
     let mut typed = typed;
-    let current = draft();
-    // Tapping the chosen value again takes it back.
-    let mut choose = move |key: &'static str, value: serde_json::Value| {
-        on_edit.call(());
-        if let Some(log) = draft.write().as_mut() {
-            if log.extra.get(key) == Some(&value) {
-                log.extra.remove(key);
-            } else {
-                log.set_attr(key, value);
-            }
-        }
-    };
     let temperature = use_memo(use_reactive!(|date| match typed.read().as_ref() {
         Some((day, text)) if *day == date => text.clone(),
         _ => draft
@@ -281,49 +266,8 @@ pub fn ConceiveEntries(
             .map(|value| value.to_string())
             .unwrap_or_default(),
     }));
-    let results = [(NEGATIVE, "log.negative"), (POSITIVE, "log.positive")];
-    let mucus = MUCUS_KINDS.map(|kind| (kind, match kind {
-        "dry" => "log.mucus_dry",
-        "sticky" => "log.mucus_sticky",
-        "creamy" => "log.mucus_creamy",
-        _ => "log.mucus_stretchy",
-    }));
-    let groups: [(&'static str, &'static str, &'static str, Vec<(&'static str, &'static str)>); 3] = [
-        (OVULATION_TEST, "ovulation-test", "log.ovulation_test", results.to_vec()),
-        (MUCUS, "mucus", "log.mucus", mucus.to_vec()),
-        (PREGNANCY_TEST, "pregnancy-test", "conceive.test", results.to_vec()),
-    ];
-
     rsx! {
-        div { class: "lab", "{t(&locale, \"purpose.conceive\")}" }
-        div { class: "chips",
-            for (key, name) in [(SEX, "log.sex"), (INSEMINATION, "log.insemination")] {
-                button {
-                    key: "{key}",
-                    "data-testid": "log-{key}",
-                    aria_pressed: current.as_ref().is_some_and(|l| l.extra.contains_key(key)),
-                    onclick: move |_| choose(key, true.into()),
-                    "{t(&locale, name)}"
-                }
-            }
-        }
-        for (key, id, label, options) in groups {
-            div { key: "{id}",
-                div { class: "lab lab-sub", "{t(&locale, label)}" }
-                div { class: "chips", role: "group", aria_label: t(&locale, label),
-                    for (value, name) in options {
-                        button {
-                            key: "{value}",
-                            "data-testid": "log-{id}-{value}",
-                            aria_pressed: text_of(current.as_ref(), key) == value,
-                            onclick: move |_| choose(key, value.into()),
-                            "{t(&locale, name)}"
-                        }
-                    }
-                }
-            }
-        }
-        div { class: "lab lab-sub", "{t(&locale, \"log.temperature\")}" }
+        div { class: "lab", "{t(&locale, \"log.temperature\")}" }
         div { class: "log-temp",
             TextField {
                 class: "inp",

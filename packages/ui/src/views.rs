@@ -1,16 +1,20 @@
 //! Forecast display formatting helpers (shared by Today, Calendar, and Insights).
 
+use std::borrow::Cow;
+
 use chrono::NaiveDate;
 use dioxus::prelude::*;
 
 use menstrual_core::model::DayLog;
-use menstrual_core::purpose::Aim;
+use menstrual_core::purpose::{Aim, Purpose};
+use menstrual_core::symptom::Symptom;
 use menstrual_core::predictions::{
     cycle_ring_state, predict_forecast, Confidence, CycleRingState, Forecast, ForecastMethod,
     ForecastSpan, SpanKind, Typical, HIGH_CONFIDENCE_MIN_CYCLES, REGULAR_CYCLE_MAX_SPREAD_DAYS,
 };
 
 use crate::i18n::{day_unit, format_date, format_decimal, format_range, t, t_plural_count, t_plural_small};
+use crate::ui::today::short_day_month;
 
 /// `Based on 1 period` / `Based on N periods` (localized singular/plural).
 pub(crate) fn based_display(locale: &str, periods: usize) -> String {
@@ -22,6 +26,12 @@ pub(crate) fn based_display(locale: &str, periods: usize) -> String {
         "forecast.based",
         periods as u64,
     )
+}
+
+/// Why the dates are what they are, while a positive ovulation test decides.
+pub(crate) fn from_test_display(locale: &str, f: &Forecast) -> Option<String> {
+    let date = short_day_month(locale, f.ovulation_test?);
+    Some(t(locale, "forecast.from_test").replace("{date}", &date))
 }
 
 /// Localized confidence label. The German card uses the `Zuverlässigkeit`
@@ -119,6 +129,20 @@ pub(crate) fn next_period_display(locale: &str, f: &Forecast, today: NaiveDate) 
     }
 }
 
+/// The entries that the estimates rest on. In "Not getting pregnant" ovulation
+/// tests are left out: a test must never take a fertile day away there.
+pub(crate) fn estimate_from<'a>(logs: &'a [DayLog], aim: &Aim) -> Cow<'a, [DayLog]> {
+    let test = Symptom::OvulationPositive;
+    if aim.purpose != Purpose::Prevent || !logs.iter().any(|l| l.has(test)) {
+        return Cow::Borrowed(logs);
+    }
+    let mut logs = logs.to_vec();
+    for log in &mut logs {
+        log.symptoms.retain(|s| *s != test);
+    }
+    Cow::Owned(logs)
+}
+
 /// The forecast as far as it fits the purpose: without fertile days and
 /// ovulation if they say nothing, and none at all while no cycle runs.
 pub(crate) fn forecast_for(
@@ -127,7 +151,7 @@ pub(crate) fn forecast_for(
     today: NaiveDate,
     aim: &Aim,
 ) -> Option<Forecast> {
-    let forecast = predict_forecast(logs, typical, today).filter(|_| !aim.paused())?;
+    let forecast = predict_forecast(&estimate_from(logs, aim), typical, today).filter(|_| !aim.paused())?;
     Some(if aim.shows_fertile() { forecast } else { forecast.without_fertile() })
 }
 
@@ -152,7 +176,7 @@ pub(crate) fn ring_for(
     if aim.paused() {
         return CycleRingState::NoData;
     }
-    let ring = cycle_ring_state(logs, typical, today);
+    let ring = cycle_ring_state(&estimate_from(logs, aim), typical, today);
     if aim.shows_fertile() { ring } else { ring.without_fertile() }
 }
 
@@ -258,7 +282,31 @@ mod tests {
             stale: false,
             confidence: Confidence::Medium,
             method: ForecastMethod::KnausOgino,
+            irregular: None,
+            ovulation_test: None,
+            pregnancy_test_from: NaiveDate::from_ymd_opt(2025, 3, 2).unwrap(),
         }
+    }
+
+    #[test]
+    fn an_ovulation_test_moves_nothing_while_preventing() {
+        let day = |n| NaiveDate::from_ymd_opt(2025, 3, 1).unwrap() + chrono::Duration::days(n);
+        let mut period = DayLog::new(day(0), chrono::NaiveDateTime::default());
+        period.bleeding = true;
+        let mut test = DayLog::new(day(18), chrono::NaiveDateTime::default());
+        test.toggle(Symptom::OvulationPositive);
+        let logs = [period, test];
+        let ovulation = |purpose| {
+            let aim = Aim { purpose, ..Aim::default() };
+            let CycleRingState::Active(ring) = ring_for(&logs, &Typical::default(), day(18), &aim) else {
+                panic!("active")
+            };
+            let next = forecast_for(&logs, &Typical::default(), day(18), &aim).unwrap().next_period;
+            (ring.ovulation_day, next)
+        };
+        assert_eq!(ovulation(Purpose::Prevent), (Some(15), day(28)));
+        assert_eq!(ovulation(Purpose::Conceive), (Some(20), day(33)));
+        assert_eq!(ovulation(Purpose::Cycle), (Some(20), day(33)));
     }
 
     #[test]

@@ -187,7 +187,14 @@ With a lock set, no other file may reveal cycle data or contacts:
 | `svea_notified.json` | Computers only. Holds predicted dates. Deleted when a lock is set, not written while one exists. |
 | Android: `reminders.xml` | Times of reminders, see below. Encrypted with its own Keystore key. |
 | `svea_prefs.json` | May stay readable: language, style, reminder switches. |
-| Logs | Never contain entries, dates, secrets or peer names. |
+| Logs | Never contain entries, dates, secrets, contacts, or peer names. |
+
+Medical contacts (`Contact`) live inside the entries document next to daily
+entries and are never written to a side file. Temporary unencrypted export and
+report copies on mobile are deleted by `cleanup_app_exports` on startup (and
+Android `Passing.clean`), and iOS `WKFileUploadPanel` import copies are deleted
+right after reading and on startup (`cleanup_picked_files`). See
+[Sharing](08-sharing.md).
 
 **What Süvea is used for** (following the cycle, getting pregnant, not getting
 pregnant, being pregnant) is as private as an entry. So are the contraception, its next date, the
@@ -222,17 +229,21 @@ and there is no switch for more detail.
 
 ## 3. Rust types and zeroization
 
+Target crates for the v2 snapshot envelope (`chacha20poly1305` and `hkdf` are
+not yet in `Cargo.toml`; current workspace versions live in
+[Dependencies](11-dependencies.md)):
+
 ```toml
-# Cargo.toml (core)
-rusqlite         = { version = "0.32", features = ["bundled"] }
-argon2           = { version = "0.5", features = ["zeroize"] }
+# Cargo.toml (core, target v2 envelope)
+rusqlite         = { version = "0.44", features = ["bundled"] }
+argon2           = { version = "0.6", features = ["zeroize"] }
 chacha20poly1305 = "0.10"
 hkdf             = "0.12"
-hmac             = "0.12"
-sha2             = "0.10"
-zeroize          = { version = "1.8", features = ["derive"] }
+hmac             = "0.13"
+sha2             = "0.11"
+zeroize          = { version = "1.9", features = ["derive"] }
 secrecy          = "0.10"
-rand             = "0.8"
+rand             = "0.10"
 ```
 
 ```rust
@@ -276,9 +287,11 @@ bytes and typed secrets are `Zeroizing` too.
 - `w_pin_pending` has the same shape as `w_pin`, with its **own fresh nonce**. It
   is used only for rotating the `MEK` and shares the slot's salt. Changing the
   passphrase uses a new salt and replaces `w_pin` directly (§6.5).
-- **Argon2id:** `m=64 MiB, t=3, p=1`, or `m=32 MiB` on weak devices. `argon2` 0.5
-  computes lanes one after another, so `p=4` would only help an attacker who has
-  parallel hardware. Unlocking always costs two runs (§6.3): measure the total on
+- **Argon2id:** `m=64 MiB, t=3, p=1`, or `m=32 MiB` on weak devices. `argon2`
+  0.5 computes lanes one after another, so `p=4` would only help an attacker who
+  has parallel hardware (the workspace now uses `argon2` 0.6; this lane behavior
+  has not been re-checked in 0.6). Unlocking always costs two runs (§6.3):
+  measure the total on
   real phones and aim for under 1 second. Always use the stored parameters, and
   reject absurd values before allocating memory.
 - **Secrets:** at least 6 characters, on every platform (decided 26 Dec 2026). The
@@ -534,19 +547,21 @@ Offer "start fresh and keep the old files", and say it clearly at setup.
 | Throttle | Persisted, 15 minutes at most, survives clock changes; counted before the check. Biometric failure/cancel never increments it and only successful unlock clears it. | Same |
 | Rotation | Survives a crash at every step (tested). Removes `W_bio` and deletes the old biometric key after commit (or on crash recovery). | §7.2 adds slots |
 | Recovery screen | Done (including device-key failures on phones). Open gap: `LockScreen` does not yet offer a forgotten-passphrase "start fresh" option without a damaged file. | §7.4 |
-| Cache | In memory on phones (always) and whenever a lock exists; plain SQLite with `PRAGMA secure_delete = ON` on desktop without a lock. Open gap: `PRAGMA temp_store = MEMORY` is not yet set in `Cache::open`. | §2.2 |
-| Biometrics | Built for Android (framework `BiometricPrompt` + `CryptoObject`, Class 3 strong biometrics only, API 28+, `MainActivity.kt` + JNI) and iOS (Keychain `biometryCurrentSet` + `WhenUnlockedThisDeviceOnly` + `LAContext`, `NSFaceIDUsageDescription`). Off by default; requires passphrase; never on computers. Lifecycle & UI tested with stand-in. Fingerprint unlock checked on a Motorola Edge 40 with Android 15 (2026-12-26): strong biometric, bound to the key, asked once by itself when the app came back. Not yet checked there: a newly added fingerprint must switch it off. **Not tested on a real iPhone**. | Same |
+| Cache | In memory on phones (always) and whenever a lock exists; plain SQLite with `PRAGMA secure_delete = ON` on desktop without a lock. `PRAGMA temp_store = MEMORY` on every connection. | §2.2 |
+| Biometrics | Built for Android (framework `BiometricPrompt` + `CryptoObject`, Class 3 strong biometrics only, API 28+, `MainActivity.kt` + JNI) and iOS (Keychain `biometryCurrentSet` + `WhenUnlockedThisDeviceOnly` + `LAContext`, `NSFaceIDUsageDescription`). Off by default; requires passphrase; never on computers. Shared `ui/biometric_switch.rs` component is used in Lock settings and right after setting the passphrase in First Start. Lifecycle & UI tested with stand-in. Fingerprint unlock checked on a Motorola Edge 40 with Android 15 (2026-12-26): strong biometric, bound to the key, asked once by itself when the app came back. Not yet checked there: a newly added fingerprint must switch it off. **Never run on a real iPhone**. | Same |
 | Decoy | Not connected (planned for M2) | M2 (§6) |
-| Sync | Pairing by code or QR, own key per pair, permanent id, removed devices refused | Same |
-| Side files | `svea_notified.json` is encrypted like the entries on phones without a lock, and deleted (never written) once a passphrase lock exists. Paired devices are inside the snapshot file. | §2.4 |
-| Automatic lock | Phones: in the background (checked on Android, not on an iPhone); OS biometric prompt exempt while open and cancelled/kept locked on background. Desktop: after 5 minutes without input; system lock and sleep on Windows only (macOS and Linux OS lock/sleep not yet built). | §9 |
+| Sync | Pairing by code or QR, own key per pair, permanent id, removed devices refused (`iroh` 1.7 with hybrid post-quantum key exchange `X25519MLKEM768` via `tls-ring-ml-kem`) | Same |
+| Side files | `svea_notified.json` is encrypted like the entries on phones without a lock, and deleted (never written) once a passphrase lock exists. Paired devices and medical contacts are inside the snapshot file. Leftover mobile export/report and iOS import copies are removed on startup (and right after import on iOS). | §2.4 |
+| Doctor's report (PDF) | Optional password (at least 8 characters) encrypts both PDF content and metadata with AES-256 (`lopdf`, random file key and random owner password). Without a password the file is unencrypted and the UI says so. Printed name and password are never stored. Never sends on its own. Not tried on phones yet. | Same |
+| Medical contacts | Stored, encrypted, synced, and exported inside the entries document. Never calls or sends on its own. Not tried on phones yet. | Same |
+| Automatic lock | Phones: in the background (checked on Android, never on a real iPhone); OS biometric prompt exempt while open and cancelled/kept locked on background. Desktop: after 5 minutes without input; system lock and sleep on Windows only (macOS and Linux OS lock/sleep not yet built). | §9 |
 | Unencrypted snapshot next to a lock (or device key) | Refused, recovery screen (both passphrase and biometric unlock share the same check) | Same |
 | Key file | Two identical copies (`keymeta.json`, `keymeta.json.bak`), checked by reading back; limits on Argon2id values; optional `bio` record (`{ id, sealed }`). Open gap: `w_pin` does not yet authenticate metadata/KDF params in AAD. | §4 adds slots and AAD |
 | No lock set | **Phones:** always encrypted from first start using `devicekey.json` + Android Keystore (TEE, not StrongBox on purpose) or iOS keychain (`AfterFirstUnlockThisDeviceOnly`, keys never reused; backup restored to another phone cannot be opened). Setting a passphrase creates a new `MEK` and deletes `devicekey.json` + the device key. Checked on the Motorola Edge 40: `devicekey.json` is gone after setting a passphrase and the entries file holds no readable text. **Not tested on a real iPhone**. **Desktop:** entries are stored unencrypted and the UI says so clearly. | Done (D-2) |
-| Android | `FLAG_SECURE`, `allowBackup="false"`, `USE_BIOMETRIC`, and `MainActivity.kt` biometric helper built into APK. `FLAG_SECURE` is set in `MainActivity.onCreate` before the first frame. Checked on a Motorola Edge 40 with Android 15 (2026-12-26): the window is marked secure, the device key is created and opens the entries again, the app locks in the background and opens by fingerprint. Open gap: `android:dataExtractionRules` (Android 12+ / API 31+) is not yet set in `AndroidManifest.xml`. | §0, §9 |
-| iOS | Keychain device key (`device_key_ios.rs`) and biometric backend (`biometric_ios.rs`) type-checked for `aarch64-apple-ios`, as are the QR scanner (`qr_scan_ios.rs`: AVFoundation hands over only the text of the code, no picture is stored) and the export (`share_ios.rs`); **not built into an IPA or tested on a real iPhone**. `.github/workflows/ios.yml` builds the app and uses it in simulators, but has not run yet. The data folder is kept out of backups (`isExcludedFromBackup`, `data_dir_ios.rs`). | §0, §5.1, §9 |
+| Android | `FLAG_SECURE`, `allowBackup="false"`, `dataExtractionRules` (Android 12+, `suvea_backup.xml`: nothing goes into cloud backup or device transfer), `USE_BIOMETRIC`, and `MainActivity.kt` biometric helper built into APK. `FLAG_SECURE` is set in `MainActivity.onCreate` before the first frame. Checked on a Motorola Edge 40 with Android 15 (2026-12-26): the window is marked secure, the device key is created and opens the entries again, the app locks in the background and opens by fingerprint. A transfer to a new phone has not been tried yet. | §0, §9 |
+| iOS | Needs iOS 16.2. The app has been built and used by automated tests in the iPhone and iPad simulator (entries, export, import, update, camera question). It has **never run on a real iPhone**. Keychain device key (`device_key_ios.rs`), biometric backend (`biometric_ios.rs`), QR scanner (`qr_scan_ios.rs`: AVFoundation hands over only the text of the code, no picture is stored), export/mail (`share_ios.rs`), and backup exclusion (`isExcludedFromBackup`, `data_dir_ios.rs`) are built; the simulator workflow checks backup exclusion, update persistence, and that no export copy is left behind. | §0, §5.1, §9 |
 
-**Not yet tested on real hardware:** Android biometric unlock after a new fingerprint was added, iOS Keychain device key (`device_key_ios.rs`), iOS Keychain `biometryCurrentSet` + `LAContext` (`biometric_ios.rs`), and the permission texts for Face ID and the camera (`packages/ui/ios/*.lproj`, copied into the finished app) in a real iOS build.
+**Not yet tested on real hardware:** Android biometric unlock after a new fingerprint was added, the doctor's report and medical contacts on Android and iPhone, macOS and Linux interactive use (built and tests run on GitHub only), and everything on a real iPhone (including Keychain device key `device_key_ios.rs`, `biometryCurrentSet` + `LAContext` in `biometric_ios.rs`, and the permission texts for Face ID and the camera in `packages/ui/ios/*.lproj`).
 
 ## 12. Open decisions
 

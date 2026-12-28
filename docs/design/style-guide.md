@@ -68,8 +68,8 @@ Rules:
 | **Spot** | every section of an article, and its list of contents | 200 × 160 | 104 px and 50 px wide | 4 KB |
 | **Category icon** | category titles in Learn | 48 × 48 | 30 px | 2 KB |
 | **Mood icon** | Today, logging | 48 × 48 | up to 36 px | 2 KB |
-| **Tile icon** | Your data | 48 × 48 | 40 px | 2 KB |
-| **Symptom icon** | symptom chips | 24 × 24 | 22 px | 2 KB |
+| **Tile icon** | Your data, the three kinds of medical contact (`contact-practice.svg`, `contact-midwife.svg`, `contact-clinic.svg`), doctor's report (`tile-report.svg`) | 48 × 48 | 40 px | 2 KB |
+| **Symptom icon** | symptom tiles and chips | 24 × 24 | 29 px, 22 px | 2 KB |
 | **Outline icon** | navigation, buttons, settings | 24 × 24 | 22 px | – |
 
 **Coloured or outline?** Things people *feel or read about* get a coloured
@@ -225,11 +225,13 @@ The **expression** must tell moods apart, not the colour alone. Test in greyscal
 
 ### Symptoms
 
-- Each of the ten has its own icon. One idea, ideally no more than five shapes.
+- Each tile and each detail has its own icon. One idea, ideally no more than five shapes.
 - Two families: **heads** (headache, nausea, fatigue, acne, mood swings) and **body or thing**
   (cramps, bloating, breast tenderness, cravings, libido).
 - `--il-red` marks the place or kind of discomfort. Bodies have full, natural shapes.
-- On a selected chip the icon sits on a light tile (`--il-sun`), so red details stay visible.
+- On a selected chip, and in a selected circle in Insights, the icon sits on a rounded tile
+  (`--icon-tile`), so red details stay visible: rosy white in Aurora, cream in Bloom, pale lilac
+  in Midnight.
 - *Bloating* and *cramps* share the same body; two arrows pushing outwards mean bloating, a bolt
   means cramps.
 - Clothes reach the outline of the body, so no strip of skin shows beside them.
