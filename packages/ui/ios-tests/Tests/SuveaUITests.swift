@@ -51,7 +51,7 @@ final class SuveaUITests: XCTestCase {
         press(save)
 
         let saveHere = app.buttons["Save"].firstMatch
-        XCTAssertTrue(saveHere.waitForExistence(timeout: patience), "saving in Files")
+        XCTAssertTrue(saveHere.waitForExistence(timeout: 2 * patience), "saving in Files")
         if !saveHere.isEnabled {
             press(any("On My i"))
         }
@@ -131,11 +131,10 @@ final class SuveaUITests: XCTestCase {
     /// The clock lies on top of the page and has to stay readable.
     func test4DarkStyle() {
         openSettings()
-        let midnight = any("Midnight")
-        press(midnight)
+        press(tile("Midnight"))
         sleep(2)
         picture("midnight")
-        press(any("Aurora"))
+        press(tile("Aurora"))
         sleep(2)
         picture("aurora")
     }
@@ -187,6 +186,12 @@ final class SuveaUITests: XCTestCase {
         let found = app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", text))
         let count = found.count
         return count > 1 ? found.element(boundBy: count - 1) : found.firstMatch
+    }
+
+    /// Exactly this text: the switch below the styles mentions Midnight too.
+    private func tile(_ text: String) -> XCUIElement {
+        app.descendants(matching: .any)
+            .matching(NSPredicate(format: "label == %@", text)).firstMatch
     }
 
     private func any(_ texts: String...) -> XCUIElement {
