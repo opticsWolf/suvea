@@ -57,7 +57,15 @@ The Cargo workspace (`Cargo.toml`) has three crates:
     `security-framework` for Keychain device keys (`device_key_ios.rs`),
     Face ID / Touch ID (`biometric_ios.rs`), `UNUserNotificationCenter`
     (`notify_ios.rs`), `UIActivityViewController` (`share_ios.rs`),
-    `AVFoundation` QR scanning (`qr_scan_ios.rs`), and clipboard.
+    `AVFoundation` QR scanning (`qr_scan_ios.rs`), data folder without backups
+    (`data_dir_ios.rs`), clock colour (`system_bars_ios.rs`), and clipboard.
+- **Folder of the entries** (`default_data_dirs` in `store.rs`), always
+  `dev.suvea.app/svea_data` inside:
+  - Windows: `%LOCALAPPDATA%`
+  - macOS: `~/Library/Application Support`
+  - iOS: `Library/Application Support` in the app's own folder
+  - Linux: `$XDG_DATA_HOME`, by default `~/.local/share`
+  - Android: the app's private files folder, directly as `svea_data`
 
 ## Storage and sync decision
 

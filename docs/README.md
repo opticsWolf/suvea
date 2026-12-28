@@ -39,6 +39,7 @@ with Dioxus 0.7. Start here and follow the links into each section.
 - [Style Guide](design/style-guide.md) (colours, typography, icons, and illustration rules)
 - [Adaptive Layout](design/adaptive-layout.md) (responsive tiers for phones, tablets, and computers)
 - [Windows Installer](windows-installer.md) (per-user NSIS setup built with `dx bundle`)
+- [Releasing](releasing.md) (release workflow, files, signing secrets, and unsigned builds)
 
 ## How the pieces fit
 

@@ -1,0 +1,852 @@
+# Builds release files for Windows, macOS (Apple silicon and Intel), Linux,
+# Android, and iOS.
+#
+# On tag pushes matching v*, creates a DRAFT GitHub release after every platform
+# succeeds. The owner reviews and publishes the draft by hand.
+# On pushes to release-test or workflow_dispatch, runs as a trial build that
+# uploads workflow artifacts and creates no release.
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+    branches:
+      - release-test
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  DX_VERSION: "0.7.10"
+  DX_WIN_SHA256: "45eb4f87b7f86fdba8508ee7e0ef1f9e13cf8f2ffcc6a2d5858d0e8ea7dd1531"
+  DX_LINUX_SHA256: "4363e4ed2a3f1eb7f4d38d2d59aed59ce43271c44c16b425e92c89a64761fbe7"
+  DX_MAC_ARM64_SHA256: "342c92bc33dca60dadd725ed5e249923f049ae2e1e50b7477f4968d56695b425"
+  DX_MAC_X64_SHA256: "e3edbba285fa23a834aa7ceb558c9d8088cb3fbdcb48fb8c619532ed4d91cab7"
+  ANDROID_NDK_VERSION: "28.2.13676358"
+  ANDROID_BUILD_TOOLS_VERSION: "34.0.0"
+  ANDROID_TARGET: aarch64-linux-android
+  IOS_TARGET: aarch64-apple-ios
+  DX_TELEMETRY_ENABLED: "false"
+  CARGO_TERM_COLOR: never
+
+jobs:
+  version:
+    name: Check version
+    if: github.repository == 'opticsWolf/suvea'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      version: ${{ steps.check.outputs.version }}
+      version_code: ${{ steps.check.outputs.version_code }}
+      is_tag: ${{ steps.check.outputs.is_tag }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - id: check
+        shell: bash
+        run: |
+          set -euo pipefail
+          VERSION="$(awk '
+            /^\[workspace\.package\]$/ { in_sec = 1; next }
+            /^\[/ { in_sec = 0 }
+            in_sec && /^version[[:space:]]*=/ {
+              sub(/^[^"]*"/, "", $0)
+              sub(/".*/, "", $0)
+              print
+              exit
+            }
+          ' Cargo.toml | tr -d '\r')"
+          if [ -z "$VERSION" ]; then
+            echo "::error::Could not read [workspace.package] version from Cargo.toml"
+            exit 1
+          fi
+
+          if [[ "$VERSION" =~ ^([0-9]+)\.([0-9]+)\.([0-9]+)(-rc\.([0-9]+))?$ ]]; then
+            MAJOR="${BASH_REMATCH[1]}"
+            MINOR="${BASH_REMATCH[2]}"
+            PATCH="${BASH_REMATCH[3]}"
+            RC="${BASH_REMATCH[5]:-}"
+            if [ "$((10#$MINOR))" -ge 100 ] || [ "$((10#$PATCH))" -ge 100 ]; then
+              echo "::error::Minor and patch versions must be less than 100 (got $VERSION)"
+              exit 1
+            fi
+            if [ -n "$RC" ]; then
+              if [ "$((10#$RC))" -ge 99 ]; then
+                echo "::error::Release candidate number must be less than 99 (got $VERSION)"
+                exit 1
+              fi
+              SUFFIX="$((10#$RC))"
+            else
+              SUFFIX=99
+            fi
+            VERSION_CODE="$(( 10#$MAJOR * 1000000 + 10#$MINOR * 10000 + 10#$PATCH * 100 + SUFFIX ))"
+          else
+            echo "::error::Unsupported version format '$VERSION' (expected MAJOR.MINOR.PATCH or MAJOR.MINOR.PATCH-rc.N)"
+            exit 1
+          fi
+
+          if [ "${GITHUB_EVENT_NAME}" = "push" ] && [ "${GITHUB_REF_TYPE}" = "tag" ]; then
+            EXPECTED="v${VERSION}"
+            if [ "${GITHUB_REF_NAME}" != "$EXPECTED" ]; then
+              echo "::error::Tag ${GITHUB_REF_NAME} does not match [workspace.package] version (${EXPECTED}) in Cargo.toml"
+              exit 1
+            fi
+            IS_TAG=true
+          else
+            IS_TAG=false
+          fi
+
+          {
+            echo "version=$VERSION"
+            echo "version_code=$VERSION_CODE"
+            echo "is_tag=$IS_TAG"
+          } >> "$GITHUB_OUTPUT"
+          echo "Resolved version: $VERSION (versionCode: $VERSION_CODE, is_tag: $IS_TAG, event: ${GITHUB_EVENT_NAME}, ref_type: ${GITHUB_REF_TYPE:-none})"
+
+  windows:
+    name: Windows x64
+    needs: version
+    if: github.repository == 'opticsWolf/suvea'
+    runs-on: windows-2025
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Get dx
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = "Stop"
+          $tools = Join-Path $env:RUNNER_TEMP "tools"
+          New-Item -ItemType Directory -Force -Path $tools | Out-Null
+          $zip = Join-Path $tools "dx.zip"
+          Invoke-WebRequest -Uri "https://github.com/DioxusLabs/dioxus/releases/download/v$env:DX_VERSION/dx-x86_64-pc-windows-msvc.zip" -OutFile $zip
+          $actual = (Get-FileHash -Path $zip -Algorithm SHA256).Hash.ToLowerInvariant()
+          if ($actual -ne $env:DX_WIN_SHA256) {
+            throw "dx SHA-256 mismatch: expected $env:DX_WIN_SHA256, got $actual"
+          }
+          Expand-Archive -Path $zip -DestinationPath $tools -Force
+          $dxMatches = @(Get-ChildItem -Path $tools -Recurse -Filter "dx.exe")
+          if ($dxMatches.Count -ne 1) {
+            throw "Expected exactly 1 dx.exe after extraction, found $($dxMatches.Count)"
+          }
+          $dxMatches[0].DirectoryName | Out-File -FilePath $env:GITHUB_PATH -Append -Encoding utf8
+
+      - name: Build NSIS installer and zip
+        shell: pwsh
+        env:
+          VERSION: ${{ needs.version.outputs.version }}
+        run: |
+          $ErrorActionPreference = "Stop"
+          Push-Location packages/ui
+          try {
+            dx bundle --platform windows --package-types nsis --release --locked
+            if ($LASTEXITCODE -ne 0) { throw "dx bundle failed with exit code $LASTEXITCODE" }
+          } finally {
+            Pop-Location
+          }
+
+          $targetDir = if ($env:CARGO_TARGET_DIR) { $env:CARGO_TARGET_DIR } else { "target" }
+          $outDir = Join-Path $env:RUNNER_TEMP "dist"
+          New-Item -ItemType Directory -Force -Path $outDir | Out-Null
+
+          $nsisSrc = Join-Path $targetDir "dx/suvea/bundle/windows/nsis/Suvea_${env:VERSION}_x64-setup.exe"
+          if (-not (Test-Path $nsisSrc)) { throw "NSIS installer not found at $nsisSrc" }
+          $nsisDst = Join-Path $outDir "Suvea-${env:VERSION}-windows-x64-setup.exe"
+          Copy-Item -Path $nsisSrc -Destination $nsisDst -Force
+
+          $exeSrc = Join-Path $targetDir "dx/suvea/release/windows/app/suvea.exe"
+          if (-not (Test-Path $exeSrc)) { throw "Built suvea.exe not found at $exeSrc" }
+
+          $stageRoot = Join-Path $env:RUNNER_TEMP "win-zip-stage"
+          $stageDir = Join-Path $stageRoot "Suvea-${env:VERSION}-windows-x64"
+          if (Test-Path $stageRoot) { Remove-Item -Recurse -Force $stageRoot }
+          New-Item -ItemType Directory -Force -Path $stageDir | Out-Null
+
+          Copy-Item -Path $exeSrc -Destination (Join-Path $stageDir "suvea.exe") -Force
+          Copy-Item -Path "LICENSE.md" -Destination (Join-Path $stageDir "LICENSE.md") -Force
+          Copy-Item -Path "THIRD-PARTY-LICENSES.md" -Destination (Join-Path $stageDir "THIRD-PARTY-LICENSES.md") -Force
+
+          $zipDst = Join-Path $outDir "Suvea-${env:VERSION}-windows-x64.zip"
+          if (Test-Path $zipDst) { Remove-Item -Force $zipDst }
+          Compress-Archive -Path $stageDir -DestinationPath $zipDst -CompressionLevel Optimal
+
+          Get-ChildItem -Path $outDir | Format-Table Name, Length
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: release-windows-x64
+          path: ${{ runner.temp }}/dist/*
+          if-no-files-found: error
+          retention-days: 14
+
+  # Separate native builds per processor: dx 0.7.10 has no universal binary
+  # target or lipo step, so building arm64 and x64 natively is reliable.
+  macos:
+    name: macOS ${{ matrix.arch }}
+    needs: version
+    if: github.repository == 'opticsWolf/suvea'
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - arch: arm64
+            runner: macos-26
+            target: aarch64-apple-darwin
+            dx_archive: dx-aarch64-apple-darwin.tar.gz
+            dx_sha256: "342c92bc33dca60dadd725ed5e249923f049ae2e1e50b7477f4968d56695b425"
+          - arch: x64
+            runner: macos-26-intel
+            target: x86_64-apple-darwin
+            dx_archive: dx-x86_64-apple-darwin.tar.gz
+            dx_sha256: "e3edbba285fa23a834aa7ceb558c9d8088cb3fbdcb48fb8c619532ed4d91cab7"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Get dx
+        env:
+          DX_ARCHIVE: ${{ matrix.dx_archive }}
+          DX_SHA256: ${{ matrix.dx_sha256 }}
+          TARGET: ${{ matrix.target }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/tools"
+          cd "$RUNNER_TEMP/tools"
+          curl -sSfL -o dx.tar.gz "https://github.com/DioxusLabs/dioxus/releases/download/v$DX_VERSION/$DX_ARCHIVE"
+          echo "$DX_SHA256  dx.tar.gz" | shasum -a 256 -c -
+          tar -xzf dx.tar.gz
+          DX_MATCHES=()
+          while IFS= read -r line; do
+            DX_MATCHES+=("$line")
+          done < <(find "$PWD" -type f -name dx)
+          if [ "${#DX_MATCHES[@]}" -ne 1 ]; then
+            echo "::error::Expected exactly 1 dx binary, found ${#DX_MATCHES[@]}"
+            exit 1
+          fi
+          dirname "${DX_MATCHES[0]}" >> "$GITHUB_PATH"
+          rustup target add "$TARGET"
+
+      - name: Build .app bundle
+        working-directory: packages/ui
+        env:
+          TARGET: ${{ matrix.target }}
+        run: |
+          set -euo pipefail
+          dx bundle --platform macos --package-types macos --release --target "$TARGET" --locked
+          cd ../..
+          TARGET_DIR="${CARGO_TARGET_DIR:-target}"
+          APP="$TARGET_DIR/dx/suvea/bundle/macos/macos/Suvea.app"
+          test -d "$APP"
+          # Keep the .app folder name ASCII while showing the proper display name.
+          plutil -replace CFBundleDisplayName -string "Süvea" "$APP/Contents/Info.plist"
+          plutil -lint "$APP/Contents/Info.plist"
+          cp LICENSE.md THIRD-PARTY-LICENSES.md "$APP/Contents/Resources/"
+          echo "APP=$PWD/$APP" >> "$GITHUB_ENV"
+
+      - name: Sign and notarize .app and build .dmg and .zip
+        if: github.repository == 'opticsWolf/suvea'
+        env:
+          VERSION: ${{ needs.version.outputs.version }}
+          ARCH: ${{ matrix.arch }}
+          APPLE_CERTIFICATE: ${{ secrets.APPLE_CERTIFICATE }}
+          APPLE_CERTIFICATE_PASSWORD: ${{ secrets.APPLE_CERTIFICATE_PASSWORD }}
+          APPLE_API_KEY_ID: ${{ secrets.APPLE_API_KEY_ID }}
+          APPLE_API_ISSUER_ID: ${{ secrets.APPLE_API_ISSUER_ID }}
+          APPLE_API_KEY_P8: ${{ secrets.APPLE_API_KEY_P8 }}
+        run: |
+          set -euo pipefail
+          OUT_DIR="$RUNNER_TEMP/dist"
+          mkdir -p "$OUT_DIR"
+          ZIP_NAME="Suvea-${VERSION}-macos-${ARCH}.zip"
+          DMG_NAME="Suvea-${VERSION}-macos-${ARCH}.dmg"
+          NOTARIZE=false
+
+          if [ -n "$APPLE_CERTIFICATE" ] && [ -n "$APPLE_CERTIFICATE_PASSWORD" ]; then
+            echo "Signing with Developer ID certificate"
+            KEYCHAIN="$RUNNER_TEMP/macos-signing.keychain-db"
+            CERT_FILE="$RUNNER_TEMP/macos-cert.p12"
+            KC_PASS="$(openssl rand -base64 32)"
+            printf '%s' "$APPLE_CERTIFICATE" | base64 --decode > "$CERT_FILE"
+
+            security create-keychain -p "$KC_PASS" "$KEYCHAIN"
+            security set-keychain-settings -lut 21600 "$KEYCHAIN"
+            security unlock-keychain -p "$KC_PASS" "$KEYCHAIN"
+            security import "$CERT_FILE" -k "$KEYCHAIN" -P "$APPLE_CERTIFICATE_PASSWORD" -T /usr/bin/codesign -T /usr/bin/security
+            security set-key-partition-list -S apple-tool:,apple: -s -k "$KC_PASS" "$KEYCHAIN" > /dev/null
+            rm -f "$CERT_FILE"
+
+            EXISTING_KEYCHAINS="$(security list-keychains -d user | sed 's/^[[:space:]]*"//;s/"[[:space:]]*$//')"
+            # shellcheck disable=SC2086
+            security list-keychains -d user -s "$KEYCHAIN" $EXISTING_KEYCHAINS
+
+            IDENTITY="$(security find-identity -v -p codesigning "$KEYCHAIN" | awk -F'"' '/Developer ID Application/ { print $2; exit }')"
+            if [ -z "$IDENTITY" ]; then
+              echo "::error::No Developer ID Application identity found in APPLE_CERTIFICATE"
+              exit 1
+            fi
+
+            codesign --force --options runtime --timestamp --sign "$IDENTITY" "$APP/Contents/MacOS/suvea"
+            codesign --force --options runtime --timestamp --sign "$IDENTITY" "$APP"
+            codesign --verify --deep --strict "$APP"
+
+            if [ -n "$APPLE_API_KEY_ID" ] && [ -n "$APPLE_API_ISSUER_ID" ] && [ -n "$APPLE_API_KEY_P8" ]; then
+              NOTARIZE=true
+              KEY_FILE="$RUNNER_TEMP/apple-api-key.p8"
+              printf '%s' "$APPLE_API_KEY_P8" | base64 --decode > "$KEY_FILE"
+              APP_NOTARY_ZIP="$RUNNER_TEMP/app-notary.zip"
+              ditto -c -k --sequesterRsrc --keepParent "$APP" "$APP_NOTARY_ZIP"
+              xcrun notarytool submit "$APP_NOTARY_ZIP" \
+                --key "$KEY_FILE" \
+                --key-id "$APPLE_API_KEY_ID" \
+                --issuer "$APPLE_API_ISSUER_ID" \
+                --wait
+              xcrun stapler staple "$APP"
+              rm -f "$APP_NOTARY_ZIP"
+            fi
+          else
+            # Apple silicon refuses to launch unsigned binaries.
+            echo "Apple signing secrets not set; signing ad hoc"
+            codesign --force --deep --sign - "$APP"
+            codesign --verify --deep --strict "$APP"
+          fi
+
+          # Package .zip with the signed .app and license files.
+          ZIP_STAGE="$RUNNER_TEMP/mac-zip-stage/Suvea-${VERSION}-macos-${ARCH}"
+          mkdir -p "$ZIP_STAGE"
+          cp -R "$APP" "$ZIP_STAGE/"
+          cp LICENSE.md THIRD-PARTY-LICENSES.md "$ZIP_STAGE/"
+          ditto -c -k --sequesterRsrc --keepParent "$ZIP_STAGE" "$OUT_DIR/$ZIP_NAME"
+
+          # Package .dmg with the signed .app, Applications link, and license files.
+          DMG_STAGE="$RUNNER_TEMP/mac-dmg-stage"
+          mkdir -p "$DMG_STAGE"
+          cp -R "$APP" "$DMG_STAGE/"
+          ln -s /Applications "$DMG_STAGE/Applications"
+          cp LICENSE.md THIRD-PARTY-LICENSES.md "$DMG_STAGE/"
+          DMG_CREATED=false
+          for ATTEMPT in 1 2 3; do
+            if hdiutil create -volname "Suvea" -srcfolder "$DMG_STAGE" -ov -format UDZO "$OUT_DIR/$DMG_NAME"; then
+              DMG_CREATED=true
+              break
+            fi
+            echo "hdiutil create failed on attempt $ATTEMPT; retrying..."
+            rm -f "$OUT_DIR/$DMG_NAME"
+            sleep 5
+          done
+          if [ "$DMG_CREATED" != true ]; then
+            echo "::error::hdiutil create failed after 3 attempts"
+            exit 1
+          fi
+
+          if [ -n "$APPLE_CERTIFICATE" ] && [ -n "$APPLE_CERTIFICATE_PASSWORD" ]; then
+            codesign --force --timestamp --sign "$IDENTITY" "$OUT_DIR/$DMG_NAME"
+            if [ "$NOTARIZE" = true ]; then
+              xcrun notarytool submit "$OUT_DIR/$DMG_NAME" \
+                --key "$RUNNER_TEMP/apple-api-key.p8" \
+                --key-id "$APPLE_API_KEY_ID" \
+                --issuer "$APPLE_API_ISSUER_ID" \
+                --wait
+              xcrun stapler staple "$OUT_DIR/$DMG_NAME"
+            fi
+          fi
+
+          ls -lh "$OUT_DIR"
+
+      - name: Clean up temporary signing files
+        if: always()
+        run: |
+          security delete-keychain "$RUNNER_TEMP/macos-signing.keychain-db" 2>/dev/null || true
+          rm -f "$RUNNER_TEMP/macos-cert.p12" "$RUNNER_TEMP/apple-api-key.p8" "$RUNNER_TEMP/app-notary.zip"
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: release-macos-${{ matrix.arch }}
+          path: ${{ runner.temp }}/dist/*
+          if-no-files-found: error
+          retention-days: 14
+
+  linux:
+    name: Linux x64
+    needs: version
+    if: github.repository == 'opticsWolf/suvea'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Install Linux dependencies
+        run: |
+          set -euo pipefail
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            pkg-config \
+            libgtk-3-dev \
+            libwebkit2gtk-4.1-dev \
+            libayatana-appindicator3-dev \
+            librsvg2-dev \
+            libxdo-dev
+
+      - name: Get dx
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/tools"
+          cd "$RUNNER_TEMP/tools"
+          curl -sSfL -o dx.tar.gz "https://github.com/DioxusLabs/dioxus/releases/download/v$DX_VERSION/dx-x86_64-unknown-linux-gnu.tar.gz"
+          echo "$DX_LINUX_SHA256  dx.tar.gz" | sha256sum -c -
+          tar -xzf dx.tar.gz
+          mapfile -t DX_MATCHES < <(find "$PWD" -type f -name dx)
+          if [ "${#DX_MATCHES[@]}" -ne 1 ]; then
+            echo "::error::Expected exactly 1 dx binary, found ${#DX_MATCHES[@]}"
+            exit 1
+          fi
+          dirname "${DX_MATCHES[0]}" >> "$GITHUB_PATH"
+
+      - name: Build binary and tar.gz
+        env:
+          VERSION: ${{ needs.version.outputs.version }}
+        run: |
+          set -euo pipefail
+          (cd packages/ui && dx build --platform linux --release --locked)
+          TARGET_DIR="${CARGO_TARGET_DIR:-target}"
+          APP_DIR="$TARGET_DIR/dx/suvea/release/linux/app"
+          test -f "$APP_DIR/suvea"
+
+          STAGE_ROOT="$RUNNER_TEMP/linux-stage"
+          DIR_NAME="Suvea-${VERSION}-linux-x64"
+          STAGE_DIR="$STAGE_ROOT/$DIR_NAME"
+          mkdir -p "$STAGE_DIR"
+          cp "$APP_DIR/suvea" "$STAGE_DIR/suvea"
+          chmod 0755 "$STAGE_DIR/suvea"
+          if [ -d "$APP_DIR/assets" ]; then
+            cp -R "$APP_DIR/assets" "$STAGE_DIR/assets"
+          fi
+          cp LICENSE.md THIRD-PARTY-LICENSES.md "$STAGE_DIR/"
+
+          OUT_DIR="$RUNNER_TEMP/dist"
+          mkdir -p "$OUT_DIR"
+          tar -C "$STAGE_ROOT" -czf "$OUT_DIR/${DIR_NAME}.tar.gz" "$DIR_NAME"
+          ls -lh "$OUT_DIR"
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: release-linux-x64
+          path: ${{ runner.temp }}/dist/*
+          if-no-files-found: error
+          retention-days: 14
+
+  android:
+    name: Android arm64
+    needs: version
+    if: github.repository == 'opticsWolf/suvea'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Check signing secrets
+        if: github.repository == 'opticsWolf/suvea'
+        env:
+          IS_TAG: ${{ needs.version.outputs.is_tag }}
+          ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          set -euo pipefail
+          HAVE_ALL=true
+          if [ -z "$ANDROID_KEYSTORE_BASE64" ] || [ -z "$ANDROID_KEYSTORE_PASSWORD" ] || [ -z "$ANDROID_KEY_ALIAS" ] || [ -z "$ANDROID_KEY_PASSWORD" ]; then
+            HAVE_ALL=false
+          fi
+          if [ "$IS_TAG" = "true" ] && [ "$HAVE_ALL" != "true" ]; then
+            echo "::error::Tag releases require ANDROID_KEYSTORE_BASE64, ANDROID_KEYSTORE_PASSWORD, ANDROID_KEY_ALIAS, and ANDROID_KEY_PASSWORD secrets."
+            exit 1
+          fi
+          echo "USE_REAL_KEY=$HAVE_ALL" >> "$GITHUB_ENV"
+
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Get dx and Android tools
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/tools"
+          cd "$RUNNER_TEMP/tools"
+          curl -sSfL -o dx.tar.gz "https://github.com/DioxusLabs/dioxus/releases/download/v$DX_VERSION/dx-x86_64-unknown-linux-gnu.tar.gz"
+          echo "$DX_LINUX_SHA256  dx.tar.gz" | sha256sum -c -
+          tar -xzf dx.tar.gz
+          mapfile -t DX_MATCHES < <(find "$PWD" -type f -name dx)
+          if [ "${#DX_MATCHES[@]}" -ne 1 ]; then
+            echo "::error::Expected exactly 1 dx binary, found ${#DX_MATCHES[@]}"
+            exit 1
+          fi
+          dirname "${DX_MATCHES[0]}" >> "$GITHUB_PATH"
+          rustup target add "$ANDROID_TARGET"
+
+          SDK="${ANDROID_HOME:-/usr/local/lib/android/sdk}"
+          SDKMANAGER="$SDK/cmdline-tools/latest/bin/sdkmanager"
+          test -x "$SDKMANAGER"
+          yes | "$SDKMANAGER" --licenses > /dev/null || true
+          "$SDKMANAGER" --install \
+            "platforms;android-34" \
+            "build-tools;$ANDROID_BUILD_TOOLS_VERSION" \
+            "ndk;$ANDROID_NDK_VERSION" > /dev/null
+          {
+            echo "ANDROID_HOME=$SDK"
+            echo "ANDROID_SDK_ROOT=$SDK"
+            echo "ANDROID_NDK_HOME=$SDK/ndk/$ANDROID_NDK_VERSION"
+          } >> "$GITHUB_ENV"
+
+      # dx 0.7.10 only invokes Gradle assembleRelease when [bundle.android] is
+      # set in Dioxus.toml, which would write passwords and a fixed relative
+      # keystore path into the generated Gradle file. Run dx build first to
+      # compile libmain.so, copy icons, and generate the Gradle project, then
+      # patch versionCode, call gradlew assembleRelease, and sign with apksigner.
+      - name: Build release APK
+        working-directory: packages/ui
+        env:
+          VERSION_CODE: ${{ needs.version.outputs.version_code }}
+        run: |
+          set -euo pipefail
+          dx build --platform android --target "$ANDROID_TARGET" --release --locked
+          cd ../..
+          TARGET_DIR="${CARGO_TARGET_DIR:-target}"
+          GRADLE_DIR="$TARGET_DIR/dx/suvea/release/android/app"
+          BUILD_GRADLE="$GRADLE_DIR/app/build.gradle.kts"
+          test -x "$GRADLE_DIR/gradlew"
+          test -f "$BUILD_GRADLE"
+
+          MATCH_COUNT="$(grep -cE '^[[:space:]]*versionCode[[:space:]]*=[[:space:]]*1[[:space:]]*$' "$BUILD_GRADLE" || true)"
+          if [ "$MATCH_COUNT" -ne 1 ]; then
+            echo "::error::Expected exactly 1 'versionCode = 1' line in $BUILD_GRADLE, found $MATCH_COUNT"
+            exit 1
+          fi
+          sed -i -E "s/^([[:space:]]*versionCode[[:space:]]*=[[:space:]]*)1([[:space:]]*)$/\1${VERSION_CODE}\2/" "$BUILD_GRADLE"
+          grep -E '^[[:space:]]*versionCode[[:space:]]*=' "$BUILD_GRADLE"
+
+          mkdir -p "$GRADLE_DIR/app/src/main/assets"
+          cp LICENSE.md THIRD-PARTY-LICENSES.md "$GRADLE_DIR/app/src/main/assets/"
+          (cd "$GRADLE_DIR" && ./gradlew assembleRelease)
+
+      - name: Align, sign, and verify APK
+        if: github.repository == 'opticsWolf/suvea'
+        env:
+          VERSION: ${{ needs.version.outputs.version }}
+          VERSION_CODE: ${{ needs.version.outputs.version_code }}
+          ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          set -euo pipefail
+          TARGET_DIR="${CARGO_TARGET_DIR:-target}"
+          UNSIGNED_APK="$TARGET_DIR/dx/suvea/release/android/app/app/build/outputs/apk/release/app-release-unsigned.apk"
+          test -f "$UNSIGNED_APK"
+
+          BT="$ANDROID_HOME/build-tools/$ANDROID_BUILD_TOOLS_VERSION"
+          KEYSTORE="$RUNNER_TEMP/android-release.keystore"
+          OUT_DIR="$RUNNER_TEMP/dist"
+          mkdir -p "$OUT_DIR"
+
+          if [ "$USE_REAL_KEY" = "true" ]; then
+            printf '%s' "$ANDROID_KEYSTORE_BASE64" | base64 --decode > "$KEYSTORE"
+            KS_PASS="$ANDROID_KEYSTORE_PASSWORD"
+            KEY_ALIAS="$ANDROID_KEY_ALIAS"
+            KEY_PASS="$ANDROID_KEY_PASSWORD"
+            APK_NAME="Suvea-${VERSION}-android-arm64.apk"
+          else
+            echo "Android signing secrets not set in trial run; generating throwaway test key"
+            KS_PASS="$(openssl rand -hex 24)"
+            KEY_ALIAS="suvea-trial"
+            KEY_PASS="$KS_PASS"
+            keytool -genkeypair -v \
+              -keystore "$KEYSTORE" \
+              -alias "$KEY_ALIAS" \
+              -keyalg RSA -keysize 2048 -validity 30 \
+              -storepass "$KS_PASS" \
+              -keypass "$KEY_PASS" \
+              -dname "CN=Suvea Trial"
+            APK_NAME="Suvea-${VERSION}-android-arm64-test.apk"
+          fi
+
+          ALIGNED_APK="$RUNNER_TEMP/app-release-aligned.apk"
+          "$BT/zipalign" -f -p 4 "$UNSIGNED_APK" "$ALIGNED_APK"
+
+          export KS_PASS KEY_PASS
+          "$BT/apksigner" sign \
+            --ks "$KEYSTORE" \
+            --ks-key-alias "$KEY_ALIAS" \
+            --ks-pass env:KS_PASS \
+            --key-pass env:KEY_PASS \
+            --out "$OUT_DIR/$APK_NAME" \
+            "$ALIGNED_APK"
+
+          "$BT/apksigner" verify --verbose "$OUT_DIR/$APK_NAME"
+
+          BADGING="$("$BT/aapt2" dump badging "$OUT_DIR/$APK_NAME")"
+          grep -q "package: name='dev.suvea.app'" <<< "$BADGING" || {
+            echo "::error::APK package name is not dev.suvea.app"
+            exit 1
+          }
+          grep -q "versionCode='${VERSION_CODE}'" <<< "$BADGING" || {
+            echo "::error::APK versionCode does not match expected ${VERSION_CODE}"
+            exit 1
+          }
+          grep -q "versionName='${VERSION}'" <<< "$BADGING" || {
+            echo "::error::APK versionName does not match expected ${VERSION}"
+            exit 1
+          }
+          if grep -q "application-debuggable" <<< "$BADGING"; then
+            echo "::error::APK must not be debuggable"
+            exit 1
+          fi
+          grep -q "application-icon" <<< "$BADGING" || {
+            echo "::error::APK is missing application icon"
+            exit 1
+          }
+          ls -lh "$OUT_DIR"
+
+      - name: Clean up temporary keystore
+        if: always()
+        run: |
+          rm -f "$RUNNER_TEMP/android-release.keystore" "$RUNNER_TEMP/app-release-aligned.apk"
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: release-android-arm64
+          path: ${{ runner.temp }}/dist/*
+          if-no-files-found: error
+          retention-days: 14
+
+  ios:
+    name: iOS arm64
+    needs: version
+    if: github.repository == 'opticsWolf/suvea'
+    runs-on: macos-26
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Get dx
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/tools"
+          cd "$RUNNER_TEMP/tools"
+          curl -sSfL -o dx.tar.gz "https://github.com/DioxusLabs/dioxus/releases/download/v$DX_VERSION/dx-aarch64-apple-darwin.tar.gz"
+          echo "$DX_MAC_ARM64_SHA256  dx.tar.gz" | shasum -a 256 -c -
+          tar -xzf dx.tar.gz
+          DX_MATCHES=()
+          while IFS= read -r line; do
+            DX_MATCHES+=("$line")
+          done < <(find "$PWD" -type f -name dx)
+          if [ "${#DX_MATCHES[@]}" -ne 1 ]; then
+            echo "::error::Expected exactly 1 dx binary, found ${#DX_MATCHES[@]}"
+            exit 1
+          fi
+          dirname "${DX_MATCHES[0]}" >> "$GITHUB_PATH"
+          rustup target add "$IOS_TARGET"
+
+      # Do not pass simulator entitlements here: those are only for ios.yml.
+      # dx 0.7.10 cannot set the iOS icon or copy localized InfoPlist.strings,
+      # so both are added to the .app before signing and packing into an .ipa.
+      - name: Build .app bundle
+        working-directory: packages/ui
+        run: |
+          set -euo pipefail
+          dx build --platform ios --release --target "$IOS_TARGET" --locked
+          cd ../..
+          TARGET_DIR="${CARGO_TARGET_DIR:-target}"
+          APP_MATCHES=()
+          while IFS= read -r line; do
+            APP_MATCHES+=("$line")
+          done < <(find "$TARGET_DIR/dx" -type d -name '*.app' -path '*ios*')
+          if [ "${#APP_MATCHES[@]}" -ne 1 ]; then
+            echo "::error::Expected exactly 1 iOS .app bundle, found ${#APP_MATCHES[@]}"
+            printf '%s\n' "${APP_MATCHES[@]}"
+            exit 1
+          fi
+          APP="${APP_MATCHES[0]}"
+
+          bash packages/ui/ios/finish-app.sh "$APP"
+
+          MIN_IOS="$(/usr/libexec/PlistBuddy -c 'Print :MinimumOSVersion' "$APP/Info.plist")"
+          if [ -z "$MIN_IOS" ]; then
+            echo "::error::Could not read MinimumOSVersion from $APP/Info.plist"
+            exit 1
+          fi
+
+          # Compile the iOS app icon catalog and replace icon keys in Info.plist.
+          XCASSETS="$RUNNER_TEMP/ios-assets/Assets.xcassets"
+          mkdir -p "$XCASSETS"
+          cp -R packages/ui/icons/ios/AppIcon.appiconset "$XCASSETS/"
+          ICON_PLIST="$RUNNER_TEMP/ios-icon-info.plist"
+          xcrun actool "$XCASSETS" \
+            --compile "$APP" \
+            --platform iphoneos \
+            --minimum-deployment-target "$MIN_IOS" \
+            --app-icon AppIcon \
+            --output-partial-info-plist "$ICON_PLIST"
+          test -f "$APP/Assets.car"
+          /usr/libexec/PlistBuddy -c "Delete :CFBundleIcons" "$APP/Info.plist" 2>/dev/null || true
+          /usr/libexec/PlistBuddy -c "Delete :CFBundleIcons~ipad" "$APP/Info.plist" 2>/dev/null || true
+          /usr/libexec/PlistBuddy -c "Merge $ICON_PLIST" "$APP/Info.plist"
+          ICON_NAME="$(plutil -extract CFBundleIcons.CFBundlePrimaryIcon.CFBundleIconName raw "$APP/Info.plist")"
+          if [ "$ICON_NAME" != "AppIcon" ]; then
+            echo "::error::Expected CFBundleIcons.CFBundlePrimaryIcon.CFBundleIconName to be AppIcon, got '$ICON_NAME'"
+            exit 1
+          fi
+          plutil -lint "$APP/Info.plist"
+
+          cp LICENSE.md THIRD-PARTY-LICENSES.md "$APP/"
+          echo "APP=$PWD/$APP" >> "$GITHUB_ENV"
+
+      - name: Sign and pack .ipa
+        if: github.repository == 'opticsWolf/suvea'
+        env:
+          VERSION: ${{ needs.version.outputs.version }}
+          APPLE_IOS_CERTIFICATE: ${{ secrets.APPLE_IOS_CERTIFICATE }}
+          APPLE_IOS_CERTIFICATE_PASSWORD: ${{ secrets.APPLE_IOS_CERTIFICATE_PASSWORD }}
+          APPLE_IOS_PROVISIONING_PROFILE: ${{ secrets.APPLE_IOS_PROVISIONING_PROFILE }}
+        run: |
+          set -euo pipefail
+          OUT_DIR="$RUNNER_TEMP/dist"
+          mkdir -p "$OUT_DIR"
+
+          if [ -n "$APPLE_IOS_CERTIFICATE" ] && [ -n "$APPLE_IOS_CERTIFICATE_PASSWORD" ] && [ -n "$APPLE_IOS_PROVISIONING_PROFILE" ]; then
+            echo "Signing iOS .app for device"
+            KEYCHAIN="$RUNNER_TEMP/ios-signing.keychain-db"
+            CERT_FILE="$RUNNER_TEMP/ios-cert.p12"
+            PROFILE_FILE="$RUNNER_TEMP/ios-profile.mobileprovision"
+            PROFILE_PLIST="$RUNNER_TEMP/ios-profile.plist"
+            ENT_PLIST="$RUNNER_TEMP/ios-entitlements.plist"
+            KC_PASS="$(openssl rand -base64 32)"
+
+            printf '%s' "$APPLE_IOS_CERTIFICATE" | base64 --decode > "$CERT_FILE"
+            printf '%s' "$APPLE_IOS_PROVISIONING_PROFILE" | base64 --decode > "$PROFILE_FILE"
+
+            security create-keychain -p "$KC_PASS" "$KEYCHAIN"
+            security set-keychain-settings -lut 21600 "$KEYCHAIN"
+            security unlock-keychain -p "$KC_PASS" "$KEYCHAIN"
+            security import "$CERT_FILE" -k "$KEYCHAIN" -P "$APPLE_IOS_CERTIFICATE_PASSWORD" -T /usr/bin/codesign -T /usr/bin/security
+            security set-key-partition-list -S apple-tool:,apple: -s -k "$KC_PASS" "$KEYCHAIN" > /dev/null
+            rm -f "$CERT_FILE"
+
+            EXISTING_KEYCHAINS="$(security list-keychains -d user | sed 's/^[[:space:]]*"//;s/"[[:space:]]*$//')"
+            # shellcheck disable=SC2086
+            security list-keychains -d user -s "$KEYCHAIN" $EXISTING_KEYCHAINS
+
+            IDENTITY="$(security find-identity -v -p codesigning "$KEYCHAIN" | awk -F'"' '/Apple Distribution|iPhone Distribution/ { print $2; exit }')"
+            if [ -z "$IDENTITY" ]; then
+              echo "::error::No Apple Distribution or iPhone Distribution identity found in APPLE_IOS_CERTIFICATE"
+              exit 1
+            fi
+
+            cp "$PROFILE_FILE" "$APP/embedded.mobileprovision"
+            security cms -D -i "$PROFILE_FILE" > "$PROFILE_PLIST"
+            /usr/libexec/PlistBuddy -x -c "Print :Entitlements" "$PROFILE_PLIST" > "$ENT_PLIST"
+            rm -f "$PROFILE_FILE" "$PROFILE_PLIST"
+
+            codesign --force --sign "$IDENTITY" --entitlements "$ENT_PLIST" --timestamp "$APP"
+            codesign --verify --deep --strict "$APP"
+            IPA_NAME="Suvea-${VERSION}-ios-arm64.ipa"
+          else
+            echo "iOS signing secrets not set; packing unsigned .ipa"
+            IPA_NAME="Suvea-${VERSION}-ios-arm64-unsigned.ipa"
+          fi
+
+          STAGE="$RUNNER_TEMP/ipa-stage"
+          rm -rf "$STAGE"
+          mkdir -p "$STAGE/Payload"
+          cp -R "$APP" "$STAGE/Payload/"
+          (cd "$STAGE" && zip -r -y "$OUT_DIR/$IPA_NAME" Payload)
+          ls -lh "$OUT_DIR"
+
+      - name: Clean up temporary signing files
+        if: always()
+        run: |
+          security delete-keychain "$RUNNER_TEMP/ios-signing.keychain-db" 2>/dev/null || true
+          rm -f "$RUNNER_TEMP/ios-cert.p12" "$RUNNER_TEMP/ios-profile.mobileprovision" \
+            "$RUNNER_TEMP/ios-profile.plist" "$RUNNER_TEMP/ios-entitlements.plist"
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: release-ios-arm64
+          path: ${{ runner.temp }}/dist/*
+          if-no-files-found: error
+          retention-days: 14
+
+  release:
+    name: Create draft release
+    needs: [version, windows, macos, linux, android, ios]
+    if: github.repository == 'opticsWolf/suvea'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          path: dist
+          merge-multiple: true
+
+      - name: Generate SHA256SUMS
+        working-directory: dist
+        run: |
+          set -euo pipefail
+          rm -f SHA256SUMS
+          LC_ALL=C sha256sum -- * > SHA256SUMS
+          cat SHA256SUMS
+          {
+            echo "### Release files and SHA-256 checksums"
+            echo '```'
+            cat SHA256SUMS
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: release-SHA256SUMS
+          path: dist/SHA256SUMS
+          if-no-files-found: error
+          retention-days: 14
+
+      - name: Create draft release
+        if: needs.version.outputs.is_tag == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          VERSION: ${{ needs.version.outputs.version }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+          NOTES="$RUNNER_TEMP/release-notes.md"
+          cat > "$NOTES" <<EOF
+          Süvea ${VERSION}.
+
+          Verify downloads against \`SHA256SUMS\`. See \`docs/releasing.md\` in the repository for file descriptions and signing status.
+          EOF
+          gh release create "$TAG" dist/* \
+            --draft \
+            --verify-tag \
+            --title "Süvea ${VERSION}" \
+            --notes-file "$NOTES"

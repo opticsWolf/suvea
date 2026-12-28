@@ -16,7 +16,8 @@ Android, and iOS. Süvea isolates platform differences behind one core trait:
 
 3. Per-platform delivery in `packages/ui/src/`:
    - **Desktop (`share.rs`, `FileSharer`):** writes the export to the user's
-     `Downloads` folder (picking a free filename without overwriting older
+     `Downloads` folder as `Suvea export <date>.json` or `.xlsx`, on every
+     system (picking a free filename without overwriting older
      exports) and opens it with the OS default handler (Win32 `ShellExecuteW`
      on Windows without invoking `cmd`; `open` on macOS; `xdg-open` on Linux).
      Tested on Windows; untested on macOS and Linux.
@@ -29,6 +30,8 @@ Android, and iOS. Süvea isolates platform differences behind one core trait:
      `objc2` (save to Files, AirDrop, mail, and other targets). The unencrypted
      file lives in the app's temporary folder only while the sheet is open, and
      leftovers from a crash are removed on startup (`cleanup_app_exports`).
+     For the import, iOS gives the page a copy of the chosen file. It is removed
+     as soon as it has been read, and on startup (`cleanup_picked_files`).
      Written and type-checked, not tested on an iPhone yet.
 
 ---
