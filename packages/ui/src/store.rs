@@ -379,6 +379,11 @@ impl Store {
             crate::share::cleanup_app_exports(dir);
             crate::share::cleanup_app_exports(&std::env::temp_dir());
         }
+        #[cfg(target_os = "ios")]
+        {
+            crate::share::cleanup_picked_files(&std::env::temp_dir());
+            crate::data_dir_ios::exclude_from_backup(dir);
+        }
         let snapshot_path = dir.join("svea.loro");
         let cache_path = dir.join(CACHE_FILE);
         let has_lock = KeyMeta::load(dir)?.is_some() || dir.join(KEYMETA_BACKUP).exists();
@@ -2550,11 +2555,12 @@ fn parse_keymeta_bytes(bytes: &[u8]) -> Result<KeyMeta, StoreError> {
     KeyMeta::from_bytes(bytes).map_err(StoreError::Security)
 }
 
-/// Per-user Windows folder name under `%LOCALAPPDATA%` holding Süvea's data
-/// (`svea_data`) and WebView2 profile (`webview`). Kept separate from the
-/// install folder so updates and uninstalls can never delete entries.
-#[cfg(any(target_os = "windows", test))]
-pub(crate) const WINDOWS_APP_DIR: &str = "dev.suvea.app";
+/// Süvea's own folder inside the place where the system keeps the data of
+/// programs: the entries (`svea_data`) and on Windows the WebView2 profile
+/// (`webview`). Kept separate from the program so updates and uninstalls can
+/// never delete entries.
+#[cfg(any(not(target_os = "android"), test))]
+pub(crate) const APP_DIR: &str = "dev.suvea.app";
 
 /// Resolve `%LOCALAPPDATA%\dev.suvea.app` from the raw `LOCALAPPDATA` value.
 /// Returns `None` when the variable is missing, blank, or relative — never
@@ -2571,7 +2577,7 @@ pub(crate) fn windows_app_base_dir_from(
     if !path.is_absolute() || path.as_os_str().to_string_lossy().trim().is_empty() {
         return None;
     }
-    Some(path.join(WINDOWS_APP_DIR))
+    Some(path.join(APP_DIR))
 }
 
 /// Windows data directories derived from `LOCALAPPDATA`: either the single
@@ -2595,32 +2601,49 @@ pub(crate) fn windows_webview_dir() -> Option<PathBuf> {
         .map(|base| base.join("webview"))
 }
 
+/// `<home>/Library/Application Support/dev.suvea.app/svea_data`, on Macs and
+/// inside the app's own folder on iPhone and iPad.
+#[cfg(any(target_os = "macos", target_os = "ios", test))]
+fn apple_data_dirs_from(home: Option<PathBuf>) -> Vec<PathBuf> {
+    home.filter(|home| home.is_absolute())
+        .map(|home| home.join("Library/Application Support").join(APP_DIR).join("svea_data"))
+        .into_iter()
+        .collect()
+}
+
+/// `$XDG_DATA_HOME/dev.suvea.app/svea_data`, by default in `~/.local/share`.
+#[cfg(any(target_os = "linux", test))]
+fn linux_data_dirs_from(data_home: Option<PathBuf>, home: Option<PathBuf>) -> Vec<PathBuf> {
+    data_home
+        .filter(|dir| dir.is_absolute())
+        .or_else(|| {
+            home.filter(|home| home.is_absolute()).map(|home| home.join(".local/share"))
+        })
+        .map(|dir| dir.join(APP_DIR).join("svea_data"))
+        .into_iter()
+        .collect()
+}
+
+/// The one folder of this system for the entries. Empty when the system does
+/// not name one: never the folder of the program, which an update replaces and
+/// which is often read-only.
 fn default_data_dirs() -> Vec<PathBuf> {
     #[cfg(target_os = "windows")]
-    {
-        return windows_data_dirs_from(std::env::var_os("LOCALAPPDATA").as_deref());
-    }
-    #[cfg(not(target_os = "windows"))]
-    {
-        let mut dirs = Vec::new();
-        // Android sandbox: exe-dir/cwd/tmp are unusable there, so the app-private
-        // files dir comes first — without it startup panics on first render.
-        #[cfg(target_os = "android")]
-        if let Some(dir) = crate::data_dir_android::app_files_dir() {
-            dirs.push(dir.join("svea_data"));
-        }
-        if let Ok(exe) = std::env::current_exe() {
-            if let Some(parent) = exe.parent() {
-                dirs.push(parent.join("svea_data"));
-            }
-        }
-        dirs.push(
-            std::env::current_dir()
-                .unwrap_or_else(|_| PathBuf::from("."))
-                .join("svea_data"),
-        );
-        dirs
-    }
+    return windows_data_dirs_from(std::env::var_os("LOCALAPPDATA").as_deref());
+    #[cfg(target_os = "android")]
+    return crate::data_dir_android::app_files_dir()
+        .map(|dir| dir.join("svea_data"))
+        .into_iter()
+        .collect();
+    #[cfg(target_os = "ios")]
+    return apple_data_dirs_from(Some(crate::data_dir_ios::home()));
+    #[cfg(target_os = "macos")]
+    return apple_data_dirs_from(std::env::var_os("HOME").map(PathBuf::from));
+    #[cfg(target_os = "linux")]
+    return linux_data_dirs_from(
+        std::env::var_os("XDG_DATA_HOME").map(PathBuf::from),
+        std::env::var_os("HOME").map(PathBuf::from),
+    );
 }
 
 #[cfg(test)]
@@ -5341,7 +5364,7 @@ mod tests {
 
         let base = unique_dir("win-localappdata");
         let dirs = windows_data_dirs_from(Some(base.as_os_str()));
-        let expected = base.join(WINDOWS_APP_DIR).join("svea_data");
+        let expected = base.join(APP_DIR).join("svea_data");
         assert_eq!(dirs, vec![expected]);
 
         let failure = match Store::open_in_dirs(&windows_data_dirs_from(None)) {
@@ -5352,7 +5375,7 @@ mod tests {
 
         // When the single folder is blocked by a file, open_in_dirs fails with
         // no_data_dir = true instead of falling back elsewhere.
-        let blocked_base = base.join(WINDOWS_APP_DIR);
+        let blocked_base = base.join(APP_DIR);
         std::fs::write(&blocked_base, b"not a dir").unwrap();
         let failure = match Store::open_in_dirs(&dirs) {
             Ok(_) => panic!("blocked Windows data folder must fail"),
@@ -5361,6 +5384,36 @@ mod tests {
         assert!(failure.no_data_dir);
 
         let _ = std::fs::remove_dir_all(&base);
+    }
+
+    #[test]
+    fn apple_and_linux_data_dirs_never_use_the_program_folder() {
+        let home = unique_dir("home");
+        let mac = apple_data_dirs_from(Some(home.clone()));
+        assert_eq!(
+            mac,
+            vec![home.join("Library/Application Support/dev.suvea.app/svea_data")]
+        );
+        // The folder does not exist on the first start.
+        let mut store = Store::open_in_dirs(&mac).unwrap();
+        store.upsert(noted_on(ymd(2026, 12, 15), "kept")).unwrap();
+        drop(store);
+        assert_eq!(Store::open_in_dirs(&mac).unwrap().all_days().unwrap().len(), 1);
+
+        let data = home.join("data");
+        assert_eq!(
+            linux_data_dirs_from(Some(data.clone()), Some(home.clone())),
+            vec![data.join("dev.suvea.app/svea_data")]
+        );
+        for unset in [None, Some(PathBuf::new()), Some(PathBuf::from("relative"))] {
+            assert_eq!(
+                linux_data_dirs_from(unset.clone(), Some(home.clone())),
+                vec![home.join(".local/share/dev.suvea.app/svea_data")]
+            );
+            assert!(linux_data_dirs_from(None, unset.clone()).is_empty());
+            assert!(apple_data_dirs_from(unset).is_empty());
+        }
+        let _ = std::fs::remove_dir_all(&home);
     }
 
     /// Stands in for the phone's key storage. Clones share their keys, like

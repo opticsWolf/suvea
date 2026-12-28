@@ -26,7 +26,7 @@
     ID in AAD when moving to the v2 envelope (`SVEA`).
 - **Mobile backup and temp-store hardening (open):** Android sets
   `allowBackup="false"` but does not yet include `dataExtractionRules` for
-  Android 12+; iOS does not yet set `isExcludedFromBackup` on the data folder;
+  Android 12+;
   `Cache::open` does not yet set `PRAGMA temp_store = MEMORY;`.
   - *Mitigation:* track in [Security](09-security.md#11-what-the-app-does-today)
     and close before store release.

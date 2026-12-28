@@ -116,6 +116,19 @@ impl Appearance {
         }
     }
 
+    /// Dark or light whatever the device says; `None` while the theme follows
+    /// the device.
+    #[cfg_attr(not(target_os = "ios"), allow(dead_code))]
+    pub fn fixed_dark(&self) -> Option<bool> {
+        if self.midnight_selected() {
+            Some(true)
+        } else if self.use_system_dark {
+            None
+        } else {
+            Some(false)
+        }
+    }
+
     /// True when the user picked Midnight directly (the switch is disabled).
     pub fn midnight_selected(&self) -> bool {
         self.selected == Theme::Midnight
@@ -446,6 +459,18 @@ mod tests {
         let default = Appearance::default();
         assert_eq!(default.selected, Theme::Aurora);
         assert!(default.use_system_dark);
+    }
+
+    #[test]
+    fn only_a_theme_that_follows_the_device_leaves_the_window_free() {
+        let mut look = Appearance::default();
+        assert_eq!(look.fixed_dark(), None);
+        look.select(Theme::Midnight, false);
+        assert_eq!(look.fixed_dark(), Some(true));
+        look.select(Theme::Bloom, false);
+        assert_eq!(look.fixed_dark(), None);
+        look.select(Theme::Bloom, true);
+        assert_eq!(look.fixed_dark(), Some(false));
     }
 
     #[test]

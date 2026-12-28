@@ -12,7 +12,7 @@
 
 use std::path::PathBuf;
 
-use jni::objects::{JObject, JValue};
+use jni::objects::{JObject, JString, JValue};
 use jni::signature::{
     FieldSignature, MethodSignature, RuntimeFieldSignature, RuntimeMethodSignature,
 };
@@ -254,8 +254,64 @@ fn save_to_downloads_inner(
             ],
         )?;
 
-        Ok(PathBuf::from("Download").join(filename))
+        // A second export of the same day gets a number from Android.
+        let name = saved_name(env, &resolver, &uri).unwrap_or_else(|e| {
+            env.exception_clear();
+            tracing::warn!(error = %e, "name of the saved export unknown");
+            filename.to_string()
+        });
+        Ok(PathBuf::from("Download").join(name))
     })
+}
+
+/// The name under which Android saved the file.
+fn saved_name(
+    env: &mut jni::Env,
+    resolver: &JObject,
+    uri: &JObject,
+) -> Result<String, jni::errors::Error> {
+    let null = JObject::null();
+    let s_query = RuntimeMethodSignature::from_str(
+        "(Landroid/net/Uri;[Ljava/lang/String;Landroid/os/Bundle;Landroid/os/CancellationSignal;)Landroid/database/Cursor;",
+    )?;
+    let cursor = env
+        .call_method(
+            resolver,
+            &jname("query"),
+            MethodSignature::from(&s_query),
+            &[
+                JValue::from(uri),
+                JValue::from(&null),
+                JValue::from(&null),
+                JValue::from(&null),
+            ],
+        )?
+        .l()?;
+    let s_first = RuntimeMethodSignature::from_str("()Z")?;
+    env.call_method(&cursor, &jname("moveToFirst"), MethodSignature::from(&s_first), &[])?;
+    let column = env.new_string("_display_name")?;
+    let s_column = RuntimeMethodSignature::from_str("(Ljava/lang/String;)I")?;
+    let index = env
+        .call_method(
+            &cursor,
+            &jname("getColumnIndexOrThrow"),
+            MethodSignature::from(&s_column),
+            &[JValue::from(&column)],
+        )?
+        .i()?;
+    let s_string = RuntimeMethodSignature::from_str("(I)Ljava/lang/String;")?;
+    let name = env
+        .call_method(
+            &cursor,
+            &jname("getString"),
+            MethodSignature::from(&s_string),
+            &[JValue::from(index)],
+        )?
+        .l()?;
+    let name = env.as_cast::<JString>(&name)?.try_to_string(env)?;
+    let s_close = RuntimeMethodSignature::from_str("()V")?;
+    env.call_method(&cursor, &jname("close"), MethodSignature::from(&s_close), &[])?;
+    Ok(name)
 }
 
 /// Save `bytes` directly to the Android public `Downloads` folder via

@@ -1,9 +1,7 @@
 //! Android app-private data dir: `Context.getFilesDir()` over raw JNI.
 //!
-//! Desktop tries exe-dir/cwd/temp; none of those are writable inside an
-//! Android app sandbox (cwd is `/`, the APK dir is read-only, `/tmp` does
-//! not exist) — without this, [`crate::store::Store::default_open`] would
-//! skip to an unusable folder or show the recovery screen on first start.
+//! Nothing else is writable inside an Android app sandbox (cwd is `/`, the APK
+//! dir is read-only, `/tmp` does not exist).
 //! The files dir is private to the app, needs no permission, and is removed
 //! on uninstall (same JNI/handle pattern as the other Android backends).
 
@@ -51,8 +49,7 @@ fn files_dir_inner() -> Result<PathBuf, jni::errors::Error> {
 }
 
 /// App-private files dir, or `None` when the runtime is not up (non-Dioxus
-/// host). [`crate::store::Store::default_open`] tries this first on Android
-/// and falls back to its desktop candidates afterwards.
+/// host). [`crate::store::Store::default_open`] then shows the recovery screen.
 pub fn app_files_dir() -> Option<PathBuf> {
     match std::panic::catch_unwind(files_dir_inner) {
         Ok(Ok(dir)) => Some(dir),

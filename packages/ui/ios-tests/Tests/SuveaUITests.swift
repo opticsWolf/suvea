@@ -5,10 +5,11 @@ import XCTest
 final class SuveaUITests: XCTestCase {
     private let app = XCUIApplication(bundleIdentifier: "dev.suvea.app")
     private let system = XCUIApplication(bundleIdentifier: "com.apple.springboard")
+    /// Windows of iOS can take half a minute to open in a busy simulator.
+    private let patience: TimeInterval = 60
 
     override func setUp() {
         continueAfterFailure = false
-        XCUIDevice.shared.orientation = .portrait
         app.launchArguments = ["-AppleLanguages", "(en)", "-AppleLocale", "en_US"]
         app.launch()
     }
@@ -28,12 +29,14 @@ final class SuveaUITests: XCTestCase {
         for _ in 1...3 {
             press(button("Continue"))
         }
-        press(button("Choose a date"))
+        // iOS does not count buttons that open a window, or that stay pressed,
+        // as plain buttons.
+        press(any("Choose a date"))
         picture("date")
         let today = DateFormatter()
         today.locale = Locale(identifier: "en_US_POSIX")
         today.dateFormat = "EEE d MMM"
-        press(button(today.string(from: Date())))
+        press(any(today.string(from: Date())))
         press(button("Show my cycle"))
 
         openData()
@@ -48,22 +51,35 @@ final class SuveaUITests: XCTestCase {
         press(save)
 
         let saveHere = app.buttons["Save"].firstMatch
-        XCTAssertTrue(saveHere.waitForExistence(timeout: 20), "saving in Files")
+        XCTAssertTrue(saveHere.waitForExistence(timeout: 2 * patience), "saving in Files")
         if !saveHere.isEnabled {
             press(any("On My i"))
         }
         picture("save to files")
         press(saveHere)
-        XCTAssertTrue(any("File exported.").waitForExistence(timeout: 20), "message after the export")
+        XCTAssertTrue(any("File exported.").waitForExistence(timeout: patience), "message after the export")
         picture("exported")
         press(button("Close"))
 
         press(button("Import"))
         press(button("Choose file"))
-        let menu = any("Choose File")
-        let file = any("vea_export", "vea export", "vea-export")
-        if !file.waitForExistence(timeout: 10), app.buttons["Choose File"].exists {
+        let menu = app.buttons["Choose File"].firstMatch
+        let file = any("Suvea export 20")
+        if !file.waitForExistence(timeout: 10), menu.exists {
             press(menu)
+        }
+        // The window opens with the files used last, which can be empty.
+        if !file.waitForExistence(timeout: 5) {
+            picture("last files")
+            let here = app.cells
+                .matching(NSPredicate(format: "label BEGINSWITH 'On My i'")).firstMatch
+            let browse = app.buttons["Browse"].firstMatch
+            if !here.waitForExistence(timeout: 5), browse.exists {
+                press(browse)
+            }
+            if !file.waitForExistence(timeout: 5) {
+                press(here)
+            }
         }
         picture("choose file")
         press(file)
@@ -72,8 +88,12 @@ final class SuveaUITests: XCTestCase {
             open.tap()
         }
         XCTAssertTrue(
-            any("Ready to import 1 day (0 new)").waitForExistence(timeout: 20), "preview")
+            any("Ready to import 1 day (0 new)").waitForExistence(timeout: patience), "preview")
         picture("preview")
+        press(button("Import"))
+        XCTAssertTrue(
+            any("Imported 1 day (0 new)").waitForExistence(timeout: patience), "message after the import")
+        picture("imported")
     }
 
     /// The question for the camera, and what follows without one.
@@ -83,13 +103,20 @@ final class SuveaUITests: XCTestCase {
             .matching(NSPredicate(format: "label == 'Allow' OR label == 'OK'")).firstMatch
         press(allow)
         XCTAssertTrue(
-            any("The camera is not available").waitForExistence(timeout: 20), "no camera")
+            any("The camera is not available").waitForExistence(timeout: patience), "no camera")
         picture("no camera")
+        let code = app.textFields.firstMatch
+        if code.exists, code.isHittable {
+            code.tap()
+            sleep(2)
+            picture("keyboard")
+        }
     }
 
     /// Phones stay upright, tablets turn.
     func test3Turning() {
         XCTAssertTrue(app.webViews.firstMatch.waitForExistence(timeout: 60))
+        addTeardownBlock { XCUIDevice.shared.orientation = .portrait }
         XCUIDevice.shared.orientation = .landscapeLeft
         sleep(2)
         picture("turned")
@@ -99,7 +126,26 @@ final class SuveaUITests: XCTestCase {
         } else {
             XCTAssertGreaterThan(size.width, size.height)
         }
-        XCUIDevice.shared.orientation = .portrait
+    }
+
+    /// The clock lies on top of the page and has to stay readable.
+    func test4DarkStyle() {
+        openSettings()
+        press(tile("Midnight"))
+        sleep(2)
+        picture("midnight")
+        press(tile("Aurora"))
+        sleep(2)
+        picture("aurora")
+    }
+
+    /// Run by itself after the app was installed a second time.
+    func testEntryIsThereAfterUpdate() throws {
+        try XCTSkipUnless(ProcessInfo.processInfo.environment["AFTER_UPDATE"] == "1")
+        openData()
+        XCTAssertTrue(any("1 day").waitForExistence(timeout: patience), "the entry")
+        XCTAssertTrue(any("Logged so far").exists)
+        picture("after the update")
     }
 
     /// Run by itself on a phone set to German.
@@ -118,7 +164,7 @@ final class SuveaUITests: XCTestCase {
         press(button("Scan QR code"))
         let reason = system.descendants(matching: .any)
             .matching(NSPredicate(format: "label CONTAINS %@", expected)).firstMatch
-        XCTAssertTrue(reason.waitForExistence(timeout: 20), "question for the camera")
+        XCTAssertTrue(reason.waitForExistence(timeout: patience), "question for the camera")
         picture("camera question")
     }
 
@@ -142,6 +188,12 @@ final class SuveaUITests: XCTestCase {
         return count > 1 ? found.element(boundBy: count - 1) : found.firstMatch
     }
 
+    /// Exactly this text: the switch below the styles mentions Midnight too.
+    private func tile(_ text: String) -> XCUIElement {
+        app.descendants(matching: .any)
+            .matching(NSPredicate(format: "label == %@", text)).firstMatch
+    }
+
     private func any(_ texts: String...) -> XCUIElement {
         let choices = texts.map { NSPredicate(format: "label CONTAINS[c] %@", $0) }
         return app.descendants(matching: .any)
@@ -149,7 +201,7 @@ final class SuveaUITests: XCTestCase {
     }
 
     private func press(_ element: XCUIElement, line: UInt = #line) {
-        XCTAssertTrue(element.waitForExistence(timeout: 20), "\(element)", line: line)
+        XCTAssertTrue(element.waitForExistence(timeout: patience), "\(element)", line: line)
         for _ in 0..<4 where !element.isHittable {
             app.swipeUp()
         }

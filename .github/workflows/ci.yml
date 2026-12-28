@@ -1,0 +1,154 @@
+# Runs all workspace tests on Linux, Windows, and macOS, and checks that the
+# Android app still builds. iOS is covered separately by ios.yml.
+name: CI
+
+on:
+  push:
+    branches: [main, release-test]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  DX_VERSION: "0.7.10"
+  DX_LINUX_SHA256: "4363e4ed2a3f1eb7f4d38d2d59aed59ce43271c44c16b425e92c89a64761fbe7"
+  ANDROID_NDK_VERSION: "28.2.13676358"
+  ANDROID_TARGET: aarch64-linux-android
+  DX_TELEMETRY_ENABLED: "false"
+  CARGO_TERM_COLOR: never
+
+jobs:
+  test:
+    name: Test (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-2025, macos-26]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Install Linux dependencies
+        if: runner.os == 'Linux'
+        run: |
+          set -euo pipefail
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            pkg-config \
+            libgtk-3-dev \
+            libwebkit2gtk-4.1-dev \
+            libayatana-appindicator3-dev \
+            librsvg2-dev \
+            libxdo-dev
+
+      - id: cache
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            target
+          key: ci-test-${{ runner.os }}-${{ hashFiles('Cargo.lock') }}
+          restore-keys: |
+            ci-test-${{ runner.os }}-
+
+      - name: Run workspace tests
+        run: cargo test --workspace --locked
+
+      - if: github.event_name == 'push' && steps.cache.outcome == 'success' && steps.cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            target
+          key: ci-test-${{ runner.os }}-${{ hashFiles('Cargo.lock') }}
+
+  android:
+    name: Android build check
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Get dx and Android tools
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/tools"
+          cd "$RUNNER_TEMP/tools"
+          curl -sSfL -o dx.tar.gz "https://github.com/DioxusLabs/dioxus/releases/download/v$DX_VERSION/dx-x86_64-unknown-linux-gnu.tar.gz"
+          echo "$DX_LINUX_SHA256  dx.tar.gz" | sha256sum -c -
+          tar -xzf dx.tar.gz
+          mapfile -t DX_MATCHES < <(find "$PWD" -type f -name dx)
+          if [ "${#DX_MATCHES[@]}" -ne 1 ]; then
+            echo "::error::Expected exactly 1 dx binary, found ${#DX_MATCHES[@]}"
+            exit 1
+          fi
+          dirname "${DX_MATCHES[0]}" >> "$GITHUB_PATH"
+          rustup target add "$ANDROID_TARGET"
+
+          SDK="${ANDROID_HOME:-/usr/local/lib/android/sdk}"
+          SDKMANAGER="$SDK/cmdline-tools/latest/bin/sdkmanager"
+          test -x "$SDKMANAGER"
+          yes | "$SDKMANAGER" --licenses > /dev/null || true
+          "$SDKMANAGER" --install \
+            "platforms;android-34" \
+            "build-tools;34.0.0" \
+            "ndk;$ANDROID_NDK_VERSION" > /dev/null
+          {
+            echo "ANDROID_HOME=$SDK"
+            echo "ANDROID_SDK_ROOT=$SDK"
+            echo "ANDROID_NDK_HOME=$SDK/ndk/$ANDROID_NDK_VERSION"
+          } >> "$GITHUB_ENV"
+
+      - id: cache
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            ~/.gradle/caches
+            target
+          key: ci-android-${{ hashFiles('Cargo.lock') }}
+          restore-keys: |
+            ci-android-
+
+      - name: Build Android APK (debug check)
+        working-directory: packages/ui
+        run: |
+          set -euo pipefail
+          dx build --platform android --target "$ANDROID_TARGET" --locked
+          cd ../..
+          mapfile -t APK_MATCHES < <(find target/dx -type f -name '*.apk' -path '*android*')
+          if [ "${#APK_MATCHES[@]}" -ne 1 ]; then
+            echo "::error::Expected exactly 1 APK, found ${#APK_MATCHES[@]}"
+            printf '%s\n' "${APK_MATCHES[@]}"
+            exit 1
+          fi
+          ls -lh "${APK_MATCHES[0]}"
+
+      - if: github.event_name == 'push' && steps.cache.outcome == 'success' && steps.cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            ~/.gradle/caches
+            target
+          key: ci-android-${{ hashFiles('Cargo.lock') }}

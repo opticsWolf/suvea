@@ -23,6 +23,8 @@ mod biometric_ios;
 mod clipboard_android;
 #[cfg(target_os = "android")]
 mod data_dir_android;
+#[cfg(target_os = "ios")]
+mod data_dir_ios;
 #[cfg(target_os = "android")]
 mod device_key_android;
 #[cfg(target_os = "ios")]
@@ -34,6 +36,8 @@ mod file_pick;
 mod clipboard_ios;
 #[cfg(target_os = "android")]
 mod system_bars_android;
+#[cfg(target_os = "ios")]
+mod system_bars_ios;
 mod hyphen;
 mod i18n;
 mod lock;
@@ -84,9 +88,15 @@ fn main() {
     // at the window edges.
     // The Dioxus shell HTML ships without a charset declaration, so umlauts
     // and symbols depend on WebView sniffing — declare UTF-8 explicitly.
+    // The second line repeats Dioxus' own, plus `viewport-fit=cover`: on iOS
+    // the page then runs on behind the clock and the bottom edge.
     let config = Config::new()
         .with_background_color((245, 241, 255, 255))
-        .with_custom_head(r#"<meta charset="utf-8">"#.to_string())
+        .with_custom_head(
+            r#"<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">"#
+                .to_string(),
+        )
         .with_window(window());
     // Hide Dioxus' default English menu bar on Windows and Linux. Keep it on
     // macOS, where copy/paste/select-all shortcuts depend on the app menu.

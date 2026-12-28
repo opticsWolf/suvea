@@ -44,7 +44,7 @@ first store release, and what is planned for later milestones.
 | Area | Remaining work |
 |---|---|
 | **Hardware testing** | Test iOS build on a real iPhone (Keychain, Face ID / Touch ID, QR scan, notifications, sharing, permission strings). Test Android biometric invalidation after adding a new fingerprint. Test macOS and Linux desktop builds. |
-| **Security hardening** | Move snapshot and `keymeta.json` to the v2 envelope (`SVEA`, XChaCha20-Poly1305, HKDF subkeys, authenticated AAD, size padding), add mobile `DeviceBinder`, set `PRAGMA temp_store = MEMORY`, add Android `dataExtractionRules` and iOS `isExcludedFromBackup`, add forgotten-passphrase escape hatch on `LockScreen`, add encrypted export (`SVEX`), and add macOS/Linux OS lock listeners. |
+| **Security hardening** | Move snapshot and `keymeta.json` to the v2 envelope (`SVEA`, XChaCha20-Poly1305, HKDF subkeys, authenticated AAD, size padding), add mobile `DeviceBinder`, set `PRAGMA temp_store = MEMORY`, add Android `dataExtractionRules`, add forgotten-passphrase escape hatch on `LockScreen`, add encrypted export (`SVEX`), and add macOS/Linux OS lock listeners. |
 | **Clinical and legal review** | Clinician and sexual-health educator review of all 31 Learn articles. Legal review of intended-use framing. |
 | **Android sharing** | Optional `FileProvider` share sheet in addition to `MediaStore.Downloads`. |
 | **Accessibility** | Real screen-reader testing (TalkBack, VoiceOver, NVDA/Narrator). |

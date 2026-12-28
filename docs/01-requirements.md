@@ -41,7 +41,7 @@ Each requirement below is marked with its current status: **Built**,
 | FR-13 | Auto-lock on background (phones), 5 minutes idle (computers), and OS lock/sleep (Windows). Lock screen hides all entries. | Built (Windows/Android); Untested (iOS); Planned (macOS/Linux OS lock) |
 | FR-14 | Optional reminders for period, fertile days, and contraception. Phone notifications always use neutral text ("You have a reminder."). | Built (Windows/Android); Untested (iOS) |
 | FR-15 | 31 illustrated offline guides in 7 languages, 3 styles (Aurora, Bloom, Midnight), adjustable text size, demo mode, and licenses page. | Built |
-| FR-16 | Zero telemetry, zero analytics, no user content in logs, Android `allowBackup="false"` and `FLAG_SECURE`. | Built (Android `dataExtractionRules` and iOS `isExcludedFromBackup` planned) |
+| FR-16 | Zero telemetry, zero analytics, no user content in logs, Android `allowBackup="false"` and `FLAG_SECURE`. | Built (Android `dataExtractionRules` planned) |
 | FR-17 | Symptothermal rules engine (peak-day, 3-over-6, combination rule) and Bayesian predictor using logged fertility signs. | Planned (M2 to M4) |
 | FR-18 | Decoy database (separate passphrase opens a second slot with plausible data). | Planned (M2) |
 | FR-19 | Encrypted export and import (`SVEX` format) and mobile device binding for `W_pin`. | Planned |

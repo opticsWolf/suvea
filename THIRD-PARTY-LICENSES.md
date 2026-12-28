@@ -19,7 +19,7 @@ Sans, Onest, Plus Jakarta Sans and Sora.
 
 ## Libraries by license
 
-- MIT License: 613
+- MIT License: 643
 - ISC License: 26
 - Unicode License v3: 19
 - Apache License 2.0: 15
@@ -3612,6 +3612,37 @@ PERFORMANCE OF THIS SOFTWARE.
 
 Used by:
 
+- uds_windows 1.2.1: <https://github.com/haraldh/rust_uds_windows>
+
+````text
+    MIT License
+
+    Copyright (c) Microsoft Corporation. All rights reserved.
+
+    Permission is hereby granted, free of charge, to any person obtaining a copy
+    of this software and associated documentation files (the "Software"), to deal
+    in the Software without restriction, including without limitation the rights
+    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+    copies of the Software, and to permit persons to whom the Software is
+    furnished to do so, subject to the following conditions:
+
+    The above copyright notice and this permission notice shall be included in all
+    copies or substantial portions of the Software.
+
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+    SOFTWARE
+
+````
+
+### MIT License
+
+Used by:
+
 - qoi 0.4.1: <https://github.com/aldanor/qoi-rust>
 
 ````text
@@ -3841,6 +3872,36 @@ CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
 OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
+
+````
+
+### MIT License
+
+Used by:
+
+- hex 0.4.3: <https://github.com/KokaKiwi/rust-hex>
+
+````text
+Copyright (c) 2013-2014 The Rust Project Developers.
+Copyright (c) 2015-2020 The rust-hex Developers
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 
 ````
 
@@ -5643,6 +5704,41 @@ DEALINGS IN THE SOFTWARE.
 
 Used by:
 
+- enumflags2_derive 0.7.12: <https://github.com/meithecatte/enumflags2>
+
+````text
+Copyright (c) 2017 Maik Klein
+
+Permission is hereby granted, free of charge, to any
+person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the
+Software without restriction, including without
+limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software
+is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice
+shall be included in all copies or substantial portions
+of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
+SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
+
+````
+
+### MIT License
+
+Used by:
+
 - keyboard-types 0.7.0: <https://github.com/pyfisch/keyboard-types>
 
 ````text
@@ -5919,6 +6015,41 @@ Used by:
 
 ````text
 Copyright (c) 2017-2020 The Rust Project Developers
+
+Permission is hereby granted, free of charge, to any
+person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the
+Software without restriction, including without
+limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software
+is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice
+shall be included in all copies or substantial portions
+of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
+SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
+
+````
+
+### MIT License
+
+Used by:
+
+- enumflags2 0.7.12: <https://github.com/meithecatte/enumflags2>
+
+````text
+Copyright (c) 2017-2023 Maik Klein, Maja Kądziołka
 
 Permission is hereby granted, free of charge, to any
 person obtaining a copy of this software and associated
@@ -8115,6 +8246,45 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 Used by:
 
+- zbus 5.19.0: <https://github.com/z-galaxy/zbus/>
+- zbus_macros 5.19.0: <https://github.com/z-galaxy/zbus/>
+- zbus_names 4.3.5: <https://github.com/z-galaxy/zbus/>
+- zvariant 5.15.1: <https://github.com/z-galaxy/zbus/>
+- zvariant_derive 5.15.1: <https://github.com/z-galaxy/zbus/>
+
+````text
+Copyright (c) 2024 Zeeshan Ali Khan & zbus contributors
+
+Permission is hereby granted, free of charge, to any
+person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the
+Software without restriction, including without
+limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software
+is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice
+shall be included in all copies or substantial portions
+of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
+SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
+
+````
+
+### MIT License
+
+Used by:
+
 - debug_unsafe 0.1.4: <https://github.com/RoDmitry/debug_unsafe>
 
 ````text
@@ -8154,6 +8324,41 @@ Used by:
 
 ````text
 Copyright (c) 2025-2026 The RustCrypto Project Developers
+
+Permission is hereby granted, free of charge, to any
+person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the
+Software without restriction, including without
+limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software
+is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice
+shall be included in all copies or substantial portions
+of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
+SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
+
+````
+
+### MIT License
+
+Used by:
+
+- zcheapstr 1.4.0: <https://github.com/z-galaxy/zcheapstr/>
+
+````text
+Copyright (c) 2026 Zeeshan Ali Khan & zcheapstr contributors
 
 Permission is hereby granted, free of charge, to any
 person obtaining a copy of this software and associated
@@ -10099,6 +10304,7 @@ Used by:
 - windows-implement 0.60.2: <https://github.com/microsoft/windows-rs>
 - windows-interface 0.59.3: <https://github.com/microsoft/windows-rs>
 - windows-link 0.1.3: <https://github.com/microsoft/windows-rs>
+- windows-link 0.101.0: <https://github.com/microsoft/windows-rs>
 - windows-link 0.2.1: <https://github.com/microsoft/windows-rs>
 - windows-numerics 0.2.0: <https://github.com/microsoft/windows-rs>
 - windows-numerics 0.3.1: <https://github.com/microsoft/windows-rs>
@@ -10107,6 +10313,7 @@ Used by:
 - windows-result 0.4.1: <https://github.com/microsoft/windows-rs>
 - windows-strings 0.4.2: <https://github.com/microsoft/windows-rs>
 - windows-strings 0.5.1: <https://github.com/microsoft/windows-rs>
+- windows-sys 0.101.0: <https://github.com/microsoft/windows-rs>
 - windows-sys 0.45.0: <https://github.com/microsoft/windows-rs>
 - windows-sys 0.59.0: <https://github.com/microsoft/windows-rs>
 - windows-sys 0.60.2: <https://github.com/microsoft/windows-rs>
@@ -10499,11 +10706,23 @@ Used by:
 
 - adler2 2.0.1: <https://github.com/oyvindln/adler2>
 - anyhow 1.0.104: <https://github.com/dtolnay/anyhow>
+- async-channel 2.5.0: <https://github.com/smol-rs/async-channel>
+- async-executor 1.14.1: <https://github.com/smol-rs/async-executor>
+- async-io 2.7.0: <https://github.com/smol-rs/async-io>
+- async-lock 3.5.0: <https://github.com/smol-rs/async-lock>
+- async-process 2.6.0: <https://github.com/smol-rs/async-process>
+- async-signal 0.2.15: <https://github.com/smol-rs/async-signal>
+- async-task 4.8.0: <https://github.com/smol-rs/async-task>
 - async-trait 0.1.92: <https://github.com/dtolnay/async-trait>
 - atomic-waker 1.1.2: <https://github.com/smol-rs/atomic-waker>
+- blocking 1.7.0: <https://github.com/smol-rs/blocking>
+- concurrent-queue 2.5.0: <https://github.com/smol-rs/concurrent-queue>
 - curve25519-dalek-derive 0.1.1: <https://github.com/dalek-cryptography/curve25519-dalek>
 - displaydoc 0.2.7: <https://github.com/yaahc/displaydoc>
 - dtoa 1.0.11: <https://github.com/dtolnay/dtoa>
+- endi 1.1.1: <https://github.com/zeenix/endi>
+- event-listener-strategy 0.5.4: <https://github.com/smol-rs/event-listener-strategy>
+- event-listener 5.4.2: <https://github.com/smol-rs/event-listener>
 - fast-float2 0.2.4: <https://github.com/Alexhuszagh/fast-float-rust>
 - fastrand 2.5.0: <https://github.com/smol-rs/fastrand>
 - futures-lite 2.6.1: <https://github.com/smol-rs/futures-lite>
@@ -10514,12 +10733,15 @@ Used by:
 - num_enum 0.7.6: <https://github.com/illicitonion/num_enum>
 - num_enum_derive 0.7.6: <https://github.com/illicitonion/num_enum>
 - once_cell 1.21.4: <https://github.com/matklad/once_cell>
+- ordered-stream 0.2.1: <https://github.com/z-galaxy/ordered-stream>
 - parking 2.2.1: <https://github.com/smol-rs/parking>
 - paste 1.0.15: <https://github.com/dtolnay/paste>
 - pastey 0.1.1: <https://github.com/as1100k/pastey>
 - pin-project-internal 1.1.13: <https://github.com/taiki-e/pin-project>
 - pin-project-lite 0.2.17: <https://github.com/taiki-e/pin-project-lite>
 - pin-project 1.1.13: <https://github.com/taiki-e/pin-project>
+- piper 0.2.5: <https://github.com/smol-rs/piper>
+- polling 3.12.0: <https://github.com/smol-rs/polling>
 - portable-atomic 1.15.0: <https://github.com/taiki-e/portable-atomic>
 - proc-macro-crate 1.3.1: <https://github.com/bkchr/proc-macro-crate>
 - proc-macro-crate 2.0.2: <https://github.com/bkchr/proc-macro-crate>
@@ -10550,6 +10772,7 @@ Used by:
 - x11-dl 2.21.0: <https://github.com/AltF02/x11-rs.git>
 - x11 2.21.0: <https://github.com/AltF02/x11-rs.git>
 - zmij 1.0.23: <https://github.com/dtolnay/zmij>
+- zvariant_utils 4.2.0: <https://github.com/z-galaxy/zbus/>
 
 ````text
 Permission is hereby granted, free of charge, to any
@@ -10576,6 +10799,38 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
+````
+
+### MIT License
+
+Used by:
+
+- async-recursion 1.2.0: <https://github.com/dcchut/async-recursion>
+
+````text
+Permission is hereby granted, free of charge, to any
+person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the
+Software without restriction, including without
+limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software
+is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice
+shall be included in all copies or substantial portions
+of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
+SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
 ````
 
 ### MIT License
@@ -11537,6 +11792,37 @@ CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
 OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
+
+````
+
+### MIT License
+
+Used by:
+
+- async-broadcast 0.7.2: <https://github.com/smol-rs/async-broadcast>
+
+````text
+The MIT License (MIT)
+
+Copyright (c) 2020 Yoshua Wuyts
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 
 ````
 
