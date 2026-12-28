@@ -673,6 +673,9 @@ jobs:
         working-directory: packages/ui
         run: |
           set -euo pipefail
+          IPHONEOS_DEPLOYMENT_TARGET="$(bash ios/finish-app.sh --min-os)"
+          export IPHONEOS_DEPLOYMENT_TARGET
+          echo "IPHONEOS_DEPLOYMENT_TARGET=$IPHONEOS_DEPLOYMENT_TARGET"
           dx build --platform ios --release --target "$IOS_TARGET" --locked
           cd ../..
           TARGET_DIR="${CARGO_TARGET_DIR:-target}"
@@ -689,11 +692,12 @@ jobs:
 
           bash packages/ui/ios/finish-app.sh "$APP"
 
-          MIN_IOS="$(/usr/libexec/PlistBuddy -c 'Print :MinimumOSVersion' "$APP/Info.plist")"
-          if [ -z "$MIN_IOS" ]; then
+          if ! MIN_IOS="$(/usr/libexec/PlistBuddy -c 'Print :MinimumOSVersion' "$APP/Info.plist" 2>/dev/null)" || [ -z "$MIN_IOS" ]; then
             echo "::error::Could not read MinimumOSVersion from $APP/Info.plist"
             exit 1
           fi
+          echo "MinimumOSVersion in Info.plist: $MIN_IOS"
+          xcrun vtool -show-build "$APP/suvea" || true
 
           # Compile the iOS app icon catalog and replace icon keys in Info.plist.
           XCASSETS="$RUNNER_TEMP/ios-assets/Assets.xcassets"

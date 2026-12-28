@@ -82,6 +82,9 @@ jobs:
           derq query -f xml -i ios-tests/simulator.entitlements -o "$ENT.der" --raw
           cp ios-tests/simulator.entitlements "$ENT.xml"
           export RUSTFLAGS="-Clink-arg=-Wl,-sectcreate,__TEXT,__entitlements,$ENT.xml -Clink-arg=-Wl,-sectcreate,__TEXT,__ents_der,$ENT.der"
+          IPHONEOS_DEPLOYMENT_TARGET="$(bash ios/finish-app.sh --min-os)"
+          export IPHONEOS_DEPLOYMENT_TARGET
+          echo "IPHONEOS_DEPLOYMENT_TARGET=$IPHONEOS_DEPLOYMENT_TARGET"
           dx build --platform ios --target "$TARGET"
           cd ../..
           APP="$(find target/dx -type d -name '*.app' -path '*ios*' | head -1)"
