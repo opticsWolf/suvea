@@ -64,6 +64,10 @@ notify-rust = { version = "4", default-features = false }
 # backends (arboard has no Android/iOS implementation).
 arboard = "3"
 
+# Linux sends notifications over D-Bus and does not build without it.
+[target.'cfg(target_os = "linux")'.dependencies]
+notify-rust = { version = "4", default-features = false, features = ["z"] }
+
 # Android reminders, keys and files (see src/*_android.rs): JVM + activity handles
 # come from ndk-context (initialized by the tao/wry stack Dioxus mobile apps
 # run on), raw JNI calls go through the jni crate. Android-only.
